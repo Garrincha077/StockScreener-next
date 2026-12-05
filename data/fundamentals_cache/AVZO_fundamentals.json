@@ -1,0 +1,49 @@
+{
+  "data": {
+    "ticker": "AVZO",
+    "fetch_date": "2026-12-05T03:01:00.003152",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": 0.0,
+      "2026-03-31 00:00:00": 0.0
+    },
+    "revenue_qoq_change": null,
+    "operating_margin": 0,
+    "inventory_breakdown_available": false,
+    "extended_fundamentals_model": "upstream-yfinance-additive-v1",
+    "fundamental_data_source": "yfinance",
+    "quarterly_operating_cash_flow": {
+      "2025-03-31 00:00:00": -12082000.0,
+      "2026-03-31 00:00:00": -24233000.0
+    },
+    "operating_cash_flow_qoq_change": -100.57109750041384,
+    "operating_cash_flow_yoy_change": null,
+    "quarterly_capex": {
+      "2025-03-31 00:00:00": -67215000.0,
+      "2026-03-31 00:00:00": NaN
+    },
+    "quarterly_free_cash_flow": {
+      "2025-03-31 00:00:00": -79297000.0,
+      "2026-03-31 00:00:00": -24233000.0
+    },
+    "free_cash_flow_qoq_change": 69.44020580854257,
+    "free_cash_flow_yoy_change": null,
+    "free_cash_flow_margin": null,
+    "quarterly_cash": {
+      "2026-03-31 00:00:00": 159301000.0
+    },
+    "cash_latest": 159301000.0,
+    "quarterly_total_debt": {
+      "2026-03-31 00:00:00": 7209000.0
+    },
+    "total_debt_latest": 7209000.0,
+    "total_debt_qoq_change": null,
+    "total_debt_yoy_change": null,
+    "net_debt_latest": -152092000.0,
+    "fundamental_periods": [
+      "2025-03-31",
+      "2026-03-31"
+    ]
+  },
+  "fetched_at": "2026-12-05T03:01:00.004185",
+  "extended_fetched_at": "2026-12-05T03:03:23.628719"
+}

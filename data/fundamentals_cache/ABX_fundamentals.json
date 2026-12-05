@@ -1,32 +1,20 @@
 {
   "data": {
     "ticker": "ABX",
-    "fetch_date": "2026-11-21T02:43:53.059842",
+    "fetch_date": "2026-12-05T03:01:30.996806",
     "quarterly_revenue": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 56224620.0,
       "2025-09-30 00:00:00": 62975156.0,
       "2025-12-31 00:00:00": 71898514.0,
       "2026-03-31 00:00:00": 59390288.0,
-      "2026-06-30 00:00:00": 73019990.0,
-      "2026-09-30 00:00:00": NaN
+      "2026-06-30 00:00:00": 73019990.0
     },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.18,
-      "2025-09-30 00:00:00": 0.07,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.07,
-      "2026-06-30 00:00:00": 0.07,
-      "2026-09-30 00:00:00": 0.15
-    },
-    "eps_qoq_change": 114.28571428571426,
-    "eps_yoy_change": 114.28571428571426,
-    "gross_margin": NaN,
-    "margin_change": NaN,
-    "operating_margin": NaN,
+    "revenue_qoq_change": 22.94937852465036,
+    "revenue_yoy_change": 29.871913763045445,
+    "gross_margin": 87.59,
+    "margin_change": -1.79,
+    "operating_margin": 29.41,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -96,10 +84,9 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30",
-      "2026-09-30"
+      "2026-06-30"
     ]
   },
-  "fetched_at": "2026-11-21T02:43:53.098272",
-  "extended_fetched_at": "2026-11-21T02:43:53.098272"
+  "fetched_at": "2026-12-05T03:01:31.040419",
+  "extended_fetched_at": "2026-12-05T03:01:31.040419"
 }

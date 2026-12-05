@@ -1,9 +1,8 @@
 {
   "data": {
     "ticker": "THFF",
-    "fetch_date": "2026-11-21T03:04:58.527593",
+    "fetch_date": "2026-12-05T03:21:25.163566",
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 65752000.0,
       "2025-12-31 00:00:00": 70550000.0,
       "2026-03-31 00:00:00": 68150000.0,
@@ -12,16 +11,6 @@
     },
     "revenue_qoq_change": 4.30233205320866,
     "revenue_yoy_change": 14.004136756296386,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 1.57,
-      "2025-09-30 00:00:00": 1.75,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 1.67,
-      "2026-06-30 00:00:00": 1.91,
-      "2026-09-30 00:00:00": 2.31
-    },
-    "eps_qoq_change": 20.94240837696336,
-    "eps_yoy_change": 32.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -95,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-21T03:04:58.549890",
-  "extended_fetched_at": "2026-11-21T03:04:58.549890"
+  "fetched_at": "2026-12-05T03:21:25.188411",
+  "extended_fetched_at": "2026-12-05T03:21:25.188411"
 }

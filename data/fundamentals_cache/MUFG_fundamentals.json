@@ -1,10 +1,8 @@
 {
   "data": {
     "ticker": "MUFG",
-    "fetch_date": "2026-11-21T02:58:39.429919",
+    "fetch_date": "2026-12-05T03:15:15.817274",
     "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 1849453000000.0,
       "2025-12-31 00:00:00": 1899238000000.0,
       "2026-03-31 00:00:00": 2047250000000.0,
@@ -13,17 +11,6 @@
     },
     "revenue_qoq_change": 11.39988340956864,
     "revenue_yoy_change": 24.507516546784373,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": 10.05,
-      "2025-06-30 00:00:00": 47.45,
-      "2025-09-30 00:00:00": 65.32,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": NaN,
-      "2026-06-30 00:00:00": 71.59,
-      "2026-09-30 00:00:00": NaN
-    },
-    "eps_qoq_change": null,
-    "eps_yoy_change": null,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -71,6 +58,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-21T02:58:39.451493",
-  "extended_fetched_at": "2026-11-21T02:58:39.451493"
+  "fetched_at": "2026-12-05T03:15:15.839013",
+  "extended_fetched_at": "2026-12-05T03:15:15.839013"
 }

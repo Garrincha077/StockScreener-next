@@ -1,9 +1,8 @@
 {
   "data": {
     "ticker": "PSBD",
-    "fetch_date": "2026-11-21T03:01:27.231386",
+    "fetch_date": "2026-12-05T03:18:03.460559",
     "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 4447095.0,
       "2025-12-31 00:00:00": -4303205.0,
       "2026-03-31 00:00:00": -36148755.0,
@@ -12,16 +11,6 @@
     },
     "revenue_qoq_change": 59.019548041528004,
     "revenue_yoy_change": 240.242427922048,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.22,
-      "2025-09-30 00:00:00": 0.1,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": -1.19,
-      "2026-06-30 00:00:00": 0.27,
-      "2026-09-30 00:00:00": 0.46
-    },
-    "eps_qoq_change": 70.37037037037037,
-    "eps_yoy_change": 359.99999999999994,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -73,7 +62,6 @@
     "shares_outstanding_latest": 30234979.0,
     "share_dilution_yoy_change": -5.147848051484159,
     "fundamental_periods": [
-      "2025-06-30",
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
@@ -81,6 +69,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-21T03:01:27.249367",
-  "extended_fetched_at": "2026-11-21T03:01:27.249367"
+  "fetched_at": "2026-12-05T03:18:03.478165",
+  "extended_fetched_at": "2026-12-05T03:18:03.478165"
 }
