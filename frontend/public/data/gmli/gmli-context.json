@@ -9,19 +9,19 @@
   "dataHealth": {
     "active_money_version": "GMLI_GLOBAL_MONEY_V2_PBOC_OFFICIAL",
     "counts": {
-      "aging": 0,
-      "fresh": 9,
+      "aging": 7,
+      "fresh": 2,
       "stale": 3,
       "unknown": 0
     },
-    "generated_at": "2026-11-30T19:25:47.577Z",
+    "generated_at": "2026-12-07T19:48:34.278Z",
     "items": [
       {
-        "age_days": 30,
+        "age_days": 37,
         "available_date": "2026-10-31",
         "decision_critical": true,
         "evidence_tier": "CORE",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "money_core",
         "label": "Active Money Core V2",
         "promotion_status": "PASS_MONEY_V2_PRODUCTION_PROMOTION",
@@ -30,7 +30,7 @@
       },
       {
         "active": false,
-        "age_days": 275,
+        "age_days": 282,
         "available_date": "2026-02-28",
         "decision_critical": false,
         "evidence_tier": "CORE_HISTORICAL_REFERENCE",
@@ -41,7 +41,7 @@
       },
       {
         "active": false,
-        "age_days": 153,
+        "age_days": 160,
         "available_date": "2026-06-30",
         "decision_critical": false,
         "evidence_tier": "RESEARCH_HISTORICAL",
@@ -51,44 +51,44 @@
         "promotion_gate": "BLOCKED_MISSING_FROZEN_INPUT_BYTES"
       },
       {
-        "age_days": 30,
+        "age_days": 37,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "money_nowcast_us",
         "label": "Money nowcast — US"
       },
       {
-        "age_days": 30,
+        "age_days": 37,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "money_nowcast_euro_area",
         "label": "Money nowcast — Euro area"
       },
       {
-        "age_days": 30,
+        "age_days": 37,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "money_nowcast_japan",
         "label": "Money nowcast — Japan"
       },
       {
-        "age_days": 30,
+        "age_days": 37,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "money_nowcast_china",
         "label": "Money nowcast — China"
       },
       {
-        "age_days": 30,
+        "age_days": 37,
         "automation_status": "ACTIVE_GUARDED_REFRESH",
         "available_date": "2026-10-31",
         "decision_critical": true,
         "evidence_tier": "OVERLAY",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "funding",
         "label": "Funding overlay",
         "last_good_date": "2026-07-31",
@@ -98,7 +98,7 @@
         "refreshable": true
       },
       {
-        "age_days": 122,
+        "age_days": 129,
         "automation_status": "BLOCKED_MISSING_FROZEN_CONSTRUCTION_PROVENANCE",
         "available_date": "2026-07-31",
         "evidence_tier": "OVERLAY",
@@ -112,11 +112,11 @@
         "refreshable": false
       },
       {
-        "age_days": 30,
+        "age_days": 37,
         "automation_status": "ACTIVE_GUARDED_REFRESH",
         "available_date": "2026-10-31",
         "evidence_tier": "OVERLAY",
-        "freshness": "FRESH",
+        "freshness": "AGING",
         "key": "fiscal",
         "label": "Fiscal overlay",
         "last_good_date": "2026-07-31",
@@ -126,14 +126,14 @@
         "refreshable": true
       },
       {
-        "age_days": 30,
+        "age_days": 7,
         "assets": [
           "SPY",
           "QQQ",
           "GLD",
           "DBC"
         ],
-        "available_date": "2026-10",
+        "available_date": "2026-11",
         "decision_critical": true,
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -141,8 +141,8 @@
         "label": "Core asset completed-month structure"
       },
       {
-        "age_days": 13,
-        "available_date": "2026-11-17",
+        "age_days": 6,
+        "available_date": "2026-12-01",
         "decision_critical": false,
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -152,9 +152,9 @@
       }
     ],
     "oldest_decision_critical_input": {
-      "age_days": 30,
+      "age_days": 37,
       "available_date": "2026-10-31",
-      "freshness": "FRESH",
+      "freshness": "AGING",
       "key": "money_core",
       "label": "Active Money Core V2"
     },
@@ -178,9 +178,9 @@
       "note": "Freshness changes conviction. The promoted Money V2 methodology is frozen, while validated data vintages may advance under its official-source refresh contract.",
       "stale_min_days": 61
     },
-    "status": "HEALTHY"
+    "status": "AGING"
   },
-  "generatedAt": "2026-11-30T19:25:47.577Z",
+  "generatedAt": "2026-12-07T19:48:34.278Z",
   "history": {
     "fiscal": [
       {
@@ -2010,18 +2010,6 @@
           "QQQ": true,
           "SPY": true
         },
-        "month": "2016-11",
-        "positive": 3,
-        "score_0_2": 2,
-        "total": 4
-      },
-      {
-        "assets_positive": {
-          "DBC": true,
-          "GLD": false,
-          "QQQ": true,
-          "SPY": true
-        },
         "month": "2016-12",
         "positive": 3,
         "score_0_2": 2,
@@ -3441,6 +3429,18 @@
         "month": "2026-10",
         "positive": 3,
         "score_0_2": 2,
+        "total": 4
+      },
+      {
+        "assets_positive": {
+          "DBC": false,
+          "GLD": false,
+          "QQQ": false,
+          "SPY": true
+        },
+        "month": "2026-11",
+        "positive": 1,
+        "score_0_2": 0,
         "total": 4
       }
     ],
@@ -5637,21 +5637,21 @@
     "label": "NEUTRAL",
     "market": {
       "assetsPositive": {
-        "DBC": true,
+        "DBC": false,
         "GLD": false,
-        "QQQ": true,
+        "QQQ": false,
         "SPY": true
       },
-      "month": "2026-10",
-      "positive": 3,
+      "month": "2026-11",
+      "positive": 1,
       "role": "REACTIVE_CONFIRMATION",
-      "score0To2": 2,
+      "score0To2": 0,
       "total": 4
     },
     "money": {
       "agreement": "AGREE",
       "availableDate": "2026-10-31",
-      "freshness": "FRESH",
+      "freshness": "AGING",
       "fxNeutralRegime": "NEUTRAL",
       "fxNeutralScore": 42.3,
       "fxNeutralYoYPct": 5.5619,
@@ -5691,10 +5691,10 @@
   "source": {
     "baseUrl": "https://raw.githubusercontent.com/Garrincha077/NUEVO/gh-pages/api",
     "hashes": {
-      "context-history.json": "d57c8f1a4f8c4ab8335038c81144eabfbd69e7ad2a02bf4b8dce41a3fbda563d",
+      "context-history.json": "0dee635d6cd6884fbc4ba629b59788246424c11efec119a30158628ea3be1dfb",
       "money-extremes.json": "b600e7acb090a96143e05a8006edcccaa4958db6c41936154a2a8e9c410a5793",
-      "refresh-status.json": "97878d20b6222fc2c2e91650c8ab325adc50d9d8f7452b62dacc0dfcba0e5ef6",
-      "report.json": "658cea41971663a9150b407bb0c10f849a79022fc981d0028bb45d9f89df6688"
+      "refresh-status.json": "bbb411d78e8e20897d7108d9073769365798375ce5c90ea0866e3223ecc3b9c4",
+      "report.json": "6a9850dcf87efc88155e0f1a3465f8792359840b9035080e29c15ed5d6ba49af"
     },
     "ref": "gh-pages",
     "reportSchema": "gmli-report-v1.6",
