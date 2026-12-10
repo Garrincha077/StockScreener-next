@@ -8,6 +8,8 @@ and normalizes the upstream VCP key before the StockScout row scorer sees it.
 from __future__ import annotations
 
 import json
+import os
+from datetime import date
 import pickle
 import time
 from pathlib import Path
@@ -201,5 +203,11 @@ base.build_five_year_chart_shards = build_from_scan_cache
 
 if __name__ == "__main__":
     base.main()
+    if session := os.environ.get("STOCKSCOUT_VALIDATED_SESSION"):
+        day = date.fromisoformat(session).isoformat()
+        latest = base.CHART_DIR.parent / "latest.json"
+        payload = json.loads(latest.read_text(encoding="utf-8"))
+        payload["market"]["scanDate"] = day
+        latest.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     from compute_ma_crosses import hydrate_dataset
     hydrate_dataset()

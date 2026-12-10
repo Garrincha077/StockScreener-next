@@ -47,7 +47,7 @@ jobs:
           python-version: '3.11'
       - name: LEGACY shadow and canonical scan-path contract tests
         run: |
-          python -m pip install --upgrade pip pytest pandas
+          python -m pip install --upgrade pip pytest 'pandas>=2.2,<3' exchange_calendars==4.11.3
           python -m pytest \
             tests/test_compute_legacy_confirmation.py \
             tests/test_build_legacy_confirmation_sidecar.py \

@@ -133,6 +133,7 @@ jobs:
           wc -l data/daily_scans/latest_optimized_scan.txt
 
       - name: Validate completed US market session
+        id: session
         run: python validate_scan_session.py
 
       - name: Hydrate rich fundamentals for all analyzed stocks
@@ -146,7 +147,10 @@ jobs:
 
       - name: Export rich LEGACY + STOCKSCOUT terminal dataset and 5Y charts
         shell: bash
+        env:
+          STOCKSCOUT_VALIDATED_SESSION: ${{ steps.session.outputs.session_date }}
         run: |
+          test -n "$STOCKSCOUT_VALIDATED_SESSION"
           python export_frontend_data_fast.py
           python enhance_frontend_dataset.py
           python calibrate_frontend_setups.py
@@ -219,16 +223,25 @@ jobs:
           RUN_ID: ${{ github.run_id }}
           RUN_ATTEMPT: ${{ github.run_attempt }}
           COMMIT_SHA: ${{ github.sha }}
+          STOCKSCOUT_VALIDATED_SESSION: ${{ steps.session.outputs.session_date }}
         run: |
           python - <<'PY'
-          import json, os
+          import json, os, subprocess
           from pathlib import Path
           canonical = json.loads(Path("frontend/public/data/latest.json").read_text(encoding="utf-8"))
           generated_at = canonical.get("generatedAt")
+          session = os.environ["STOCKSCOUT_VALIDATED_SESSION"]
+          if (canonical.get("market") or {}).get("scanDate") != session:
+              raise SystemExit("Canonical scanDate disagrees with validated market session")
+          published = subprocess.check_output(["git", "show", "HEAD:frontend/public/data/manifest.json"], text=True)
+          prior = (json.loads(published).get("marketSession") or {}).get("date")
+          if prior and session < prior:
+              raise SystemExit(f"Refusing rollback: validated {session} older than published {prior}")
           if not generated_at:
               raise SystemExit("Canonical dataset has no generatedAt for run metadata")
           payload = {
               "generated_at_utc": generated_at,
+              "market_session": session,
               "workflow_run_id": os.environ["RUN_ID"],
               "workflow_run_attempt": os.environ["RUN_ATTEMPT"],
               "source_commit": os.environ["COMMIT_SHA"],

@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
 """Fail closed when the nightly price cache is not a completed, coherent US session.
 
-Scheduled/normal publishes require >=16:30 ET. The dedicated StockScout Full
-Validation caller is allowed to re-run the latest already-completed US session
-before the current session closes. That exception is intentionally narrow and
-still requires the same freshness/coherence checks below.
+Normal manual publishes require >=16:30 ET. A delayed scheduled run or the
+StockScout Full Validation caller can use the exact prior completed session.
+No path accepts a stale, future or incomplete canonical session.
 """
 from __future__ import annotations
 
 import os
 import pickle
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -19,7 +18,6 @@ import pandas as pd
 
 PRICE_CACHE = Path("data/batch_results/price_history_5y.pkl")
 MIN_COHERENT_COVERAGE = 0.90
-MAX_STALE_CALENDAR_DAYS = 4
 EARLIEST_PUBLISH_MINUTES_ET = 16 * 60 + 30
 FULL_VALIDATION_EVENTS = {"push", "pull_request", "workflow_dispatch"}
 
@@ -55,37 +53,39 @@ def manual_backfill_allowed() -> bool:
     return event in FULL_VALIDATION_EVENTS and is_full_validation
 
 
-def main() -> None:
-    now_utc = datetime.now(timezone.utc)
-    now_et = now_utc.astimezone(ZoneInfo("America/New_York"))
-    minutes_et = now_et.hour * 60 + now_et.minute
-    backfill = manual_backfill_allowed()
-    if minutes_et < EARLIEST_PUBLISH_MINUTES_ET and not backfill:
-        raise SystemExit(
-            f"Refusing publish before completed regular US session: now {now_et.isoformat()}, require >=16:30 ET"
-        )
+def expected_session(now_et: datetime):
+    """Use XNYS dates and close times; the existing 16:30 ET floor is retained.
 
-    if not PRICE_CACHE.exists():
-        raise SystemExit(f"Missing canonical price cache: {PRICE_CACHE}")
-    with PRICE_CACHE.open("rb") as fh:
-        price_history: dict[str, pd.DataFrame] = pickle.load(fh)
+    Schedule delivery time is not session identity. A delayed run before today's
+    publication window may only use the previous completed exchange session.
+    """
+    import exchange_calendars as xcals
 
+    today = pd.Timestamp(now_et.date())
+    calendar = xcals.get_calendar("XNYS", start=str((today - timedelta(days=14)).date()),
+                                  end=str((today + timedelta(days=14)).date()))
+    if not calendar.is_session(today):
+        return calendar.date_to_session(today, direction="previous").date()
+    cutoff = max(
+        calendar.session_close(today).to_pydatetime(),
+        now_et.replace(hour=16, minute=30, second=0, microsecond=0),
+    )
+    if now_et >= cutoff:
+        return today.date()
+    return calendar.previous_session(today).date()
+
+
+def validate_prices(price_history, expected):
     spy_date = last_date(price_history.get("SPY"))
-    if spy_date is None:
-        raise SystemExit("SPY has no valid last session date")
-
-    age = (now_et.date() - spy_date).days
-    if age < 0 or age > MAX_STALE_CALENDAR_DAYS:
-        raise SystemExit(f"SPY session is stale/inconsistent: {spy_date}, age={age} calendar days")
-
-    if backfill and minutes_et < EARLIEST_PUBLISH_MINUTES_ET and spy_date >= now_et.date():
-        raise SystemExit(
-            f"Manual pre-close validation may only publish a prior completed session; SPY={spy_date}, today={now_et.date()}"
-        )
+    if spy_date != expected:
+        raise SystemExit(f"SPY session does not match latest publishable XNYS session: SPY={spy_date}, expected={expected}")
 
     dates = [d for ticker, frame in price_history.items() if ticker != "SPY" for d in [last_date(frame)] if d is not None]
     if not dates:
         raise SystemExit("No stock session dates in canonical price cache")
+    # Even one future bar is not a completed-session input.
+    if max(dates) > expected:
+        raise SystemExit(f"Price cache includes a later session: {max(dates)} > {expected}")
     mode_date, mode_count = Counter(dates).most_common(1)[0]
     coherent = mode_count / len(dates)
     if mode_date != spy_date:
@@ -94,12 +94,28 @@ def main() -> None:
         raise SystemExit(
             f"Price cache session coherence too low: {mode_count}/{len(dates)} ({coherent:.1%}) on {mode_date}"
         )
+    return mode_count, len(dates)
 
-    mode = "manual prior-session backfill" if backfill and minutes_et < EARLIEST_PUBLISH_MINUTES_ET else "normal post-market"
-    print(
-        f"US session invariant OK ({mode}): SPY={spy_date}; now={now_et.strftime('%Y-%m-%d %H:%M %Z')}; "
-        f"universe coherence={mode_count}/{len(dates)} ({coherent:.1%})"
-    )
+
+def main() -> None:
+    now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
+    now_minutes = now_et.hour * 60 + now_et.minute
+    scheduled = os.getenv("GITHUB_EVENT_NAME", "").lower() == "schedule"
+    if now_minutes < EARLIEST_PUBLISH_MINUTES_ET and not (scheduled or manual_backfill_allowed()):
+        raise SystemExit(
+            f"Refusing publish before completed regular US session: now {now_et.isoformat()}, require >=16:30 ET"
+        )
+    expected = expected_session(now_et)
+    if not PRICE_CACHE.exists():
+        raise SystemExit(f"Missing canonical price cache: {PRICE_CACHE}")
+    with PRICE_CACHE.open("rb") as fh:
+        price_history: dict[str, pd.DataFrame] = pickle.load(fh)
+    count, universe = validate_prices(price_history, expected)
+    print(f"US session invariant OK: SPY={expected}; now={now_et.isoformat()}; "
+          f"universe coherence={count}/{universe} ({count/universe:.1%})")
+    if target := os.getenv("GITHUB_OUTPUT"):
+        with Path(target).open("a", encoding="utf-8") as fh:
+            fh.write(f"session_date={expected}\n")
 
 
 if __name__ == "__main__":
