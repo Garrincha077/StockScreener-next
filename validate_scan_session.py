@@ -7,10 +7,11 @@ No path accepts a stale, future or incomplete canonical session.
 """
 from __future__ import annotations
 
+import argparse
 import os
 import pickle
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -32,6 +33,14 @@ def last_date(frame: pd.DataFrame | None):
         return idx.max().date()
     except Exception:
         return None
+
+
+def restrict_prices_to_session(frame: pd.DataFrame, session: date) -> pd.DataFrame:
+    """Remove bars after the fixed XNYS session before any signal can use them."""
+    idx = pd.DatetimeIndex(frame.index)
+    if idx.tz is not None:
+        idx = idx.tz_convert("America/New_York")
+    return frame.loc[idx.date <= session]
 
 
 def manual_backfill_allowed() -> bool:
@@ -98,6 +107,10 @@ def validate_prices(price_history, expected):
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--select", action="store_true", help="Pin the target session before fetching/scoring")
+    parser.add_argument("--session", type=date.fromisoformat, help="Verify the cache against the session pinned before the scan")
+    args = parser.parse_args()
     now_et = datetime.now(timezone.utc).astimezone(ZoneInfo("America/New_York"))
     now_minutes = now_et.hour * 60 + now_et.minute
     scheduled = os.getenv("GITHUB_EVENT_NAME", "").lower() == "schedule"
@@ -105,7 +118,20 @@ def main() -> None:
         raise SystemExit(
             f"Refusing publish before completed regular US session: now {now_et.isoformat()}, require >=16:30 ET"
         )
-    expected = expected_session(now_et)
+    latest = expected_session(now_et)
+    if args.select:
+        if args.session is not None:
+            parser.error("--select cannot be combined with --session")
+        print(f"Selected completed US session {latest} at {now_et.isoformat()}")
+        write_session_output(latest)
+        return
+    if args.session is None:
+        parser.error("--session is required for cache validation")
+    expected = args.session
+    # Only the non-publishing Full Validation caller can finish a pinned scan
+    # that crossed the next publication window. Production must remain current.
+    if expected > latest or (not manual_backfill_allowed() and expected != latest):
+        raise SystemExit(f"Scan timing changed: pinned {expected}, latest publishable {latest}; refusing publication")
     if not PRICE_CACHE.exists():
         raise SystemExit(f"Missing canonical price cache: {PRICE_CACHE}")
     with PRICE_CACHE.open("rb") as fh:
@@ -113,9 +139,13 @@ def main() -> None:
     count, universe = validate_prices(price_history, expected)
     print(f"US session invariant OK: SPY={expected}; now={now_et.isoformat()}; "
           f"universe coherence={count}/{universe} ({count/universe:.1%})")
+    write_session_output(expected)
+
+
+def write_session_output(session: date) -> None:
     if target := os.getenv("GITHUB_OUTPUT"):
         with Path(target).open("a", encoding="utf-8") as fh:
-            fh.write(f"session_date={expected}\n")
+            fh.write(f"session_date={session}\n")
 
 
 if __name__ == "__main__":

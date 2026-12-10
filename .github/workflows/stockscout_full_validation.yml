@@ -19,6 +19,8 @@ on:
       - 'scripts/sync_persistent_outputs.sh'
       - 'tests/test_sync_persistent_outputs.sh'
       - 'validate_scan_session.py'
+      - 'src/screening/fast_batch_processor.py'
+      - 'tests/test_fast_batch_processor_regression.py'
       - 'tests/test_validate_scan_session.py'
   pull_request:
     branches: [main]
@@ -29,6 +31,8 @@ on:
       - 'scripts/sync_persistent_outputs.sh'
       - 'tests/test_sync_persistent_outputs.sh'
       - 'validate_scan_session.py'
+      - 'src/screening/fast_batch_processor.py'
+      - 'tests/test_fast_batch_processor_regression.py'
       - 'tests/test_validate_scan_session.py'
   workflow_dispatch:
 

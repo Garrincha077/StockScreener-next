@@ -125,7 +125,10 @@ def build_adjusted_five_year_chart_shards(tickers: list[str]) -> dict[str, str]:
 
 
 def build_from_scan_cache(tickers: list[str]) -> dict[str, str]:
+    guarded = bool(os.environ.get("STOCKSCOUT_VALIDATED_SESSION"))
     if not PRICE_CACHE.exists():
+        if guarded:
+            raise SystemExit("Guarded chart export requires the validated scan cache")
         print("Reusable 5Y price cache not found; using adjusted Yahoo chart recovery")
         return build_adjusted_five_year_chart_shards(tickers)
 
@@ -133,11 +136,15 @@ def build_from_scan_cache(tickers: list[str]) -> dict[str, str]:
         with PRICE_CACHE.open("rb") as fh:
             price_history: dict[str, pd.DataFrame] = pickle.load(fh)
     except Exception as exc:
+        if guarded:
+            raise SystemExit(f"Unable to load validated scan cache: {exc}") from exc
         print(f"Unable to load reusable 5Y price cache ({exc}); using adjusted Yahoo recovery")
         return build_adjusted_five_year_chart_shards(tickers)
 
     spy = price_history.get("SPY")
     if spy is None or spy.empty or "Close" not in spy:
+        if guarded:
+            raise SystemExit("Guarded chart export requires SPY from the validated scan cache")
         print("SPY missing from reusable cache; using adjusted Yahoo chart recovery")
         return build_adjusted_five_year_chart_shards(tickers)
 
@@ -164,7 +171,9 @@ def build_from_scan_cache(tickers: list[str]) -> dict[str, str]:
         mapping[ticker] = shard
 
     # Rare fallback for Yahoo omissions. Keep the fast scan's adjusted convention.
-    if missing:
+    if missing and guarded:
+        print(f"{len(missing):,} charts missing from the guarded cache; strict coverage validation still applies")
+    if missing and not guarded:
         print(f"Fetching only {len(missing):,} missing adjusted chart histories from Yahoo")
         still_missing: list[str] = []
         for start in range(0, len(missing), 20):

@@ -112,11 +112,17 @@ jobs:
             echo "No previous canonical dataset available"
           fi
 
+      - name: Select completed US market session before scoring
+        id: select-session
+        run: python validate_scan_session.py --select
+
       - name: Run optimized stock screening
         env:
           FORCE_FULL_REFRESH: ${{ github.event.inputs.force_full_refresh || 'false' }}
           CACHED_STOCKS: ${{ steps.cache-check.outputs.cached_stocks }}
+          STOCKSCOUT_PRICE_CUTOFF: ${{ steps.select-session.outputs.session_date }}
         run: |
+          test -n "$STOCKSCOUT_PRICE_CUTOFF"
           echo "Starting post-market screening"
           echo "Engine: fast batched 5Y price prefetch"
           echo "Priority: maximum useful coverage; runtime is secondary"
@@ -134,7 +140,9 @@ jobs:
 
       - name: Validate completed US market session
         id: session
-        run: python validate_scan_session.py
+        env:
+          STOCKSCOUT_PRICE_CUTOFF: ${{ steps.select-session.outputs.session_date }}
+        run: python validate_scan_session.py --session "$STOCKSCOUT_PRICE_CUTOFF"
 
       - name: Hydrate rich fundamentals for all analyzed stocks
         env:
