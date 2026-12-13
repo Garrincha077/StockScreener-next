@@ -14,10 +14,10 @@
       "stale": 3,
       "unknown": 0
     },
-    "generated_at": "2026-12-12T22:43:52.545Z",
+    "generated_at": "2026-12-13T22:15:42.073Z",
     "items": [
       {
-        "age_days": 42,
+        "age_days": 43,
         "available_date": "2026-10-31",
         "decision_critical": true,
         "evidence_tier": "CORE",
@@ -30,7 +30,7 @@
       },
       {
         "active": false,
-        "age_days": 287,
+        "age_days": 288,
         "available_date": "2026-02-28",
         "decision_critical": false,
         "evidence_tier": "CORE_HISTORICAL_REFERENCE",
@@ -41,7 +41,7 @@
       },
       {
         "active": false,
-        "age_days": 165,
+        "age_days": 166,
         "available_date": "2026-06-30",
         "decision_critical": false,
         "evidence_tier": "RESEARCH_HISTORICAL",
@@ -51,7 +51,7 @@
         "promotion_gate": "BLOCKED_MISSING_FROZEN_INPUT_BYTES"
       },
       {
-        "age_days": 42,
+        "age_days": 43,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
         "freshness": "AGING",
@@ -59,7 +59,7 @@
         "label": "Money nowcast — US"
       },
       {
-        "age_days": 42,
+        "age_days": 43,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
         "freshness": "AGING",
@@ -67,7 +67,7 @@
         "label": "Money nowcast — Euro area"
       },
       {
-        "age_days": 12,
+        "age_days": 13,
         "available_date": "2026-11",
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -75,7 +75,7 @@
         "label": "Money nowcast — Japan"
       },
       {
-        "age_days": 42,
+        "age_days": 43,
         "available_date": "2026-10",
         "evidence_tier": "RESEARCH",
         "freshness": "AGING",
@@ -83,7 +83,7 @@
         "label": "Money nowcast — China"
       },
       {
-        "age_days": 12,
+        "age_days": 13,
         "automation_status": "ACTIVE_GUARDED_REFRESH",
         "available_date": "2026-11-30",
         "decision_critical": true,
@@ -98,7 +98,7 @@
         "refreshable": true
       },
       {
-        "age_days": 134,
+        "age_days": 135,
         "automation_status": "BLOCKED_MISSING_FROZEN_CONSTRUCTION_PROVENANCE",
         "available_date": "2026-07-31",
         "evidence_tier": "OVERLAY",
@@ -112,7 +112,7 @@
         "refreshable": false
       },
       {
-        "age_days": 12,
+        "age_days": 13,
         "automation_status": "ACTIVE_GUARDED_REFRESH",
         "available_date": "2026-11-30",
         "evidence_tier": "OVERLAY",
@@ -126,7 +126,7 @@
         "refreshable": true
       },
       {
-        "age_days": 12,
+        "age_days": 13,
         "assets": [
           "SPY",
           "QQQ",
@@ -141,7 +141,7 @@
         "label": "Core asset completed-month structure"
       },
       {
-        "age_days": 4,
+        "age_days": 5,
         "available_date": "2026-12-08",
         "decision_critical": false,
         "evidence_tier": "RESEARCH",
@@ -152,7 +152,7 @@
       }
     ],
     "oldest_decision_critical_input": {
-      "age_days": 42,
+      "age_days": 43,
       "available_date": "2026-10-31",
       "freshness": "AGING",
       "key": "money_core",
@@ -180,7 +180,7 @@
     },
     "status": "AGING"
   },
-  "generatedAt": "2026-12-12T22:43:52.545Z",
+  "generatedAt": "2026-12-13T22:15:42.073Z",
   "history": {
     "fiscal": [
       {
@@ -5699,10 +5699,10 @@
   "source": {
     "baseUrl": "https://raw.githubusercontent.com/Garrincha077/NUEVO/gh-pages/api",
     "hashes": {
-      "context-history.json": "0359d493668b4e5d2f47fd07169f2bbf0ab986743e91aff7d69887b33d554f46",
+      "context-history.json": "05956ca6a6e380a0c45fbbefccbe4aceedd73fbab8be7271ae21fbabfbffa8fa",
       "money-extremes.json": "64bd530a787d88a6da40ba3ab0ab4f7716dec565a2ff14031311713f1ba51fa2",
-      "refresh-status.json": "2d83f0060aee4252a1eae120512a414732ee8937af63fe1c03a7b724bdc2234d",
-      "report.json": "dcfed2b679d4063e52488298d6009560e2b308ac22a96573347f4d1f77f5965c"
+      "refresh-status.json": "f318ae7107ee1852ed58766ec9fc9dc055da14788a9228099a9694a8b2064d06",
+      "report.json": "46fd0e23774077c0ecca477f8c62e27c88ce5e536f17501fb6aaba3f9246d107"
     },
     "ref": "gh-pages",
     "reportSchema": "gmli-report-v1.6",
