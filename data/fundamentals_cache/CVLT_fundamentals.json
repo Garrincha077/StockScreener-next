@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CVLT",
-    "fetch_date": "2026-12-05T03:06:51.817115",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 276188000.0,
-      "2025-12-31 00:00:00": 313832000.0,
-      "2026-03-31 00:00:00": 311692000.0,
-      "2026-06-30 00:00:00": 314131000.0,
-      "2026-09-30 00:00:00": 312389000.0
-    },
-    "revenue_qoq_change": -0.5545457150042499,
-    "revenue_yoy_change": 13.107376135096382,
-    "gross_margin": 81.15,
-    "margin_change": -0.51,
-    "operating_margin": 9.83,
+    "fetch_date": "2026-12-17T02:00:50.398123",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 38.6783037513943,
     "free_cash_flow_yoy_change": -3.6911201108966867,
-    "free_cash_flow_margin": 22.685177775145732,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:51.857759",
-  "extended_fetched_at": "2026-12-05T03:06:51.857759"
+  "fetched_at": "2026-12-17T02:00:50.436784",
+  "extended_fetched_at": "2026-12-17T02:00:50.436784"
 }

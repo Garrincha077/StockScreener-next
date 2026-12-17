@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "FRHC",
-    "fetch_date": "2026-11-27T03:46:45.392186",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 500606000.0,
-      "2025-12-31 00:00:00": 615574000.0,
-      "2026-03-31 00:00:00": 531773000.0,
-      "2026-06-30 00:00:00": 720882000.0,
-      "2026-09-30 00:00:00": 885487000.0
-    },
-    "revenue_qoq_change": 22.83383410877231,
-    "revenue_yoy_change": 76.88301778244767,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.61,
-      "2025-09-30 00:00:00": 0.58,
-      "2025-12-31 00:00:00": 1.25,
-      "2026-03-31 00:00:00": NaN,
-      "2026-06-30 00:00:00": 0.52,
-      "2026-09-30 00:00:00": 0.76
-    },
-    "eps_qoq_change": 46.15384615384615,
-    "eps_yoy_change": 31.0344827586207,
-    "gross_margin": 46.04,
-    "margin_change": -5.23,
-    "operating_margin": 26.31,
+    "fetch_date": "2026-12-17T02:03:42.179672",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": 6402000.0,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -70,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 139.25692623091638,
     "free_cash_flow_yoy_change": -62.44538231285362,
-    "free_cash_flow_margin": 19.35454727172731,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -115,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:45.431402",
-  "extended_fetched_at": "2026-11-27T03:46:45.431402"
+  "fetched_at": "2026-12-17T02:03:42.221577",
+  "extended_fetched_at": "2026-12-17T02:03:42.221577"
 }

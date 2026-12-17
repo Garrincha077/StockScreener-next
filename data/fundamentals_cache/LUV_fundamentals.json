@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "LUV",
-    "fetch_date": "2026-12-05T03:13:47.936068",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 6949000000.0,
-      "2025-12-31 00:00:00": 7442000000.0,
-      "2026-03-31 00:00:00": 7249000000.0,
-      "2026-06-30 00:00:00": 8432000000.0,
-      "2026-09-30 00:00:00": 8423000000.0
-    },
-    "revenue_qoq_change": -0.10673624288425047,
-    "revenue_yoy_change": 21.211685134551733,
-    "gross_margin": 16.68,
-    "margin_change": 0.24,
-    "operating_margin": 4.5,
+    "fetch_date": "2026-12-17T02:08:42.478220",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 997000000.0
     },
     "inventory_qoq_change": 8.72,
-    "inventory_to_sales_ratio": 0.118,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -71.18055555555556,
     "free_cash_flow_yoy_change": -10.044642857142858,
-    "free_cash_flow_margin": -5.853021488780719,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:47.977669",
-  "extended_fetched_at": "2026-12-05T03:13:47.977669"
+  "fetched_at": "2026-12-17T02:08:42.519688",
+  "extended_fetched_at": "2026-12-17T02:08:42.519688"
 }

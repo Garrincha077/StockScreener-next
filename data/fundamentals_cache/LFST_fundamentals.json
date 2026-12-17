@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "LFST",
-    "fetch_date": "2026-12-05T03:13:16.680140",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 363809000.0,
-      "2025-12-31 00:00:00": 382195000.0,
-      "2026-03-31 00:00:00": 403476000.0,
-      "2026-06-30 00:00:00": 435354000.0,
-      "2026-09-30 00:00:00": 455864000.0
-    },
-    "revenue_qoq_change": 4.711108660997717,
-    "revenue_yoy_change": 25.303112347413066,
-    "gross_margin": 35.41,
-    "margin_change": 0.25,
-    "operating_margin": 7.26,
+    "fetch_date": "2026-12-17T02:08:07.492940",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -74.56493550808709,
     "free_cash_flow_yoy_change": 31.572134619910567,
-    "free_cash_flow_margin": 4.905410385553586,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:16.713913",
-  "extended_fetched_at": "2026-12-05T03:13:16.713913"
+  "fetched_at": "2026-12-17T02:08:07.526116",
+  "extended_fetched_at": "2026-12-17T02:08:07.526116"
 }

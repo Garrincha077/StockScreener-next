@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CHRD",
-    "fetch_date": "2026-12-05T03:05:29.972005",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1312081000.0,
-      "2025-12-31 00:00:00": 1169439000.0,
-      "2026-03-31 00:00:00": 1665635000.0,
-      "2026-06-30 00:00:00": 2172685000.0,
-      "2026-09-30 00:00:00": 1705901000.0
-    },
-    "revenue_qoq_change": -21.48420042481998,
-    "revenue_yoy_change": 30.01491523770255,
-    "gross_margin": 31.6,
-    "margin_change": 2.36,
-    "operating_margin": 29.72,
+    "fetch_date": "2026-12-17T01:59:18.674730",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 111978000.0
     },
     "inventory_qoq_change": -7.77,
-    "inventory_to_sales_ratio": 0.066,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -38.251331580366774,
     "free_cash_flow_yoy_change": 101.16274281007618,
-    "free_cash_flow_margin": 25.770018307041266,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:30.014946",
-  "extended_fetched_at": "2026-12-05T03:05:30.014946"
+  "fetched_at": "2026-12-17T01:59:18.715696",
+  "extended_fetched_at": "2026-12-17T01:59:18.715696"
 }

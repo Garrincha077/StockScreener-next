@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "BKV",
-    "fetch_date": "2026-11-27T03:45:58.974251",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 284333000.0,
-      "2025-12-31 00:00:00": 266594000.0,
-      "2026-03-31 00:00:00": 376546000.0,
-      "2026-06-30 00:00:00": 322452000.0,
-      "2026-09-30 00:00:00": 390284000.0
-    },
-    "revenue_qoq_change": 21.03630928014092,
-    "revenue_yoy_change": 37.262997963655295,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.98,
-      "2025-12-31 00:00:00": 0.75,
-      "2026-03-31 00:00:00": 0.42,
-      "2026-06-30 00:00:00": 0.67,
-      "2026-09-30 00:00:00": 0.27
-    },
-    "eps_qoq_change": -59.70149253731343,
-    "eps_yoy_change": -72.44897959183673,
-    "gross_margin": 58.68,
-    "margin_change": 2.84,
-    "operating_margin": -4.52,
+    "fetch_date": "2026-12-17T01:57:50.170970",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 19084000.0
     },
     "inventory_qoq_change": 6.22,
-    "inventory_to_sales_ratio": 0.049,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 98.19800493403412,
     "free_cash_flow_yoy_change": -111.5082824760244,
-    "free_cash_flow_margin": -0.4735013477365201,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:45:59.008624",
-  "extended_fetched_at": "2026-11-27T03:45:59.008624"
+  "fetched_at": "2026-12-17T01:57:50.212580",
+  "extended_fetched_at": "2026-12-17T01:57:50.212580"
 }

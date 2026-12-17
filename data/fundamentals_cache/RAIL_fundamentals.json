@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "RAIL",
-    "fetch_date": "2026-12-05T03:18:22.902321",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 160511000.0,
-      "2025-12-31 00:00:00": 125567000.0,
-      "2026-03-31 00:00:00": 64308000.0,
-      "2026-06-30 00:00:00": 113138000.0,
-      "2026-09-30 00:00:00": 76488000.0
-    },
-    "revenue_qoq_change": -32.3940674220863,
-    "revenue_yoy_change": -52.347191158238374,
-    "gross_margin": 8.75,
-    "margin_change": 3.3,
-    "operating_margin": -4.0,
+    "fetch_date": "2026-12-17T02:13:42.718543",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 80408000.0
     },
     "inventory_qoq_change": 39.04,
-    "inventory_to_sales_ratio": 1.051,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 120.40007049700388,
     "free_cash_flow_yoy_change": 1013.5796972395369,
-    "free_cash_flow_margin": 32.69924694069658,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:22.941883",
-  "extended_fetched_at": "2026-12-05T03:18:22.941883"
+  "fetched_at": "2026-12-17T02:13:42.755704",
+  "extended_fetched_at": "2026-12-17T02:13:42.755704"
 }

@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "FRST",
-    "fetch_date": "2026-12-05T03:09:27.727917",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 40707000.0,
-      "2025-12-31 00:00:00": 30275000.0,
-      "2026-03-31 00:00:00": 45629000.0,
-      "2026-06-30 00:00:00": 55389000.0,
-      "2026-09-30 00:00:00": 49396000.0
-    },
-    "revenue_qoq_change": -10.81983787394609,
-    "revenue_yoy_change": 21.345223180288404,
+    "fetch_date": "2026-12-17T02:03:46.530131",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 1412.7790736421193,
     "free_cash_flow_yoy_change": 792.3205342237062,
-    "free_cash_flow_margin": 159.51291602558913,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:27.764095",
-  "extended_fetched_at": "2026-12-05T03:09:27.764095"
+  "fetched_at": "2026-12-17T02:03:46.564501",
+  "extended_fetched_at": "2026-12-17T02:03:46.564501"
 }

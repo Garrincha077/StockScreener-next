@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "CVCO",
-    "fetch_date": "2026-11-21T02:49:35.108087",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 556857000.0,
-      "2025-09-30 00:00:00": 556527000.0,
-      "2025-12-31 00:00:00": 580994000.0,
-      "2026-03-31 00:00:00": 550127000.0,
-      "2026-06-30 00:00:00": NaN,
-      "2026-09-30 00:00:00": 656378000.0
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": 17.941806956356114,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 6.55,
-      "2025-12-31 00:00:00": 5.58,
-      "2026-03-31 00:00:00": 5.42,
-      "2026-06-30 00:00:00": 5.43,
-      "2026-09-30 00:00:00": 7.17
-    },
-    "eps_qoq_change": 32.044198895027634,
-    "eps_yoy_change": 9.465648854961833,
-    "gross_margin": 22.49,
-    "margin_change": NaN,
-    "operating_margin": 10.65,
+    "fetch_date": "2026-12-17T02:00:47.383622",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 258068000.0,
@@ -36,7 +11,6 @@
       "2026-09-30 00:00:00": 311110000.0
     },
     "inventory_qoq_change": 5.22,
-    "inventory_to_sales_ratio": 0.474,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -68,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 12.434682938340694,
     "free_cash_flow_yoy_change": 43.80295354101541,
-    "free_cash_flow_margin": 10.162284537263588,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 362447000.0,
@@ -110,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-21T02:49:35.139937",
-  "extended_fetched_at": "2026-11-21T02:49:35.139937"
+  "fetched_at": "2026-12-17T02:00:47.421431",
+  "extended_fetched_at": "2026-12-17T02:00:47.421431"
 }

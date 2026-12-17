@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "GFS",
-    "fetch_date": "2026-11-27T03:46:50.481791",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1688000000.0,
-      "2025-12-31 00:00:00": 1830000000.0,
-      "2026-03-31 00:00:00": 1634000000.0,
-      "2026-06-30 00:00:00": 1786000000.0,
-      "2026-09-30 00:00:00": 1899000000.0
-    },
-    "revenue_qoq_change": 6.326987681970884,
-    "revenue_yoy_change": 12.5,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.44,
-      "2025-12-31 00:00:00": 0.36,
-      "2026-03-31 00:00:00": 0.18,
-      "2026-06-30 00:00:00": 0.3,
-      "2026-09-30 00:00:00": -0.49
-    },
-    "eps_qoq_change": -263.33333333333337,
-    "eps_yoy_change": -211.36363636363632,
-    "gross_margin": 30.07,
-    "margin_change": 1.79,
-    "operating_margin": 12.11,
+    "fetch_date": "2026-12-17T02:04:19.084083",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 1581000000.0
     },
     "inventory_qoq_change": -2.53,
-    "inventory_to_sales_ratio": 0.833,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -70,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 766.6666666666667,
     "free_cash_flow_yoy_change": -90.14778325123153,
-    "free_cash_flow_margin": 2.10637177461822,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -115,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:50.516105",
-  "extended_fetched_at": "2026-11-27T03:46:50.516105"
+  "fetched_at": "2026-12-17T02:04:19.124678",
+  "extended_fetched_at": "2026-12-17T02:04:19.124678"
 }

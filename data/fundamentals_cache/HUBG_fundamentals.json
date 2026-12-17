@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HUBG",
-    "fetch_date": "2026-12-05T03:11:20.217947",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": 915216000.0,
-      "2025-06-30 00:00:00": 905648000.0,
-      "2025-09-30 00:00:00": 934496000.0
-    },
-    "revenue_qoq_change": 3.185343533028285,
-    "gross_margin": 8.17,
-    "margin_change": -0.0,
-    "operating_margin": 4.16,
+    "fetch_date": "2026-12-17T02:05:54.877685",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +24,7 @@
     },
     "free_cash_flow_qoq_change": -61.38893867877556,
     "free_cash_flow_yoy_change": null,
-    "free_cash_flow_margin": 2.0745942197719414,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": 112674000.0,
       "2025-06-30 00:00:00": 137048000.0,
@@ -62,6 +53,6 @@
       "2025-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:20.243481",
-  "extended_fetched_at": "2026-12-05T03:11:20.243481"
+  "fetched_at": "2026-12-17T02:05:54.902403",
+  "extended_fetched_at": "2026-12-17T02:05:54.902403"
 }

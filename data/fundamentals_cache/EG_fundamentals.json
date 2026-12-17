@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "EG",
-    "fetch_date": "2026-12-05T03:07:59.552620",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 4404000000.0,
-      "2025-09-30 00:00:00": 4254000000.0,
-      "2025-12-31 00:00:00": 4321000000.0,
-      "2026-03-31 00:00:00": 3950000000.0,
-      "2026-09-30 00:00:00": 3619000000.0
-    },
-    "revenue_qoq_change": -8.379746835443038,
-    "revenue_yoy_change": -17.82470481380563,
+    "fetch_date": "2026-12-17T02:02:06.591317",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -34,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": 2.773497688751926,
     "free_cash_flow_yoy_change": -38.18350324374421,
-    "free_cash_flow_margin": 18.430505664548217,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 19114000000.0,
@@ -75,6 +66,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:59.580910",
-  "extended_fetched_at": "2026-12-05T03:07:59.580910"
+  "fetched_at": "2026-12-17T02:02:06.618950",
+  "extended_fetched_at": "2026-12-17T02:02:06.618950"
 }

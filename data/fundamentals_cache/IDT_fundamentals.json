@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "IDT",
-    "fetch_date": "2026-12-05T03:11:35.922134",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 316594000.0,
-      "2025-10-31 00:00:00": 322752000.0,
-      "2026-01-31 00:00:00": 320516000.0,
-      "2026-04-30 00:00:00": 315713000.0,
-      "2026-07-31 00:00:00": 338979000.0
-    },
-    "revenue_qoq_change": 7.369351277901131,
-    "revenue_yoy_change": 7.070569878140458,
-    "gross_margin": 39.78,
-    "margin_change": 0.97,
-    "operating_margin": 10.77,
+    "fetch_date": "2026-12-17T02:06:14.203631",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 186.72096846510237,
     "free_cash_flow_yoy_change": 49.06950541979098,
-    "free_cash_flow_margin": 11.31899026193363,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 253791000.0,
@@ -87,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:35.962880",
-  "extended_fetched_at": "2026-12-05T03:11:35.962880"
+  "fetched_at": "2026-12-17T02:06:14.243434",
+  "extended_fetched_at": "2026-12-17T02:06:14.243434"
 }

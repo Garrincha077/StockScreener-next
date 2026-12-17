@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "WLDN",
-    "fetch_date": "2026-12-05T03:23:36.906679",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 182006000.0,
-      "2025-12-31 00:00:00": 173687000.0,
-      "2026-03-31 00:00:00": 155114000.0,
-      "2026-06-30 00:00:00": 231028000.0,
-      "2026-09-30 00:00:00": 214527000.0
-    },
-    "revenue_qoq_change": -7.142424294890663,
-    "revenue_yoy_change": 17.868092260694702,
-    "gross_margin": 38.43,
-    "margin_change": 0.58,
-    "operating_margin": 7.6,
+    "fetch_date": "2026-12-17T02:19:43.620053",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -71.7922004120001,
     "free_cash_flow_yoy_change": 21.897063337767317,
-    "free_cash_flow_margin": 5.553147156302004,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 33109000.0,
@@ -83,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:36.939595",
-  "extended_fetched_at": "2026-12-05T03:23:36.939595"
+  "fetched_at": "2026-12-17T02:19:43.651257",
+  "extended_fetched_at": "2026-12-17T02:19:43.651257"
 }

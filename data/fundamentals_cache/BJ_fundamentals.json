@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "BJ",
-    "fetch_date": "2026-12-05T03:04:06.958264",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 5380240000.0,
-      "2025-10-31 00:00:00": 5348163000.0,
-      "2026-01-31 00:00:00": 5575388000.0,
-      "2026-04-30 00:00:00": 5661500000.0,
-      "2026-07-31 00:00:00": 6226579000.0
-    },
-    "revenue_qoq_change": 9.98108275192087,
-    "revenue_yoy_change": 15.730506445809109,
-    "gross_margin": 17.83,
-    "margin_change": -0.33,
-    "operating_margin": 4.16,
+    "fetch_date": "2026-12-17T01:57:46.266154",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1520684000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 1617034000.0
     },
     "inventory_qoq_change": -3.07,
-    "inventory_to_sales_ratio": 0.26,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 633.0970841459355,
     "free_cash_flow_yoy_change": 165.90348296479073,
-    "free_cash_flow_margin": 3.59982584337242,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 47273000.0,
@@ -93,6 +80,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:06.991639",
-  "extended_fetched_at": "2026-12-05T03:04:06.991639"
+  "fetched_at": "2026-12-17T01:57:46.298473",
+  "extended_fetched_at": "2026-12-17T01:57:46.298473"
 }

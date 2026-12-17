@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "KRYS",
-    "fetch_date": "2026-12-05T03:12:59.907196",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 97800000.0,
-      "2025-12-31 00:00:00": 107105000.0,
-      "2026-03-31 00:00:00": 116357000.0,
-      "2026-06-30 00:00:00": 119222000.0,
-      "2026-09-30 00:00:00": 127341000.0
-    },
-    "revenue_qoq_change": 6.809984734361107,
-    "revenue_yoy_change": 30.20552147239264,
-    "gross_margin": 94.07,
-    "margin_change": -0.53,
-    "operating_margin": 55.87,
+    "fetch_date": "2026-12-17T02:07:48.669951",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 37632000.0,
       "2025-12-31 00:00:00": 40475000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 50787000.0
     },
     "inventory_qoq_change": 11.48,
-    "inventory_to_sales_ratio": 0.399,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 26.717117825452096,
     "free_cash_flow_yoy_change": 137.7894875510473,
-    "free_cash_flow_margin": 70.87505202566338,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 731069000.0,
       "2025-12-31 00:00:00": 827791000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:59.938723",
-  "extended_fetched_at": "2026-12-05T03:12:59.938723"
+  "fetched_at": "2026-12-17T02:07:48.700691",
+  "extended_fetched_at": "2026-12-17T02:07:48.700691"
 }

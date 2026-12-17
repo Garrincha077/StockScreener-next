@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "JMSB",
-    "fetch_date": "2026-12-05T03:12:24.172318",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 16253000.0,
-      "2025-12-31 00:00:00": 16351000.0,
-      "2026-03-31 00:00:00": 16793000.0,
-      "2026-06-30 00:00:00": 18777000.0,
-      "2026-09-30 00:00:00": 18056000.0
-    },
-    "revenue_qoq_change": -3.8398040155509396,
-    "revenue_yoy_change": 11.09333661477881,
+    "fetch_date": "2026-12-17T02:07:09.750129",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 46.26391096979332,
     "free_cash_flow_yoy_change": 521.6216216216216,
-    "free_cash_flow_margin": 40.762073548958796,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 163645000.0,
@@ -88,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:24.206365",
-  "extended_fetched_at": "2026-12-05T03:12:24.206365"
+  "fetched_at": "2026-12-17T02:07:09.783031",
+  "extended_fetched_at": "2026-12-17T02:07:09.783031"
 }

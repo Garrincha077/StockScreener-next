@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "CINF",
-    "fetch_date": "2026-12-05T03:05:35.621917",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 3248000000.0,
-      "2025-09-30 00:00:00": 3726000000.0,
-      "2025-12-31 00:00:00": 3091000000.0,
-      "2026-03-31 00:00:00": 2863000000.0,
-      "2026-09-30 00:00:00": 3047000000.0
-    },
-    "revenue_qoq_change": 6.4268250087320995,
-    "revenue_yoy_change": -6.1884236453201975,
+    "fetch_date": "2026-12-17T01:59:24.401641",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 20.33639143730887,
     "free_cash_flow_yoy_change": 6.7842605156037985,
-    "free_cash_flow_margin": 25.828683951427635,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 2177000000.0,
@@ -80,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:35.646970",
-  "extended_fetched_at": "2026-12-05T03:05:35.646970"
+  "fetched_at": "2026-12-17T01:59:24.425736",
+  "extended_fetched_at": "2026-12-17T01:59:24.425736"
 }

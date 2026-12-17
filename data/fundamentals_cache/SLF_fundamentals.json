@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "SLF",
-    "fetch_date": "2026-12-05T03:20:09.406724",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 12399000000.0,
-      "2025-12-31 00:00:00": 5513000000.0,
-      "2026-03-31 00:00:00": 8762000000.0,
-      "2026-06-30 00:00:00": 13925000000.0,
-      "2026-09-30 00:00:00": 3643000000.0
-    },
-    "revenue_qoq_change": -73.83842010771993,
-    "revenue_yoy_change": -70.61859827405435,
+    "fetch_date": "2026-12-17T02:15:37.478531",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 553.3333333333334,
     "free_cash_flow_yoy_change": -48.6013986013986,
-    "free_cash_flow_margin": 16.14054350809772,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 26485000000.0,
       "2025-12-31 00:00:00": 27931000000.0,
@@ -85,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:09.437822",
-  "extended_fetched_at": "2026-12-05T03:20:09.437822"
+  "fetched_at": "2026-12-17T02:15:37.508042",
+  "extended_fetched_at": "2026-12-17T02:15:37.508042"
 }

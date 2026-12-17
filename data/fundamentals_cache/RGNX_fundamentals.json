@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "RGNX",
-    "fetch_date": "2026-12-05T03:18:45.782729",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 29733000.0,
-      "2025-12-31 00:00:00": 30337000.0,
-      "2026-03-31 00:00:00": 6393000.0,
-      "2026-06-30 00:00:00": 108019000.0,
-      "2026-09-30 00:00:00": 9162000.0
-    },
-    "revenue_qoq_change": -91.51815884242586,
-    "revenue_yoy_change": -69.18575320351124,
-    "gross_margin": 87.55,
-    "margin_change": -11.49,
-    "operating_margin": -802.88,
+    "fetch_date": "2026-12-17T02:14:09.759428",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 160.9781262897235,
     "free_cash_flow_yoy_change": 168.0501674018175,
-    "free_cash_flow_margin": 419.2861820563196,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:45.821424",
-  "extended_fetched_at": "2026-12-05T03:18:45.821424"
+  "fetched_at": "2026-12-17T02:14:09.796297",
+  "extended_fetched_at": "2026-12-17T02:14:09.796297"
 }

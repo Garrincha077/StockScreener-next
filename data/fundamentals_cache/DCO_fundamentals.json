@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "DCO",
-    "fetch_date": "2026-12-05T03:07:06.986955",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 214422000.0,
-      "2025-12-31 00:00:00": 215798000.0,
-      "2026-03-31 00:00:00": 209022000.0,
-      "2026-06-30 00:00:00": 224492000.0,
-      "2026-09-30 00:00:00": 227023000.0
-    },
-    "revenue_qoq_change": 1.1274343851896729,
-    "revenue_yoy_change": 5.876729066980067,
-    "gross_margin": 28.88,
-    "margin_change": 0.86,
-    "operating_margin": 11.36,
+    "fetch_date": "2026-12-17T02:01:06.294381",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 192817000.0,
       "2025-12-31 00:00:00": 182788000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 195761000.0
     },
     "inventory_qoq_change": 2.11,
-    "inventory_to_sales_ratio": 0.862,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -10.290633654776602,
     "free_cash_flow_yoy_change": 67.91580788208107,
-    "free_cash_flow_margin": 11.84241244279214,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 50918000.0,
       "2025-12-31 00:00:00": 45289000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:07.022470",
-  "extended_fetched_at": "2026-12-05T03:07:07.022470"
+  "fetched_at": "2026-12-17T02:01:06.328249",
+  "extended_fetched_at": "2026-12-17T02:01:06.328249"
 }

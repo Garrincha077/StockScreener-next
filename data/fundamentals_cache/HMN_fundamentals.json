@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HMN",
-    "fetch_date": "2026-12-05T03:10:56.761038",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 417100000.0,
-      "2025-12-31 00:00:00": 419200000.0,
-      "2026-03-31 00:00:00": 416100000.0,
-      "2026-06-30 00:00:00": 426400000.0,
-      "2026-09-30 00:00:00": 423800000.0
-    },
-    "revenue_qoq_change": -0.6097560975609756,
-    "revenue_yoy_change": 1.6063294174058977,
+    "fetch_date": "2026-12-17T02:05:28.465551",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": -49.93294590970049,
     "free_cash_flow_yoy_change": -25.925925925925924,
-    "free_cash_flow_margin": 26.427560169891457,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:56.791089",
-  "extended_fetched_at": "2026-12-05T03:10:56.791089"
+  "fetched_at": "2026-12-17T02:05:28.494554",
+  "extended_fetched_at": "2026-12-17T02:05:28.494554"
 }

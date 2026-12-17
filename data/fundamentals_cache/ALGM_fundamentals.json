@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ALGM",
-    "fetch_date": "2026-12-05T03:02:11.482065",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 214294000.0,
-      "2025-12-31 00:00:00": 229210000.0,
-      "2026-03-31 00:00:00": 243187000.0,
-      "2026-06-30 00:00:00": 259243000.0,
-      "2026-09-30 00:00:00": 276884000.0
-    },
-    "revenue_qoq_change": 6.804812473239393,
-    "revenue_yoy_change": 29.207537308557402,
-    "gross_margin": 49.18,
-    "margin_change": 0.72,
-    "operating_margin": 12.8,
+    "fetch_date": "2026-12-17T01:55:35.023331",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 181594000.0
     },
     "inventory_qoq_change": -3.44,
-    "inventory_to_sales_ratio": 0.656,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 118.32951617520754,
     "free_cash_flow_yoy_change": 119.17660583417158,
-    "free_cash_flow_margin": 11.017249100706433,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:11.527566",
-  "extended_fetched_at": "2026-12-05T03:02:11.527566"
+  "fetched_at": "2026-12-17T01:55:35.067032",
+  "extended_fetched_at": "2026-12-17T01:55:35.067032"
 }

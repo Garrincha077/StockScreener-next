@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "RHLD",
-    "fetch_date": "2026-12-05T03:18:48.005893",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 120900000.0,
-      "2025-12-31 00:00:00": 117709000.0,
-      "2026-03-31 00:00:00": 407800000.0,
-      "2026-06-30 00:00:00": 473200000.0,
-      "2026-09-30 00:00:00": 509600000.0
-    },
-    "revenue_qoq_change": 7.6923076923076925,
-    "revenue_yoy_change": 321.505376344086,
-    "gross_margin": 40.99,
-    "margin_change": 6.12,
-    "operating_margin": 23.25,
+    "fetch_date": "2026-12-17T02:14:11.968230",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 44239000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 338400000.0
     },
     "inventory_qoq_change": 4.8,
-    "inventory_to_sales_ratio": 0.664,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 15.856777493606138,
     "free_cash_flow_yoy_change": 56.20689655172414,
-    "free_cash_flow_margin": 17.778649921507064,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 99862000.0,
@@ -102,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:48.050701",
-  "extended_fetched_at": "2026-12-05T03:18:48.050701"
+  "fetched_at": "2026-12-17T02:14:12.011441",
+  "extended_fetched_at": "2026-12-17T02:14:12.011441"
 }

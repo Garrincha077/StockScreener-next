@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "PRI",
-    "fetch_date": "2026-12-05T03:17:57.408505",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 839773000.0,
-      "2025-12-31 00:00:00": 853824000.0,
-      "2026-03-31 00:00:00": 872693000.0,
-      "2026-06-30 00:00:00": 864933000.0,
-      "2026-09-30 00:00:00": 901489000.0
-    },
-    "revenue_qoq_change": 4.226454534628694,
-    "revenue_yoy_change": 7.349128871730813,
+    "fetch_date": "2026-12-17T02:13:12.517758",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 72.42623735711294,
     "free_cash_flow_yoy_change": 45.72938796155792,
-    "free_cash_flow_margin": 31.959014474940904,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -89,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:57.440947",
-  "extended_fetched_at": "2026-12-05T03:17:57.440947"
+  "fetched_at": "2026-12-17T02:13:12.548651",
+  "extended_fetched_at": "2026-12-17T02:13:12.548651"
 }

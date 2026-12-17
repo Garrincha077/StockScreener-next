@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SHC",
-    "fetch_date": "2026-12-05T03:19:55.056527",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 311312000.0,
-      "2025-12-31 00:00:00": 303441000.0,
-      "2026-03-31 00:00:00": 280045000.0,
-      "2026-06-30 00:00:00": 321375000.0,
-      "2026-09-30 00:00:00": 324886000.0
-    },
-    "revenue_qoq_change": 1.0924931933099962,
-    "revenue_yoy_change": 4.360255949015778,
-    "gross_margin": 55.65,
-    "margin_change": 0.27,
-    "operating_margin": 34.98,
+    "fetch_date": "2026-12-17T02:15:22.278336",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 49629000.0
     },
     "inventory_qoq_change": -11.96,
-    "inventory_to_sales_ratio": 0.153,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 37.26394900822908,
     "free_cash_flow_yoy_change": 64.98199073809387,
-    "free_cash_flow_margin": 17.76438504583146,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -100,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:55.097912",
-  "extended_fetched_at": "2026-12-05T03:19:55.097912"
+  "fetched_at": "2026-12-17T02:15:22.317223",
+  "extended_fetched_at": "2026-12-17T02:15:22.317223"
 }

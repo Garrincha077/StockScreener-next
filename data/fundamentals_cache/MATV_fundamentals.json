@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MATV",
-    "fetch_date": "2026-12-05T03:14:01.694832",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 513700000.0,
-      "2025-12-31 00:00:00": 463100000.0,
-      "2026-03-31 00:00:00": 479600000.0,
-      "2026-06-30 00:00:00": 531800000.0,
-      "2026-09-30 00:00:00": 499500000.0
-    },
-    "revenue_qoq_change": -6.073711921775103,
-    "revenue_yoy_change": -2.7642592953085456,
-    "gross_margin": 19.56,
-    "margin_change": -1.75,
-    "operating_margin": 4.52,
+    "fetch_date": "2026-12-17T02:08:56.194435",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 330300000.0,
       "2025-12-31 00:00:00": 329100000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 329100000.0
     },
     "inventory_qoq_change": -3.29,
-    "inventory_to_sales_ratio": 0.659,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -37.913907284768214,
     "free_cash_flow_yoy_change": -43.77811094452774,
-    "free_cash_flow_margin": 7.5075075075075075,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 97100000.0,
       "2025-12-31 00:00:00": 84200000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:01.732567",
-  "extended_fetched_at": "2026-12-05T03:14:01.732567"
+  "fetched_at": "2026-12-17T02:08:56.230779",
+  "extended_fetched_at": "2026-12-17T02:08:56.230779"
 }

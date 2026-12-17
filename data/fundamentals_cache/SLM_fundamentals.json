@@ -1,25 +1,7 @@
 {
   "data": {
     "ticker": "SLM",
-    "fetch_date": "2026-11-27T03:48:14.170759",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 545679000.0,
-      "2025-12-31 00:00:00": 454104000.0,
-      "2026-03-31 00:00:00": 559988000.0,
-      "2026-06-30 00:00:00": 401107000.0,
-      "2026-09-30 00:00:00": 375467000.0
-    },
-    "revenue_qoq_change": -6.392309284056374,
-    "revenue_yoy_change": -31.192697538296326,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.63,
-      "2025-12-31 00:00:00": 1.12,
-      "2026-03-31 00:00:00": 1.54,
-      "2026-06-30 00:00:00": 0.29,
-      "2026-09-30 00:00:00": -0.19
-    },
-    "eps_qoq_change": -165.51724137931035,
-    "eps_yoy_change": -130.15873015873015,
+    "fetch_date": "2026-12-17T02:15:39.732628",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": 21.09767855818438,
     "free_cash_flow_yoy_change": -115.62721689604152,
-    "free_cash_flow_margin": -28.33378166390122,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +70,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:48:14.195803",
-  "extended_fetched_at": "2026-11-27T03:48:14.195803"
+  "fetched_at": "2026-12-17T02:15:39.824598",
+  "extended_fetched_at": "2026-12-17T02:15:39.824598"
 }

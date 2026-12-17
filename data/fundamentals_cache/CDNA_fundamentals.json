@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "CDNA",
-    "fetch_date": "2026-11-27T03:46:11.307352",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 100055000.0,
-      "2025-12-31 00:00:00": 108386000.0,
-      "2026-03-31 00:00:00": 117700000.0,
-      "2026-06-30 00:00:00": 131948000.0,
-      "2026-09-30 00:00:00": 139362000.0
-    },
-    "revenue_qoq_change": 5.618880164913451,
-    "revenue_yoy_change": 39.2853930338314,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.03,
-      "2025-12-31 00:00:00": -0.08,
-      "2026-03-31 00:00:00": 0.05,
-      "2026-06-30 00:00:00": 2.07,
-      "2026-09-30 00:00:00": 0.35
-    },
-    "eps_qoq_change": -83.09178743961351,
-    "eps_yoy_change": 1066.6666666666665,
-    "gross_margin": 71.09,
-    "margin_change": -2.41,
-    "operating_margin": 5.82,
+    "fetch_date": "2026-12-17T01:58:58.768150",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 9144000.0
     },
     "inventory_qoq_change": 30.97,
-    "inventory_to_sales_ratio": 0.066,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -61.375495721143814,
     "free_cash_flow_yoy_change": -68.61608909491774,
-    "free_cash_flow_margin": 7.967021139191459,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:11.339560",
-  "extended_fetched_at": "2026-11-27T03:46:11.339560"
+  "fetched_at": "2026-12-17T01:58:58.806490",
+  "extended_fetched_at": "2026-12-17T01:58:58.806490"
 }

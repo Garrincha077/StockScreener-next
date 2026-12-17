@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ROST",
-    "fetch_date": "2026-12-05T03:19:04.700592",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 5529152000.0,
-      "2025-10-31 00:00:00": 5600946000.0,
-      "2026-01-31 00:00:00": 6635490000.0,
-      "2026-04-30 00:00:00": 6010476000.0,
-      "2026-07-31 00:00:00": 6264886000.0
-    },
-    "revenue_qoq_change": 4.232776239352757,
-    "revenue_yoy_change": 13.3064527797391,
-    "gross_margin": 33.83,
-    "margin_change": 4.22,
-    "operating_margin": 17.62,
+    "fetch_date": "2026-12-17T02:14:29.071790",
     "quarterly_inventory": {
       "2025-07-31 00:00:00": 2608485000.0,
       "2025-10-31 00:00:00": 3128971000.0,
@@ -23,7 +10,6 @@
       "2026-07-31 00:00:00": 3087370000.0
     },
     "inventory_qoq_change": 3.71,
-    "inventory_to_sales_ratio": 0.493,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -0.4082576488505793,
     "free_cash_flow_yoy_change": 33.82943842617892,
-    "free_cash_flow_margin": 9.968178191909638,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 3847016000.0,
       "2025-10-31 00:00:00": 4061173000.0,
@@ -90,6 +76,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:04.729136",
-  "extended_fetched_at": "2026-12-05T03:19:04.729136"
+  "fetched_at": "2026-12-17T02:14:29.098551",
+  "extended_fetched_at": "2026-12-17T02:14:29.098551"
 }

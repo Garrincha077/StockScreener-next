@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CDNS",
-    "fetch_date": "2026-12-05T03:05:10.641811",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1338838000.0,
-      "2025-12-31 00:00:00": 1440114000.0,
-      "2026-03-31 00:00:00": 1474220000.0,
-      "2026-06-30 00:00:00": 1584451000.0,
-      "2026-09-30 00:00:00": 1633311000.0
-    },
-    "revenue_qoq_change": 3.0837179565666593,
-    "revenue_yoy_change": 21.994670004884835,
-    "gross_margin": 85.57,
-    "margin_change": 0.68,
-    "operating_margin": 28.83,
+    "fetch_date": "2026-12-17T01:58:59.652278",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 448824000.0
     },
     "inventory_qoq_change": 14.97,
-    "inventory_to_sales_ratio": 0.275,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": -37.09323062055252,
     "free_cash_flow_yoy_change": 30.667056589332002,
-    "free_cash_flow_margin": 22.158609107512287,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -101,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:10.683152",
-  "extended_fetched_at": "2026-12-05T03:05:10.683152"
+  "fetched_at": "2026-12-17T01:58:59.691352",
+  "extended_fetched_at": "2026-12-17T01:58:59.691352"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DXC",
-    "fetch_date": "2026-12-05T03:07:45.650328",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 3159000000.0,
-      "2025-09-30 00:00:00": 3161000000.0,
-      "2025-12-31 00:00:00": 3194000000.0,
-      "2026-03-31 00:00:00": 3130000000.0,
-      "2026-09-30 00:00:00": 3034000000.0
-    },
-    "revenue_qoq_change": -3.0670926517571884,
-    "revenue_yoy_change": -3.9569484013928458,
-    "gross_margin": 21.75,
-    "margin_change": -1.35,
-    "operating_margin": 1.81,
+    "fetch_date": "2026-12-17T02:01:50.274660",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -10.687022900763358,
     "free_cash_flow_yoy_change": -7.874015748031496,
-    "free_cash_flow_margin": 3.8562953197099534,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1792000000.0,
@@ -87,6 +74,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:45.692281",
-  "extended_fetched_at": "2026-12-05T03:07:45.692281"
+  "fetched_at": "2026-12-17T02:01:50.314560",
+  "extended_fetched_at": "2026-12-17T02:01:50.314560"
 }

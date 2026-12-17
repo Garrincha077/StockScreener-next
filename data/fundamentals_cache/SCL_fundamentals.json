@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SCL",
-    "fetch_date": "2026-12-05T03:19:38.207263",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 590284000.0,
-      "2025-12-31 00:00:00": 553886000.0,
-      "2026-03-31 00:00:00": 604509000.0,
-      "2026-06-30 00:00:00": 684109000.0,
-      "2026-09-30 00:00:00": 692154000.0
-    },
-    "revenue_qoq_change": 1.1759821899726506,
-    "revenue_yoy_change": 17.257794553130356,
-    "gross_margin": 12.65,
-    "margin_change": -1.96,
-    "operating_margin": 4.56,
+    "fetch_date": "2026-12-17T02:15:05.619041",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 340005000.0
     },
     "inventory_qoq_change": 4.79,
-    "inventory_to_sales_ratio": 0.491,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 154.42095466028454,
     "free_cash_flow_yoy_change": -79.63985474804755,
-    "free_cash_flow_margin": 1.1826847782429921,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:38.247205",
-  "extended_fetched_at": "2026-12-05T03:19:38.247205"
+  "fetched_at": "2026-12-17T02:15:05.657104",
+  "extended_fetched_at": "2026-12-17T02:15:05.657104"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CCI",
-    "fetch_date": "2026-12-05T03:05:05.267359",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1072000000.0,
-      "2025-12-31 00:00:00": 1071000000.0,
-      "2026-03-31 00:00:00": 1010000000.0,
-      "2026-06-30 00:00:00": 1008000000.0,
-      "2026-09-30 00:00:00": 995000000.0
-    },
-    "revenue_qoq_change": -1.2896825396825395,
-    "revenue_yoy_change": -7.182835820895522,
-    "gross_margin": 73.77,
-    "margin_change": 0.36,
-    "operating_margin": 47.44,
+    "fetch_date": "2026-12-17T01:58:53.427103",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -102.11864406779661,
     "free_cash_flow_yoy_change": -101.4903129657228,
-    "free_cash_flow_margin": -1.0050251256281406,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 57000000.0,
       "2025-12-31 00:00:00": 99000000.0,
@@ -88,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:05.305041",
-  "extended_fetched_at": "2026-12-05T03:05:05.305041"
+  "fetched_at": "2026-12-17T01:58:53.463270",
+  "extended_fetched_at": "2026-12-17T01:58:53.463270"
 }

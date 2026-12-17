@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "WLTH",
-    "fetch_date": "2026-12-05T03:23:39.272208",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 91123000.0,
-      "2025-10-31 00:00:00": 93220000.0,
-      "2026-01-31 00:00:00": 96136000.0,
-      "2026-04-30 00:00:00": 90484000.0,
-      "2026-07-31 00:00:00": 91874000.0
-    },
-    "revenue_qoq_change": 1.536183192608638,
-    "revenue_yoy_change": 0.8241607497558247,
-    "gross_margin": 88.28,
-    "margin_change": -0.7,
-    "operating_margin": 18.27,
+    "fetch_date": "2026-12-17T02:19:45.929861",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 116.79878329799982,
     "free_cash_flow_yoy_change": 22.174895462691218,
-    "free_cash_flow_margin": 51.20164573219844,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 222749000.0,
       "2025-10-31 00:00:00": 266191000.0,
@@ -83,6 +71,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:39.302771",
-  "extended_fetched_at": "2026-12-05T03:23:39.302771"
+  "fetched_at": "2026-12-17T02:19:45.958457",
+  "extended_fetched_at": "2026-12-17T02:19:45.958457"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "AMZN",
-    "fetch_date": "2026-12-05T03:02:37.240029",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 167702000000.0,
-      "2025-09-30 00:00:00": 180169000000.0,
-      "2025-12-31 00:00:00": 213386000000.0,
-      "2026-03-31 00:00:00": 181519000000.0,
-      "2026-09-30 00:00:00": 201944000000.0
-    },
-    "revenue_qoq_change": 11.25226560304982,
-    "revenue_yoy_change": 20.418361140594627,
-    "gross_margin": 53.17,
-    "margin_change": 1.35,
-    "operating_margin": 13.9,
+    "fetch_date": "2026-12-17T01:56:02.236512",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 40825000000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 42632000000.0
     },
     "inventory_qoq_change": 16.69,
-    "inventory_to_sales_ratio": 0.211,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -91.71757195531342,
     "free_cash_flow_yoy_change": -10593.072289156626,
-    "free_cash_flow_margin": -17.250822010062194,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 93180000000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:37.276282",
-  "extended_fetched_at": "2026-12-05T03:02:37.276282"
+  "fetched_at": "2026-12-17T01:56:02.271032",
+  "extended_fetched_at": "2026-12-17T01:56:02.271032"
 }

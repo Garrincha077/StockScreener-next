@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "HIG",
-    "fetch_date": "2026-12-05T03:10:49.125106",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 6861000000.0,
-      "2025-12-31 00:00:00": 7179000000.0,
-      "2026-03-31 00:00:00": 7151000000.0,
-      "2026-06-30 00:00:00": 7149000000.0,
-      "2026-09-30 00:00:00": 7064000000.0
-    },
-    "revenue_qoq_change": -1.1889774793677437,
-    "revenue_yoy_change": 2.9587523684594084,
+    "fetch_date": "2026-12-17T02:05:19.641167",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 141.88524590163934,
     "free_cash_flow_yoy_change": 64.58449525934189,
-    "free_cash_flow_margin": 41.77519818799547,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:49.158528",
-  "extended_fetched_at": "2026-12-05T03:10:49.158528"
+  "fetched_at": "2026-12-17T02:05:19.672384",
+  "extended_fetched_at": "2026-12-17T02:05:19.672384"
 }

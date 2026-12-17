@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SONO",
-    "fetch_date": "2026-12-05T03:20:28.803404",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 287900000.0,
-      "2025-12-31 00:00:00": 545662000.0,
-      "2026-03-31 00:00:00": 281526000.0,
-      "2026-06-30 00:00:00": 375260000.0,
-      "2026-09-30 00:00:00": 344441000.0
-    },
-    "revenue_qoq_change": -8.212705857272292,
-    "revenue_yoy_change": 19.63911080236193,
-    "gross_margin": 46.08,
-    "margin_change": -4.37,
-    "operating_margin": -3.12,
+    "fetch_date": "2026-12-17T02:16:00.072389",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 272972000.0
     },
     "inventory_qoq_change": 72.61,
-    "inventory_to_sales_ratio": 0.793,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -111.38332464566733,
     "free_cash_flow_yoy_change": -96.23448866067608,
-    "free_cash_flow_margin": -1.3314326691654013,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:28.838031",
-  "extended_fetched_at": "2026-12-05T03:20:28.838031"
+  "fetched_at": "2026-12-17T02:16:00.105147",
+  "extended_fetched_at": "2026-12-17T02:16:00.105147"
 }

@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "BPOP",
-    "fetch_date": "2026-12-05T03:04:25.608648",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 779292000.0,
-      "2025-12-31 00:00:00": 785502000.0,
-      "2026-03-31 00:00:00": 796719000.0,
-      "2026-06-30 00:00:00": 836698000.0,
-      "2026-09-30 00:00:00": 834918000.0
-    },
-    "revenue_qoq_change": -0.21274103678985729,
-    "revenue_yoy_change": 7.1380175851927135,
+    "fetch_date": "2026-12-17T01:58:07.781512",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -24.63367374380262,
     "free_cash_flow_yoy_change": 54.91803859591929,
-    "free_cash_flow_margin": 26.18149327239322,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -84,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:25.641710",
-  "extended_fetched_at": "2026-12-05T03:04:25.641710"
+  "fetched_at": "2026-12-17T01:58:07.813730",
+  "extended_fetched_at": "2026-12-17T01:58:07.813730"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CAVA",
-    "fetch_date": "2026-12-05T03:04:55.910037",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 292238000.0,
-      "2025-12-31 00:00:00": 274985000.0,
-      "2026-03-31 00:00:00": 438270000.0,
-      "2026-06-30 00:00:00": 368436000.0,
-      "2026-09-30 00:00:00": 356436000.0
-    },
-    "revenue_qoq_change": -3.257010715565254,
-    "revenue_yoy_change": 21.96771124905043,
-    "gross_margin": 23.66,
-    "margin_change": -2.29,
-    "operating_margin": 7.01,
+    "fetch_date": "2026-12-17T01:58:42.363109",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 9778000.0
     },
     "inventory_qoq_change": -0.21,
-    "inventory_to_sales_ratio": 0.027,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -126.27483104648782,
     "free_cash_flow_yoy_change": -661.0787172011662,
-    "free_cash_flow_margin": -2.15971450695216,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": NaN,
@@ -107,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:55.948526",
-  "extended_fetched_at": "2026-12-05T03:04:55.948526"
+  "fetched_at": "2026-12-17T01:58:42.400036",
+  "extended_fetched_at": "2026-12-17T01:58:42.400036"
 }

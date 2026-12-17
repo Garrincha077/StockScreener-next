@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "EPAM",
-    "fetch_date": "2026-12-05T03:08:20.353961",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1394373000.0,
-      "2025-12-31 00:00:00": 1407548000.0,
-      "2026-03-31 00:00:00": 1400061000.0,
-      "2026-06-30 00:00:00": 1414767000.0,
-      "2026-09-30 00:00:00": 1426430000.0
-    },
-    "revenue_qoq_change": 0.8243760279961295,
-    "revenue_yoy_change": 2.299026157276425,
-    "gross_margin": 31.26,
-    "margin_change": 0.9,
-    "operating_margin": 12.33,
+    "fetch_date": "2026-12-17T02:02:27.809293",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 1654.3599047511054,
     "free_cash_flow_yoy_change": -4.268424691495974,
-    "free_cash_flow_margin": 19.21987058600843,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:20.394263",
-  "extended_fetched_at": "2026-12-05T03:08:20.394263"
+  "fetched_at": "2026-12-17T02:02:27.848007",
+  "extended_fetched_at": "2026-12-17T02:02:27.848007"
 }

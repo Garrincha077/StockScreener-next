@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "TFC",
-    "fetch_date": "2026-12-05T03:21:17.738616",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 4987000000.0,
-      "2025-09-30 00:00:00": 5187000000.0,
-      "2025-12-31 00:00:00": 5246000000.0,
-      "2026-03-31 00:00:00": 5152000000.0,
-      "2026-09-30 00:00:00": 3747000000.0
-    },
-    "revenue_qoq_change": -27.27096273291926,
-    "revenue_yoy_change": -24.864648085021056,
+    "fetch_date": "2026-12-17T02:17:00.592118",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -35,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": 159.64653902798233,
     "free_cash_flow_yoy_change": 92.88840262582056,
-    "free_cash_flow_margin": 47.050974112623436,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 41451000000.0,
       "2025-09-30 00:00:00": 36852000000.0,
@@ -73,6 +63,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:17.771709",
-  "extended_fetched_at": "2026-12-05T03:21:17.771709"
+  "fetched_at": "2026-12-17T02:17:00.623789",
+  "extended_fetched_at": "2026-12-17T02:17:00.623789"
 }

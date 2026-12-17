@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ARCT",
-    "fetch_date": "2026-12-05T03:02:54.825830",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 14153000.0,
-      "2025-12-31 00:00:00": 3081000.0,
-      "2026-03-31 00:00:00": 610000.0,
-      "2026-06-30 00:00:00": 880000.0,
-      "2026-09-30 00:00:00": 16852000.0
-    },
-    "revenue_qoq_change": 1814.9999999999998,
-    "revenue_yoy_change": 19.070161803151276,
-    "operating_margin": -54.5,
+    "fetch_date": "2026-12-17T01:56:23.523173",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 65.05775991963837,
     "free_cash_flow_yoy_change": 59.86037387491345,
-    "free_cash_flow_margin": -41.28293377640636,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:54.860694",
-  "extended_fetched_at": "2026-12-05T03:02:54.860694"
+  "fetched_at": "2026-12-17T01:56:23.555947",
+  "extended_fetched_at": "2026-12-17T01:56:23.555947"
 }

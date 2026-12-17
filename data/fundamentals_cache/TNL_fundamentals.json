@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "TNL",
-    "fetch_date": "2026-12-05T03:21:41.686193",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1044000000.0,
-      "2025-12-31 00:00:00": 1025000000.0,
-      "2026-03-31 00:00:00": 961000000.0,
-      "2026-06-30 00:00:00": 1063000000.0,
-      "2026-09-30 00:00:00": 1101000000.0
-    },
-    "revenue_qoq_change": 3.574788334901223,
-    "revenue_yoy_change": 5.459770114942529,
-    "gross_margin": 95.0,
-    "margin_change": 0.84,
-    "operating_margin": 18.8,
+    "fetch_date": "2026-12-17T02:17:27.057381",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 1148000000.0
     },
     "inventory_qoq_change": -2.63,
-    "inventory_to_sales_ratio": 1.043,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -43.07692307692308,
     "free_cash_flow_yoy_change": -18.38235294117647,
-    "free_cash_flow_margin": 10.08174386920981,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -100,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:41.726371",
-  "extended_fetched_at": "2026-12-05T03:21:41.726371"
+  "fetched_at": "2026-12-17T02:17:27.095842",
+  "extended_fetched_at": "2026-12-17T02:17:27.095842"
 }

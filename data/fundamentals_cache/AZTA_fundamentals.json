@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "AZTA",
-    "fetch_date": "2026-11-27T03:45:51.908862",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 158951000.0,
-      "2025-12-31 00:00:00": 148642000.0,
-      "2026-03-31 00:00:00": 144795000.0,
-      "2026-06-30 00:00:00": 161178000.0,
-      "2026-09-30 00:00:00": 167088000.0
-    },
-    "revenue_qoq_change": 3.6667535271563114,
-    "revenue_yoy_change": 5.119187674188901,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1.02,
-      "2025-12-31 00:00:00": -0.34,
-      "2026-03-31 00:00:00": -3.49,
-      "2026-06-30 00:00:00": 0.05,
-      "2026-09-30 00:00:00": 0.16
-    },
-    "eps_qoq_change": 219.99999999999997,
-    "eps_yoy_change": -84.31372549019608,
-    "gross_margin": 46.0,
-    "margin_change": 1.11,
-    "operating_margin": 2.73,
+    "fetch_date": "2026-12-17T01:57:02.505534",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 77122000.0
     },
     "inventory_qoq_change": -2.48,
-    "inventory_to_sales_ratio": 0.462,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 406.75291073738686,
     "free_cash_flow_yoy_change": 308.36555360281193,
-    "free_cash_flow_margin": 7.0956621660442405,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:45:51.944178",
-  "extended_fetched_at": "2026-11-27T03:45:51.944178"
+  "fetched_at": "2026-12-17T01:57:02.546377",
+  "extended_fetched_at": "2026-12-17T01:57:02.546377"
 }

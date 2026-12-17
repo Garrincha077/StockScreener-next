@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CRM",
-    "fetch_date": "2026-12-05T03:06:26.129256",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 10236000000.0,
-      "2025-10-31 00:00:00": 10259000000.0,
-      "2026-01-31 00:00:00": 11201000000.0,
-      "2026-04-30 00:00:00": 11133000000.0,
-      "2026-07-31 00:00:00": 11345000000.0
-    },
-    "revenue_qoq_change": 1.904248630198509,
-    "revenue_yoy_change": 10.83431027745213,
-    "gross_margin": 76.65,
-    "margin_change": -0.26,
-    "operating_margin": 21.38,
+    "fetch_date": "2026-12-17T02:00:22.024293",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -83.25198291641244,
     "free_cash_flow_yoy_change": 81.48760330578513,
-    "free_cash_flow_margin": 9.678272366681357,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 15372000000.0,
@@ -87,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:26.169380",
-  "extended_fetched_at": "2026-12-05T03:06:26.169380"
+  "fetched_at": "2026-12-17T02:00:22.063489",
+  "extended_fetched_at": "2026-12-17T02:00:22.063489"
 }

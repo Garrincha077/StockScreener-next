@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CERT",
-    "fetch_date": "2026-12-05T03:05:18.327367",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 90887000.0,
-      "2025-12-31 00:00:00": 103648000.0,
-      "2026-03-31 00:00:00": 106915000.0,
-      "2026-06-30 00:00:00": 93271000.0,
-      "2026-09-30 00:00:00": 94901000.0
-    },
-    "revenue_qoq_change": 1.747595715710135,
-    "revenue_yoy_change": 4.4164732029883265,
-    "gross_margin": 66.87,
-    "margin_change": 4.53,
-    "operating_margin": 2.45,
+    "fetch_date": "2026-12-17T01:59:07.138998",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 857.1672354948806,
     "free_cash_flow_yoy_change": -12.091528877047253,
-    "free_cash_flow_margin": 23.6414790149735,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:18.368963",
-  "extended_fetched_at": "2026-12-05T03:05:18.368963"
+  "fetched_at": "2026-12-17T01:59:07.178551",
+  "extended_fetched_at": "2026-12-17T01:59:07.178551"
 }

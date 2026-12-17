@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "DIN",
-    "fetch_date": "2026-12-05T03:07:23.951737",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 216100000.0,
-      "2025-12-31 00:00:00": 217670000.0,
-      "2026-03-31 00:00:00": 225200000.0,
-      "2026-06-30 00:00:00": 240900000.0,
-      "2026-09-30 00:00:00": 248900000.0
-    },
-    "revenue_qoq_change": 3.320880033208801,
-    "revenue_yoy_change": 15.178158260064784,
-    "gross_margin": 34.03,
-    "margin_change": -3.83,
-    "operating_margin": 11.61,
+    "fetch_date": "2026-12-17T02:01:23.173125",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 955.5555555555555,
     "free_cash_flow_yoy_change": -45.40229885057471,
-    "free_cash_flow_margin": 3.816793893129771,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:23.996474",
-  "extended_fetched_at": "2026-12-05T03:07:23.996474"
+  "fetched_at": "2026-12-17T02:01:23.216247",
+  "extended_fetched_at": "2026-12-17T02:01:23.216247"
 }

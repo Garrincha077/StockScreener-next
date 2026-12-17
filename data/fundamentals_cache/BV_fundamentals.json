@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "BV",
-    "fetch_date": "2026-12-05T03:04:36.637689",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 702800000.0,
-      "2025-12-31 00:00:00": 614700000.0,
-      "2026-03-31 00:00:00": 702900000.0,
-      "2026-06-30 00:00:00": 717600000.0,
-      "2026-09-30 00:00:00": 677300000.0
-    },
-    "revenue_qoq_change": -5.615942028985507,
-    "revenue_yoy_change": -3.6283437677859993,
-    "gross_margin": 22.0,
-    "margin_change": 0.83,
-    "operating_margin": 4.95,
+    "fetch_date": "2026-12-17T01:58:20.287111",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 152.8497409326425,
     "free_cash_flow_yoy_change": -60.76923076923077,
-    "free_cash_flow_margin": 1.5059796249815443,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:36.679005",
-  "extended_fetched_at": "2026-12-05T03:04:36.679005"
+  "fetched_at": "2026-12-17T01:58:20.326981",
+  "extended_fetched_at": "2026-12-17T01:58:20.326981"
 }

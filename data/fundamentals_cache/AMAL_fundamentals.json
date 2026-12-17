@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "AMAL",
-    "fetch_date": "2026-12-05T03:02:23.314424",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 85011000.0,
-      "2025-12-31 00:00:00": 85071000.0,
-      "2026-03-31 00:00:00": 92818000.0,
-      "2026-06-30 00:00:00": 98134000.0,
-      "2026-09-30 00:00:00": 101515000.0
-    },
-    "revenue_qoq_change": 3.4452890945034342,
-    "revenue_yoy_change": 19.413958193645527,
+    "fetch_date": "2026-12-17T01:55:48.066765",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 68.47205222358221,
     "free_cash_flow_yoy_change": -13.762856993682451,
-    "free_cash_flow_margin": 32.54100379254297,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:23.345877",
-  "extended_fetched_at": "2026-12-05T03:02:23.345877"
+  "fetched_at": "2026-12-17T01:55:48.097651",
+  "extended_fetched_at": "2026-12-17T01:55:48.097651"
 }

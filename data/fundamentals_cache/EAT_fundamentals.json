@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "EAT",
-    "fetch_date": "2026-12-05T03:07:48.844021",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1349200000.0,
-      "2025-12-31 00:00:00": 1452200000.0,
-      "2026-03-31 00:00:00": 1470200000.0,
-      "2026-06-30 00:00:00": 1535800000.0,
-      "2026-09-30 00:00:00": 1475600000.0
-    },
-    "revenue_qoq_change": -3.919781221513218,
-    "revenue_yoy_change": 9.368514675363178,
-    "gross_margin": 18.46,
-    "margin_change": -0.29,
-    "operating_margin": 10.4,
+    "fetch_date": "2026-12-17T02:01:55.064020",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 89900000.0
     },
     "inventory_qoq_change": -1.53,
-    "inventory_to_sales_ratio": 0.061,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -33.60552763819096,
     "free_cash_flow_yoy_change": 69.93569131832797,
-    "free_cash_flow_margin": 7.163187855787475,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:48.885205",
-  "extended_fetched_at": "2026-12-05T03:07:48.885205"
+  "fetched_at": "2026-12-17T02:01:55.103390",
+  "extended_fetched_at": "2026-12-17T02:01:55.103390"
 }

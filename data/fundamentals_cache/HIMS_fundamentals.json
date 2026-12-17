@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HIMS",
-    "fetch_date": "2026-12-05T03:10:50.706085",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 598976000.0,
-      "2025-12-31 00:00:00": 617818000.0,
-      "2026-03-31 00:00:00": 608104000.0,
-      "2026-06-30 00:00:00": 753214000.0,
-      "2026-09-30 00:00:00": 890373000.0
-    },
-    "revenue_qoq_change": 18.209831468878697,
-    "revenue_yoy_change": 48.649194625494175,
-    "gross_margin": 57.19,
-    "margin_change": -6.64,
-    "operating_margin": -7.43,
+    "fetch_date": "2026-12-17T02:05:21.200154",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 105989000.0,
       "2025-12-31 00:00:00": 80128000.0,
@@ -22,7 +10,6 @@
       "2026-09-30 00:00:00": 107848000.0
     },
     "inventory_qoq_change": 22.86,
-    "inventory_to_sales_ratio": 0.121,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 138.0889534116405,
     "free_cash_flow_yoy_change": -67.2723149034827,
-    "free_cash_flow_margin": 2.917204362665984,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 629744000.0,
       "2025-12-31 00:00:00": 577492000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:50.739156",
-  "extended_fetched_at": "2026-12-05T03:10:50.739156"
+  "fetched_at": "2026-12-17T02:05:21.231731",
+  "extended_fetched_at": "2026-12-17T02:05:21.231731"
 }

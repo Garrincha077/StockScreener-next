@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CCC",
-    "fetch_date": "2026-12-05T03:05:04.544095",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 260451000.0,
-      "2025-09-30 00:00:00": NaN,
-      "2025-12-31 00:00:00": 277865000.0,
-      "2026-03-31 00:00:00": 281275000.0,
-      "2026-06-30 00:00:00": 285931000.0,
-      "2026-09-30 00:00:00": 294093000.0
-    },
-    "revenue_qoq_change": 2.854534835327404,
-    "revenue_yoy_change": null,
-    "gross_margin": 74.13,
-    "margin_change": 0.46,
-    "operating_margin": 19.51,
+    "fetch_date": "2026-12-17T01:58:52.657325",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 0.020619056860081506,
     "free_cash_flow_yoy_change": 201.48429788323034,
-    "free_cash_flow_margin": 28.040449789692378,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 55053000.0,
@@ -88,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:04.587440",
-  "extended_fetched_at": "2026-12-05T03:05:04.587440"
+  "fetched_at": "2026-12-17T01:58:52.699023",
+  "extended_fetched_at": "2026-12-17T01:58:52.699023"
 }

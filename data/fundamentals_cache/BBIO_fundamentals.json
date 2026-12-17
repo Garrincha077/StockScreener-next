@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "BBIO",
-    "fetch_date": "2026-12-05T03:03:40.453707",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 120700000.0,
-      "2025-12-31 00:00:00": 154178000.0,
-      "2026-03-31 00:00:00": 194515000.0,
-      "2026-06-30 00:00:00": 243676000.0,
-      "2026-09-30 00:00:00": 353171000.0
-    },
-    "revenue_qoq_change": 44.93466734516325,
-    "revenue_yoy_change": 192.6023198011599,
-    "gross_margin": 94.21,
-    "margin_change": 0.38,
-    "operating_margin": -3.3,
+    "fetch_date": "2026-12-17T01:57:14.512593",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 59718000.0
     },
     "inventory_qoq_change": 13.01,
-    "inventory_to_sales_ratio": 0.169,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 37.856424018785646,
     "free_cash_flow_yoy_change": 60.46031802497242,
-    "free_cash_flow_margin": -12.588802591379247,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:40.498169",
-  "extended_fetched_at": "2026-12-05T03:03:40.498169"
+  "fetched_at": "2026-12-17T01:57:14.554970",
+  "extended_fetched_at": "2026-12-17T01:57:14.554970"
 }

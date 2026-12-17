@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DAKT",
-    "fetch_date": "2026-12-05T03:07:01.667732",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 218972000.0,
-      "2025-10-31 00:00:00": 229253000.0,
-      "2026-01-31 00:00:00": 181871000.0,
-      "2026-04-30 00:00:00": 208610000.0,
-      "2026-07-31 00:00:00": 234565000.0
-    },
-    "revenue_qoq_change": 12.441877187095537,
-    "revenue_yoy_change": 7.121001771916044,
-    "gross_margin": 30.52,
-    "margin_change": 2.49,
-    "operating_margin": 10.63,
+    "fetch_date": "2026-12-17T02:00:59.945664",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 109455000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 117517000.0
     },
     "inventory_qoq_change": 6.38,
-    "inventory_to_sales_ratio": 0.501,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 383.6293757141373,
     "free_cash_flow_yoy_change": 25.217829955058242,
-    "free_cash_flow_margin": 11.640696608615949,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 136856000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:01.711027",
-  "extended_fetched_at": "2026-12-05T03:07:01.711027"
+  "fetched_at": "2026-12-17T02:00:59.987089",
+  "extended_fetched_at": "2026-12-17T02:00:59.987089"
 }

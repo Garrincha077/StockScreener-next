@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "COLM",
-    "fetch_date": "2026-12-05T03:06:07.478282",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 943425000.0,
-      "2025-12-31 00:00:00": 1070228000.0,
-      "2026-03-31 00:00:00": 779013000.0,
-      "2026-06-30 00:00:00": 614362000.0,
-      "2026-09-30 00:00:00": 962582000.0
-    },
-    "revenue_qoq_change": 56.679937886783364,
-    "revenue_yoy_change": 2.030580067307947,
-    "gross_margin": 49.76,
-    "margin_change": -8.58,
-    "operating_margin": 11.39,
+    "fetch_date": "2026-12-17T02:00:00.452807",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 800350000.0,
       "2025-12-31 00:00:00": 689456000.0,
@@ -22,7 +10,6 @@
       "2026-09-30 00:00:00": 889242000.0
     },
     "inventory_qoq_change": 1.65,
-    "inventory_to_sales_ratio": 0.924,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -54,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": -427.60619090256114,
     "free_cash_flow_yoy_change": -15.944269750564999,
-    "free_cash_flow_margin": -34.589884290377334,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 236027000.0,
       "2025-12-31 00:00:00": 790794000.0,
@@ -92,6 +79,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:07.509633",
-  "extended_fetched_at": "2026-12-05T03:06:07.509633"
+  "fetched_at": "2026-12-17T02:00:00.483396",
+  "extended_fetched_at": "2026-12-17T02:00:00.483396"
 }

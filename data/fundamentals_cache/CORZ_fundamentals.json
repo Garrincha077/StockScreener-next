@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CORZ",
-    "fetch_date": "2026-12-05T03:06:11.196150",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 81103000.0,
-      "2025-12-31 00:00:00": 79763000.0,
-      "2026-03-31 00:00:00": 115244000.0,
-      "2026-06-30 00:00:00": 164201000.0,
-      "2026-09-30 00:00:00": 232866000.0
-    },
-    "revenue_qoq_change": 41.817650318816575,
-    "revenue_yoy_change": 187.1237808712378,
-    "gross_margin": 52.94,
-    "margin_change": 10.28,
-    "operating_margin": 34.02,
+    "fetch_date": "2026-12-17T02:00:05.309707",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 18.57367214086191,
     "free_cash_flow_yoy_change": -321.819327134644,
-    "free_cash_flow_margin": -204.16935061365763,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:11.238115",
-  "extended_fetched_at": "2026-12-05T03:06:11.238115"
+  "fetched_at": "2026-12-17T02:00:05.349689",
+  "extended_fetched_at": "2026-12-17T02:00:05.349689"
 }

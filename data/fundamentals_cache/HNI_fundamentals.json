@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HNI",
-    "fetch_date": "2026-12-05T03:10:58.907063",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 683800000.0,
-      "2025-12-31 00:00:00": 888400000.0,
-      "2026-03-31 00:00:00": 1347500000.0,
-      "2026-06-30 00:00:00": 1472400000.0,
-      "2026-09-30 00:00:00": 1592900000.0
-    },
-    "revenue_qoq_change": 8.183917413746263,
-    "revenue_yoy_change": 132.9482304767476,
-    "gross_margin": 42.6,
-    "margin_change": -1.36,
-    "operating_margin": 9.1,
+    "fetch_date": "2026-12-17T02:05:30.597843",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 507500000.0
     },
     "inventory_qoq_change": 1.74,
-    "inventory_to_sales_ratio": 0.319,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 52.43682310469314,
     "free_cash_flow_yoy_change": 24.649446494464943,
-    "free_cash_flow_margin": 10.603302153305293,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:58.946682",
-  "extended_fetched_at": "2026-12-05T03:10:58.946682"
+  "fetched_at": "2026-12-17T02:05:30.636111",
+  "extended_fetched_at": "2026-12-17T02:05:30.636111"
 }

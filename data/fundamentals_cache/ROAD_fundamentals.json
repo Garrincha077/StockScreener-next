@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ROAD",
-    "fetch_date": "2026-12-05T03:18:59.799090",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 779277000.0,
-      "2025-09-30 00:00:00": 899849000.0,
-      "2025-12-31 00:00:00": 809469000.0,
-      "2026-03-31 00:00:00": 769196000.0,
-      "2026-06-30 00:00:00": 999418000.0
-    },
-    "revenue_qoq_change": 29.930212845620623,
-    "revenue_yoy_change": 28.249390139834745,
-    "gross_margin": 16.85,
-    "margin_change": 4.0,
-    "operating_margin": 10.53,
+    "fetch_date": "2026-12-17T02:14:24.420616",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 148541000.0,
@@ -23,7 +11,6 @@
       "2026-06-30 00:00:00": 185273000.0
     },
     "inventory_qoq_change": 4.79,
-    "inventory_to_sales_ratio": 0.185,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 61.36267679966223,
     "free_cash_flow_yoy_change": -34.050171480339074,
-    "free_cash_flow_margin": 3.059280501251729,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 114336000.0,
@@ -96,6 +83,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:59.839822",
-  "extended_fetched_at": "2026-12-05T03:18:59.839822"
+  "fetched_at": "2026-12-17T02:14:24.459700",
+  "extended_fetched_at": "2026-12-17T02:14:24.459700"
 }

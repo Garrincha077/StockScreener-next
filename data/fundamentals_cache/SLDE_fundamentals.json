@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "SLDE",
-    "fetch_date": "2026-12-05T03:20:08.670503",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 265693000.0,
-      "2025-12-31 00:00:00": 347007000.0,
-      "2026-03-31 00:00:00": 389283000.0,
-      "2026-06-30 00:00:00": 386817000.0,
-      "2026-09-30 00:00:00": 361051000.0
-    },
-    "revenue_qoq_change": -6.661030926768989,
-    "revenue_yoy_change": 35.89029443756516,
+    "fetch_date": "2026-12-17T02:15:36.744774",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -116.42175483492609,
     "free_cash_flow_yoy_change": -301.52525046002864,
-    "free_cash_flow_margin": -13.649872178722674,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:08.703514",
-  "extended_fetched_at": "2026-12-05T03:20:08.703514"
+  "fetched_at": "2026-12-17T02:15:36.776681",
+  "extended_fetched_at": "2026-12-17T02:15:36.776681"
 }

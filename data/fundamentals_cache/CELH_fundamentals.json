@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CELH",
-    "fetch_date": "2026-12-05T03:05:15.265326",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 725106000.0,
-      "2025-12-31 00:00:00": 721628000.0,
-      "2026-03-31 00:00:00": 782615000.0,
-      "2026-06-30 00:00:00": 817925000.0,
-      "2026-09-30 00:00:00": 847228000.0
-    },
-    "revenue_qoq_change": 3.582602316838341,
-    "revenue_yoy_change": 16.84195138365977,
-    "gross_margin": 46.77,
-    "margin_change": -1.36,
-    "operating_margin": 20.72,
+    "fetch_date": "2026-12-17T01:59:04.043163",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 371814000.0
     },
     "inventory_qoq_change": -4.81,
-    "inventory_to_sales_ratio": 0.439,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -37.85581841276639,
     "free_cash_flow_yoy_change": -60.2769896968792,
-    "free_cash_flow_margin": 15.071739838626675,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -100,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:15.304854",
-  "extended_fetched_at": "2026-12-05T03:05:15.304854"
+  "fetched_at": "2026-12-17T01:59:04.080509",
+  "extended_fetched_at": "2026-12-17T01:59:04.080509"
 }

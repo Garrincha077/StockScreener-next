@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "AGCO",
-    "fetch_date": "2026-12-05T03:01:54.476204",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 2476300000.0,
-      "2025-12-31 00:00:00": 2920200000.0,
-      "2026-03-31 00:00:00": 2342900000.0,
-      "2026-06-30 00:00:00": 2609700000.0,
-      "2026-09-30 00:00:00": 2262500000.0
-    },
-    "revenue_qoq_change": -13.304211212016707,
-    "revenue_yoy_change": -8.633848887453055,
-    "gross_margin": 24.99,
-    "margin_change": 0.24,
-    "operating_margin": 5.42,
+    "fetch_date": "2026-12-17T01:55:19.435157",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 3081100000.0,
       "2025-12-31 00:00:00": 2709300000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 3005000000.0
     },
     "inventory_qoq_change": -0.07,
-    "inventory_to_sales_ratio": 1.328,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -131.23844731977817,
     "free_cash_flow_yoy_change": -1709.5238095238094,
-    "free_cash_flow_margin": -1.4939226519337017,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 884100000.0,
       "2025-12-31 00:00:00": 861100000.0,
@@ -90,6 +76,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:01:54.511857",
-  "extended_fetched_at": "2026-12-05T03:01:54.511857"
+  "fetched_at": "2026-12-17T01:55:19.469385",
+  "extended_fetched_at": "2026-12-17T01:55:19.469385"
 }

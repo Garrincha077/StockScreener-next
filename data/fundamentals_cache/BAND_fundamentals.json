@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "BAND",
-    "fetch_date": "2026-12-05T03:03:35.103559",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 191895000.0,
-      "2025-12-31 00:00:00": 207668000.0,
-      "2026-03-31 00:00:00": 208784000.0,
-      "2026-06-30 00:00:00": 219897000.0,
-      "2026-09-30 00:00:00": 234017000.0
-    },
-    "revenue_qoq_change": 6.42118810170216,
-    "revenue_yoy_change": 21.95054587144011,
-    "gross_margin": 36.24,
-    "margin_change": 0.52,
-    "operating_margin": 0.77,
+    "fetch_date": "2026-12-17T01:57:08.843858",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 38.93171574202789,
     "free_cash_flow_yoy_change": 151.09250095165586,
-    "free_cash_flow_margin": 14.093420563463338,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:35.146184",
-  "extended_fetched_at": "2026-12-05T03:03:35.146184"
+  "fetched_at": "2026-12-17T01:57:08.884634",
+  "extended_fetched_at": "2026-12-17T01:57:08.884634"
 }

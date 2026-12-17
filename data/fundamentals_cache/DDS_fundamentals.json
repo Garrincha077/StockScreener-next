@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DDS",
-    "fetch_date": "2026-12-05T03:07:10.080848",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 1536003000.0,
-      "2025-10-31 00:00:00": 1490973000.0,
-      "2026-01-31 00:00:00": 1989389000.0,
-      "2026-04-30 00:00:00": 1588621000.0,
-      "2026-07-31 00:00:00": 1530434000.0
-    },
-    "revenue_qoq_change": -3.662736423602609,
-    "revenue_yoy_change": -0.36256439603308066,
-    "gross_margin": 40.58,
-    "margin_change": -4.63,
-    "operating_margin": 8.45,
+    "fetch_date": "2026-12-17T02:01:09.387629",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1219765000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 1283251000.0
     },
     "inventory_qoq_change": -14.82,
-    "inventory_to_sales_ratio": 0.838,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -117.14479337889668,
     "free_cash_flow_yoy_change": -198.94486328157507,
-    "free_cash_flow_margin": -3.884715054683835,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1211823000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:10.118902",
-  "extended_fetched_at": "2026-12-05T03:07:10.118902"
+  "fetched_at": "2026-12-17T02:01:09.423863",
+  "extended_fetched_at": "2026-12-17T02:01:09.423863"
 }

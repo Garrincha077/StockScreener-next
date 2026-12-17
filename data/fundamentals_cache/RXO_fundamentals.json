@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "RXO",
-    "fetch_date": "2026-12-05T03:19:16.736399",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1421000000.0,
-      "2025-12-31 00:00:00": 1469000000.0,
-      "2026-03-31 00:00:00": 1425000000.0,
-      "2026-06-30 00:00:00": 1774000000.0,
-      "2026-09-30 00:00:00": 1871000000.0
-    },
-    "revenue_qoq_change": 5.467869222096956,
-    "revenue_yoy_change": 31.667839549612946,
-    "gross_margin": 13.2,
-    "margin_change": 0.63,
-    "operating_margin": 1.28,
+    "fetch_date": "2026-12-17T02:14:41.444768",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 123.07692307692308,
     "free_cash_flow_yoy_change": 33.33333333333333,
-    "free_cash_flow_margin": 0.6413682522715126,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 25000000.0,
       "2025-12-31 00:00:00": 17000000.0,
@@ -84,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:16.769678",
-  "extended_fetched_at": "2026-12-05T03:19:16.769678"
+  "fetched_at": "2026-12-17T02:14:41.476351",
+  "extended_fetched_at": "2026-12-17T02:14:41.476351"
 }

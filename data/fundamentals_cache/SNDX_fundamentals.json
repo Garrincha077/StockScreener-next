@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SNDX",
-    "fetch_date": "2026-12-05T03:20:21.914391",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 45871000.0,
-      "2025-12-31 00:00:00": 68728000.0,
-      "2026-03-31 00:00:00": 64864000.0,
-      "2026-06-30 00:00:00": 72788000.0,
-      "2026-09-30 00:00:00": 83298000.0
-    },
-    "revenue_qoq_change": 14.43919327361653,
-    "revenue_yoy_change": 81.59185542063612,
-    "gross_margin": 83.2,
-    "margin_change": -12.4,
-    "operating_margin": -50.3,
+    "fetch_date": "2026-12-17T02:15:51.920850",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 39376000.0
     },
     "inventory_qoq_change": 18.73,
-    "inventory_to_sales_ratio": 0.473,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 10.088413829506466,
     "free_cash_flow_yoy_change": 61.43265502504741,
-    "free_cash_flow_margin": -32.7186727172321,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:21.952944",
-  "extended_fetched_at": "2026-12-05T03:20:21.952944"
+  "fetched_at": "2026-12-17T02:15:51.957288",
+  "extended_fetched_at": "2026-12-17T02:15:51.957288"
 }

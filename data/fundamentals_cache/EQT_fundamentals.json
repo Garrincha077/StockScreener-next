@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "EQT",
-    "fetch_date": "2026-12-05T03:08:24.391267",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1822787000.0,
-      "2025-12-31 00:00:00": 2273906000.0,
-      "2026-03-31 00:00:00": 3617005000.0,
-      "2026-06-30 00:00:00": 1765300000.0,
-      "2026-09-30 00:00:00": 1670107000.0
-    },
-    "revenue_qoq_change": -5.392454540304764,
-    "revenue_yoy_change": -8.376184381389598,
-    "gross_margin": 33.49,
-    "margin_change": 0.04,
-    "operating_margin": 21.69,
+    "fetch_date": "2026-12-17T02:02:32.825133",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 9.556833006150699,
     "free_cash_flow_yoy_change": 11.389047194330649,
-    "free_cash_flow_margin": 26.097848820464797,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:24.431481",
-  "extended_fetched_at": "2026-12-05T03:08:24.431481"
+  "fetched_at": "2026-12-17T02:02:32.863265",
+  "extended_fetched_at": "2026-12-17T02:02:32.863265"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "MGRC",
-    "fetch_date": "2026-12-05T03:14:28.945896",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 256443000.0,
-      "2025-12-31 00:00:00": 256760000.0,
-      "2026-03-31 00:00:00": 198542000.0,
-      "2026-06-30 00:00:00": 221112000.0,
-      "2026-09-30 00:00:00": 274606000.0
-    },
-    "revenue_qoq_change": 24.193169072687144,
-    "revenue_yoy_change": 7.082665543610081,
-    "gross_margin": 47.66,
-    "margin_change": -1.14,
-    "operating_margin": 26.93,
+    "fetch_date": "2026-12-17T02:09:23.658957",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 13422000.0,
       "2025-12-31 00:00:00": 8027000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 9589000.0
     },
     "inventory_qoq_change": -36.82,
-    "inventory_to_sales_ratio": 0.035,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -51.040707312580594,
     "free_cash_flow_yoy_change": -436.8663215840933,
-    "free_cash_flow_margin": -14.930482218159835,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 7256000.0,
       "2025-12-31 00:00:00": 295000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:28.980048",
-  "extended_fetched_at": "2026-12-05T03:14:28.980048"
+  "fetched_at": "2026-12-17T02:09:23.692184",
+  "extended_fetched_at": "2026-12-17T02:09:23.692184"
 }

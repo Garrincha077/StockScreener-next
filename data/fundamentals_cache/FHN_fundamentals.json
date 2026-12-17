@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FHN",
-    "fetch_date": "2026-12-05T03:09:07.728127",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 865000000.0,
-      "2025-12-31 00:00:00": 863000000.0,
-      "2026-03-31 00:00:00": 837000000.0,
-      "2026-06-30 00:00:00": 861000000.0,
-      "2026-09-30 00:00:00": 380000000.0
-    },
-    "revenue_qoq_change": -55.86527293844367,
-    "revenue_yoy_change": -56.06936416184971,
+    "fetch_date": "2026-12-17T02:03:18.648778",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 4.946996466431095,
     "free_cash_flow_yoy_change": 385.5769230769231,
-    "free_cash_flow_margin": 156.31578947368422,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:07.761599",
-  "extended_fetched_at": "2026-12-05T03:09:07.761599"
+  "fetched_at": "2026-12-17T02:03:18.681100",
+  "extended_fetched_at": "2026-12-17T02:03:18.681100"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "FWONK",
-    "fetch_date": "2026-12-05T03:09:40.137277",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1085000000.0,
-      "2025-12-31 00:00:00": 1609000000.0,
-      "2026-03-31 00:00:00": 711000000.0,
-      "2026-06-30 00:00:00": 934000000.0,
-      "2026-09-30 00:00:00": 1226000000.0
-    },
-    "revenue_qoq_change": 31.263383297644538,
-    "revenue_yoy_change": 12.995391705069123,
-    "gross_margin": 40.29,
-    "margin_change": 5.07,
-    "operating_margin": 19.33,
+    "fetch_date": "2026-12-17T02:03:59.020652",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 24.354243542435423,
     "free_cash_flow_yoy_change": 98.23529411764706,
-    "free_cash_flow_margin": 27.487765089722675,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:40.177780",
-  "extended_fetched_at": "2026-12-05T03:09:40.177780"
+  "fetched_at": "2026-12-17T02:03:59.058506",
+  "extended_fetched_at": "2026-12-17T02:03:59.058506"
 }

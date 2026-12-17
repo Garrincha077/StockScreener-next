@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "HSY",
-    "fetch_date": "2026-12-05T03:11:15.662870",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3181418000.0,
-      "2025-12-31 00:00:00": 3091021000.0,
-      "2026-03-31 00:00:00": 3104167000.0,
-      "2026-06-30 00:00:00": 2787306000.0,
-      "2026-09-30 00:00:00": 3275510000.0
-    },
-    "revenue_qoq_change": 17.515263842577745,
-    "revenue_yoy_change": 2.957549118034788,
-    "gross_margin": 46.13,
-    "margin_change": 0.81,
-    "operating_margin": 24.98,
+    "fetch_date": "2026-12-17T02:05:49.690596",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 1608756000.0
     },
     "inventory_qoq_change": -7.72,
-    "inventory_to_sales_ratio": 0.491,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 97.31339931469223,
     "free_cash_flow_yoy_change": -14.00434394981971,
-    "free_cash_flow_margin": 19.847962607349697,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:15.707469",
-  "extended_fetched_at": "2026-12-05T03:11:15.707469"
+  "fetched_at": "2026-12-17T02:05:49.733220",
+  "extended_fetched_at": "2026-12-17T02:05:49.733220"
 }

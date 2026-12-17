@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "SRCE",
-    "fetch_date": "2026-12-05T03:20:35.949706",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 110656000.0,
-      "2025-12-31 00:00:00": 110832000.0,
-      "2026-03-31 00:00:00": 113139000.0,
-      "2026-06-30 00:00:00": 118161000.0,
-      "2026-09-30 00:00:00": 120281000.0
-    },
-    "revenue_qoq_change": 1.7941622024187338,
-    "revenue_yoy_change": 8.698127530364372,
+    "fetch_date": "2026-12-17T02:16:07.727555",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 39.938456555186654,
     "free_cash_flow_yoy_change": 46.2756052141527,
-    "free_cash_flow_margin": 57.46876065213957,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:35.980555",
-  "extended_fetched_at": "2026-12-05T03:20:35.980555"
+  "fetched_at": "2026-12-17T02:16:07.757765",
+  "extended_fetched_at": "2026-12-17T02:16:07.757765"
 }

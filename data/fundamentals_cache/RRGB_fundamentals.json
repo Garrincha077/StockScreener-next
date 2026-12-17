@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "RRGB",
-    "fetch_date": "2026-12-05T03:19:07.840786",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 265128000.0,
-      "2025-12-31 00:00:00": 269043000.0,
-      "2026-03-31 00:00:00": 378261000.0,
-      "2026-06-30 00:00:00": 277641000.0,
-      "2026-09-30 00:00:00": 232098000.0
-    },
-    "revenue_qoq_change": -16.403557111521714,
-    "revenue_yoy_change": -12.458133429890468,
-    "gross_margin": 32.7,
-    "margin_change": -0.98,
-    "operating_margin": -1.35,
+    "fetch_date": "2026-12-17T02:14:32.311653",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 26161000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 16585000.0
     },
     "inventory_qoq_change": -2.51,
-    "inventory_to_sales_ratio": 0.071,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": -1069.2702603593693,
     "free_cash_flow_yoy_change": -162.22222222222223,
-    "free_cash_flow_margin": -11.388292876285018,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 21671000.0,
@@ -101,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:07.881450",
-  "extended_fetched_at": "2026-12-05T03:19:07.881450"
+  "fetched_at": "2026-12-17T02:14:32.350391",
+  "extended_fetched_at": "2026-12-17T02:14:32.350391"
 }

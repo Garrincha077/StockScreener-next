@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "TRIN",
-    "fetch_date": "2026-12-05T03:21:51.144758",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 45248000.0,
-      "2025-12-31 00:00:00": 58885000.0,
-      "2026-03-31 00:00:00": 51369000.0,
-      "2026-06-30 00:00:00": 60812000.0,
-      "2026-09-30 00:00:00": 67145000.0
-    },
-    "revenue_qoq_change": 10.41406301387884,
-    "revenue_yoy_change": 48.393299151343705,
+    "fetch_date": "2026-12-17T02:17:36.937474",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 66.56009747305141,
     "free_cash_flow_yoy_change": 63.843130423421556,
-    "free_cash_flow_margin": -98.9172685978107,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -84,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:51.165674",
-  "extended_fetched_at": "2026-12-05T03:21:51.165674"
+  "fetched_at": "2026-12-17T02:17:36.957619",
+  "extended_fetched_at": "2026-12-17T02:17:36.957619"
 }

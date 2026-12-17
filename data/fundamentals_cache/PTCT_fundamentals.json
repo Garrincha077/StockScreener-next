@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "PTCT",
-    "fetch_date": "2026-12-05T03:18:08.256675",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 211007000.0,
-      "2025-12-31 00:00:00": 164677000.0,
-      "2026-03-31 00:00:00": 272551000.0,
-      "2026-06-30 00:00:00": 360519000.0,
-      "2026-09-30 00:00:00": 357807000.0
-    },
-    "revenue_qoq_change": -0.752248841253859,
-    "revenue_yoy_change": 69.57115166795414,
-    "gross_margin": 93.39,
-    "margin_change": -1.09,
-    "operating_margin": 7.02,
+    "fetch_date": "2026-12-17T02:13:26.040023",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 109332000.0
     },
     "inventory_qoq_change": 19.68,
-    "inventory_to_sales_ratio": 0.306,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -125.69013437840763,
     "free_cash_flow_yoy_change": 90.28601898526193,
-    "free_cash_flow_margin": -8.757235045708999,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:08.294930",
-  "extended_fetched_at": "2026-12-05T03:18:08.294930"
+  "fetched_at": "2026-12-17T02:13:26.077127",
+  "extended_fetched_at": "2026-12-17T02:13:26.077127"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "GD",
-    "fetch_date": "2026-12-05T03:09:49.114889",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 12907000000.0,
-      "2025-12-31 00:00:00": 14379000000.0,
-      "2026-03-31 00:00:00": 13481000000.0,
-      "2026-06-30 00:00:00": 14094000000.0,
-      "2026-09-30 00:00:00": 14566000000.0
-    },
-    "revenue_qoq_change": 3.348942812544345,
-    "revenue_yoy_change": 12.853490354071434,
-    "gross_margin": 15.44,
-    "margin_change": -0.05,
-    "operating_margin": 10.48,
+    "fetch_date": "2026-12-17T02:04:08.994994",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 9813000000.0,
       "2025-12-31 00:00:00": 9232000000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 9124000000.0
     },
     "inventory_qoq_change": 0.3,
-    "inventory_to_sales_ratio": 0.626,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -25.33414337788578,
     "free_cash_flow_yoy_change": -35.21349499209278,
-    "free_cash_flow_margin": 8.437457091857752,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 2520000000.0,
       "2025-12-31 00:00:00": 2333000000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:49.149926",
-  "extended_fetched_at": "2026-12-05T03:09:49.149926"
+  "fetched_at": "2026-12-17T02:04:09.028008",
+  "extended_fetched_at": "2026-12-17T02:04:09.028008"
 }

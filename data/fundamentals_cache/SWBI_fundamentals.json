@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SWBI",
-    "fetch_date": "2026-12-05T03:20:58.140460",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 85077000.0,
-      "2025-10-31 00:00:00": 124670000.0,
-      "2026-01-31 00:00:00": 135709000.0,
-      "2026-04-30 00:00:00": 178388000.0,
-      "2026-07-31 00:00:00": 112587000.0
-    },
-    "revenue_qoq_change": -36.8864497611947,
-    "revenue_yoy_change": 32.33541380161501,
-    "gross_margin": 28.66,
-    "margin_change": -1.1,
-    "operating_margin": 3.75,
+    "fetch_date": "2026-12-17T02:16:32.998568",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 203097000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 180661000.0
     },
     "inventory_qoq_change": 15.62,
-    "inventory_to_sales_ratio": 1.605,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -129.8152504446612,
     "free_cash_flow_yoy_change": -66.88879967884384,
-    "free_cash_flow_margin": -18.4621670352705,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 21183000.0,
@@ -96,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:58.178886",
-  "extended_fetched_at": "2026-12-05T03:20:58.178886"
+  "fetched_at": "2026-12-17T02:16:33.035379",
+  "extended_fetched_at": "2026-12-17T02:16:33.035379"
 }

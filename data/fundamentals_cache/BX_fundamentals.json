@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "BX",
-    "fetch_date": "2026-12-05T03:04:39.754820",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2685881000.0,
-      "2025-12-31 00:00:00": 3736455000.0,
-      "2026-03-31 00:00:00": 3002779000.0,
-      "2026-06-30 00:00:00": 4187932000.0,
-      "2026-09-30 00:00:00": 2857832000.0
-    },
-    "revenue_qoq_change": -31.76030556370065,
-    "revenue_yoy_change": 6.402033448242866,
+    "fetch_date": "2026-12-17T01:58:24.770731",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 0.3940420259122958,
     "free_cash_flow_yoy_change": 21.811368760309993,
-    "free_cash_flow_margin": 67.0775958838728,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 2430690000.0,
       "2025-12-31 00:00:00": 2631241000.0,
@@ -76,6 +67,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:39.774524",
-  "extended_fetched_at": "2026-12-05T03:04:39.774524"
+  "fetched_at": "2026-12-17T01:58:24.789627",
+  "extended_fetched_at": "2026-12-17T01:58:24.789627"
 }

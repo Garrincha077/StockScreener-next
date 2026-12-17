@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "WES",
-    "fetch_date": "2026-12-05T03:23:28.071854",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 952484000.0,
-      "2025-12-31 00:00:00": 1031481000.0,
-      "2026-03-31 00:00:00": 1123579000.0,
-      "2026-06-30 00:00:00": 1224719000.0,
-      "2026-09-30 00:00:00": 1194217000.0
-    },
-    "revenue_qoq_change": -2.4905304808694892,
-    "revenue_yoy_change": 25.379218968507605,
-    "gross_margin": 71.07,
-    "margin_change": -2.52,
-    "operating_margin": 37.61,
+    "fetch_date": "2026-12-17T02:19:34.011918",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 12916000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 13975000.0
     },
     "inventory_qoq_change": 12.53,
-    "inventory_to_sales_ratio": 0.012,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 0.3074921424978347,
     "free_cash_flow_yoy_change": -31.195064495708934,
-    "free_cash_flow_margin": 22.2078566960611,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 177288000.0,
@@ -100,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:28.108835",
-  "extended_fetched_at": "2026-12-05T03:23:28.108835"
+  "fetched_at": "2026-12-17T02:19:34.047236",
+  "extended_fetched_at": "2026-12-17T02:19:34.047236"
 }

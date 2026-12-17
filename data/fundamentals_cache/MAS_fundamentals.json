@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MAS",
-    "fetch_date": "2026-12-05T03:14:00.058887",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1917000000.0,
-      "2025-12-31 00:00:00": 1793000000.0,
-      "2026-03-31 00:00:00": 1918000000.0,
-      "2026-06-30 00:00:00": 1992000000.0,
-      "2026-09-30 00:00:00": 1966000000.0
-    },
-    "revenue_qoq_change": -1.3052208835341366,
-    "revenue_yoy_change": 2.556077203964528,
-    "gross_margin": 36.62,
-    "margin_change": -6.95,
-    "operating_margin": 17.24,
+    "fetch_date": "2026-12-17T02:08:54.506467",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 1050000000.0
     },
     "inventory_qoq_change": -0.94,
-    "inventory_to_sales_ratio": 0.534,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -26.71081677704194,
     "free_cash_flow_yoy_change": -20.0,
-    "free_cash_flow_margin": 16.88708036622584,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:00.095741",
-  "extended_fetched_at": "2026-12-05T03:14:00.095741"
+  "fetched_at": "2026-12-17T02:08:54.542297",
+  "extended_fetched_at": "2026-12-17T02:08:54.542297"
 }

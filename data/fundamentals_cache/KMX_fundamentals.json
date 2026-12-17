@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "KMX",
-    "fetch_date": "2026-12-05T03:12:47.801688",
-    "quarterly_revenue": {
-      "2025-05-31 00:00:00": NaN,
-      "2025-08-31 00:00:00": 6594684000.0,
-      "2025-11-30 00:00:00": 5793946000.0,
-      "2026-02-28 00:00:00": 5945960000.0,
-      "2026-05-31 00:00:00": 8013519000.0,
-      "2026-08-31 00:00:00": 7877910000.0
-    },
-    "revenue_qoq_change": -1.6922528042923466,
-    "revenue_yoy_change": 19.458491111931973,
-    "gross_margin": 10.15,
-    "margin_change": -0.51,
-    "operating_margin": -0.45,
+    "fetch_date": "2026-12-17T02:07:34.521731",
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 3149570000.0,
@@ -24,7 +11,6 @@
       "2026-08-31 00:00:00": 3854781000.0
     },
     "inventory_qoq_change": -5.12,
-    "inventory_to_sales_ratio": 0.489,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 1039.7837800013995,
     "free_cash_flow_yoy_change": 23.21023934828279,
-    "free_cash_flow_margin": 10.228943971180174,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 540374000.0,
@@ -94,6 +80,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:47.837366",
-  "extended_fetched_at": "2026-12-05T03:12:47.837366"
+  "fetched_at": "2026-12-17T02:07:34.556237",
+  "extended_fetched_at": "2026-12-17T02:07:34.556237"
 }

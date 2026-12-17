@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "GNTX",
-    "fetch_date": "2026-12-05T03:10:15.201445",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 655236055.0,
-      "2025-12-31 00:00:00": 644401610.0,
-      "2026-03-31 00:00:00": 675443125.0,
-      "2026-06-30 00:00:00": 651299705.0,
-      "2026-09-30 00:00:00": 647709651.0
-    },
-    "revenue_qoq_change": -0.5512138225212309,
-    "revenue_yoy_change": -1.148655349864714,
-    "gross_margin": 33.4,
-    "margin_change": -3.6,
-    "operating_margin": 18.35,
+    "fetch_date": "2026-12-17T02:04:37.868448",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 499243613.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 550087498.0
     },
     "inventory_qoq_change": 6.0,
-    "inventory_to_sales_ratio": 0.849,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -54,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": -61.22324711859303,
     "free_cash_flow_yoy_change": -42.43078736559262,
-    "free_cash_flow_margin": 9.901195836898221,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 183404798.0,
@@ -96,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:15.235446",
-  "extended_fetched_at": "2026-12-05T03:10:15.235446"
+  "fetched_at": "2026-12-17T02:04:37.901198",
+  "extended_fetched_at": "2026-12-17T02:04:37.901198"
 }

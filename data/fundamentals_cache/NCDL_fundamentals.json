@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "NCDL",
-    "fetch_date": "2026-12-05T03:15:30.276506",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 21580000.0,
-      "2025-12-31 00:00:00": 19654000.0,
-      "2026-03-31 00:00:00": 12526000.0,
-      "2026-06-30 00:00:00": 5669000.0,
-      "2026-09-30 00:00:00": 18881000.0
-    },
-    "revenue_qoq_change": 233.05697653907217,
-    "revenue_yoy_change": -12.506950880444856,
+    "fetch_date": "2026-12-17T02:10:27.998813",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 4.249356778813851,
     "free_cash_flow_yoy_change": 70.76667024589284,
-    "free_cash_flow_margin": 336.92071394523595,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 46333000.0,
       "2025-12-31 00:00:00": 62481000.0,
@@ -75,6 +66,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:30.296815",
-  "extended_fetched_at": "2026-12-05T03:15:30.296815"
+  "fetched_at": "2026-12-17T02:10:28.018858",
+  "extended_fetched_at": "2026-12-17T02:10:28.018858"
 }

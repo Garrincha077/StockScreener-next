@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ATO",
-    "fetch_date": "2026-12-05T03:03:12.661184",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 737480000.0,
-      "2025-12-31 00:00:00": 1342585000.0,
-      "2026-03-31 00:00:00": 1962402000.0,
-      "2026-06-30 00:00:00": 879059000.0,
-      "2026-09-30 00:00:00": 796206000.0
-    },
-    "revenue_qoq_change": -9.425192165713565,
-    "revenue_yoy_change": 7.963063405109291,
-    "gross_margin": 71.31,
-    "margin_change": -2.37,
-    "operating_margin": 32.56,
+    "fetch_date": "2026-12-17T01:56:42.294580",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 221708000.0
     },
     "inventory_qoq_change": 43.57,
-    "inventory_to_sales_ratio": 0.278,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -73.6036872820315,
     "free_cash_flow_yoy_change": -12.661822813767287,
-    "free_cash_flow_margin": -87.09052682346025,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:12.699261",
-  "extended_fetched_at": "2026-12-05T03:03:12.699261"
+  "fetched_at": "2026-12-17T01:56:42.330342",
+  "extended_fetched_at": "2026-12-17T01:56:42.330342"
 }

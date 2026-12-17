@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "OSBC",
-    "fetch_date": "2026-12-05T03:16:49.473878",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 92808000.0,
-      "2025-12-31 00:00:00": 93553000.0,
-      "2026-03-31 00:00:00": 90733000.0,
-      "2026-06-30 00:00:00": 93266000.0,
-      "2026-09-30 00:00:00": 93805000.0
-    },
-    "revenue_qoq_change": 0.5779169257821715,
-    "revenue_yoy_change": 1.0742608395827946,
+    "fetch_date": "2026-12-17T02:11:55.489673",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 129.99140339565872,
     "free_cash_flow_yoy_change": 84.96039176148639,
-    "free_cash_flow_margin": 68.44944299344384,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:49.505063",
-  "extended_fetched_at": "2026-12-05T03:16:49.505063"
+  "fetched_at": "2026-12-17T02:11:55.520361",
+  "extended_fetched_at": "2026-12-17T02:11:55.520361"
 }

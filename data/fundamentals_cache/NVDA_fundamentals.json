@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "NVDA",
-    "fetch_date": "2026-12-05T03:16:08.386196",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 46743000000.0,
-      "2025-10-31 00:00:00": 57006000000.0,
-      "2026-01-31 00:00:00": 68127000000.0,
-      "2026-04-30 00:00:00": 81615000000.0,
-      "2026-07-31 00:00:00": 96221000000.0
-    },
-    "revenue_qoq_change": 17.896220057587453,
-    "revenue_yoy_change": 105.85114348672529,
-    "gross_margin": 74.98,
-    "margin_change": 0.04,
-    "operating_margin": 66.24,
+    "fetch_date": "2026-12-17T02:11:09.141025",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 14962000000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 31575000000.0
     },
     "inventory_qoq_change": 22.4,
-    "inventory_to_sales_ratio": 0.328,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": -55.955296684298276,
     "free_cash_flow_yoy_change": 58.87156644394952,
-    "free_cash_flow_margin": 22.240467257667245,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 53991000000.0,
@@ -93,6 +80,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:08.421504",
-  "extended_fetched_at": "2026-12-05T03:16:08.421504"
+  "fetched_at": "2026-12-17T02:11:09.175753",
+  "extended_fetched_at": "2026-12-17T02:11:09.175753"
 }

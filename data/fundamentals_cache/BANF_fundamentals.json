@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "BANF",
-    "fetch_date": "2026-12-05T03:03:35.847909",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 175481000.0,
-      "2025-12-31 00:00:00": 181000000.0,
-      "2026-03-31 00:00:00": 178996000.0,
-      "2026-06-30 00:00:00": 187485000.0,
-      "2026-09-30 00:00:00": 187385000.0
-    },
-    "revenue_qoq_change": -0.05333760034136064,
-    "revenue_yoy_change": 6.783640394116743,
+    "fetch_date": "2026-12-17T01:57:09.566959",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -4.574547935858069,
     "free_cash_flow_yoy_change": 9.746833456280509,
-    "free_cash_flow_margin": 37.315153294020334,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 4054638000.0,
@@ -87,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:35.877965",
-  "extended_fetched_at": "2026-12-05T03:03:35.877965"
+  "fetched_at": "2026-12-17T01:57:09.596115",
+  "extended_fetched_at": "2026-12-17T01:57:09.596115"
 }

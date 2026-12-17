@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "DUOL",
-    "fetch_date": "2026-12-05T03:07:42.442650",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 271713000.0,
-      "2025-12-31 00:00:00": 282868000.0,
-      "2026-03-31 00:00:00": 291967000.0,
-      "2026-06-30 00:00:00": 298454000.0,
-      "2026-09-30 00:00:00": 309007000.0
-    },
-    "revenue_qoq_change": 3.5358882775905167,
-    "revenue_yoy_change": 13.725511845219035,
-    "gross_margin": 72.86,
-    "margin_change": 0.24,
-    "operating_margin": 7.83,
+    "fetch_date": "2026-12-17T02:01:47.227572",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -4.1841536309296705,
     "free_cash_flow_yoy_change": -2.6061326852474274,
-    "free_cash_flow_margin": 24.38132469490982,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:42.477150",
-  "extended_fetched_at": "2026-12-05T03:07:42.477150"
+  "fetched_at": "2026-12-17T02:01:47.260946",
+  "extended_fetched_at": "2026-12-17T02:01:47.260946"
 }

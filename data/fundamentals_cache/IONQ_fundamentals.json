@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "IONQ",
-    "fetch_date": "2026-12-05T03:12:00.453086",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 39866000.0,
-      "2025-12-31 00:00:00": 61890000.0,
-      "2026-03-31 00:00:00": 64668000.0,
-      "2026-06-30 00:00:00": 80050000.0,
-      "2026-09-30 00:00:00": 173831000.0
-    },
-    "revenue_qoq_change": 117.15302935665208,
-    "revenue_yoy_change": 336.03822806401445,
-    "gross_margin": 21.88,
-    "margin_change": -3.03,
-    "operating_margin": -249.14,
+    "fetch_date": "2026-12-17T02:06:43.140813",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 135357000.0
     },
     "inventory_qoq_change": 54.75,
-    "inventory_to_sales_ratio": 0.779,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -191.19512858534188,
     "free_cash_flow_yoy_change": -160.9001218505562,
-    "free_cash_flow_margin": -190.919916470595,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:00.496339",
-  "extended_fetched_at": "2026-12-05T03:12:00.496339"
+  "fetched_at": "2026-12-17T02:06:43.182909",
+  "extended_fetched_at": "2026-12-17T02:06:43.182909"
 }

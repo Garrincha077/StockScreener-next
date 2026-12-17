@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CHH",
-    "fetch_date": "2026-12-05T03:05:29.162844",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 447340000.0,
-      "2025-12-31 00:00:00": 390150000.0,
-      "2026-03-31 00:00:00": 340575000.0,
-      "2026-06-30 00:00:00": 440762000.0,
-      "2026-09-30 00:00:00": 458328000.0
-    },
-    "revenue_qoq_change": 3.9853707896778756,
-    "revenue_yoy_change": 2.4562972235883223,
-    "gross_margin": 51.97,
-    "margin_change": 2.59,
-    "operating_margin": 30.54,
+    "fetch_date": "2026-12-17T01:59:17.918764",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -49.32851525724096,
     "free_cash_flow_yoy_change": -9.54722949928328,
-    "free_cash_flow_margin": 7.985329283831666,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:29.201363",
-  "extended_fetched_at": "2026-12-05T03:05:29.201363"
+  "fetched_at": "2026-12-17T01:59:17.956223",
+  "extended_fetched_at": "2026-12-17T01:59:17.956223"
 }

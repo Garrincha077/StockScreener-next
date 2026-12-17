@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "DHI",
-    "fetch_date": "2026-12-05T03:07:21.575708",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 9677800000.0,
-      "2025-12-31 00:00:00": 6886900000.0,
-      "2026-03-31 00:00:00": 7558100000.0,
-      "2026-06-30 00:00:00": 9227100000.0,
-      "2026-09-30 00:00:00": 9371200000.0
-    },
-    "revenue_qoq_change": 1.5617041107173435,
-    "revenue_yoy_change": -3.168075389034698,
-    "gross_margin": 20.45,
-    "margin_change": -2.81,
-    "operating_margin": 9.9,
+    "fetch_date": "2026-12-17T02:01:20.831398",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 25065800000.0
     },
     "inventory_qoq_change": -6.07,
-    "inventory_to_sales_ratio": 2.675,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 547.5207651648628,
     "free_cash_flow_yoy_change": 5.9555189456342665,
-    "free_cash_flow_margin": 27.452193955950143,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:21.611325",
-  "extended_fetched_at": "2026-12-05T03:07:21.611325"
+  "fetched_at": "2026-12-17T02:01:20.865218",
+  "extended_fetched_at": "2026-12-17T02:01:20.865218"
 }

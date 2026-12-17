@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PRLB",
-    "fetch_date": "2026-12-05T03:17:59.835431",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 135366000.0,
-      "2025-12-31 00:00:00": 136493000.0,
-      "2026-03-31 00:00:00": 139336000.0,
-      "2026-06-30 00:00:00": 149341000.0,
-      "2026-09-30 00:00:00": 154318000.0
-    },
-    "revenue_qoq_change": 3.3326414045707478,
-    "revenue_yoy_change": 14.000561440834478,
-    "gross_margin": 44.49,
-    "margin_change": -1.94,
-    "operating_margin": 9.64,
+    "fetch_date": "2026-12-17T02:13:14.606686",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 14073000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 16538000.0
     },
     "inventory_qoq_change": 7.3,
-    "inventory_to_sales_ratio": 0.107,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 83.69953458166468,
     "free_cash_flow_yoy_change": -32.18794949656385,
-    "free_cash_flow_margin": 10.998068922614342,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 119239000.0,
@@ -99,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:59.875698",
-  "extended_fetched_at": "2026-12-05T03:17:59.875698"
+  "fetched_at": "2026-12-17T02:13:14.644922",
+  "extended_fetched_at": "2026-12-17T02:13:14.644922"
 }

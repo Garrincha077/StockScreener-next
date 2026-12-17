@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "STNE",
-    "fetch_date": "2026-12-05T03:20:46.674329",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3394123000.0,
-      "2025-12-31 00:00:00": 3539674000.0,
-      "2026-03-31 00:00:00": 3578024000.0,
-      "2026-06-30 00:00:00": 3337380000.0,
-      "2026-09-30 00:00:00": 3453287000.0
-    },
-    "revenue_qoq_change": 3.472993785544349,
-    "revenue_yoy_change": 1.7431306997418774,
-    "gross_margin": 69.53,
-    "margin_change": 3.87,
-    "operating_margin": 46.8,
+    "fetch_date": "2026-12-17T02:16:19.636652",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -302.14535211735034,
     "free_cash_flow_yoy_change": -121.60783680597402,
-    "free_cash_flow_margin": -84.66429231048564,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:46.722521",
-  "extended_fetched_at": "2026-12-05T03:20:46.722521"
+  "fetched_at": "2026-12-17T02:16:19.683178",
+  "extended_fetched_at": "2026-12-17T02:16:19.683178"
 }

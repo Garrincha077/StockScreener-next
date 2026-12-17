@@ -1,29 +1,7 @@
 {
   "data": {
     "ticker": "FISI",
-    "fetch_date": "2026-11-27T03:46:41.401556",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 63622000.0,
-      "2025-12-31 00:00:00": 63663000.0,
-      "2026-03-31 00:00:00": 62442000.0,
-      "2026-06-30 00:00:00": 64455000.0,
-      "2026-09-30 00:00:00": 65022000.0
-    },
-    "revenue_qoq_change": 0.8796835001163603,
-    "revenue_yoy_change": 2.2004966835371413,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.99,
-      "2025-12-31 00:00:00": 0.96,
-      "2026-03-31 00:00:00": 1.04,
-      "2026-06-30 00:00:00": 1.04,
-      "2026-09-30 00:00:00": 0.99
-    },
-    "eps_qoq_change": -4.807692307692312,
-    "eps_yoy_change": 0.0,
+    "fetch_date": "2026-12-17T02:03:23.914516",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 45.78920827029753,
     "free_cash_flow_yoy_change": 502.6972267949854,
-    "free_cash_flow_margin": 48.908061886746026,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -100,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:41.430391",
-  "extended_fetched_at": "2026-11-27T03:46:41.430391"
+  "fetched_at": "2026-12-17T02:03:23.948084",
+  "extended_fetched_at": "2026-12-17T02:03:23.948084"
 }

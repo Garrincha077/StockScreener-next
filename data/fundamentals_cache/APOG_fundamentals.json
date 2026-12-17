@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "APOG",
-    "fetch_date": "2026-12-05T03:02:52.078670",
-    "quarterly_revenue": {
-      "2025-08-31 00:00:00": 358194000.0,
-      "2025-11-30 00:00:00": 348563000.0,
-      "2026-02-28 00:00:00": 351354000.0,
-      "2026-05-31 00:00:00": 342684000.0,
-      "2026-08-31 00:00:00": 391135000.0
-    },
-    "revenue_qoq_change": 14.138681700925634,
-    "revenue_yoy_change": 9.196413116914298,
-    "gross_margin": 24.59,
-    "margin_change": 2.69,
-    "operating_margin": 8.56,
+    "fetch_date": "2026-12-17T01:56:20.535215",
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 102463000.0,
@@ -23,7 +11,6 @@
       "2026-08-31 00:00:00": 116760000.0
     },
     "inventory_qoq_change": 14.69,
-    "inventory_to_sales_ratio": 0.299,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 2031.6389132340053,
     "free_cash_flow_yoy_change": -53.58574100225182,
-    "free_cash_flow_margin": 6.2183133700640445,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 39526000.0,
@@ -96,6 +83,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:52.116576",
-  "extended_fetched_at": "2026-12-05T03:02:52.116576"
+  "fetched_at": "2026-12-17T01:56:20.571011",
+  "extended_fetched_at": "2026-12-17T01:56:20.571011"
 }

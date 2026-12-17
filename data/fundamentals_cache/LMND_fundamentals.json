@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "LMND",
-    "fetch_date": "2026-12-05T03:13:32.386660",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 194500000.0,
-      "2025-12-31 00:00:00": 228100000.0,
-      "2026-03-31 00:00:00": 258000000.0,
-      "2026-06-30 00:00:00": 294400000.0,
-      "2026-09-30 00:00:00": 336100000.0
-    },
-    "revenue_qoq_change": 14.164402173913043,
-    "revenue_yoy_change": 72.80205655526993,
+    "fetch_date": "2026-12-17T02:08:25.090722",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 123.75,
     "free_cash_flow_yoy_change": -26.923076923076923,
-    "free_cash_flow_margin": 0.5653079440642665,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 586800000.0,
@@ -80,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:32.412111",
-  "extended_fetched_at": "2026-12-05T03:13:32.412111"
+  "fetched_at": "2026-12-17T02:08:25.116011",
+  "extended_fetched_at": "2026-12-17T02:08:25.116011"
 }

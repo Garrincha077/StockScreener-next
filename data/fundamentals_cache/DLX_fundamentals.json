@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "DLX",
-    "fetch_date": "2026-12-05T03:07:30.026881",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 540200000.0,
-      "2025-12-31 00:00:00": 535220000.0,
-      "2026-03-31 00:00:00": 538100000.0,
-      "2026-06-30 00:00:00": 499300000.0,
-      "2026-09-30 00:00:00": 553900000.0
-    },
-    "revenue_qoq_change": 10.93530943320649,
-    "revenue_yoy_change": 2.5360977415771937,
-    "gross_margin": 51.92,
-    "margin_change": -0.07,
-    "operating_margin": 11.09,
+    "fetch_date": "2026-12-17T02:01:30.354858",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 35700000.0
     },
     "inventory_qoq_change": 0.56,
-    "inventory_to_sales_ratio": 0.064,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -16.38225255972696,
     "free_cash_flow_yoy_change": 11.87214611872146,
-    "free_cash_flow_margin": 8.84636215923452,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:30.070600",
-  "extended_fetched_at": "2026-12-05T03:07:30.070600"
+  "fetched_at": "2026-12-17T02:01:30.396142",
+  "extended_fetched_at": "2026-12-17T02:01:30.396142"
 }

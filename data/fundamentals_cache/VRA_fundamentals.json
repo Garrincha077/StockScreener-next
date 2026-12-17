@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "VRA",
-    "fetch_date": "2026-12-05T03:23:03.271783",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 70858000.0,
-      "2025-10-31 00:00:00": 62253000.0,
-      "2026-01-31 00:00:00": 84888000.0,
-      "2026-04-30 00:00:00": 55702000.0,
-      "2026-07-31 00:00:00": 71649000.0
-    },
-    "revenue_qoq_change": 28.62913360382033,
-    "revenue_yoy_change": 1.1163171413249033,
-    "gross_margin": 59.76,
-    "margin_change": 8.0,
-    "operating_margin": 5.83,
+    "fetch_date": "2026-12-17T02:19:01.788665",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 96685000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 69252000.0
     },
     "inventory_qoq_change": -5.16,
-    "inventory_to_sales_ratio": 0.967,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 498.8178398710371,
     "free_cash_flow_yoy_change": 462.75659824046926,
-    "free_cash_flow_margin": 31.07649792739606,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 15184000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:03.309970",
-  "extended_fetched_at": "2026-12-05T03:23:03.309970"
+  "fetched_at": "2026-12-17T02:19:01.825059",
+  "extended_fetched_at": "2026-12-17T02:19:01.825059"
 }

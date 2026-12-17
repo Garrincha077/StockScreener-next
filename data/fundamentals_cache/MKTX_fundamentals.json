@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "MKTX",
-    "fetch_date": "2026-11-27T03:47:35.251283",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 208821000.0,
-      "2025-12-31 00:00:00": 209409000.0,
-      "2026-03-31 00:00:00": 233380000.0,
-      "2026-06-30 00:00:00": 218415000.0,
-      "2026-09-30 00:00:00": 210407000.0
-    },
-    "revenue_qoq_change": -3.6664148524597673,
-    "revenue_yoy_change": 0.7595021573500749,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 1.84,
-      "2025-12-31 00:00:00": 2.51,
-      "2026-03-31 00:00:00": 2.2,
-      "2026-06-30 00:00:00": 1.93,
-      "2026-09-30 00:00:00": 1.53
-    },
-    "eps_qoq_change": -20.725388601036265,
-    "eps_yoy_change": -16.847826086956523,
-    "gross_margin": 57.36,
-    "margin_change": -2.33,
-    "operating_margin": 35.36,
+    "fetch_date": "2026-12-17T02:09:32.056707",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 1491.5017226237926,
     "free_cash_flow_yoy_change": 205.27120532821934,
-    "free_cash_flow_margin": 111.96870826540942,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:35.282438",
-  "extended_fetched_at": "2026-11-27T03:47:35.282438"
+  "fetched_at": "2026-12-17T02:09:32.093993",
+  "extended_fetched_at": "2026-12-17T02:09:32.093993"
 }

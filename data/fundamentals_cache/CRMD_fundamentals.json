@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CRMD",
-    "fetch_date": "2026-12-05T03:06:26.908858",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 104276000.0,
-      "2025-12-31 00:00:00": 128615264.0,
-      "2026-03-31 00:00:00": 127427000.0,
-      "2026-06-30 00:00:00": 99307000.0,
-      "2026-09-30 00:00:00": 51264000.0
-    },
-    "revenue_qoq_change": -48.378261351163566,
-    "revenue_yoy_change": -50.83816026698378,
-    "gross_margin": 52.18,
-    "margin_change": -22.84,
-    "operating_margin": -12.91,
+    "fetch_date": "2026-12-17T02:00:22.763454",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 43144000.0
     },
     "inventory_qoq_change": 11.82,
-    "inventory_to_sales_ratio": 0.842,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 2.4627667024604323,
     "free_cash_flow_yoy_change": 189.2359395077592,
-    "free_cash_flow_margin": 171.24297752808988,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:26.951902",
-  "extended_fetched_at": "2026-12-05T03:06:26.951902"
+  "fetched_at": "2026-12-17T02:00:22.805182",
+  "extended_fetched_at": "2026-12-17T02:00:22.805182"
 }

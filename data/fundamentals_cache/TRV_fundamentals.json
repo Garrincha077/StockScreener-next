@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "TRV",
-    "fetch_date": "2026-12-05T03:21:57.307105",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 12470000000.0,
-      "2025-12-31 00:00:00": 12432000000.0,
-      "2026-03-31 00:00:00": 11924000000.0,
-      "2026-06-30 00:00:00": 12153000000.0,
-      "2026-09-30 00:00:00": 12412000000.0
-    },
-    "revenue_qoq_change": 2.131161030198305,
-    "revenue_yoy_change": -0.46511627906976744,
+    "fetch_date": "2026-12-17T02:17:45.622253",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 102.40083507306889,
     "free_cash_flow_yoy_change": -8.256446652472201,
-    "free_cash_flow_margin": 31.243957460522076,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:57.337085",
-  "extended_fetched_at": "2026-12-05T03:21:57.337085"
+  "fetched_at": "2026-12-17T02:17:45.650753",
+  "extended_fetched_at": "2026-12-17T02:17:45.650753"
 }

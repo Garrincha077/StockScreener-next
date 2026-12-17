@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FCF",
-    "fetch_date": "2026-12-05T03:08:55.168163",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 135980000.0,
-      "2025-12-31 00:00:00": 137917000.0,
-      "2026-03-31 00:00:00": 133561000.0,
-      "2026-06-30 00:00:00": 138547000.0,
-      "2026-09-30 00:00:00": 143047000.0
-    },
-    "revenue_qoq_change": 3.24799526514468,
-    "revenue_yoy_change": 5.197087807030446,
+    "fetch_date": "2026-12-17T02:03:04.755842",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 2789.4736842105262,
     "free_cash_flow_yoy_change": -76.11433792338315,
-    "free_cash_flow_margin": 7.675798863310661,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:55.200627",
-  "extended_fetched_at": "2026-12-05T03:08:55.200627"
+  "fetched_at": "2026-12-17T02:03:04.787060",
+  "extended_fetched_at": "2026-12-17T02:03:04.787060"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ECPG",
-    "fetch_date": "2026-12-05T03:07:54.330515",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 460353000.0,
-      "2025-12-31 00:00:00": 473552000.0,
-      "2026-03-31 00:00:00": 475411000.0,
-      "2026-06-30 00:00:00": 491872000.0,
-      "2026-09-30 00:00:00": 544541000.0
-    },
-    "revenue_qoq_change": 10.707867087372325,
-    "revenue_yoy_change": 18.2877053044077,
-    "gross_margin": 58.89,
-    "margin_change": 4.08,
-    "operating_margin": 42.35,
+    "fetch_date": "2026-12-17T02:02:00.434610",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 369.7217589283351,
     "free_cash_flow_yoy_change": 34.83053875574024,
-    "free_cash_flow_margin": 18.709702299735007,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 172488000.0,
@@ -84,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:54.364043",
-  "extended_fetched_at": "2026-12-05T03:07:54.364043"
+  "fetched_at": "2026-12-17T02:02:00.466506",
+  "extended_fetched_at": "2026-12-17T02:02:00.466506"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "LIFE",
-    "fetch_date": "2026-12-05T03:13:21.323472",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 93794000.0,
-      "2025-12-31 00:00:00": 110077000.0,
-      "2026-03-31 00:00:00": 193099000.0,
-      "2026-06-30 00:00:00": 189562000.0,
-      "2026-09-30 00:00:00": 235215000.0
-    },
-    "revenue_qoq_change": 24.08341334233654,
-    "revenue_yoy_change": 150.77830138388384,
-    "gross_margin": 98.11,
-    "margin_change": 0.23,
-    "operating_margin": 1.64,
+    "fetch_date": "2026-12-17T02:08:13.646751",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 13.407405200917458,
     "free_cash_flow_yoy_change": 608.1845238095239,
-    "free_cash_flow_margin": 16.186042556809728,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 129739000.0,
       "2025-12-31 00:00:00": 125967000.0,
@@ -83,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:21.354051",
-  "extended_fetched_at": "2026-12-05T03:13:21.354051"
+  "fetched_at": "2026-12-17T02:08:13.676650",
+  "extended_fetched_at": "2026-12-17T02:08:13.676650"
 }

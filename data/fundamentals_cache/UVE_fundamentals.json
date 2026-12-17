@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "UVE",
-    "fetch_date": "2026-12-05T03:22:40.335868",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 400981000.0,
-      "2025-12-31 00:00:00": 407926000.0,
-      "2026-03-31 00:00:00": 393565000.0,
-      "2026-06-30 00:00:00": 427033000.0,
-      "2026-09-30 00:00:00": 439319000.0
-    },
-    "revenue_qoq_change": 2.8770610233869514,
-    "revenue_yoy_change": 9.561051521144394,
+    "fetch_date": "2026-12-17T02:18:33.248920",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -18.189168954329922,
     "free_cash_flow_yoy_change": 33.771872551580046,
-    "free_cash_flow_margin": 18.654781605166175,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -86,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:40.363200",
-  "extended_fetched_at": "2026-12-05T03:22:40.363200"
+  "fetched_at": "2026-12-17T02:18:33.275280",
+  "extended_fetched_at": "2026-12-17T02:18:33.275280"
 }

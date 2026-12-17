@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "HTO",
-    "fetch_date": "2026-12-05T03:11:18.776613",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 198255000.0,
-      "2025-09-30 00:00:00": NaN,
-      "2025-12-31 00:00:00": 194186000.0,
-      "2026-03-31 00:00:00": 183293000.0,
-      "2026-06-30 00:00:00": 210474000.0,
-      "2026-09-30 00:00:00": 250229000.0
-    },
-    "revenue_qoq_change": 18.888318747208682,
-    "revenue_yoy_change": null,
-    "gross_margin": 55.38,
-    "margin_change": -0.46,
-    "operating_margin": 24.17,
+    "fetch_date": "2026-12-17T02:05:53.406485",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 19.007564006204724,
     "free_cash_flow_yoy_change": 29.92847161692885,
-    "free_cash_flow_margin": -20.24025992191153,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 19849000.0,
@@ -85,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:18.811011",
-  "extended_fetched_at": "2026-12-05T03:11:18.811011"
+  "fetched_at": "2026-12-17T02:05:53.439757",
+  "extended_fetched_at": "2026-12-17T02:05:53.439757"
 }

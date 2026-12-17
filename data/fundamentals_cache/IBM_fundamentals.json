@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "IBM",
-    "fetch_date": "2026-12-05T03:11:28.173783",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 16331000000.0,
-      "2025-12-31 00:00:00": 19687000000.0,
-      "2026-03-31 00:00:00": 15917000000.0,
-      "2026-06-30 00:00:00": 17162000000.0,
-      "2026-09-30 00:00:00": 17104000000.0
-    },
-    "revenue_qoq_change": -0.3379559491900711,
-    "revenue_yoy_change": 4.733329251117507,
-    "gross_margin": 56.79,
-    "margin_change": -0.93,
-    "operating_margin": 16.93,
+    "fetch_date": "2026-12-17T02:06:07.047302",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 1945000000.0
     },
     "inventory_qoq_change": 11.4,
-    "inventory_to_sales_ratio": 0.114,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 59.84643179765131,
     "free_cash_flow_yoy_change": 32.79549718574109,
-    "free_cash_flow_margin": 20.691066417212348,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:28.213807",
-  "extended_fetched_at": "2026-12-05T03:11:28.213807"
+  "fetched_at": "2026-12-17T02:06:07.085476",
+  "extended_fetched_at": "2026-12-17T02:06:07.085476"
 }

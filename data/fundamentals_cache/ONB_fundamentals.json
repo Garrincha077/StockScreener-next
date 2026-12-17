@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "ONB",
-    "fetch_date": "2026-12-05T03:16:39.659164",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 705070000.0,
-      "2025-12-31 00:00:00": 690591000.0,
-      "2026-03-31 00:00:00": 694919000.0,
-      "2026-06-30 00:00:00": 732552000.0,
-      "2026-09-30 00:00:00": 712733000.0
-    },
-    "revenue_qoq_change": -2.705473468095098,
-    "revenue_yoy_change": 1.0868424411760536,
+    "fetch_date": "2026-12-17T02:11:42.661644",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 35.292091859853905,
     "free_cash_flow_yoy_change": 11.870483110467642,
-    "free_cash_flow_margin": 52.36322718325095,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 1682617000.0,
       "2025-12-31 00:00:00": 1826177000.0,
@@ -80,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:39.687962",
-  "extended_fetched_at": "2026-12-05T03:16:39.687962"
+  "fetched_at": "2026-12-17T02:11:42.689652",
+  "extended_fetched_at": "2026-12-17T02:11:42.689652"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CTSH",
-    "fetch_date": "2026-12-05T03:06:44.172532",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 5415000000.0,
-      "2025-12-31 00:00:00": 5333000000.0,
-      "2026-03-31 00:00:00": 5413000000.0,
-      "2026-06-30 00:00:00": 5481000000.0,
-      "2026-09-30 00:00:00": 5664000000.0
-    },
-    "revenue_qoq_change": 3.3388067870826497,
-    "revenue_yoy_change": 4.598337950138505,
-    "gross_margin": 33.77,
-    "margin_change": 0.4,
-    "operating_margin": 16.3,
+    "fetch_date": "2026-12-17T02:00:41.786290",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 101.52505446623094,
     "free_cash_flow_yoy_change": -20.25862068965517,
-    "free_cash_flow_margin": 16.331214689265536,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 2354000000.0,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:44.214009",
-  "extended_fetched_at": "2026-12-05T03:06:44.214009"
+  "fetched_at": "2026-12-17T02:00:41.826406",
+  "extended_fetched_at": "2026-12-17T02:00:41.826406"
 }

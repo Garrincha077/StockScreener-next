@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "TITN",
-    "fetch_date": "2026-12-05T03:21:31.457045",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 546426000.0,
-      "2025-10-31 00:00:00": 644510000.0,
-      "2026-01-31 00:00:00": 641834000.0,
-      "2026-04-30 00:00:00": 522381000.0,
-      "2026-07-31 00:00:00": 496384000.0
-    },
-    "revenue_qoq_change": -4.976635827107035,
-    "revenue_yoy_change": -9.158056168630337,
-    "gross_margin": 18.61,
-    "margin_change": 1.52,
-    "operating_margin": -0.34,
+    "fetch_date": "2026-12-17T02:17:16.103374",
     "quarterly_inventory": {
       "2025-07-31 00:00:00": 1140000000.0,
       "2025-10-31 00:00:00": 1010734000.0,
@@ -23,7 +10,6 @@
       "2026-07-31 00:00:00": 931502000.0
     },
     "inventory_qoq_change": 1.82,
-    "inventory_to_sales_ratio": 1.877,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 78.41706974567015,
     "free_cash_flow_yoy_change": -115.3557948490231,
-    "free_cash_flow_margin": -1.114661230015472,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 32675000.0,
       "2025-10-31 00:00:00": 48790000.0,
@@ -93,6 +79,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:31.492036",
-  "extended_fetched_at": "2026-12-05T03:21:31.492036"
+  "fetched_at": "2026-12-17T02:17:16.136456",
+  "extended_fetched_at": "2026-12-17T02:17:16.136456"
 }

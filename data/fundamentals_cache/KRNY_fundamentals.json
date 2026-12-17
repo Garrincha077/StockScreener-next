@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "KRNY",
-    "fetch_date": "2026-12-05T03:12:55.581062",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 43551000.0,
-      "2025-12-31 00:00:00": 43540000.0,
-      "2026-03-31 00:00:00": 45330000.0,
-      "2026-06-30 00:00:00": 45687000.0,
-      "2026-09-30 00:00:00": 45283000.0
-    },
-    "revenue_qoq_change": -0.884277803313853,
-    "revenue_yoy_change": 3.976946568391081,
+    "fetch_date": "2026-12-17T02:07:43.882489",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -31.405616100548883,
     "free_cash_flow_yoy_change": 658.3992963940194,
-    "free_cash_flow_margin": 19.042466267694277,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:55.616074",
-  "extended_fetched_at": "2026-12-05T03:12:55.616074"
+  "fetched_at": "2026-12-17T02:07:43.917147",
+  "extended_fetched_at": "2026-12-17T02:07:43.917147"
 }

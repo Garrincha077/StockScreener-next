@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "PSIX",
-    "fetch_date": "2026-11-27T03:48:00.816933",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 203829000.0,
-      "2025-12-31 00:00:00": 191223000.0,
-      "2026-03-31 00:00:00": 128592000.0,
-      "2026-06-30 00:00:00": 152544000.0,
-      "2026-09-30 00:00:00": 202074000.0
-    },
-    "revenue_qoq_change": 32.46932032724985,
-    "revenue_yoy_change": -0.8610158515225999,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1.2,
-      "2025-12-31 00:00:00": 0.7,
-      "2026-03-31 00:00:00": 0.32,
-      "2026-06-30 00:00:00": 0.73,
-      "2026-09-30 00:00:00": 1.3
-    },
-    "eps_qoq_change": 78.08219178082193,
-    "eps_yoy_change": 8.333333333333341,
-    "gross_margin": 29.66,
-    "margin_change": 2.54,
-    "operating_margin": 20.24,
+    "fetch_date": "2026-12-17T02:13:21.146305",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 123375000.0
     },
     "inventory_qoq_change": -3.3,
-    "inventory_to_sales_ratio": 0.611,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -70,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -31.251345339743132,
     "free_cash_flow_yoy_change": 2119.224088013897,
-    "free_cash_flow_margin": 18.966319269178616,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -115,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:48:00.853542",
-  "extended_fetched_at": "2026-11-27T03:48:00.853542"
+  "fetched_at": "2026-12-17T02:13:21.186196",
+  "extended_fetched_at": "2026-12-17T02:13:21.186196"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "VRNS",
-    "fetch_date": "2026-12-05T03:23:04.106064",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 161577000.0,
-      "2025-12-31 00:00:00": 173369000.0,
-      "2026-03-31 00:00:00": 173126000.0,
-      "2026-06-30 00:00:00": 180023000.0,
-      "2026-09-30 00:00:00": 189461000.0
-    },
-    "revenue_qoq_change": 5.242663437449659,
-    "revenue_yoy_change": 17.257406685357445,
-    "gross_margin": 75.25,
-    "margin_change": -0.02,
-    "operating_margin": -25.18,
+    "fetch_date": "2026-12-17T02:19:03.996263",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 28.415218693828642,
     "free_cash_flow_yoy_change": -10.985359775724223,
-    "free_cash_flow_margin": 13.574825425813227,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:04.147781",
-  "extended_fetched_at": "2026-12-05T03:23:04.147781"
+  "fetched_at": "2026-12-17T02:19:04.035552",
+  "extended_fetched_at": "2026-12-17T02:19:04.035552"
 }

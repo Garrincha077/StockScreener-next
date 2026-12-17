@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "CVBF",
-    "fetch_date": "2026-12-05T03:06:48.584100",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 128583000.0,
-      "2025-12-31 00:00:00": 133851000.0,
-      "2026-03-31 00:00:00": 132119000.0,
-      "2026-06-30 00:00:00": 179425000.0,
-      "2026-09-30 00:00:00": 195560000.0
-    },
-    "revenue_qoq_change": 8.992615298871396,
-    "revenue_yoy_change": 52.088534254139354,
+    "fetch_date": "2026-12-17T02:00:46.613243",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -64.43551801406429,
     "free_cash_flow_yoy_change": 70.69858498748543,
-    "free_cash_flow_margin": 70.44589895684189,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 797083000.0,
@@ -88,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:48.616979",
-  "extended_fetched_at": "2026-12-05T03:06:48.616979"
+  "fetched_at": "2026-12-17T02:00:46.645301",
+  "extended_fetched_at": "2026-12-17T02:00:46.645301"
 }

@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "INDB",
-    "fetch_date": "2026-12-05T03:11:50.377502",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 241609000.0,
-      "2025-12-31 00:00:00": 245438000.0,
-      "2026-03-31 00:00:00": 250319000.0,
-      "2026-06-30 00:00:00": 250856000.0,
-      "2026-09-30 00:00:00": 259434000.0
-    },
-    "revenue_qoq_change": 3.4194916605542622,
-    "revenue_yoy_change": 7.377622522339814,
+    "fetch_date": "2026-12-17T02:06:30.588010",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 48.69267870208604,
     "free_cash_flow_yoy_change": 100.42267128250543,
-    "free_cash_flow_margin": 38.382787144321874,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:50.411308",
-  "extended_fetched_at": "2026-12-05T03:11:50.411308"
+  "fetched_at": "2026-12-17T02:06:30.620998",
+  "extended_fetched_at": "2026-12-17T02:06:30.620998"
 }

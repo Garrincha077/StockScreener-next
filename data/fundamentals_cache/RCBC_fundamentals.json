@@ -1,17 +1,42 @@
 {
   "data": {
     "ticker": "RCBC",
-    "fetch_date": "2026-10-27T00:45:07.464062",
-    "quarterly_eps": {
-      "2026-09-30 00:00:00": 2.16
-    },
+    "fetch_date": "2026-12-17T02:13:50.739253",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
+    "quarterly_operating_cash_flow": {
+      "2025-12-31 00:00:00": 20780000.0
+    },
+    "operating_cash_flow_qoq_change": null,
+    "operating_cash_flow_yoy_change": null,
+    "quarterly_capex": {
+      "2025-12-31 00:00:00": -534000.0
+    },
+    "quarterly_free_cash_flow": {
+      "2025-12-31 00:00:00": 20246000.0
+    },
+    "free_cash_flow_qoq_change": null,
+    "free_cash_flow_yoy_change": null,
+    "free_cash_flow_margin": null,
+    "quarterly_cash": {
+      "2025-12-31 00:00:00": 477471000.0,
+      "2026-09-30 00:00:00": 485870000.0
+    },
+    "cash_latest": 485870000.0,
+    "net_debt_latest": -485870000.0,
+    "quarterly_shares_outstanding": {
+      "2025-12-31 00:00:00": 14272790.0,
+      "2026-09-30 00:00:00": 13962925.0
+    },
+    "shares_outstanding_latest": 13962925.0,
+    "share_dilution_yoy_change": null,
     "fundamental_periods": [
+      "2025-09-30",
+      "2025-12-31",
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-10-27T00:45:07.464327",
-  "extended_fetched_at": "2026-10-27T00:51:31.383800"
+  "fetched_at": "2026-12-17T02:13:50.755258",
+  "extended_fetched_at": "2026-12-17T02:13:50.755258"
 }

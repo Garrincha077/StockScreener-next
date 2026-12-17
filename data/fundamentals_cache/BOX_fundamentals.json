@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "BOX",
-    "fetch_date": "2026-12-05T03:04:24.025597",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 293999000.0,
-      "2025-10-31 00:00:00": 301107000.0,
-      "2026-01-31 00:00:00": 305875000.0,
-      "2026-04-30 00:00:00": 305941000.0,
-      "2026-07-31 00:00:00": 321147000.0
-    },
-    "revenue_qoq_change": 4.970239359876578,
-    "revenue_yoy_change": 9.23404501375855,
-    "gross_margin": 79.08,
-    "margin_change": -0.41,
-    "operating_margin": 10.16,
+    "fetch_date": "2026-12-17T01:58:06.369112",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -53.71975736165664,
     "free_cash_flow_yoy_change": 65.84031980456388,
-    "free_cash_flow_margin": 18.60176181001224,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 757858000.0,
@@ -86,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:24.060072",
-  "extended_fetched_at": "2026-12-05T03:04:24.060072"
+  "fetched_at": "2026-12-17T01:58:06.402242",
+  "extended_fetched_at": "2026-12-17T01:58:06.402242"
 }

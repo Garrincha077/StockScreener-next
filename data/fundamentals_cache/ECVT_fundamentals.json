@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ECVT",
-    "fetch_date": "2026-12-05T03:07:55.045063",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 204907000.0,
-      "2025-12-31 00:00:00": 199433000.0,
-      "2026-03-31 00:00:00": 214952000.0,
-      "2026-06-30 00:00:00": 249962000.0,
-      "2026-09-30 00:00:00": 308636000.0
-    },
-    "revenue_qoq_change": 23.47316792152407,
-    "revenue_yoy_change": 50.62247751418937,
-    "gross_margin": 19.02,
-    "margin_change": -0.92,
-    "operating_margin": 11.17,
+    "fetch_date": "2026-12-17T02:02:01.142773",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 39030000.0
     },
     "inventory_qoq_change": -2.48,
-    "inventory_to_sales_ratio": 0.126,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -171.55664221678893,
     "free_cash_flow_yoy_change": -106.15650710545998,
-    "free_cash_flow_margin": -0.8534325224536347,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:55.088611",
-  "extended_fetched_at": "2026-12-05T03:07:55.088611"
+  "fetched_at": "2026-12-17T02:02:01.184309",
+  "extended_fetched_at": "2026-12-17T02:02:01.184309"
 }

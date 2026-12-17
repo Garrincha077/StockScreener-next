@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "WRB",
-    "fetch_date": "2026-12-05T03:23:47.131655",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3780134000.0,
-      "2025-12-31 00:00:00": 3716172000.0,
-      "2026-03-31 00:00:00": 3707345000.0,
-      "2026-06-30 00:00:00": 3714145000.0,
-      "2026-09-30 00:00:00": 3743942000.0
-    },
-    "revenue_qoq_change": 0.8022573162867901,
-    "revenue_yoy_change": -0.9574263769485422,
+    "fetch_date": "2026-12-17T02:19:54.341080",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -8.588745411207091,
     "free_cash_flow_yoy_change": -34.87203417527742,
-    "free_cash_flow_margin": 19.533769486813632,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:47.161790",
-  "extended_fetched_at": "2026-12-05T03:23:47.161790"
+  "fetched_at": "2026-12-17T02:19:54.370154",
+  "extended_fetched_at": "2026-12-17T02:19:54.370154"
 }

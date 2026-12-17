@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SJM",
-    "fetch_date": "2026-12-05T03:20:02.879371",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 2113300000.0,
-      "2025-10-31 00:00:00": 2330100000.0,
-      "2026-01-31 00:00:00": 2339400000.0,
-      "2026-04-30 00:00:00": 2268100000.0,
-      "2026-07-31 00:00:00": 2219300000.0
-    },
-    "revenue_qoq_change": -2.15158061813853,
-    "revenue_yoy_change": 5.015851985047083,
-    "gross_margin": 44.14,
-    "margin_change": 6.13,
-    "operating_margin": 23.08,
+    "fetch_date": "2026-12-17T02:15:31.583049",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1386000000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 1186500000.0
     },
     "inventory_qoq_change": 5.33,
-    "inventory_to_sales_ratio": 0.535,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -30.295515602397188,
     "free_cash_flow_yoy_change": 455.4267650158061,
-    "free_cash_flow_margin": 15.19848600910197,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 39300000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:02.922466",
-  "extended_fetched_at": "2026-12-05T03:20:02.922466"
+  "fetched_at": "2026-12-17T02:15:31.623907",
+  "extended_fetched_at": "2026-12-17T02:15:31.623907"
 }

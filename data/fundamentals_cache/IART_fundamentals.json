@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "IART",
-    "fetch_date": "2026-12-05T03:11:26.550399",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 402062000.0,
-      "2025-12-31 00:00:00": 434925000.0,
-      "2026-03-31 00:00:00": 391918000.0,
-      "2026-06-30 00:00:00": 418761000.0,
-      "2026-09-30 00:00:00": 411182000.0
-    },
-    "revenue_qoq_change": -1.8098629050938362,
-    "revenue_yoy_change": 2.268306878043685,
-    "gross_margin": 51.04,
-    "margin_change": -1.44,
-    "operating_margin": 4.6,
+    "fetch_date": "2026-12-17T02:06:04.772780",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 465127000.0,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 716.8747022391616,
     "free_cash_flow_yoy_change": 232.93592233009707,
-    "free_cash_flow_margin": 20.84989128901557,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:26.592857",
-  "extended_fetched_at": "2026-12-05T03:11:26.592857"
+  "fetched_at": "2026-12-17T02:06:04.814223",
+  "extended_fetched_at": "2026-12-17T02:06:04.814223"
 }

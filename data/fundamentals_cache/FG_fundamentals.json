@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FG",
-    "fetch_date": "2026-12-05T03:09:05.331108",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1603000000.0,
-      "2025-12-31 00:00:00": 1668000000.0,
-      "2026-03-31 00:00:00": 1087000000.0,
-      "2026-06-30 00:00:00": 1338000000.0,
-      "2026-09-30 00:00:00": 1060000000.0
-    },
-    "revenue_qoq_change": -20.777279521674142,
-    "revenue_yoy_change": -33.873986275732996,
+    "fetch_date": "2026-12-17T02:03:16.276917",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -34.074074074074076,
     "free_cash_flow_yoy_change": 4.817987152034261,
-    "free_cash_flow_margin": 92.35849056603773,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:05.365604",
-  "extended_fetched_at": "2026-12-05T03:09:05.365604"
+  "fetched_at": "2026-12-17T02:03:16.310926",
+  "extended_fetched_at": "2026-12-17T02:03:16.310926"
 }

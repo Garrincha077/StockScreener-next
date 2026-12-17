@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "AVPT",
-    "fetch_date": "2026-12-05T03:03:21.547298",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 109728000.0,
-      "2025-12-31 00:00:00": 114687000.0,
-      "2026-03-31 00:00:00": 117242000.0,
-      "2026-06-30 00:00:00": 124495000.0,
-      "2026-09-30 00:00:00": 131104000.0
-    },
-    "revenue_qoq_change": 5.308646933611792,
-    "revenue_yoy_change": 19.4808982210557,
-    "gross_margin": 72.2,
-    "margin_change": -0.9,
-    "operating_margin": 8.73,
+    "fetch_date": "2026-12-17T01:56:51.146379",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 106.65399239543727,
     "free_cash_flow_yoy_change": -13.61843654344243,
-    "free_cash_flow_margin": 22.386044666829388,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:21.586368",
-  "extended_fetched_at": "2026-12-05T03:03:21.586368"
+  "fetched_at": "2026-12-17T01:56:51.183766",
+  "extended_fetched_at": "2026-12-17T01:56:51.183766"
 }

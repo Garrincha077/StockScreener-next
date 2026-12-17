@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "VRTS",
-    "fetch_date": "2026-12-05T03:23:06.865003",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 215148000.0,
-      "2025-12-31 00:00:00": 206402000.0,
-      "2026-03-31 00:00:00": 198077000.0,
-      "2026-06-30 00:00:00": 199948000.0,
-      "2026-09-30 00:00:00": 196111000.0
-    },
-    "revenue_qoq_change": -1.9189989397243283,
-    "revenue_yoy_change": -8.848327662818154,
-    "gross_margin": 52.83,
-    "margin_change": 4.08,
-    "operating_margin": 15.23,
+    "fetch_date": "2026-12-17T02:19:08.188774",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 32.605323682005384,
     "free_cash_flow_yoy_change": -30.399670606290297,
-    "free_cash_flow_margin": 37.925970496300565,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:06.900977",
-  "extended_fetched_at": "2026-12-05T03:23:06.900977"
+  "fetched_at": "2026-12-17T02:19:08.223043",
+  "extended_fetched_at": "2026-12-17T02:19:08.223043"
 }

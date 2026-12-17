@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "AIP",
-    "fetch_date": "2026-12-05T03:02:04.342330",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 17408000.0,
-      "2025-12-31 00:00:00": 20137000.0,
-      "2026-03-31 00:00:00": 22936000.0,
-      "2026-06-30 00:00:00": 24134000.0,
-      "2026-09-30 00:00:00": 25774000.0
-    },
-    "revenue_qoq_change": 6.795392392475345,
-    "revenue_yoy_change": 48.05836397058824,
-    "gross_margin": 86.61,
-    "margin_change": 1.56,
-    "operating_margin": -43.44,
+    "fetch_date": "2026-12-17T01:55:28.108316",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -124.67788740568776,
     "free_cash_flow_yoy_change": -186.0032362459547,
-    "free_cash_flow_margin": -8.24862264297354,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 38984000.0,
@@ -87,6 +74,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:04.382694",
-  "extended_fetched_at": "2026-12-05T03:02:04.382694"
+  "fetched_at": "2026-12-17T01:55:28.147150",
+  "extended_fetched_at": "2026-12-17T01:55:28.147150"
 }

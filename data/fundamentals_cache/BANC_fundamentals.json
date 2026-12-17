@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "BANC",
-    "fetch_date": "2026-12-05T03:03:34.330399",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 282782000.0,
-      "2025-12-31 00:00:00": 288458000.0,
-      "2026-03-31 00:00:00": 282653000.0,
-      "2026-06-30 00:00:00": 9455000.0,
-      "2026-09-30 00:00:00": 299089000.0
-    },
-    "revenue_qoq_change": 3063.2892649391856,
-    "revenue_yoy_change": 5.766632954006973,
+    "fetch_date": "2026-12-17T01:57:08.085240",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -90.36464728513768,
     "free_cash_flow_yoy_change": -79.73137649676804,
-    "free_cash_flow_margin": 5.116202869380017,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -89,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:34.366920",
-  "extended_fetched_at": "2026-12-05T03:03:34.366920"
+  "fetched_at": "2026-12-17T01:57:08.120242",
+  "extended_fetched_at": "2026-12-17T01:57:08.120242"
 }

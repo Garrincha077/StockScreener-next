@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DIOD",
-    "fetch_date": "2026-12-05T03:07:25.609722",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 392170000.0,
-      "2025-12-31 00:00:00": 391578000.0,
-      "2026-03-31 00:00:00": 405467000.0,
-      "2026-06-30 00:00:00": 445529000.0,
-      "2026-09-30 00:00:00": 532587000.0
-    },
-    "revenue_qoq_change": 19.54036662035468,
-    "revenue_yoy_change": 35.80513552795981,
-    "gross_margin": 36.14,
-    "margin_change": 3.02,
-    "operating_margin": 11.87,
+    "fetch_date": "2026-12-17T02:01:24.583137",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 535035000.0
     },
     "inventory_qoq_change": 6.04,
-    "inventory_to_sales_ratio": 1.005,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 26.043161338460656,
     "free_cash_flow_yoy_change": -30.074350034229674,
-    "free_cash_flow_margin": 8.246727764665678,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:25.657320",
-  "extended_fetched_at": "2026-12-05T03:07:25.657320"
+  "fetched_at": "2026-12-17T02:01:24.628693",
+  "extended_fetched_at": "2026-12-17T02:01:24.628693"
 }

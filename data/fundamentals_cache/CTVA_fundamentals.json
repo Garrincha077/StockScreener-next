@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CTVA",
-    "fetch_date": "2026-12-05T03:06:44.907409",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 6456000000.0,
-      "2025-09-30 00:00:00": 2618000000.0,
-      "2025-12-31 00:00:00": 3910000000.0,
-      "2026-03-31 00:00:00": 4905000000.0,
-      "2026-09-30 00:00:00": 2458000000.0
-    },
-    "revenue_qoq_change": -49.88786952089704,
-    "revenue_yoy_change": -61.926889714993806,
-    "gross_margin": 37.59,
-    "margin_change": -14.05,
-    "operating_margin": -14.56,
+    "fetch_date": "2026-12-17T02:00:42.666855",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 4316000000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 5482000000.0
     },
     "inventory_qoq_change": 5.38,
-    "inventory_to_sales_ratio": 2.23,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 75.03364737550471,
     "free_cash_flow_yoy_change": -189.50542822677926,
-    "free_cash_flow_margin": -30.187144019528073,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 2141000000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:44.951450",
-  "extended_fetched_at": "2026-12-05T03:06:44.951450"
+  "fetched_at": "2026-12-17T02:00:42.710208",
+  "extended_fetched_at": "2026-12-17T02:00:42.710208"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CCK",
-    "fetch_date": "2026-12-05T03:05:06.871432",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3202000000.0,
-      "2025-12-31 00:00:00": 3127000000.0,
-      "2026-03-31 00:00:00": 3259000000.0,
-      "2026-06-30 00:00:00": 3668000000.0,
-      "2026-09-30 00:00:00": 3711000000.0
-    },
-    "revenue_qoq_change": 1.1723009814612868,
-    "revenue_yoy_change": 15.896314803247972,
-    "gross_margin": 19.51,
-    "margin_change": -0.88,
-    "operating_margin": 12.13,
+    "fetch_date": "2026-12-17T01:58:54.851824",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 1861000000.0
     },
     "inventory_qoq_change": 3.68,
-    "inventory_to_sales_ratio": 0.501,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -49.916247906197654,
     "free_cash_flow_yoy_change": -38.72950819672131,
-    "free_cash_flow_margin": 8.057127458905954,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -100,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:06.911271",
-  "extended_fetched_at": "2026-12-05T03:05:06.911271"
+  "fetched_at": "2026-12-17T01:58:54.889791",
+  "extended_fetched_at": "2026-12-17T01:58:54.889791"
 }

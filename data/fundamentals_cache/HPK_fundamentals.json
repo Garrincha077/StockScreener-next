@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "HPK",
-    "fetch_date": "2026-12-05T03:11:06.334061",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 208737000.0,
-      "2025-12-31 00:00:00": 216649000.0,
-      "2026-03-31 00:00:00": 215885000.0,
-      "2026-06-30 00:00:00": 272419000.0,
-      "2026-09-30 00:00:00": 256820000.0
-    },
-    "revenue_qoq_change": -5.726105741523169,
-    "revenue_yoy_change": 23.035206982949834,
-    "gross_margin": 35.03,
-    "margin_change": -0.16,
-    "operating_margin": 27.94,
+    "fetch_date": "2026-12-17T02:05:39.340069",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 9906000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 4148000.0
     },
     "inventory_qoq_change": 8.67,
-    "inventory_to_sales_ratio": 0.016,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": -99.47425811979126,
     "free_cash_flow_yoy_change": -89.6392939370683,
-    "free_cash_flow_margin": 0.10513199906549335,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 164913000.0,
@@ -101,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:06.372268",
-  "extended_fetched_at": "2026-12-05T03:11:06.372268"
+  "fetched_at": "2026-12-17T02:05:39.376535",
+  "extended_fetched_at": "2026-12-17T02:05:39.376535"
 }

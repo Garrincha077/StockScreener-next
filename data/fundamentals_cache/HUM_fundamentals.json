@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HUM",
-    "fetch_date": "2026-12-05T03:11:21.824412",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 32649000000.0,
-      "2025-12-31 00:00:00": 32515000000.0,
-      "2026-03-31 00:00:00": 39648000000.0,
-      "2026-06-30 00:00:00": 40867000000.0,
-      "2026-09-30 00:00:00": 41155000000.0
-    },
-    "revenue_qoq_change": 0.7047250838084518,
-    "revenue_yoy_change": 26.052865325124813,
+    "fetch_date": "2026-12-17T02:05:56.520725",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 10.468920392584515,
     "free_cash_flow_yoy_change": 142.3444976076555,
-    "free_cash_flow_margin": 4.922852630300085,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:21.858057",
-  "extended_fetched_at": "2026-12-05T03:11:21.858057"
+  "fetched_at": "2026-12-17T02:05:56.553554",
+  "extended_fetched_at": "2026-12-17T02:05:56.553554"
 }

@@ -1,25 +1,7 @@
 {
   "data": {
     "ticker": "NRIM",
-    "fetch_date": "2026-11-27T03:47:43.529561",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 52374000.0,
-      "2025-12-31 00:00:00": 51382000.0,
-      "2026-03-31 00:00:00": 49540000.0,
-      "2026-06-30 00:00:00": 53873000.0,
-      "2026-09-30 00:00:00": 59357000.0
-    },
-    "revenue_qoq_change": 10.17949622259759,
-    "revenue_yoy_change": 13.332951464467103,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 1.2,
-      "2025-12-31 00:00:00": 0.55,
-      "2026-03-31 00:00:00": 0.61,
-      "2026-06-30 00:00:00": 0.68,
-      "2026-09-30 00:00:00": 0.63
-    },
-    "eps_qoq_change": -7.352941176470594,
-    "eps_yoy_change": -47.5,
+    "fetch_date": "2026-12-17T02:10:58.154263",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -54,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -136.33095346599828,
     "free_cash_flow_yoy_change": -115.99081781611116,
-    "free_cash_flow_margin": -24.175750122142293,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 212692000.0,
       "2025-12-31 00:00:00": 145906000.0,
@@ -93,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:43.553803",
-  "extended_fetched_at": "2026-11-27T03:47:43.553803"
+  "fetched_at": "2026-12-17T02:10:58.182855",
+  "extended_fetched_at": "2026-12-17T02:10:58.182855"
 }

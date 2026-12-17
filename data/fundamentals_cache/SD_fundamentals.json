@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SD",
-    "fetch_date": "2026-12-05T03:19:40.355753",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 39822000.0,
-      "2025-12-31 00:00:00": 39400000.0,
-      "2026-03-31 00:00:00": 49777000.0,
-      "2026-06-30 00:00:00": 51117000.0,
-      "2026-09-30 00:00:00": 54416000.0
-    },
-    "revenue_qoq_change": 6.45382162489974,
-    "revenue_yoy_change": 36.64808397368289,
-    "gross_margin": 46.75,
-    "margin_change": -3.11,
-    "operating_margin": 40.98,
+    "fetch_date": "2026-12-17T02:15:07.925374",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -54.928789639000044,
     "free_cash_flow_yoy_change": 76.97246156445345,
-    "free_cash_flow_margin": 19.24985298441635,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -76,6 +63,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:40.386620",
-  "extended_fetched_at": "2026-12-05T03:19:40.386620"
+  "fetched_at": "2026-12-17T02:15:07.954791",
+  "extended_fetched_at": "2026-12-17T02:15:07.954791"
 }

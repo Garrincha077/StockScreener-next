@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "OLLI",
-    "fetch_date": "2026-12-05T03:16:32.878916",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 679556000.0,
-      "2025-10-31 00:00:00": 613619000.0,
-      "2026-01-31 00:00:00": 779256000.0,
-      "2026-04-30 00:00:00": 658928000.0,
-      "2026-07-31 00:00:00": 741305000.0
-    },
-    "revenue_qoq_change": 12.501669378141466,
-    "revenue_yoy_change": 9.086668354042935,
-    "gross_margin": 43.46,
-    "margin_change": 1.58,
-    "operating_margin": 15.33,
+    "fetch_date": "2026-12-17T02:11:35.974774",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 637236000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 704433000.0
     },
     "inventory_qoq_change": 2.55,
-    "inventory_to_sales_ratio": 0.95,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 223.63808858041642,
     "free_cash_flow_yoy_change": 19.373434507146015,
-    "free_cash_flow_margin": 8.74336474190785,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 317056000.0,
@@ -94,6 +80,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:32.914171",
-  "extended_fetched_at": "2026-12-05T03:16:32.914171"
+  "fetched_at": "2026-12-17T02:11:36.009125",
+  "extended_fetched_at": "2026-12-17T02:11:36.009125"
 }

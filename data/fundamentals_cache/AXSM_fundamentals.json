@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "AXSM",
-    "fetch_date": "2026-12-05T03:03:28.910556",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 170992000.0,
-      "2025-12-31 00:00:00": 195999000.0,
-      "2026-03-31 00:00:00": 191203000.0,
-      "2026-06-30 00:00:00": 218375000.0,
-      "2026-09-30 00:00:00": 259691000.0
-    },
-    "revenue_qoq_change": 18.919748139668002,
-    "revenue_yoy_change": 51.87318704968653,
-    "gross_margin": 93.14,
-    "margin_change": -0.64,
-    "operating_margin": -5.18,
+    "fetch_date": "2026-12-17T01:56:59.416115",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 23774000.0,
       "2025-12-31 00:00:00": 27938000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 42579000.0
     },
     "inventory_qoq_change": 12.4,
-    "inventory_to_sales_ratio": 0.164,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": 71.06161307706125,
     "free_cash_flow_yoy_change": -1078.34008097166,
-    "free_cash_flow_margin": -3.7221158992802983,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 325272000.0,
       "2025-12-31 00:00:00": 322933000.0,
@@ -90,6 +76,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:28.940379",
-  "extended_fetched_at": "2026-12-05T03:03:28.940379"
+  "fetched_at": "2026-12-17T01:56:59.444532",
+  "extended_fetched_at": "2026-12-17T01:56:59.444532"
 }

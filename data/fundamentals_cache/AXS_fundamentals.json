@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "AXS",
-    "fetch_date": "2026-12-05T03:03:28.222182",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1693251000.0,
-      "2025-12-31 00:00:00": 1724602000.0,
-      "2026-03-31 00:00:00": 1680677000.0,
-      "2026-06-30 00:00:00": 1752687000.0,
-      "2026-09-30 00:00:00": 1805096000.0
-    },
-    "revenue_qoq_change": 2.990208748053703,
-    "revenue_yoy_change": 6.605340850234254,
+    "fetch_date": "2026-12-17T01:56:58.660528",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 38.94752009779316,
     "free_cash_flow_yoy_change": 30.224340756944144,
-    "free_cash_flow_margin": 48.61264996432323,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:28.254137",
-  "extended_fetched_at": "2026-12-05T03:03:28.254137"
+  "fetched_at": "2026-12-17T01:56:58.692009",
+  "extended_fetched_at": "2026-12-17T01:56:58.692009"
 }

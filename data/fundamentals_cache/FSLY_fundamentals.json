@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "FSLY",
-    "fetch_date": "2026-12-05T03:09:30.591636",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 158223000.0,
-      "2025-12-31 00:00:00": 172612000.0,
-      "2026-03-31 00:00:00": 173021000.0,
-      "2026-06-30 00:00:00": 183317000.0,
-      "2026-09-30 00:00:00": 190193000.0
-    },
-    "revenue_qoq_change": 3.7508796238210316,
-    "revenue_yoy_change": 20.205659101394865,
-    "gross_margin": 63.31,
-    "margin_change": 0.06,
-    "operating_margin": -5.39,
+    "fetch_date": "2026-12-17T02:03:48.693030",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 579.9045747965198,
     "free_cash_flow_yoy_change": 33.31682350998844,
-    "free_cash_flow_margin": 12.737061826670804,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:30.629508",
-  "extended_fetched_at": "2026-12-05T03:09:30.629508"
+  "fetched_at": "2026-12-17T02:03:48.728620",
+  "extended_fetched_at": "2026-12-17T02:03:48.728620"
 }

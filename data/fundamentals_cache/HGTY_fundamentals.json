@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "HGTY",
-    "fetch_date": "2026-12-05T03:10:46.960382",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 391417000.0,
-      "2025-12-31 00:00:00": 388103000.0,
-      "2026-03-31 00:00:00": 311830000.0,
-      "2026-06-30 00:00:00": 354822000.0,
-      "2026-09-30 00:00:00": 354242000.0
-    },
-    "revenue_qoq_change": -0.16346224304017226,
-    "revenue_yoy_change": -9.497543540520724,
+    "fetch_date": "2026-12-17T02:05:17.340736",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -46.56876693347849,
     "free_cash_flow_yoy_change": 1.3576465894556506,
-    "free_cash_flow_margin": 24.383895754879433,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:46.997676",
-  "extended_fetched_at": "2026-12-05T03:10:46.997676"
+  "fetched_at": "2026-12-17T02:05:17.376773",
+  "extended_fetched_at": "2026-12-17T02:05:17.376773"
 }

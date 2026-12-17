@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "PAYS",
-    "fetch_date": "2026-12-05T03:17:09.968694",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 21596478.0,
-      "2025-12-31 00:00:00": 22755196.0,
-      "2026-03-31 00:00:00": 28038424.0,
-      "2026-06-30 00:00:00": 28252071.0,
-      "2026-09-30 00:00:00": 30800158.0
-    },
-    "revenue_qoq_change": 9.019115802165441,
-    "revenue_yoy_change": 42.61657849951275,
-    "gross_margin": 64.67,
-    "margin_change": 1.33,
-    "operating_margin": 23.76,
+    "fetch_date": "2026-12-17T02:12:16.644831",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 41974.94133604612,
     "free_cash_flow_yoy_change": 1251.1909136009092,
-    "free_cash_flow_margin": 200.46845538909247,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:10.000664",
-  "extended_fetched_at": "2026-12-05T03:17:10.000664"
+  "fetched_at": "2026-12-17T02:12:16.675172",
+  "extended_fetched_at": "2026-12-17T02:12:16.675172"
 }

@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "KLAC",
-    "fetch_date": "2026-11-27T03:47:17.585056",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3209696000.0,
-      "2025-12-31 00:00:00": 3297146000.0,
-      "2026-03-31 00:00:00": 3415078000.0,
-      "2026-06-30 00:00:00": 3657556000.0,
-      "2026-09-30 00:00:00": 4136015000.0
-    },
-    "revenue_qoq_change": 13.081385493482534,
-    "revenue_yoy_change": 28.860022880671565,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.847,
-      "2025-12-31 00:00:00": 0.868,
-      "2026-03-31 00:00:00": 0.912,
-      "2026-06-30 00:00:00": 1.04,
-      "2026-09-30 00:00:00": 1.18
-    },
-    "eps_qoq_change": 13.461538461538453,
-    "eps_yoy_change": 39.31523022432113,
-    "gross_margin": 61.85,
-    "margin_change": 0.49,
-    "operating_margin": 45.01,
+    "fetch_date": "2026-12-17T02:07:29.836243",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 3297368000.0,
@@ -36,7 +11,6 @@
       "2026-09-30 00:00:00": 4090426000.0
     },
     "inventory_qoq_change": 12.11,
-    "inventory_to_sales_ratio": 0.989,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -71,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 63.51907012489873,
     "free_cash_flow_yoy_change": 25.38113553852549,
-    "free_cash_flow_margin": 32.30604821307466,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 4683591000.0,
@@ -113,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:17.619627",
-  "extended_fetched_at": "2026-11-27T03:47:17.619627"
+  "fetched_at": "2026-12-17T02:07:29.878469",
+  "extended_fetched_at": "2026-12-17T02:07:29.878469"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SPOK",
-    "fetch_date": "2026-12-05T03:20:32.798944",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 35686000.0,
-      "2025-09-30 00:00:00": 33867000.0,
-      "2025-12-31 00:00:00": 33861000.0,
-      "2026-03-31 00:00:00": 33226000.0,
-      "2026-06-30 00:00:00": 35011000.0
-    },
-    "revenue_qoq_change": 5.3722988021429,
-    "revenue_yoy_change": -1.8914980664686432,
-    "gross_margin": 80.47,
-    "margin_change": 3.74,
-    "operating_margin": 19.91,
+    "fetch_date": "2026-12-17T02:16:04.589902",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 219.24959216965743,
     "free_cash_flow_yoy_change": -2.0030045067601403,
-    "free_cash_flow_margin": 16.769015452286425,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 20242000.0,
@@ -86,6 +74,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:32.833695",
-  "extended_fetched_at": "2026-12-05T03:20:32.833695"
+  "fetched_at": "2026-12-17T02:16:04.622934",
+  "extended_fetched_at": "2026-12-17T02:16:04.622934"
 }

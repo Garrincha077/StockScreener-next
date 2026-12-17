@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "EIG",
-    "fetch_date": "2026-12-05T03:08:03.471146",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 239300000.0,
-      "2025-12-31 00:00:00": 170500000.0,
-      "2026-03-31 00:00:00": 207600000.0,
-      "2026-06-30 00:00:00": 220200000.0,
-      "2026-09-30 00:00:00": 189300000.0
-    },
-    "revenue_qoq_change": -14.032697547683922,
-    "revenue_yoy_change": -20.89427496865859,
+    "fetch_date": "2026-12-17T02:02:10.502024",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -11.926605504587156,
     "free_cash_flow_yoy_change": -142.36111111111111,
-    "free_cash_flow_margin": -6.4447966191230845,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:03.504464",
-  "extended_fetched_at": "2026-12-05T03:08:03.504464"
+  "fetched_at": "2026-12-17T02:02:10.533515",
+  "extended_fetched_at": "2026-12-17T02:02:10.533515"
 }

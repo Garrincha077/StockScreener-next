@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "BNY",
-    "fetch_date": "2026-12-05T03:04:19.574609",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 4965000000.0,
-      "2025-09-30 00:00:00": 5001000000.0,
-      "2025-12-31 00:00:00": 5106000000.0,
-      "2026-03-31 00:00:00": 5336000000.0,
-      "2026-06-30 00:00:00": NaN,
-      "2026-09-30 00:00:00": 5598000000.0
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": 11.937612477504498,
+    "fetch_date": "2026-12-17T01:58:01.377568",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 211.5702479338843,
     "free_cash_flow_yoy_change": 120.34820457018498,
-    "free_cash_flow_margin": 72.34726688102894,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 150755000000.0,
@@ -85,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:19.610149",
-  "extended_fetched_at": "2026-12-05T03:04:19.610149"
+  "fetched_at": "2026-12-17T01:58:01.412231",
+  "extended_fetched_at": "2026-12-17T01:58:01.412231"
 }

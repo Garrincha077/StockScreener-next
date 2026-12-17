@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "BGC",
-    "fetch_date": "2026-12-05T03:03:59.971917",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 722810000.0,
-      "2025-12-31 00:00:00": 743478000.0,
-      "2026-03-31 00:00:00": 944902000.0,
-      "2026-06-30 00:00:00": 818832000.0,
-      "2026-09-30 00:00:00": 820740000.0
-    },
-    "revenue_qoq_change": 0.23301483088105984,
-    "revenue_yoy_change": 13.548512057110443,
-    "gross_margin": 40.77,
-    "margin_change": -0.59,
-    "operating_margin": 12.59,
+    "fetch_date": "2026-12-17T01:57:39.261456",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 30.691936493407724,
     "free_cash_flow_yoy_change": 57.24581349399151,
-    "free_cash_flow_margin": 23.65986792406852,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:00.016314",
-  "extended_fetched_at": "2026-12-05T03:04:00.016314"
+  "fetched_at": "2026-12-17T01:57:39.304756",
+  "extended_fetched_at": "2026-12-17T01:57:39.304756"
 }

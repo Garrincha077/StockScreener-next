@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "KMB",
-    "fetch_date": "2026-12-05T03:12:45.507343",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 4150000000.0,
-      "2025-12-31 00:00:00": 4080000000.0,
-      "2026-03-31 00:00:00": 4163000000.0,
-      "2026-06-30 00:00:00": 4189000000.0,
-      "2026-09-30 00:00:00": 4134000000.0
-    },
-    "revenue_qoq_change": -1.3129625208880402,
-    "revenue_yoy_change": -0.38554216867469876,
-    "gross_margin": 34.86,
-    "margin_change": -3.41,
-    "operating_margin": 12.48,
+    "fetch_date": "2026-12-17T02:07:31.499948",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 1579000000.0
     },
     "inventory_qoq_change": 2.6,
-    "inventory_to_sales_ratio": 0.382,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -11.510791366906476,
     "free_cash_flow_yoy_change": 33.69565217391305,
-    "free_cash_flow_margin": 11.901306240928882,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:45.542791",
-  "extended_fetched_at": "2026-12-05T03:12:45.542791"
+  "fetched_at": "2026-12-17T02:07:31.534836",
+  "extended_fetched_at": "2026-12-17T02:07:31.534836"
 }

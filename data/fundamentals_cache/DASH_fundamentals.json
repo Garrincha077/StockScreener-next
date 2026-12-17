@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DASH",
-    "fetch_date": "2026-12-05T03:07:03.867989",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3446000000.0,
-      "2025-12-31 00:00:00": 3955000000.0,
-      "2026-03-31 00:00:00": 4036000000.0,
-      "2026-06-30 00:00:00": 4454000000.0,
-      "2026-09-30 00:00:00": 4616000000.0
-    },
-    "revenue_qoq_change": 3.6371800628648407,
-    "revenue_yoy_change": 33.95240858966918,
-    "gross_margin": 52.97,
-    "margin_change": 0.27,
-    "operating_margin": 9.6,
+    "fetch_date": "2026-12-17T02:01:02.265986",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 6.064690026954178,
     "free_cash_flow_yoy_change": 8.852005532503458,
-    "free_cash_flow_margin": 17.04939341421144,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 4243000000.0,
       "2025-12-31 00:00:00": 5506000000.0,
@@ -85,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:03.904657",
-  "extended_fetched_at": "2026-12-05T03:07:03.904657"
+  "fetched_at": "2026-12-17T02:01:02.301108",
+  "extended_fetched_at": "2026-12-17T02:01:02.301108"
 }

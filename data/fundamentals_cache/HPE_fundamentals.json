@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "HPE",
-    "fetch_date": "2026-12-05T03:11:05.503418",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 9136000000.0,
-      "2025-10-31 00:00:00": 9679000000.0,
-      "2026-01-31 00:00:00": 9301000000.0,
-      "2026-04-30 00:00:00": 10678000000.0,
-      "2026-07-31 00:00:00": 12213000000.0
-    },
-    "revenue_qoq_change": 14.375351189361304,
-    "revenue_yoy_change": 33.67994746059544,
-    "gross_margin": 40.11,
-    "margin_change": 3.59,
-    "operating_margin": 11.99,
+    "fetch_date": "2026-12-17T02:05:38.489389",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 7163000000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 11823000000.0
     },
     "inventory_qoq_change": 30.87,
-    "inventory_to_sales_ratio": 0.968,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 8.34340991535671,
     "free_cash_flow_yoy_change": 22.90809327846365,
-    "free_cash_flow_margin": 7.3364447719643,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 4571000000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:05.550353",
-  "extended_fetched_at": "2026-12-05T03:11:05.550353"
+  "fetched_at": "2026-12-17T02:05:38.534143",
+  "extended_fetched_at": "2026-12-17T02:05:38.534143"
 }

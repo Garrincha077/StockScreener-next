@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SKM",
-    "fetch_date": "2026-12-05T03:20:03.826058",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3978064000000.0,
-      "2025-12-31 00:00:00": 4328672000000.0,
-      "2026-03-31 00:00:00": 4392312000000.0,
-      "2026-06-30 00:00:00": 4359057000000.0,
-      "2026-09-30 00:00:00": 4497280000000.0
-    },
-    "revenue_qoq_change": 3.170938118037915,
-    "revenue_yoy_change": 13.05197704209887,
-    "gross_margin": 87.32,
-    "margin_change": -1.78,
-    "operating_margin": 12.28,
+    "fetch_date": "2026-12-17T02:15:32.404683",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 214652000000.0
     },
     "inventory_qoq_change": 43.93,
-    "inventory_to_sales_ratio": 0.048,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 6.764972552601393,
     "free_cash_flow_yoy_change": 265.0007326037563,
-    "free_cash_flow_margin": 17.778501672121816,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:03.882257",
-  "extended_fetched_at": "2026-12-05T03:20:03.882257"
+  "fetched_at": "2026-12-17T02:15:32.458140",
+  "extended_fetched_at": "2026-12-17T02:15:32.458140"
 }

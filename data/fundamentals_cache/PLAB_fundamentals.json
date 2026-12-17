@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "PLAB",
-    "fetch_date": "2026-12-05T03:17:40.152336",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 210394000.0,
-      "2025-10-31 00:00:00": 215770000.0,
-      "2026-01-31 00:00:00": 225066000.0,
-      "2026-04-30 00:00:00": 209940000.0,
-      "2026-07-31 00:00:00": 216047000.0
-    },
-    "revenue_qoq_change": 2.908926359912356,
-    "revenue_yoy_change": 2.6868636938315733,
-    "gross_margin": 33.2,
-    "margin_change": 1.88,
-    "operating_margin": 21.06,
+    "fetch_date": "2026-12-17T02:12:50.473028",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 63490000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 64748000.0
     },
     "inventory_qoq_change": -4.54,
-    "inventory_to_sales_ratio": 0.3,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 3101.952807160293,
     "free_cash_flow_yoy_change": 56.05964467005076,
-    "free_cash_flow_margin": 18.214555166236977,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 575798000.0,
@@ -96,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:40.189072",
-  "extended_fetched_at": "2026-12-05T03:17:40.189072"
+  "fetched_at": "2026-12-17T02:12:50.508316",
+  "extended_fetched_at": "2026-12-17T02:12:50.508316"
 }

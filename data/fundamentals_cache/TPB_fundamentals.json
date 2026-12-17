@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "TPB",
-    "fetch_date": "2026-12-05T03:21:44.891497",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 118979000.0,
-      "2025-12-31 00:00:00": 121013000.0,
-      "2026-03-31 00:00:00": 124278000.0,
-      "2026-06-30 00:00:00": 142960000.0,
-      "2026-09-30 00:00:00": 151096000.0
-    },
-    "revenue_qoq_change": 5.691102406267488,
-    "revenue_yoy_change": 26.99383924894309,
-    "gross_margin": 56.37,
-    "margin_change": -9.17,
-    "operating_margin": 6.53,
+    "fetch_date": "2026-12-17T02:17:30.524327",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 139380000.0
     },
     "inventory_qoq_change": 4.46,
-    "inventory_to_sales_ratio": 0.922,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -86.67632150615496,
     "free_cash_flow_yoy_change": 584.882108183079,
-    "free_cash_flow_margin": 2.3137607878434903,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:44.937040",
-  "extended_fetched_at": "2026-12-05T03:21:44.937040"
+  "fetched_at": "2026-12-17T02:17:30.568329",
+  "extended_fetched_at": "2026-12-17T02:17:30.568329"
 }

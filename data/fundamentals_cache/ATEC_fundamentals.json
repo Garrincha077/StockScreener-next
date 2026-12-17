@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ATEC",
-    "fetch_date": "2026-12-05T03:03:09.729048",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 196503000.0,
-      "2025-12-31 00:00:00": 212928000.0,
-      "2026-03-31 00:00:00": 192108000.0,
-      "2026-06-30 00:00:00": 213513000.0,
-      "2026-09-30 00:00:00": 221172000.0
-    },
-    "revenue_qoq_change": 3.5871352095656936,
-    "revenue_yoy_change": 12.55400680905635,
-    "gross_margin": 71.55,
-    "margin_change": -0.62,
-    "operating_margin": 1.74,
+    "fetch_date": "2026-12-17T01:56:39.120562",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 166890000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 206873000.0
     },
     "inventory_qoq_change": 6.15,
-    "inventory_to_sales_ratio": 0.935,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 2.0227560050568902,
     "free_cash_flow_yoy_change": -149.2219752302318,
-    "free_cash_flow_margin": -0.7008120376901236,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 155741000.0,
@@ -102,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:09.772273",
-  "extended_fetched_at": "2026-12-05T03:03:09.772273"
+  "fetched_at": "2026-12-17T01:56:39.161034",
+  "extended_fetched_at": "2026-12-17T01:56:39.161034"
 }

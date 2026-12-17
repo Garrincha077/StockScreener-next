@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "GDYN",
-    "fetch_date": "2026-12-05T03:09:51.366133",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 104163000.0,
-      "2025-12-31 00:00:00": 106154000.0,
-      "2026-03-31 00:00:00": 104100000.0,
-      "2026-06-30 00:00:00": 108164000.0,
-      "2026-09-30 00:00:00": 114294000.0
-    },
-    "revenue_qoq_change": 5.667319995562294,
-    "revenue_yoy_change": 9.726102358803029,
-    "gross_margin": 40.32,
-    "margin_change": 3.69,
-    "operating_margin": 7.99,
+    "fetch_date": "2026-12-17T02:04:11.373695",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 425.2773375594295,
     "free_cash_flow_yoy_change": 349.8812351543943,
-    "free_cash_flow_margin": 11.599909006597022,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:51.403653",
-  "extended_fetched_at": "2026-12-05T03:09:51.403653"
+  "fetched_at": "2026-12-17T02:04:11.408855",
+  "extended_fetched_at": "2026-12-17T02:04:11.408855"
 }

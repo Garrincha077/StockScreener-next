@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "NCNO",
-    "fetch_date": "2026-12-05T03:15:30.933095",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 148815000.0,
-      "2025-10-31 00:00:00": 152163000.0,
-      "2026-01-31 00:00:00": 149666000.0,
-      "2026-04-30 00:00:00": 159414000.0,
-      "2026-07-31 00:00:00": 161001000.0
-    },
-    "revenue_qoq_change": 0.995521096014152,
-    "revenue_yoy_change": 8.188690656183853,
-    "gross_margin": 62.59,
-    "margin_change": -0.73,
-    "operating_margin": 8.46,
+    "fetch_date": "2026-12-17T02:10:28.756267",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -57.91115347006473,
     "free_cash_flow_yoy_change": 170.13028280902446,
-    "free_cash_flow_margin": 21.120365712014213,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 122935000.0,
@@ -86,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:30.971204",
-  "extended_fetched_at": "2026-12-05T03:15:30.971204"
+  "fetched_at": "2026-12-17T02:10:28.793835",
+  "extended_fetched_at": "2026-12-17T02:10:28.793835"
 }

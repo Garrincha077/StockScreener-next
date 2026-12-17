@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "RHI",
-    "fetch_date": "2026-12-05T03:18:47.336267",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1354477000.0,
-      "2025-12-31 00:00:00": 1302379000.0,
-      "2026-03-31 00:00:00": 1300179000.0,
-      "2026-06-30 00:00:00": 1336365000.0,
-      "2026-09-30 00:00:00": 1359297000.0
-    },
-    "revenue_qoq_change": 1.7159982489813788,
-    "revenue_yoy_change": 0.35585691008411363,
-    "gross_margin": 39.14,
-    "margin_change": 3.67,
-    "operating_margin": 5.51,
+    "fetch_date": "2026-12-17T02:14:11.217923",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -43.14273896515727,
     "free_cash_flow_yoy_change": -9.176144855034845,
-    "free_cash_flow_margin": 4.247342560161613,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 365289000.0,
       "2025-12-31 00:00:00": 464435000.0,
@@ -79,6 +67,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:47.362472",
-  "extended_fetched_at": "2026-12-05T03:18:47.362472"
+  "fetched_at": "2026-12-17T02:14:11.242772",
+  "extended_fetched_at": "2026-12-17T02:14:11.242772"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "APG",
-    "fetch_date": "2026-12-05T03:02:48.988694",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 2085000000.0,
-      "2025-12-31 00:00:00": 2117000000.0,
-      "2026-03-31 00:00:00": 1982000000.0,
-      "2026-06-30 00:00:00": 2254000000.0,
-      "2026-09-30 00:00:00": 2554000000.0
-    },
-    "revenue_qoq_change": 13.309671694764862,
-    "revenue_yoy_change": 22.49400479616307,
-    "gross_margin": 30.15,
-    "margin_change": -1.04,
-    "operating_margin": 7.91,
+    "fetch_date": "2026-12-17T01:56:17.440798",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 148000000.0,
       "2025-12-31 00:00:00": 145000000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 182000000.0
     },
     "inventory_qoq_change": 5.81,
-    "inventory_to_sales_ratio": 0.071,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 280.7692307692308,
     "free_cash_flow_yoy_change": -1.4925373134328357,
-    "free_cash_flow_margin": 7.752545027407988,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 555000000.0,
       "2025-12-31 00:00:00": 912000000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:49.026014",
-  "extended_fetched_at": "2026-12-05T03:02:49.026014"
+  "fetched_at": "2026-12-17T01:56:17.476615",
+  "extended_fetched_at": "2026-12-17T01:56:17.476615"
 }

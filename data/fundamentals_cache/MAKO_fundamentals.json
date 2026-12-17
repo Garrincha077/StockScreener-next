@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "MAKO",
-    "fetch_date": "2026-11-27T03:47:29.060257",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 27575000.0,
-      "2025-12-31 00:00:00": 50394000.0,
-      "2026-03-31 00:00:00": 68595000.0,
-      "2026-06-30 00:00:00": 62596000.0,
-      "2026-09-30 00:00:00": 50747000.0
-    },
-    "revenue_qoq_change": -18.929324557479713,
-    "revenue_yoy_change": 84.03263825929284,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 0.11,
-      "2025-09-30 00:00:00": 0.01,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 0.26,
-      "2026-06-30 00:00:00": 0.15,
-      "2026-09-30 00:00:00": 0.18
-    },
-    "eps_qoq_change": 20.0,
-    "eps_yoy_change": 1699.9999999999995,
-    "gross_margin": 47.28,
-    "margin_change": -1.96,
-    "operating_margin": 30.91,
+    "fetch_date": "2026-12-17T02:08:50.726569",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 41311000.0
     },
     "inventory_qoq_change": 7.89,
-    "inventory_to_sales_ratio": 0.814,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -98.8859067200081,
     "free_cash_flow_yoy_change": -82.37179487179486,
-    "free_cash_flow_margin": 0.43352316393087276,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:29.092941",
-  "extended_fetched_at": "2026-11-27T03:47:29.092941"
+  "fetched_at": "2026-12-17T02:08:50.767623",
+  "extended_fetched_at": "2026-12-17T02:08:50.767623"
 }

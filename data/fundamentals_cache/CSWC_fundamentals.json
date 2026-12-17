@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "CSWC",
-    "fetch_date": "2026-12-05T03:06:36.586799",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 38436000.0,
-      "2025-09-30 00:00:00": 36379000.0,
-      "2025-12-31 00:00:00": 43887000.0,
-      "2026-03-31 00:00:00": 32639000.0,
-      "2026-09-30 00:00:00": 33253000.0
-    },
-    "revenue_qoq_change": 1.8811850853273688,
-    "revenue_yoy_change": -13.484753876574047,
+    "fetch_date": "2026-12-17T02:00:33.037562",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -226.1877407582618,
     "free_cash_flow_yoy_change": -736.0832894043226,
-    "free_cash_flow_margin": -580.5912248518931,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 46889000.0,
       "2025-09-30 00:00:00": 87429000.0,
@@ -81,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:36.609272",
-  "extended_fetched_at": "2026-12-05T03:06:36.609272"
+  "fetched_at": "2026-12-17T02:00:33.059608",
+  "extended_fetched_at": "2026-12-17T02:00:33.059608"
 }

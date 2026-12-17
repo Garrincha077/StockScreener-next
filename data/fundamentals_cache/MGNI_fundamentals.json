@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "MGNI",
-    "fetch_date": "2026-12-05T03:14:28.254498",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 179494000.0,
-      "2025-12-31 00:00:00": 205356000.0,
-      "2026-03-31 00:00:00": 164371000.0,
-      "2026-06-30 00:00:00": 192823000.0,
-      "2026-09-30 00:00:00": 204196000.0
-    },
-    "revenue_qoq_change": 5.898155303049948,
-    "revenue_yoy_change": 13.762019900386644,
-    "gross_margin": 68.65,
-    "margin_change": 0.82,
-    "operating_margin": 24.75,
+    "fetch_date": "2026-12-17T02:09:22.946394",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -48.056161219608235,
     "free_cash_flow_yoy_change": 36.8215734233258,
-    "free_cash_flow_margin": 43.28390370036632,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -89,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:28.289316",
-  "extended_fetched_at": "2026-12-05T03:14:28.289316"
+  "fetched_at": "2026-12-17T02:09:22.979916",
+  "extended_fetched_at": "2026-12-17T02:09:22.979916"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "RDY",
-    "fetch_date": "2026-12-05T03:18:34.139812",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 88051000000.0,
-      "2025-12-31 00:00:00": 87268000000.0,
-      "2026-03-31 00:00:00": 75162000000.0,
-      "2026-06-30 00:00:00": 80705000000.0,
-      "2026-09-30 00:00:00": 86708000000.0
-    },
-    "revenue_qoq_change": 7.438200854965615,
-    "revenue_yoy_change": -1.5252524105348038,
-    "gross_margin": 52.13,
-    "margin_change": 5.62,
-    "operating_margin": 14.77,
+    "fetch_date": "2026-12-17T02:13:57.808526",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 81182000000.0
     },
     "inventory_qoq_change": 0.88,
-    "inventory_to_sales_ratio": 0.936,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 120.71721754158567,
     "free_cash_flow_yoy_change": -82.36484001471129,
-    "free_cash_flow_margin": 1.1060109793790653,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:34.189634",
-  "extended_fetched_at": "2026-12-05T03:18:34.189634"
+  "fetched_at": "2026-12-17T02:13:57.856149",
+  "extended_fetched_at": "2026-12-17T02:13:57.856149"
 }

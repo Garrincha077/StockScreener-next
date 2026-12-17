@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "DORM",
-    "fetch_date": "2026-12-05T03:07:33.821195",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 543736000.0,
-      "2025-12-31 00:00:00": 537932000.0,
-      "2026-03-31 00:00:00": 528770000.0,
-      "2026-06-30 00:00:00": 544598000.0,
-      "2026-09-30 00:00:00": 561722000.0
-    },
-    "revenue_qoq_change": 3.1443376582359828,
-    "revenue_yoy_change": 3.3078552827107277,
-    "gross_margin": 39.45,
-    "margin_change": -6.68,
-    "operating_margin": 14.76,
+    "fetch_date": "2026-12-17T02:01:35.622966",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 787358000.0
     },
     "inventory_qoq_change": -2.56,
-    "inventory_to_sales_ratio": 1.402,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -60.37298148328759,
     "free_cash_flow_yoy_change": 3022.0087815587267,
-    "free_cash_flow_margin": 10.126539462581134,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:33.857407",
-  "extended_fetched_at": "2026-12-05T03:07:33.857407"
+  "fetched_at": "2026-12-17T02:01:35.657566",
+  "extended_fetched_at": "2026-12-17T02:01:35.657566"
 }

@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "GIL",
-    "fetch_date": "2026-11-27T03:46:51.470301",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 910567000.0,
-      "2025-12-31 00:00:00": 1078493000.0,
-      "2026-03-31 00:00:00": 1165944000.0,
-      "2026-06-30 00:00:00": 1582474000.0,
-      "2026-09-30 00:00:00": 1466649000.0
-    },
-    "revenue_qoq_change": -7.319235576698259,
-    "revenue_yoy_change": 61.069860866910396,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.8,
-      "2025-12-31 00:00:00": 0.35,
-      "2026-03-31 00:00:00": -0.36,
-      "2026-06-30 00:00:00": -0.27,
-      "2026-09-30 00:00:00": 1.4
-    },
-    "eps_qoq_change": 618.5185185185185,
-    "eps_yoy_change": 74.99999999999997,
-    "gross_margin": 42.61,
-    "margin_change": 13.56,
-    "operating_margin": 26.27,
+    "fetch_date": "2026-12-17T02:04:24.502044",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 2068292000.0
     },
     "inventory_qoq_change": -4.61,
-    "inventory_to_sales_ratio": 1.41,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -70,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 85.6050924180711,
     "free_cash_flow_yoy_change": 203.16981963265738,
-    "free_cash_flow_margin": 41.29202010842403,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -115,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:51.505980",
-  "extended_fetched_at": "2026-11-27T03:46:51.505980"
+  "fetched_at": "2026-12-17T02:04:24.544118",
+  "extended_fetched_at": "2026-12-17T02:04:24.544118"
 }

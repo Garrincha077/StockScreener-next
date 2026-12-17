@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ARE",
-    "fetch_date": "2026-12-05T03:02:56.213240",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 735849000.0,
-      "2025-12-31 00:00:00": 728872000.0,
-      "2026-03-31 00:00:00": 653013000.0,
-      "2026-06-30 00:00:00": 643210000.0,
-      "2026-09-30 00:00:00": 653618000.0
-    },
-    "revenue_qoq_change": 1.6181340464234077,
-    "revenue_yoy_change": -11.174982910896121,
-    "gross_margin": 65.13,
-    "margin_change": -2.64,
-    "operating_margin": 12.29,
+    "fetch_date": "2026-12-17T01:56:24.915648",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 1.4393058094537166,
     "free_cash_flow_yoy_change": -21.145248432446397,
-    "free_cash_flow_margin": 52.29629538966185,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 579474000.0,
@@ -82,6 +69,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:56.254986",
-  "extended_fetched_at": "2026-12-05T03:02:56.254986"
+  "fetched_at": "2026-12-17T01:56:24.955063",
+  "extended_fetched_at": "2026-12-17T01:56:24.955063"
 }

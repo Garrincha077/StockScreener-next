@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "TENB",
-    "fetch_date": "2026-12-05T03:21:15.069421",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 252440000.0,
-      "2025-12-31 00:00:00": 260533000.0,
-      "2026-03-31 00:00:00": 262058000.0,
-      "2026-06-30 00:00:00": 268508000.0,
-      "2026-09-30 00:00:00": 276387000.0
-    },
-    "revenue_qoq_change": 2.9343632219524185,
-    "revenue_yoy_change": 9.48621454603074,
-    "gross_margin": 77.81,
-    "margin_change": 0.28,
-    "operating_margin": 6.1,
+    "fetch_date": "2026-12-17T02:16:58.125296",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 63.980594918932724,
     "free_cash_flow_yoy_change": 24.390858028278135,
-    "free_cash_flow_margin": 23.236621114596563,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:15.101749",
-  "extended_fetched_at": "2026-12-05T03:21:15.101749"
+  "fetched_at": "2026-12-17T02:16:58.156392",
+  "extended_fetched_at": "2026-12-17T02:16:58.156392"
 }

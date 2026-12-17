@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ISRG",
-    "fetch_date": "2026-12-05T03:12:10.561045",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2505100000.0,
-      "2025-12-31 00:00:00": 2866200000.0,
-      "2026-03-31 00:00:00": 2770800000.0,
-      "2026-06-30 00:00:00": 2892300000.0,
-      "2026-09-30 00:00:00": 3048700000.0
-    },
-    "revenue_qoq_change": 5.407461190056356,
-    "revenue_yoy_change": 21.699732545606963,
-    "gross_margin": 68.37,
-    "margin_change": 0.59,
-    "operating_margin": 34.2,
+    "fetch_date": "2026-12-17T02:06:53.956631",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 1781900000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 2128200000.0
     },
     "inventory_qoq_change": 4.9,
-    "inventory_to_sales_ratio": 0.698,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 17.144664698439477,
     "free_cash_flow_yoy_change": 51.0331702011963,
-    "free_cash_flow_margin": 36.44176206251845,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 4908800000.0,
@@ -89,6 +76,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:10.597930",
-  "extended_fetched_at": "2026-12-05T03:12:10.597930"
+  "fetched_at": "2026-12-17T02:06:53.992708",
+  "extended_fetched_at": "2026-12-17T02:06:53.992708"
 }

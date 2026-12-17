@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ARLP",
-    "fetch_date": "2026-12-05T03:02:59.238648",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 571367000.0,
-      "2025-12-31 00:00:00": 535513000.0,
-      "2026-03-31 00:00:00": 516017000.0,
-      "2026-06-30 00:00:00": 551560000.0,
-      "2026-09-30 00:00:00": 603015000.0
-    },
-    "revenue_qoq_change": 9.328994125752411,
-    "revenue_yoy_change": 5.538996826908099,
-    "gross_margin": 84.65,
-    "margin_change": 0.75,
-    "operating_margin": 23.91,
+    "fetch_date": "2026-12-17T01:56:27.779454",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 130636000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 128395000.0
     },
     "inventory_qoq_change": 2.61,
-    "inventory_to_sales_ratio": 0.213,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 102.81171670984048,
     "free_cash_flow_yoy_change": 33.91432607611767,
-    "free_cash_flow_margin": 32.06935150866894,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 94481000.0,
@@ -101,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:59.276984",
-  "extended_fetched_at": "2026-12-05T03:02:59.276984"
+  "fetched_at": "2026-12-17T01:56:27.815645",
+  "extended_fetched_at": "2026-12-17T01:56:27.815645"
 }

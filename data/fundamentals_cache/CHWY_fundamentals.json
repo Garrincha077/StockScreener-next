@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CHWY",
-    "fetch_date": "2026-12-05T03:05:31.686823",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 3104200000.0,
-      "2025-10-31 00:00:00": 3116600000.0,
-      "2026-01-31 00:00:00": 3264700000.0,
-      "2026-04-30 00:00:00": 3357200000.0,
-      "2026-07-31 00:00:00": 3330200000.0
-    },
-    "revenue_qoq_change": -0.8042416299297034,
-    "revenue_yoy_change": 7.280458733329039,
-    "gross_margin": 30.36,
-    "margin_change": 0.24,
-    "operating_margin": 2.76,
+    "fetch_date": "2026-12-17T01:59:20.336624",
     "quarterly_inventory": {
       "2025-07-31 00:00:00": 874600000.0,
       "2025-10-31 00:00:00": 943900000.0,
@@ -23,7 +10,6 @@
       "2026-07-31 00:00:00": 924700000.0
     },
     "inventory_qoq_change": -8.25,
-    "inventory_to_sales_ratio": 0.278,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 26.412429378531073,
     "free_cash_flow_yoy_change": -15.486307837582626,
-    "free_cash_flow_margin": 2.6875262746982163,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 591800000.0,
       "2025-10-31 00:00:00": 701500000.0,
@@ -93,6 +79,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:31.721104",
-  "extended_fetched_at": "2026-12-05T03:05:31.721104"
+  "fetched_at": "2026-12-17T01:59:20.369612",
+  "extended_fetched_at": "2026-12-17T01:59:20.369612"
 }

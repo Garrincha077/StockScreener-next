@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "IBCP",
-    "fetch_date": "2026-12-05T03:11:27.403697",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 55461000.0,
-      "2025-12-31 00:00:00": 56527000.0,
-      "2026-03-31 00:00:00": 56945000.0,
-      "2026-06-30 00:00:00": 60979000.0,
-      "2026-09-30 00:00:00": 68546000.0
-    },
-    "revenue_qoq_change": 12.409190049033274,
-    "revenue_yoy_change": 23.593155550747372,
+    "fetch_date": "2026-12-17T02:06:05.548077",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 32.3028164802966,
     "free_cash_flow_yoy_change": 33.73428433268859,
-    "free_cash_flow_margin": 32.27759460800046,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 208686000.0,
@@ -84,6 +74,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:27.435917",
-  "extended_fetched_at": "2026-12-05T03:11:27.435917"
+  "fetched_at": "2026-12-17T02:06:05.579682",
+  "extended_fetched_at": "2026-12-17T02:06:05.579682"
 }

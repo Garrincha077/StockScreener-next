@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "FSK",
-    "fetch_date": "2026-12-05T03:09:29.853053",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 228000000.0,
-      "2025-12-31 00:00:00": -76000000.0,
-      "2026-03-31 00:00:00": -427000000.0,
-      "2026-06-30 00:00:00": -32000000.0,
-      "2026-09-30 00:00:00": 76000000.0
-    },
-    "revenue_qoq_change": -337.5,
-    "revenue_yoy_change": -66.66666666666666,
+    "fetch_date": "2026-12-17T02:03:47.954395",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -35,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": -47.93814432989691,
     "free_cash_flow_yoy_change": -42.857142857142854,
-    "free_cash_flow_margin": 531.578947368421,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -80,6 +70,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:29.878879",
-  "extended_fetched_at": "2026-12-05T03:09:29.878879"
+  "fetched_at": "2026-12-17T02:03:47.979026",
+  "extended_fetched_at": "2026-12-17T02:03:47.979026"
 }

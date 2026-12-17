@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "INSM",
-    "fetch_date": "2026-12-05T03:11:55.920081",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 142342000.0,
-      "2025-12-31 00:00:00": 263843000.0,
-      "2026-03-31 00:00:00": 305964000.0,
-      "2026-06-30 00:00:00": 425486000.0,
-      "2026-09-30 00:00:00": 524428000.0
-    },
-    "revenue_qoq_change": 23.253879093554193,
-    "revenue_yoy_change": 268.42815191580837,
-    "gross_margin": 85.09,
-    "margin_change": 0.88,
-    "operating_margin": -15.6,
+    "fetch_date": "2026-12-17T02:06:36.958666",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 163946000.0
     },
     "inventory_qoq_change": 15.14,
-    "inventory_to_sales_ratio": 0.313,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 55.74053235458054,
     "free_cash_flow_yoy_change": 81.0580657937969,
-    "free_cash_flow_margin": -8.024933832671024,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -100,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:55.958056",
-  "extended_fetched_at": "2026-12-05T03:11:55.958056"
+  "fetched_at": "2026-12-17T02:06:36.994824",
+  "extended_fetched_at": "2026-12-17T02:06:36.994824"
 }

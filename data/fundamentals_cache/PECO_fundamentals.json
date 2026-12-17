@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PECO",
-    "fetch_date": "2026-12-05T03:17:20.072883",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 182669000.0,
-      "2025-12-31 00:00:00": 187861000.0,
-      "2026-03-31 00:00:00": 190741000.0,
-      "2026-06-30 00:00:00": 189619000.0,
-      "2026-09-30 00:00:00": 193088000.0
-    },
-    "revenue_qoq_change": 1.8294580184475182,
-    "revenue_yoy_change": 5.703759258549617,
-    "gross_margin": 71.76,
-    "margin_change": 0.55,
-    "operating_margin": 29.8,
+    "fetch_date": "2026-12-17T02:12:27.868215",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 7756000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 152148000.0
     },
     "inventory_qoq_change": 286.28,
-    "inventory_to_sales_ratio": 0.788,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -48.85499430953976,
     "free_cash_flow_yoy_change": -18.592445866558315,
-    "free_cash_flow_margin": 24.903152966523038,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 20320000.0,
@@ -99,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:20.114411",
-  "extended_fetched_at": "2026-12-05T03:17:20.114411"
+  "fetched_at": "2026-12-17T02:12:27.908227",
+  "extended_fetched_at": "2026-12-17T02:12:27.908227"
 }

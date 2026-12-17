@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "MRAM",
-    "fetch_date": "2026-12-05T03:14:54.601793",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 14060000.0,
-      "2025-12-31 00:00:00": 14803000.0,
-      "2026-03-31 00:00:00": 14872000.0,
-      "2026-06-30 00:00:00": 18736000.0,
-      "2026-09-30 00:00:00": 20648000.0
-    },
-    "revenue_qoq_change": 10.204953031596926,
-    "revenue_yoy_change": 46.85633001422475,
-    "gross_margin": 51.38,
-    "margin_change": -2.51,
-    "operating_margin": -38.4,
+    "fetch_date": "2026-12-17T02:09:51.653166",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 11819000.0,
       "2025-12-31 00:00:00": 10734000.0,
@@ -22,7 +10,6 @@
       "2026-09-30 00:00:00": 13959000.0
     },
     "inventory_qoq_change": 6.68,
-    "inventory_to_sales_ratio": 0.676,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -54,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 37.16867469879518,
     "free_cash_flow_yoy_change": -4111.538461538461,
-    "free_cash_flow_margin": -5.051336691204959,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 45257000.0,
       "2025-12-31 00:00:00": 44450000.0,
@@ -92,6 +79,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:54.689193",
-  "extended_fetched_at": "2026-12-05T03:14:54.689193"
+  "fetched_at": "2026-12-17T02:09:51.681133",
+  "extended_fetched_at": "2026-12-17T02:09:51.681133"
 }

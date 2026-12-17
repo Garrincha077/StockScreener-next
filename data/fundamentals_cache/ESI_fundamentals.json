@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ESI",
-    "fetch_date": "2026-12-05T03:08:29.205185",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 656100000.0,
-      "2025-12-31 00:00:00": 676200000.0,
-      "2026-03-31 00:00:00": 840000000.0,
-      "2026-06-30 00:00:00": 977900000.0,
-      "2026-09-30 00:00:00": 995300000.0
-    },
-    "revenue_qoq_change": 1.779323039165559,
-    "revenue_yoy_change": 51.69943606157597,
-    "gross_margin": 34.4,
-    "margin_change": 0.25,
-    "operating_margin": 11.44,
+    "fetch_date": "2026-12-17T02:02:37.532471",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 409400000.0
     },
     "inventory_qoq_change": -1.94,
-    "inventory_to_sales_ratio": 0.411,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 79.6373779637378,
     "free_cash_flow_yoy_change": 54.066985645933016,
-    "free_cash_flow_margin": 12.940821862754948,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:29.248712",
-  "extended_fetched_at": "2026-12-05T03:08:29.248712"
+  "fetched_at": "2026-12-17T02:02:37.573860",
+  "extended_fetched_at": "2026-12-17T02:02:37.573860"
 }

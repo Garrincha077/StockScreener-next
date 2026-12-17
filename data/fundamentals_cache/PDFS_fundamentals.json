@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PDFS",
-    "fetch_date": "2026-12-05T03:17:18.586162",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 57115000.0,
-      "2025-12-31 00:00:00": 62403000.0,
-      "2026-03-31 00:00:00": 60130000.0,
-      "2026-06-30 00:00:00": 61529000.0,
-      "2026-09-30 00:00:00": 68334000.0
-    },
-    "revenue_qoq_change": 11.059825448162655,
-    "revenue_yoy_change": 19.642825877615337,
-    "gross_margin": 72.79,
-    "margin_change": 3.84,
-    "operating_margin": 12.13,
+    "fetch_date": "2026-12-17T02:12:25.555402",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -156.57611039241053,
     "free_cash_flow_yoy_change": 56.81369321922317,
-    "free_cash_flow_margin": -1.9199812684754296,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:18.629850",
-  "extended_fetched_at": "2026-12-05T03:17:18.629850"
+  "fetched_at": "2026-12-17T02:12:25.596308",
+  "extended_fetched_at": "2026-12-17T02:12:25.596308"
 }

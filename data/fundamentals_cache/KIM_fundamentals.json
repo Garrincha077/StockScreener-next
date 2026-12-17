@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "KIM",
-    "fetch_date": "2026-12-05T03:12:44.093182",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": NaN,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": NaN,
-      "2026-06-30 00:00:00": 550801000.0,
-      "2026-09-30 00:00:00": 546147000.0
-    },
-    "revenue_qoq_change": -0.8449512618895029,
-    "revenue_yoy_change": null,
-    "gross_margin": 70.4,
-    "margin_change": 1.35,
-    "operating_margin": 36.36,
+    "fetch_date": "2026-12-17T02:07:28.120612",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 12.802870372783584,
     "free_cash_flow_yoy_change": 17.177855054327555,
-    "free_cash_flow_margin": 71.32365462045934,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -86,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:44.133398",
-  "extended_fetched_at": "2026-12-05T03:12:44.133398"
+  "fetched_at": "2026-12-17T02:07:28.159510",
+  "extended_fetched_at": "2026-12-17T02:07:28.159510"
 }

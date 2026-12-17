@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "XZO",
-    "fetch_date": "2026-12-05T03:24:01.990233",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 55166000.0,
-      "2025-12-31 00:00:00": 53316000.0,
-      "2026-03-31 00:00:00": 55534000.0,
-      "2026-06-30 00:00:00": 57787000.0,
-      "2026-09-30 00:00:00": 55186000.0
-    },
-    "revenue_qoq_change": -4.501012338415214,
-    "revenue_yoy_change": 0.036254214552441724,
-    "gross_margin": 62.06,
-    "margin_change": -1.69,
-    "operating_margin": 47.39,
+    "fetch_date": "2026-12-17T02:20:12.721255",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 106.43167170853611,
     "free_cash_flow_yoy_change": 3.5905220777506437,
-    "free_cash_flow_margin": 56.88036820932846,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 140919000.0,
       "2025-12-31 00:00:00": 305372000.0,
@@ -84,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:24:02.026379",
-  "extended_fetched_at": "2026-12-05T03:24:02.026379"
+  "fetched_at": "2026-12-17T02:20:12.755935",
+  "extended_fetched_at": "2026-12-17T02:20:12.755935"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "COIN",
-    "fetch_date": "2026-12-05T03:06:04.525590",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1868693000.0,
-      "2025-12-31 00:00:00": 1781129000.0,
-      "2026-03-31 00:00:00": 1412982000.0,
-      "2026-06-30 00:00:00": 1220068000.0,
-      "2026-09-30 00:00:00": 1215582000.0
-    },
-    "revenue_qoq_change": -0.3676844241468508,
-    "revenue_yoy_change": -34.950149650049525,
-    "gross_margin": 67.56,
-    "margin_change": -0.35,
-    "operating_margin": 2.55,
+    "fetch_date": "2026-12-17T01:59:57.077696",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 105.49439967563731,
     "free_cash_flow_yoy_change": -42.885979307381874,
-    "free_cash_flow_margin": 33.35529812057105,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -86,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:04.566017",
-  "extended_fetched_at": "2026-12-05T03:06:04.566017"
+  "fetched_at": "2026-12-17T01:59:57.116542",
+  "extended_fetched_at": "2026-12-17T01:59:57.116542"
 }

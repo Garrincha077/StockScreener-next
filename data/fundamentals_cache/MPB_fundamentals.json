@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "MPB",
-    "fetch_date": "2026-12-05T03:14:50.735301",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 60784000.0,
-      "2025-12-31 00:00:00": 61054000.0,
-      "2026-03-31 00:00:00": 63606000.0,
-      "2026-06-30 00:00:00": 75173000.0,
-      "2026-09-30 00:00:00": 73467000.0
-    },
-    "revenue_qoq_change": -2.2694318438801164,
-    "revenue_yoy_change": 20.865688339036588,
+    "fetch_date": "2026-12-17T02:09:47.977629",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -49.144559784698195,
     "free_cash_flow_yoy_change": -38.48866498740554,
-    "free_cash_flow_margin": 21.605618849279267,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:50.771896",
-  "extended_fetched_at": "2026-12-05T03:14:50.771896"
+  "fetched_at": "2026-12-17T02:09:48.013413",
+  "extended_fetched_at": "2026-12-17T02:09:48.013413"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "DOCN",
-    "fetch_date": "2026-12-05T03:07:32.341118",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 229634000.0,
-      "2025-12-31 00:00:00": 242390000.0,
-      "2026-03-31 00:00:00": 257905000.0,
-      "2026-06-30 00:00:00": 281184000.0,
-      "2026-09-30 00:00:00": 321192000.0
-    },
-    "revenue_qoq_change": 14.228405599180608,
-    "revenue_yoy_change": 39.87127341769947,
-    "gross_margin": 50.15,
-    "margin_change": -4.86,
-    "operating_margin": 10.28,
+    "fetch_date": "2026-12-17T02:01:34.027363",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 411.2528779739064,
     "free_cash_flow_yoy_change": 86.12765214354317,
-    "free_cash_flow_margin": 33.18451269022889,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 236561000.0,
@@ -92,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:32.384102",
-  "extended_fetched_at": "2026-12-05T03:07:32.384102"
+  "fetched_at": "2026-12-17T02:01:34.069087",
+  "extended_fetched_at": "2026-12-17T02:01:34.069087"
 }

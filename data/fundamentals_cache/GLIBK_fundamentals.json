@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "GLIBK",
-    "fetch_date": "2026-12-05T03:10:05.155707",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 238000000.0,
-      "2025-09-30 00:00:00": NaN,
-      "2025-12-31 00:00:00": 239000000.0,
-      "2026-03-31 00:00:00": 232000000.0,
-      "2026-06-30 00:00:00": 238000000.0,
-      "2026-09-30 00:00:00": 243000000.0
-    },
-    "revenue_qoq_change": 2.100840336134454,
-    "revenue_yoy_change": null,
-    "gross_margin": 73.25,
-    "margin_change": 1.82,
-    "operating_margin": 15.23,
+    "fetch_date": "2026-12-17T02:04:28.633684",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -83.33333333333334,
     "free_cash_flow_yoy_change": -96.22641509433963,
-    "free_cash_flow_margin": 0.823045267489712,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 104000000.0,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:05.193848",
-  "extended_fetched_at": "2026-12-05T03:10:05.193848"
+  "fetched_at": "2026-12-17T02:04:28.669261",
+  "extended_fetched_at": "2026-12-17T02:04:28.669261"
 }

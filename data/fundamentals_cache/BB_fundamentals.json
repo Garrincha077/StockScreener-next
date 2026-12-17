@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "BB",
-    "fetch_date": "2026-12-05T03:03:38.839710",
-    "quarterly_revenue": {
-      "2025-05-31 00:00:00": NaN,
-      "2025-08-31 00:00:00": 129600000.0,
-      "2025-11-30 00:00:00": 141800000.0,
-      "2026-02-28 00:00:00": 156000000.0,
-      "2026-05-31 00:00:00": 152900000.0,
-      "2026-08-31 00:00:00": 163300000.0
-    },
-    "revenue_qoq_change": 6.801831262262917,
-    "revenue_yoy_change": 26.003086419753085,
-    "gross_margin": 77.83,
-    "margin_change": -0.45,
-    "operating_margin": 21.0,
+    "fetch_date": "2026-12-17T01:57:12.848568",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 26600.0,
     "free_cash_flow_yoy_change": 1470.5882352941176,
-    "free_cash_flow_margin": 16.350275566442132,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 290500000.0,
@@ -87,6 +74,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:38.879677",
-  "extended_fetched_at": "2026-12-05T03:03:38.879677"
+  "fetched_at": "2026-12-17T01:57:12.886988",
+  "extended_fetched_at": "2026-12-17T01:57:12.886988"
 }

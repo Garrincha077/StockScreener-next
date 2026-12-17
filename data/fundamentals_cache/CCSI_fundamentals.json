@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CCSI",
-    "fetch_date": "2026-12-05T03:05:08.430416",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 87767000.0,
-      "2025-12-31 00:00:00": 87070000.0,
-      "2026-03-31 00:00:00": 88467000.0,
-      "2026-06-30 00:00:00": 91361000.0,
-      "2026-09-30 00:00:00": 91003000.0
-    },
-    "revenue_qoq_change": -0.39185210319501756,
-    "revenue_yoy_change": 3.687034990372236,
-    "gross_margin": 79.05,
-    "margin_change": -0.93,
-    "operating_margin": 39.09,
+    "fetch_date": "2026-12-17T01:58:57.013945",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 51.51241357636707,
     "free_cash_flow_yoy_change": -13.213024009360725,
-    "free_cash_flow_margin": 42.382119270793275,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:08.471500",
-  "extended_fetched_at": "2026-12-05T03:05:08.471500"
+  "fetched_at": "2026-12-17T01:58:57.052628",
+  "extended_fetched_at": "2026-12-17T01:58:57.052628"
 }

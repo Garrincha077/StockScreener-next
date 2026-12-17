@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SENEA",
-    "fetch_date": "2026-12-05T03:19:43.608991",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 460022000.0,
-      "2025-12-31 00:00:00": 508348000.0,
-      "2026-03-31 00:00:00": 393847000.0,
-      "2026-06-30 00:00:00": 405174000.0,
-      "2026-09-30 00:00:00": 492590000.0
-    },
-    "revenue_qoq_change": 21.574928302408345,
-    "revenue_yoy_change": 7.079661407497902,
-    "gross_margin": 12.5,
-    "margin_change": 0.69,
-    "operating_margin": 7.64,
+    "fetch_date": "2026-12-17T02:15:11.321387",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 795917000.0
     },
     "inventory_qoq_change": 32.34,
-    "inventory_to_sales_ratio": 1.616,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -149.56977872776645,
     "free_cash_flow_yoy_change": -308.53328439693536,
-    "free_cash_flow_margin": -9.227552325463368,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:43.650048",
-  "extended_fetched_at": "2026-12-05T03:19:43.650048"
+  "fetched_at": "2026-12-17T02:15:11.360893",
+  "extended_fetched_at": "2026-12-17T02:15:11.360893"
 }

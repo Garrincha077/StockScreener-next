@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "CHCO",
-    "fetch_date": "2026-12-05T03:05:24.905446",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 79439000.0,
-      "2025-12-31 00:00:00": 78082000.0,
-      "2026-03-31 00:00:00": 77129000.0,
-      "2026-06-30 00:00:00": 79376000.0,
-      "2026-09-30 00:00:00": 81656000.0
-    },
-    "revenue_qoq_change": 2.8724047571054223,
-    "revenue_yoy_change": 2.7908206296655296,
+    "fetch_date": "2026-12-17T01:59:14.000650",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 10.320228779736652,
     "free_cash_flow_yoy_change": -2.5375496265859687,
-    "free_cash_flow_margin": 42.99132947976879,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:24.938916",
-  "extended_fetched_at": "2026-12-05T03:05:24.938916"
+  "fetched_at": "2026-12-17T01:59:14.033078",
+  "extended_fetched_at": "2026-12-17T01:59:14.033078"
 }

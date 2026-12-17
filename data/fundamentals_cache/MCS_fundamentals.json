@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MCS",
-    "fetch_date": "2026-12-05T03:14:12.904653",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 210151000.0,
-      "2025-12-31 00:00:00": 193498000.0,
-      "2026-03-31 00:00:00": 154404000.0,
-      "2026-06-30 00:00:00": 231744000.0,
-      "2026-09-30 00:00:00": 237754000.0
-    },
-    "revenue_qoq_change": 2.593378900856117,
-    "revenue_yoy_change": 13.134841138038839,
-    "gross_margin": 42.85,
-    "margin_change": 1.63,
-    "operating_margin": 12.86,
+    "fetch_date": "2026-12-17T02:09:07.742001",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -35.294117647058826,
     "free_cash_flow_yoy_change": 56.339653751030504,
-    "free_cash_flow_margin": 11.964467474784863,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:12.948553",
-  "extended_fetched_at": "2026-12-05T03:14:12.948553"
+  "fetched_at": "2026-12-17T02:09:07.785565",
+  "extended_fetched_at": "2026-12-17T02:09:07.785565"
 }

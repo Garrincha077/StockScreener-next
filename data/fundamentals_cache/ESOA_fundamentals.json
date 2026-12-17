@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ESOA",
-    "fetch_date": "2026-12-05T03:08:30.096336",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 103601585.0,
-      "2025-09-30 00:00:00": 130074523.0,
-      "2025-12-31 00:00:00": 114112200.0,
-      "2026-03-31 00:00:00": 93173442.0,
-      "2026-06-30 00:00:00": 130005928.0
-    },
-    "revenue_qoq_change": 39.531099430672526,
-    "revenue_yoy_change": 25.48642764490524,
-    "gross_margin": 11.01,
-    "margin_change": 0.03,
-    "operating_margin": 3.56,
+    "fetch_date": "2026-12-17T02:02:38.242315",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -7589.839641001721,
     "free_cash_flow_yoy_change": -721.5178737121373,
-    "free_cash_flow_margin": -3.6775276893527504,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 15338234.0,
@@ -86,6 +74,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:30.132308",
-  "extended_fetched_at": "2026-12-05T03:08:30.132308"
+  "fetched_at": "2026-12-17T02:02:38.276855",
+  "extended_fetched_at": "2026-12-17T02:02:38.276855"
 }

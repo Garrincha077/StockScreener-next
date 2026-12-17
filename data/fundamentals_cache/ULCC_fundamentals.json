@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ULCC",
-    "fetch_date": "2026-12-05T03:22:23.813986",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 886000000.0,
-      "2025-12-31 00:00:00": 997000000.0,
-      "2026-03-31 00:00:00": 992000000.0,
-      "2026-06-30 00:00:00": 1279000000.0,
-      "2026-09-30 00:00:00": 1355000000.0
-    },
-    "revenue_qoq_change": 5.942142298670837,
-    "revenue_yoy_change": 52.934537246049665,
-    "gross_margin": -0.89,
-    "margin_change": -0.42,
-    "operating_margin": -7.97,
+    "fetch_date": "2026-12-17T02:18:13.136760",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 90000000.0,
       "2025-12-31 00:00:00": 90000000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 105000000.0
     },
     "inventory_qoq_change": 15.38,
-    "inventory_to_sales_ratio": 0.077,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -136.95652173913044,
     "free_cash_flow_yoy_change": 80.38461538461539,
-    "free_cash_flow_margin": -3.7638376383763834,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 566000000.0,
       "2025-12-31 00:00:00": 671000000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:23.847541",
-  "extended_fetched_at": "2026-12-05T03:22:23.847541"
+  "fetched_at": "2026-12-17T02:18:13.168673",
+  "extended_fetched_at": "2026-12-17T02:18:13.168673"
 }

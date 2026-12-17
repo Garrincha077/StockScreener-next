@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "TGT",
-    "fetch_date": "2026-12-05T03:21:22.711620",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 25211000000.0,
-      "2025-10-31 00:00:00": 25270000000.0,
-      "2026-01-31 00:00:00": 30453000000.0,
-      "2026-04-30 00:00:00": 25443000000.0,
-      "2026-07-31 00:00:00": 26539000000.0
-    },
-    "revenue_qoq_change": 4.307668120897693,
-    "revenue_yoy_change": 5.267541945975963,
-    "gross_margin": 33.67,
-    "margin_change": 4.66,
-    "operating_margin": 9.65,
+    "fetch_date": "2026-12-17T02:17:06.755332",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 12881000000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 13249000000.0
     },
     "inventory_qoq_change": 7.57,
-    "inventory_to_sales_ratio": 0.499,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 863.0094043887148,
     "free_cash_flow_yoy_change": 141.22893954410307,
-    "free_cash_flow_margin": 9.171408116357059,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 4341000000.0,
@@ -93,6 +80,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:22.744989",
-  "extended_fetched_at": "2026-12-05T03:21:22.744989"
+  "fetched_at": "2026-12-17T02:17:06.786604",
+  "extended_fetched_at": "2026-12-17T02:17:06.786604"
 }

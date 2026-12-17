@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "VVV",
-    "fetch_date": "2026-12-05T03:23:14.458865",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 453800000.0,
-      "2025-12-31 00:00:00": 461800000.0,
-      "2026-03-31 00:00:00": 503800000.0,
-      "2026-06-30 00:00:00": 544600000.0,
-      "2026-09-30 00:00:00": 554100000.0
-    },
-    "revenue_qoq_change": 1.7443995593095851,
-    "revenue_yoy_change": 22.102247686205377,
-    "gross_margin": 35.3,
-    "margin_change": -4.16,
-    "operating_margin": 16.53,
+    "fetch_date": "2026-12-17T02:19:17.269000",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 42600000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 53900000.0
     },
     "inventory_qoq_change": 6.94,
-    "inventory_to_sales_ratio": 0.097,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 35.95839524517088,
     "free_cash_flow_yoy_change": 297.82608695652175,
-    "free_cash_flow_margin": 16.513264753654575,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 51600000.0,
@@ -102,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:14.498294",
-  "extended_fetched_at": "2026-12-05T03:23:14.498294"
+  "fetched_at": "2026-12-17T02:19:17.306049",
+  "extended_fetched_at": "2026-12-17T02:19:17.306049"
 }

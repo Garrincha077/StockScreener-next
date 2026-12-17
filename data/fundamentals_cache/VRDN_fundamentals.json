@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "VRDN",
-    "fetch_date": "2026-11-27T03:48:44.035868",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 70570000.0,
-      "2025-12-31 00:00:00": 132000.0,
-      "2026-03-31 00:00:00": 141000.0,
-      "2026-06-30 00:00:00": 284000.0,
-      "2026-09-30 00:00:00": 25752000.0
-    },
-    "revenue_qoq_change": 8967.605633802817,
-    "revenue_yoy_change": -63.508573048037405,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": -0.34,
-      "2025-12-31 00:00:00": -1.08,
-      "2026-03-31 00:00:00": -0.9,
-      "2026-06-30 00:00:00": -1.05,
-      "2026-09-30 00:00:00": -0.81
-    },
-    "eps_qoq_change": 22.857142857142858,
-    "eps_yoy_change": -138.23529411764704,
-    "gross_margin": 94.07,
-    "margin_change": NaN,
-    "operating_margin": -401.82,
+    "fetch_date": "2026-12-17T02:19:02.581957",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 85000.0
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": 0.003,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 3.270186626652912,
     "free_cash_flow_yoy_change": -21.719889541882036,
-    "free_cash_flow_margin": -400.52423112767934,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:48:44.069207",
-  "extended_fetched_at": "2026-11-27T03:48:44.069207"
+  "fetched_at": "2026-12-17T02:19:02.620483",
+  "extended_fetched_at": "2026-12-17T02:19:02.620483"
 }

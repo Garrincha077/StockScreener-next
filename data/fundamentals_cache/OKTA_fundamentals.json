@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "OKTA",
-    "fetch_date": "2026-12-05T03:16:31.320940",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 728000000.0,
-      "2025-10-31 00:00:00": 742000000.0,
-      "2026-01-31 00:00:00": 761000000.0,
-      "2026-04-30 00:00:00": 765000000.0,
-      "2026-07-31 00:00:00": 805000000.0
-    },
-    "revenue_qoq_change": 5.228758169934641,
-    "revenue_yoy_change": 10.576923076923077,
-    "gross_margin": 79.63,
-    "margin_change": 1.85,
-    "operating_margin": 13.29,
+    "fetch_date": "2026-12-17T02:11:34.417833",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -16.974169741697416,
     "free_cash_flow_yoy_change": 38.88888888888889,
-    "free_cash_flow_margin": 27.95031055900621,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 2858000000.0,
@@ -87,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:31.359578",
-  "extended_fetched_at": "2026-12-05T03:16:31.359578"
+  "fetched_at": "2026-12-17T02:11:34.455866",
+  "extended_fetched_at": "2026-12-17T02:11:34.455866"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ACHC",
-    "fetch_date": "2026-12-05T03:01:34.073912",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 851573000.0,
-      "2025-12-31 00:00:00": 821459000.0,
-      "2026-03-31 00:00:00": 828802000.0,
-      "2026-06-30 00:00:00": 865839000.0,
-      "2026-09-30 00:00:00": 895309000.0
-    },
-    "revenue_qoq_change": 3.403635086892598,
-    "revenue_yoy_change": 5.135907315051088,
-    "gross_margin": 96.48,
-    "margin_change": -0.03,
-    "operating_margin": 12.74,
+    "fetch_date": "2026-12-17T01:54:58.337587",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 6247000.0,
       "2025-12-31 00:00:00": 5686000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 6248000.0
     },
     "inventory_qoq_change": -0.24,
-    "inventory_to_sales_ratio": 0.007,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -61.83428599187136,
     "free_cash_flow_yoy_change": 174.79096923638323,
-    "free_cash_flow_margin": 5.265221281144275,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 118693000.0,
       "2025-12-31 00:00:00": 133242000.0,
@@ -90,6 +76,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:01:34.106198",
-  "extended_fetched_at": "2026-12-05T03:01:34.106198"
+  "fetched_at": "2026-12-17T01:54:58.368554",
+  "extended_fetched_at": "2026-12-17T01:54:58.368554"
 }

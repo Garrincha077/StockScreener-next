@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "NBBK",
-    "fetch_date": "2026-12-05T03:15:25.818349",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 51857000.0,
-      "2025-12-31 00:00:00": 63360000.0,
-      "2026-03-31 00:00:00": 69381000.0,
-      "2026-06-30 00:00:00": 74704000.0,
-      "2026-09-30 00:00:00": 76545000.0
-    },
-    "revenue_qoq_change": 2.464392803598201,
-    "revenue_yoy_change": 47.60784464970978,
+    "fetch_date": "2026-12-17T02:10:24.045757",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 114.87069654444906,
     "free_cash_flow_yoy_change": 180.7534875950213,
-    "free_cash_flow_margin": 87.81501077797374,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 197548000.0,
       "2025-12-31 00:00:00": 325711000.0,
@@ -83,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:25.849991",
-  "extended_fetched_at": "2026-12-05T03:15:25.849991"
+  "fetched_at": "2026-12-17T02:10:24.076926",
+  "extended_fetched_at": "2026-12-17T02:10:24.076926"
 }

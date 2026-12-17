@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "REX",
-    "fetch_date": "2026-11-27T03:48:08.291736",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 158563000.0,
-      "2025-10-31 00:00:00": 175625000.0,
-      "2026-01-31 00:00:00": 157959000.0,
-      "2026-04-30 00:00:00": 156499000.0,
-      "2026-07-31 00:00:00": 168493000.0
-    },
-    "revenue_qoq_change": 7.663946734483927,
-    "revenue_yoy_change": 6.2624950335198,
-    "quarterly_eps": {
-      "2025-07-31 00:00:00": 0.215,
-      "2025-10-31 00:00:00": 0.71,
-      "2026-01-31 00:00:00": 1.32,
-      "2026-04-30 00:00:00": 0.56,
-      "2026-07-31 00:00:00": 1.06
-    },
-    "eps_qoq_change": 89.28571428571428,
-    "eps_yoy_change": 393.02325581395354,
-    "gross_margin": 31.63,
-    "margin_change": 13.06,
-    "operating_margin": 22.36,
+    "fetch_date": "2026-12-17T02:14:03.842857",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 31632000.0,
@@ -32,7 +11,6 @@
       "2026-07-31 00:00:00": 28980000.0
     },
     "inventory_qoq_change": 9.17,
-    "inventory_to_sales_ratio": 0.172,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -64,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 222.18822843822844,
     "free_cash_flow_yoy_change": 392.22996515679444,
-    "free_cash_flow_margin": 9.95530971613064,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 310452000.0,
@@ -105,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-11-27T03:48:08.318812",
-  "extended_fetched_at": "2026-11-27T03:48:08.318812"
+  "fetched_at": "2026-12-17T02:14:03.877519",
+  "extended_fetched_at": "2026-12-17T02:14:03.877519"
 }

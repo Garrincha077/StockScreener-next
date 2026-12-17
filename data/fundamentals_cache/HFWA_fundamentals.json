@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HFWA",
-    "fetch_date": "2026-12-05T03:10:46.227957",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 65696000.0,
-      "2025-12-31 00:00:00": 66348000.0,
-      "2026-03-31 00:00:00": 77918000.0,
-      "2026-06-30 00:00:00": 84127000.0,
-      "2026-09-30 00:00:00": 86512000.0
-    },
-    "revenue_qoq_change": 2.8349994650944406,
-    "revenue_yoy_change": 31.685338528981976,
+    "fetch_date": "2026-12-17T02:05:16.408542",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 34.538990282057355,
     "free_cash_flow_yoy_change": 16.36803476977326,
-    "free_cash_flow_margin": 32.80585352321065,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:46.257604",
-  "extended_fetched_at": "2026-12-05T03:10:46.257604"
+  "fetched_at": "2026-12-17T02:05:16.437348",
+  "extended_fetched_at": "2026-12-17T02:05:16.437348"
 }

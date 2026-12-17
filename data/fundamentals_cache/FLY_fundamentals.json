@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "FLY",
-    "fetch_date": "2026-12-05T03:09:15.266948",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 30778000.0,
-      "2025-12-31 00:00:00": 57673000.0,
-      "2026-03-31 00:00:00": 80879000.0,
-      "2026-06-30 00:00:00": 117683000.0,
-      "2026-09-30 00:00:00": 110682000.0
-    },
-    "revenue_qoq_change": -5.949032570549697,
-    "revenue_yoy_change": 259.61401000714795,
-    "gross_margin": 22.86,
-    "margin_change": 2.57,
-    "operating_margin": -91.77,
+    "fetch_date": "2026-12-17T02:03:31.901762",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 19.800769455079063,
     "free_cash_flow_yoy_change": -37.5899686925088,
-    "free_cash_flow_margin": -77.03059214687121,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:15.308898",
-  "extended_fetched_at": "2026-12-05T03:09:15.308898"
+  "fetched_at": "2026-12-17T02:03:31.941816",
+  "extended_fetched_at": "2026-12-17T02:03:31.941816"
 }

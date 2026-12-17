@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PZZA",
-    "fetch_date": "2026-12-05T03:18:15.701698",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 508154000.0,
-      "2025-12-31 00:00:00": 498179000.0,
-      "2026-03-31 00:00:00": 478609000.0,
-      "2026-06-30 00:00:00": 482397000.0,
-      "2026-09-30 00:00:00": 454843000.0
-    },
-    "revenue_qoq_change": -5.711892901489852,
-    "revenue_yoy_change": -10.491110962424777,
-    "gross_margin": 27.76,
-    "margin_change": -1.97,
-    "operating_margin": 2.87,
+    "fetch_date": "2026-12-17T02:13:34.424862",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 31966000.0
     },
     "inventory_qoq_change": -1.78,
-    "inventory_to_sales_ratio": 0.07,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -42.91311520483915,
     "free_cash_flow_yoy_change": -56.05122506217918,
-    "free_cash_flow_margin": 1.825904762742309,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:15.744683",
-  "extended_fetched_at": "2026-12-05T03:18:15.744683"
+  "fetched_at": "2026-12-17T02:13:34.465727",
+  "extended_fetched_at": "2026-12-17T02:13:34.465727"
 }

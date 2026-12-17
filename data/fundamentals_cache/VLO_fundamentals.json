@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "VLO",
-    "fetch_date": "2026-12-05T03:22:55.708730",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 32168000000.0,
-      "2025-12-31 00:00:00": 30372000000.0,
-      "2026-03-31 00:00:00": 32381000000.0,
-      "2026-06-30 00:00:00": 44476000000.0,
-      "2026-09-30 00:00:00": 46098000000.0
-    },
-    "revenue_qoq_change": 3.6469106934076803,
-    "revenue_yoy_change": 43.30390450136782,
-    "gross_margin": 20.37,
-    "margin_change": 8.11,
-    "operating_margin": 19.68,
+    "fetch_date": "2026-12-17T02:18:51.653534",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 7611000000.0
     },
     "inventory_qoq_change": -0.18,
-    "inventory_to_sales_ratio": 0.165,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 24.430332461710872,
     "free_cash_flow_yoy_change": 290.962441314554,
-    "free_cash_flow_margin": 14.451820035576382,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:55.754430",
-  "extended_fetched_at": "2026-12-05T03:22:55.754430"
+  "fetched_at": "2026-12-17T02:18:51.696488",
+  "extended_fetched_at": "2026-12-17T02:18:51.696488"
 }

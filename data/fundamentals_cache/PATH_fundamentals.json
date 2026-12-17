@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "PATH",
-    "fetch_date": "2026-12-05T03:17:06.211811",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 361728000.0,
-      "2025-10-31 00:00:00": 411113000.0,
-      "2026-01-31 00:00:00": 481107000.0,
-      "2026-04-30 00:00:00": 418382000.0,
-      "2026-07-31 00:00:00": 410256000.0
-    },
-    "revenue_qoq_change": -1.94224416920422,
-    "revenue_yoy_change": 13.415605095541402,
-    "gross_margin": 80.36,
-    "margin_change": -1.26,
-    "operating_margin": 7.7,
+    "fetch_date": "2026-12-17T02:12:12.622167",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -77.32196465599951,
     "free_cash_flow_yoy_change": -29.52124461971289,
-    "free_cash_flow_margin": 7.144319644319644,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1447487000.0,
@@ -86,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:06.249130",
-  "extended_fetched_at": "2026-12-05T03:17:06.249130"
+  "fetched_at": "2026-12-17T02:12:12.657549",
+  "extended_fetched_at": "2026-12-17T02:12:12.657549"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "IONS",
-    "fetch_date": "2026-12-05T03:12:01.213351",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 156719000.0,
-      "2025-12-31 00:00:00": 203330000.0,
-      "2026-03-31 00:00:00": 246091000.0,
-      "2026-06-30 00:00:00": 267949000.0,
-      "2026-09-30 00:00:00": 242721000.0
-    },
-    "revenue_qoq_change": -9.415224538998093,
-    "revenue_yoy_change": 54.87656250997007,
-    "gross_margin": 98.63,
-    "margin_change": -0.35,
-    "operating_margin": -53.84,
+    "fetch_date": "2026-12-17T02:06:43.978191",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 28578000.0
     },
     "inventory_qoq_change": -43.78,
-    "inventory_to_sales_ratio": 0.118,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -135.379145144227,
     "free_cash_flow_yoy_change": -39.93871371063909,
-    "free_cash_flow_margin": -79.7743087742717,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:01.246293",
-  "extended_fetched_at": "2026-12-05T03:12:01.246293"
+  "fetched_at": "2026-12-17T02:06:44.009971",
+  "extended_fetched_at": "2026-12-17T02:06:44.009971"
 }

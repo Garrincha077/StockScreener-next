@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "CRBG",
-    "fetch_date": "2026-12-05T03:06:20.016640",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 5139000000.0,
-      "2025-12-31 00:00:00": 6689000000.0,
-      "2026-03-31 00:00:00": 3619000000.0,
-      "2026-06-30 00:00:00": 3771000000.0,
-      "2026-09-30 00:00:00": 6206000000.0
-    },
-    "revenue_qoq_change": 64.57173163617078,
-    "revenue_yoy_change": 20.762794317960694,
+    "fetch_date": "2026-12-17T02:00:15.647919",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 1475.0,
     "free_cash_flow_yoy_change": 2420.833333333333,
-    "free_cash_flow_margin": 9.748630357718337,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:20.046921",
-  "extended_fetched_at": "2026-12-05T03:06:20.046921"
+  "fetched_at": "2026-12-17T02:00:15.677706",
+  "extended_fetched_at": "2026-12-17T02:00:15.677706"
 }

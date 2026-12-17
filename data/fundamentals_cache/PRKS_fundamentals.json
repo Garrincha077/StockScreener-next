@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "PRKS",
-    "fetch_date": "2026-12-05T03:17:59.046207",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 511851000.0,
-      "2025-12-31 00:00:00": 373547000.0,
-      "2026-03-31 00:00:00": 278294000.0,
-      "2026-06-30 00:00:00": 483320000.0,
-      "2026-09-30 00:00:00": 506455000.0
-    },
-    "revenue_qoq_change": 4.786683770586775,
-    "revenue_yoy_change": -1.054213042467437,
-    "gross_margin": 91.93,
-    "margin_change": -0.2,
-    "operating_margin": 27.81,
+    "fetch_date": "2026-12-17T02:13:13.888934",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 56784000.0
     },
     "inventory_qoq_change": -3.64,
-    "inventory_to_sales_ratio": 0.112,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": -76.86613505761288,
     "free_cash_flow_yoy_change": -38.26121267920558,
-    "free_cash_flow_margin": 4.634172828780445,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:59.079503",
-  "extended_fetched_at": "2026-12-05T03:17:59.079503"
+  "fetched_at": "2026-12-17T02:13:13.920049",
+  "extended_fetched_at": "2026-12-17T02:13:13.920049"
 }

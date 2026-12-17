@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "BRZE",
-    "fetch_date": "2026-12-05T03:04:28.655141",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 180111000.0,
-      "2025-10-31 00:00:00": 190842000.0,
-      "2026-01-31 00:00:00": 205170000.0,
-      "2026-04-30 00:00:00": 210999000.0,
-      "2026-07-31 00:00:00": 227230000.0
-    },
-    "revenue_qoq_change": 7.6924535187370555,
-    "revenue_yoy_change": 26.16108955033285,
-    "gross_margin": 66.83,
-    "margin_change": 1.11,
-    "operating_margin": -7.98,
+    "fetch_date": "2026-12-17T01:58:12.366384",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -18.83841588593184,
     "free_cash_flow_yoy_change": 515.4542881403905,
-    "free_cash_flow_margin": 9.569159001892356,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 363605000.0,
       "2025-10-31 00:00:00": 383266000.0,
@@ -83,6 +71,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:28.685754",
-  "extended_fetched_at": "2026-12-05T03:04:28.685754"
+  "fetched_at": "2026-12-17T01:58:12.395197",
+  "extended_fetched_at": "2026-12-17T01:58:12.395197"
 }

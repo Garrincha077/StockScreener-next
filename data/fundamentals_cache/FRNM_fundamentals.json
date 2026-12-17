@@ -1,22 +1,12 @@
 {
   "data": {
     "ticker": "FRNM",
-    "fetch_date": "2026-12-05T03:09:25.547338",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1035000.0,
-      "2025-12-31 00:00:00": 27879000.0,
-      "2026-09-30 00:00:00": 183489000.0
-    },
-    "revenue_qoq_change": 558.1620574626062,
-    "gross_margin": 99.74,
-    "margin_change": 1.35,
-    "operating_margin": 38.13,
+    "fetch_date": "2026-12-17T02:03:43.605412",
     "quarterly_inventory": {
       "2025-12-31 00:00:00": NaN,
       "2026-09-30 00:00:00": 1885000.0
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": 0.01,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": null,
     "free_cash_flow_yoy_change": null,
-    "free_cash_flow_margin": 16.51761140994828,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-12-31 00:00:00": 216664000.0,
       "2026-09-30 00:00:00": 429972000.0
@@ -59,6 +49,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:25.571954",
-  "extended_fetched_at": "2026-12-05T03:09:25.571954"
+  "fetched_at": "2026-12-17T02:03:43.628597",
+  "extended_fetched_at": "2026-12-17T02:03:43.628597"
 }

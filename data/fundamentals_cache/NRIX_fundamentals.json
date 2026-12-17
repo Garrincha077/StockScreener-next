@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "NRIX",
-    "fetch_date": "2026-12-05T03:15:58.860887",
-    "quarterly_revenue": {
-      "2025-05-31 00:00:00": NaN,
-      "2025-08-31 00:00:00": 7894000.0,
-      "2025-11-30 00:00:00": 13577000.0,
-      "2026-02-28 00:00:00": 6252000.0,
-      "2026-05-31 00:00:00": 9043000.0,
-      "2026-08-31 00:00:00": 673064000.0
-    },
-    "revenue_qoq_change": 7342.928231781488,
-    "revenue_yoy_change": 8426.273118824423,
-    "operating_margin": 83.12,
+    "fetch_date": "2026-12-17T02:10:58.831276",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 723.535920575785,
     "free_cash_flow_yoy_change": 1122.09631256656,
-    "free_cash_flow_margin": 91.26011790854956,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 428829000.0,
@@ -85,6 +74,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:58.894174",
-  "extended_fetched_at": "2026-12-05T03:15:58.894174"
+  "fetched_at": "2026-12-17T02:10:58.863353",
+  "extended_fetched_at": "2026-12-17T02:10:58.863353"
 }

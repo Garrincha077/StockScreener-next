@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "PRDO",
-    "fetch_date": "2026-11-27T03:47:58.402951",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 211872000.0,
-      "2025-12-31 00:00:00": 211639000.0,
-      "2026-03-31 00:00:00": 221743000.0,
-      "2026-06-30 00:00:00": 213355000.0,
-      "2026-09-30 00:00:00": 215863000.0
-    },
-    "revenue_qoq_change": 1.175505612711209,
-    "revenue_yoy_change": 1.8836844887479234,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.6,
-      "2025-12-31 00:00:00": 0.54,
-      "2026-03-31 00:00:00": 0.85,
-      "2026-06-30 00:00:00": 0.75,
-      "2026-09-30 00:00:00": 0.7
-    },
-    "eps_qoq_change": -6.666666666666672,
-    "eps_yoy_change": 16.666666666666664,
-    "gross_margin": 77.79,
-    "margin_change": 1.64,
-    "operating_margin": 27.78,
+    "fetch_date": "2026-12-17T02:13:10.200612",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 4016000.0,
@@ -32,7 +11,6 @@
       "2026-09-30 00:00:00": 2111000.0
     },
     "inventory_qoq_change": -18.37,
-    "inventory_to_sales_ratio": 0.01,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -67,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 6.156014394592449,
     "free_cash_flow_yoy_change": 97.04866402519558,
-    "free_cash_flow_margin": 35.94038811653687,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 647313000.0,
@@ -109,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:58.430702",
-  "extended_fetched_at": "2026-11-27T03:47:58.430702"
+  "fetched_at": "2026-12-17T02:13:10.234546",
+  "extended_fetched_at": "2026-12-17T02:13:10.234546"
 }

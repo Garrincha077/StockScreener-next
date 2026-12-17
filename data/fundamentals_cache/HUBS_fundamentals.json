@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HUBS",
-    "fetch_date": "2026-12-05T03:11:20.891310",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 809518000.0,
-      "2025-12-31 00:00:00": 846746000.0,
-      "2026-03-31 00:00:00": 880995000.0,
-      "2026-06-30 00:00:00": 911740000.0,
-      "2026-09-30 00:00:00": 947565000.0
-    },
-    "revenue_qoq_change": 3.9293000197424703,
-    "revenue_yoy_change": 17.05298708614262,
-    "gross_margin": 82.62,
-    "margin_change": 0.27,
-    "operating_margin": 7.69,
+    "fetch_date": "2026-12-17T02:05:55.628298",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -0.661967514557156,
     "free_cash_flow_yoy_change": 13.742113426299573,
-    "free_cash_flow_margin": 17.103839842121648,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:20.925251",
-  "extended_fetched_at": "2026-12-05T03:11:20.925251"
+  "fetched_at": "2026-12-17T02:05:55.661217",
+  "extended_fetched_at": "2026-12-17T02:05:55.661217"
 }

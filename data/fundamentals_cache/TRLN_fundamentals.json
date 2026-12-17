@@ -1,0 +1,46 @@
+{
+  "data": {
+    "ticker": "TRLN",
+    "fetch_date": "2026-12-17T02:17:38.370248",
+    "quarterly_inventory": {
+      "2026-03-31 00:00:00": 0.0
+    },
+    "inventory_breakdown_available": false,
+    "extended_fundamentals_model": "upstream-yfinance-additive-v1",
+    "fundamental_data_source": "yfinance",
+    "quarterly_operating_cash_flow": {
+      "2025-03-31 00:00:00": -45841000.0,
+      "2026-03-31 00:00:00": -53096000.0
+    },
+    "operating_cash_flow_qoq_change": -15.826443576710805,
+    "operating_cash_flow_yoy_change": null,
+    "quarterly_capex": {
+      "2025-03-31 00:00:00": -192000.0,
+      "2026-03-31 00:00:00": -162000.0
+    },
+    "quarterly_free_cash_flow": {
+      "2025-03-31 00:00:00": -46033000.0,
+      "2026-03-31 00:00:00": -53258000.0
+    },
+    "free_cash_flow_qoq_change": -15.69526209458432,
+    "free_cash_flow_yoy_change": null,
+    "free_cash_flow_margin": null,
+    "quarterly_cash": {
+      "2026-03-31 00:00:00": 987697000.0
+    },
+    "cash_latest": 987697000.0,
+    "quarterly_total_debt": {
+      "2026-03-31 00:00:00": 42221000.0
+    },
+    "total_debt_latest": 42221000.0,
+    "total_debt_qoq_change": null,
+    "total_debt_yoy_change": null,
+    "net_debt_latest": -945476000.0,
+    "fundamental_periods": [
+      "2025-03-31",
+      "2026-03-31"
+    ]
+  },
+  "fetched_at": "2026-12-17T02:17:38.390778",
+  "extended_fetched_at": "2026-12-17T02:17:38.390778"
+}

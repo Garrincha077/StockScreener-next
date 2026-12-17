@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "CSGP",
-    "fetch_date": "2026-11-27T03:46:22.196597",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 834000000.0,
-      "2025-12-31 00:00:00": 899900000.0,
-      "2026-03-31 00:00:00": 897000000.0,
-      "2026-06-30 00:00:00": 925000000.0,
-      "2026-09-30 00:00:00": 952000000.0
-    },
-    "revenue_qoq_change": 2.918918918918919,
-    "revenue_yoy_change": 14.148681055155876,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": -0.07,
-      "2025-12-31 00:00:00": 0.11,
-      "2026-03-31 00:00:00": 0.01,
-      "2026-06-30 00:00:00": 0.14,
-      "2026-09-30 00:00:00": 0.18
-    },
-    "eps_qoq_change": 28.57142857142855,
-    "eps_yoy_change": 357.1428571428571,
-    "gross_margin": 77.84,
-    "margin_change": -0.87,
-    "operating_margin": 8.82,
+    "fetch_date": "2026-12-17T02:00:29.779454",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 85.96491228070175,
     "free_cash_flow_yoy_change": 541.6666666666667,
-    "free_cash_flow_margin": 11.134453781512606,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:22.229239",
-  "extended_fetched_at": "2026-11-27T03:46:22.229239"
+  "fetched_at": "2026-12-17T02:00:29.819794",
+  "extended_fetched_at": "2026-12-17T02:00:29.819794"
 }

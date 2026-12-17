@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "KNX",
-    "fetch_date": "2026-11-27T03:47:20.364862",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1927057000.0,
-      "2025-12-31 00:00:00": 1856330000.0,
-      "2026-03-31 00:00:00": 1850223000.0,
-      "2026-06-30 00:00:00": 2095712000.0,
-      "2026-09-30 00:00:00": 2200926000.0
-    },
-    "revenue_qoq_change": 5.020441740086424,
-    "revenue_yoy_change": 14.211774742521888,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.05,
-      "2025-12-31 00:00:00": -0.04,
-      "2026-03-31 00:00:00": -0.01,
-      "2026-06-30 00:00:00": 0.26,
-      "2026-09-30 00:00:00": 0.72
-    },
-    "eps_qoq_change": 176.9230769230769,
-    "eps_yoy_change": 1339.9999999999998,
-    "gross_margin": 17.29,
-    "margin_change": 2.02,
-    "operating_margin": 8.12,
+    "fetch_date": "2026-12-17T02:07:39.202152",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 98.44681930281777,
     "free_cash_flow_yoy_change": 221.40128615299014,
-    "free_cash_flow_margin": 5.155012026756011,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:20.395254",
-  "extended_fetched_at": "2026-11-27T03:47:20.395254"
+  "fetched_at": "2026-12-17T02:07:39.239228",
+  "extended_fetched_at": "2026-12-17T02:07:39.239228"
 }

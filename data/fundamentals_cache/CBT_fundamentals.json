@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "CBT",
-    "fetch_date": "2026-11-27T03:46:09.516384",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 899000000.0,
-      "2025-12-31 00:00:00": 849000000.0,
-      "2026-03-31 00:00:00": 904000000.0,
-      "2026-06-30 00:00:00": 982000000.0,
-      "2026-09-30 00:00:00": 1009000000.0
-    },
-    "revenue_qoq_change": 2.74949083503055,
-    "revenue_yoy_change": 12.235817575083425,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.79,
-      "2025-12-31 00:00:00": 1.37,
-      "2026-03-31 00:00:00": 1.27,
-      "2026-06-30 00:00:00": 0.12,
-      "2026-09-30 00:00:00": 1.25
-    },
-    "eps_qoq_change": 941.6666666666666,
-    "eps_yoy_change": 58.22784810126581,
-    "gross_margin": 20.22,
-    "margin_change": 1.48,
-    "operating_margin": 11.99,
+    "fetch_date": "2026-12-17T01:58:49.646804",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 584000000.0
     },
     "inventory_qoq_change": 3.18,
-    "inventory_to_sales_ratio": 0.579,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -67,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 137.83783783783784,
     "free_cash_flow_yoy_change": -43.225806451612904,
-    "free_cash_flow_margin": 8.721506442021804,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -112,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:09.550410",
-  "extended_fetched_at": "2026-11-27T03:46:09.550410"
+  "fetched_at": "2026-12-17T01:58:49.688170",
+  "extended_fetched_at": "2026-12-17T01:58:49.688170"
 }

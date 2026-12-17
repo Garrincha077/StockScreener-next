@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "PODD",
-    "fetch_date": "2026-11-27T03:47:56.610564",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 706300000.0,
-      "2025-12-31 00:00:00": 783800000.0,
-      "2026-03-31 00:00:00": 761700000.0,
-      "2026-06-30 00:00:00": 801700000.0,
-      "2026-09-30 00:00:00": 842000000.0
-    },
-    "revenue_qoq_change": 5.0268180117250845,
-    "revenue_yoy_change": 19.21279909386946,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1.24,
-      "2025-12-31 00:00:00": 1.44,
-      "2026-03-31 00:00:00": 1.3,
-      "2026-06-30 00:00:00": 1.37,
-      "2026-09-30 00:00:00": 2.03
-    },
-    "eps_qoq_change": 48.1751824817518,
-    "eps_yoy_change": 63.709677419354826,
-    "gross_margin": 75.07,
-    "margin_change": 4.9,
-    "operating_margin": 22.54,
+    "fetch_date": "2026-12-17T02:12:58.575638",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 552100000.0
     },
     "inventory_qoq_change": 13.88,
-    "inventory_to_sales_ratio": 0.656,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 20.54794520547945,
     "free_cash_flow_yoy_change": -34.883720930232556,
-    "free_cash_flow_margin": 7.315914489311163,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:56.642559",
-  "extended_fetched_at": "2026-11-27T03:47:56.642559"
+  "fetched_at": "2026-12-17T02:12:58.613921",
+  "extended_fetched_at": "2026-12-17T02:12:58.613921"
 }

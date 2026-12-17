@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "USNA",
-    "fetch_date": "2026-12-05T03:22:37.958100",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 213670000.0,
-      "2025-12-31 00:00:00": 226200000.0,
-      "2026-03-31 00:00:00": 250218000.0,
-      "2026-06-30 00:00:00": 223273000.0,
-      "2026-09-30 00:00:00": 205885000.0
-    },
-    "revenue_qoq_change": -7.787775503531551,
-    "revenue_yoy_change": -3.643468900641176,
-    "gross_margin": 76.34,
-    "margin_change": -2.01,
-    "operating_margin": -0.7,
+    "fetch_date": "2026-12-17T02:18:30.065772",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 90781000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 84082000.0
     },
     "inventory_qoq_change": -2.62,
-    "inventory_to_sales_ratio": 0.408,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -58.128347550089266,
     "free_cash_flow_yoy_change": 263.6557472378368,
-    "free_cash_flow_margin": 4.100832989290137,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 145349000.0,
@@ -98,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:37.999852",
-  "extended_fetched_at": "2026-12-05T03:22:37.999852"
+  "fetched_at": "2026-12-17T02:18:30.105694",
+  "extended_fetched_at": "2026-12-17T02:18:30.105694"
 }

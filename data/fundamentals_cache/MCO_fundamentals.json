@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "MCO",
-    "fetch_date": "2026-12-05T03:14:11.442503",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 2007000000.0,
-      "2025-12-31 00:00:00": 1889000000.0,
-      "2026-03-31 00:00:00": 2079000000.0,
-      "2026-06-30 00:00:00": 2185000000.0,
-      "2026-09-30 00:00:00": 2023000000.0
-    },
-    "revenue_qoq_change": -7.414187643020595,
-    "revenue_yoy_change": 0.7972097658196312,
-    "gross_margin": 74.1,
-    "margin_change": -2.2,
-    "operating_margin": 46.12,
+    "fetch_date": "2026-12-17T02:09:06.175977",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -2.9069767441860463,
     "free_cash_flow_yoy_change": 1.5197568389057752,
-    "free_cash_flow_margin": 33.02026693030153,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -89,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:11.484591",
-  "extended_fetched_at": "2026-12-05T03:14:11.484591"
+  "fetched_at": "2026-12-17T02:09:06.217170",
+  "extended_fetched_at": "2026-12-17T02:09:06.217170"
 }

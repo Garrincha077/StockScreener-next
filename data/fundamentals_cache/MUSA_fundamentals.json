@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MUSA",
-    "fetch_date": "2026-12-05T03:15:16.443585",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 5110000000.0,
-      "2025-12-31 00:00:00": 4743600000.0,
-      "2026-03-31 00:00:00": 4819300000.0,
-      "2026-06-30 00:00:00": 6806100000.0,
-      "2026-09-30 00:00:00": 6889700000.0
-    },
-    "revenue_qoq_change": 1.2283098984734282,
-    "revenue_yoy_change": 34.82778864970646,
-    "gross_margin": 10.36,
-    "margin_change": -0.6,
-    "operating_margin": 3.78,
+    "fetch_date": "2026-12-17T02:10:14.297154",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 397800000.0
     },
     "inventory_qoq_change": -4.7,
-    "inventory_to_sales_ratio": 0.058,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 57.09651257096513,
     "free_cash_flow_yoy_change": 186.1152141802068,
-    "free_cash_flow_margin": 2.811443168788191,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:16.484275",
-  "extended_fetched_at": "2026-12-05T03:15:16.484275"
+  "fetched_at": "2026-12-17T02:10:14.335742",
+  "extended_fetched_at": "2026-12-17T02:10:14.335742"
 }

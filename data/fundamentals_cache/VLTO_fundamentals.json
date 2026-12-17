@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "VLTO",
-    "fetch_date": "2026-12-05T03:22:56.515091",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1404000000.0,
-      "2025-12-31 00:00:00": 1396000000.0,
-      "2026-03-31 00:00:00": 1422000000.0,
-      "2026-06-30 00:00:00": 1474000000.0,
-      "2026-09-30 00:00:00": 1509000000.0
-    },
-    "revenue_qoq_change": 2.37449118046133,
-    "revenue_yoy_change": 7.478632478632479,
-    "gross_margin": 60.17,
-    "margin_change": -1.02,
-    "operating_margin": 19.75,
+    "fetch_date": "2026-12-17T02:18:52.285441",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 340000000.0,
       "2025-12-31 00:00:00": 307000000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 340000000.0
     },
     "inventory_qoq_change": 1.19,
-    "inventory_to_sales_ratio": 0.225,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -7.317073170731707,
     "free_cash_flow_yoy_change": 17.829457364341085,
-    "free_cash_flow_margin": 20.14579191517561,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 1775000000.0,
       "2025-12-31 00:00:00": 2031000000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:56.551540",
-  "extended_fetched_at": "2026-12-05T03:22:56.551540"
+  "fetched_at": "2026-12-17T02:18:52.319719",
+  "extended_fetched_at": "2026-12-17T02:18:52.319719"
 }

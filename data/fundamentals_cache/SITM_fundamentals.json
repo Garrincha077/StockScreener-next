@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SITM",
-    "fetch_date": "2026-12-05T03:20:02.141012",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 83567000.0,
-      "2025-12-31 00:00:00": 113285000.0,
-      "2026-03-31 00:00:00": 113567000.0,
-      "2026-06-30 00:00:00": 157432000.0,
-      "2026-09-30 00:00:00": 298671000.0
-    },
-    "revenue_qoq_change": 89.71428934397073,
-    "revenue_yoy_change": 257.40304187059485,
-    "gross_margin": 51.6,
-    "margin_change": -11.37,
-    "operating_margin": 9.92,
+    "fetch_date": "2026-12-17T02:15:30.877320",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 111356000.0
     },
     "inventory_qoq_change": 7.17,
-    "inventory_to_sales_ratio": 0.373,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -165.86182521671194,
     "free_cash_flow_yoy_change": -167.40405117270788,
-    "free_cash_flow_margin": -5.927257751840654,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:02.179111",
-  "extended_fetched_at": "2026-12-05T03:20:02.179111"
+  "fetched_at": "2026-12-17T02:15:30.913323",
+  "extended_fetched_at": "2026-12-17T02:15:30.913323"
 }

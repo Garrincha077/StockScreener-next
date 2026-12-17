@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "LILAK",
-    "fetch_date": "2026-12-05T03:13:23.663259",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1112500000.0,
-      "2025-12-31 00:00:00": 1159500000.0,
-      "2026-03-31 00:00:00": 1082800000.0,
-      "2026-06-30 00:00:00": 1102600000.0,
-      "2026-09-30 00:00:00": 1117400000.0
-    },
-    "revenue_qoq_change": 1.342281879194631,
-    "revenue_yoy_change": 0.4404494382022472,
-    "gross_margin": 68.61,
-    "margin_change": 0.18,
-    "operating_margin": 17.55,
+    "fetch_date": "2026-12-17T02:08:16.113987",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -53.95833333333333,
     "free_cash_flow_yoy_change": -21.071428571428573,
-    "free_cash_flow_margin": 3.955611240379452,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:23.699718",
-  "extended_fetched_at": "2026-12-05T03:13:23.699718"
+  "fetched_at": "2026-12-17T02:08:16.150215",
+  "extended_fetched_at": "2026-12-17T02:08:16.150215"
 }

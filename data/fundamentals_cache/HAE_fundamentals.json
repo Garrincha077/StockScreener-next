@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HAE",
-    "fetch_date": "2026-12-05T03:10:33.175782",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 327315000.0,
-      "2025-12-31 00:00:00": 338967000.0,
-      "2026-03-31 00:00:00": 346351000.0,
-      "2026-06-30 00:00:00": 339380000.0,
-      "2026-09-30 00:00:00": 357759000.0
-    },
-    "revenue_qoq_change": 5.415463492250574,
-    "revenue_yoy_change": 9.301131937124788,
-    "gross_margin": 61.75,
-    "margin_change": 1.99,
-    "operating_margin": 21.0,
+    "fetch_date": "2026-12-17T02:05:01.904550",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 336206000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 305006000.0
     },
     "inventory_qoq_change": -0.56,
-    "inventory_to_sales_ratio": 0.853,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 155.14780376882723,
     "free_cash_flow_yoy_change": 6.607403226565073,
-    "free_cash_flow_margin": 31.677470028706477,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 296426000.0,
@@ -100,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:33.212432",
-  "extended_fetched_at": "2026-12-05T03:10:33.212432"
+  "fetched_at": "2026-12-17T02:05:01.939775",
+  "extended_fetched_at": "2026-12-17T02:05:01.939775"
 }

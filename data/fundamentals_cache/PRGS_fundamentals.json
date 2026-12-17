@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "PRGS",
-    "fetch_date": "2026-12-05T03:17:56.742550",
-    "quarterly_revenue": {
-      "2025-05-31 00:00:00": NaN,
-      "2025-08-31 00:00:00": 249795000.0,
-      "2025-11-30 00:00:00": 252666000.0,
-      "2026-02-28 00:00:00": 247799000.0,
-      "2026-05-31 00:00:00": 253465000.0,
-      "2026-08-31 00:00:00": 246005000.0
-    },
-    "revenue_qoq_change": -2.943207148916024,
-    "revenue_yoy_change": -1.51724414019496,
-    "gross_margin": 82.74,
-    "margin_change": 0.44,
-    "operating_margin": 21.98,
+    "fetch_date": "2026-12-17T02:13:11.793280",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 12.138022423447183,
     "free_cash_flow_yoy_change": 19.23581660703679,
-    "free_cash_flow_margin": 35.08709172577793,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 99008000.0,
@@ -87,6 +74,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:56.785914",
-  "extended_fetched_at": "2026-12-05T03:17:56.785914"
+  "fetched_at": "2026-12-17T02:13:11.834269",
+  "extended_fetched_at": "2026-12-17T02:13:11.834269"
 }

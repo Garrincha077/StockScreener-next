@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "TTAN",
-    "fetch_date": "2026-12-05T03:22:01.834717",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 242123000.0,
-      "2025-10-31 00:00:00": 249163000.0,
-      "2026-01-31 00:00:00": 253987000.0,
-      "2026-04-30 00:00:00": 268824000.0,
-      "2026-07-31 00:00:00": 292756000.0
-    },
-    "revenue_qoq_change": 8.902478945332263,
-    "revenue_yoy_change": 20.912098396269666,
-    "gross_margin": 71.41,
-    "margin_change": -0.67,
-    "operating_margin": -9.41,
+    "fetch_date": "2026-12-17T02:17:51.506727",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 626.670146137787,
     "free_cash_flow_yoy_change": 47.09912536443149,
-    "free_cash_flow_margin": 17.234488789298936,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 471485000.0,
@@ -87,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:01.875435",
-  "extended_fetched_at": "2026-12-05T03:22:01.875435"
+  "fetched_at": "2026-12-17T02:17:51.545342",
+  "extended_fetched_at": "2026-12-17T02:17:51.545342"
 }

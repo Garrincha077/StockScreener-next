@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "FWRG",
-    "fetch_date": "2026-12-05T03:09:40.874266",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 316022000.0,
-      "2025-12-31 00:00:00": 316352000.0,
-      "2026-03-31 00:00:00": 330959000.0,
-      "2026-06-30 00:00:00": 354672000.0,
-      "2026-09-30 00:00:00": 349861000.0
-    },
-    "revenue_qoq_change": -1.3564645644426399,
-    "revenue_yoy_change": 10.707798824132498,
-    "gross_margin": 20.15,
-    "margin_change": 0.65,
-    "operating_margin": 3.58,
+    "fetch_date": "2026-12-17T02:03:59.736949",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 7299000.0
     },
     "inventory_qoq_change": -6.44,
-    "inventory_to_sales_ratio": 0.021,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 137.72720555637653,
     "free_cash_flow_yoy_change": 2.943548387096774,
-    "free_cash_flow_margin": 1.4594367477369583,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:40.915324",
-  "extended_fetched_at": "2026-12-05T03:09:40.915324"
+  "fetched_at": "2026-12-17T02:03:59.775940",
+  "extended_fetched_at": "2026-12-17T02:03:59.775940"
 }

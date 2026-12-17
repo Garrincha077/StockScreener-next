@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "LAD",
-    "fetch_date": "2026-12-05T03:13:05.420519",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 9675800000.0,
-      "2025-12-31 00:00:00": 9197800000.0,
-      "2026-03-31 00:00:00": 9271400000.0,
-      "2026-06-30 00:00:00": 9791300000.0,
-      "2026-09-30 00:00:00": 9946700000.0
-    },
-    "revenue_qoq_change": 1.587123262488127,
-    "revenue_yoy_change": 2.799768494594762,
-    "gross_margin": 15.04,
-    "margin_change": -0.26,
-    "operating_margin": 3.53,
+    "fetch_date": "2026-12-17T02:07:55.735830",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 5941700000.0,
       "2025-12-31 00:00:00": 6119600000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 6624300000.0
     },
     "inventory_qoq_change": 1.65,
-    "inventory_to_sales_ratio": 0.666,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -6.311475409836066,
     "free_cash_flow_yoy_change": 37.433671008200676,
-    "free_cash_flow_margin": -1.303950053786683,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 417100000.0,
       "2025-12-31 00:00:00": 341800000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:05.459039",
-  "extended_fetched_at": "2026-12-05T03:13:05.459039"
+  "fetched_at": "2026-12-17T02:07:55.773574",
+  "extended_fetched_at": "2026-12-17T02:07:55.773574"
 }

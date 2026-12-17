@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "WNC",
-    "fetch_date": "2026-12-05T03:23:44.782302",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 381595000.0,
-      "2025-12-31 00:00:00": 321453000.0,
-      "2026-03-31 00:00:00": 303229000.0,
-      "2026-06-30 00:00:00": 417241000.0,
-      "2026-09-30 00:00:00": 476408000.0
-    },
-    "revenue_qoq_change": 14.180533552551164,
-    "revenue_yoy_change": 24.846499561052948,
-    "gross_margin": 3.12,
-    "margin_change": -0.55,
-    "operating_margin": -5.67,
+    "fetch_date": "2026-12-17T02:19:52.131134",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 195329000.0
     },
     "inventory_qoq_change": 1.6,
-    "inventory_to_sales_ratio": 0.41,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": -1427.6547231270358,
     "free_cash_flow_yoy_change": -150.9971973374706,
-    "free_cash_flow_margin": -8.55548185588823,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -103,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:44.826808",
-  "extended_fetched_at": "2026-12-05T03:23:44.826808"
+  "fetched_at": "2026-12-17T02:19:52.173115",
+  "extended_fetched_at": "2026-12-17T02:19:52.173115"
 }

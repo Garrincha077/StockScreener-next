@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "PGC",
-    "fetch_date": "2026-12-05T03:17:30.377827",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 69108000.0,
-      "2025-12-31 00:00:00": 76163000.0,
-      "2026-03-31 00:00:00": 80757000.0,
-      "2026-06-30 00:00:00": 84176000.0,
-      "2026-09-30 00:00:00": 85872000.0
-    },
-    "revenue_qoq_change": 2.014826078692264,
-    "revenue_yoy_change": 24.25768362562945,
+    "fetch_date": "2026-12-17T02:12:39.225367",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -112.83365232244655,
     "free_cash_flow_yoy_change": -118.34117647058824,
-    "free_cash_flow_margin": -7.261971306130054,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:30.413630",
-  "extended_fetched_at": "2026-12-05T03:17:30.413630"
+  "fetched_at": "2026-12-17T02:12:39.260404",
+  "extended_fetched_at": "2026-12-17T02:12:39.260404"
 }

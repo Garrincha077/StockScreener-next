@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "TPL",
-    "fetch_date": "2026-12-05T03:21:46.444772",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 203085000.0,
-      "2025-12-31 00:00:00": 211579000.0,
-      "2026-03-31 00:00:00": 236818000.0,
-      "2026-06-30 00:00:00": 246059000.0,
-      "2026-09-30 00:00:00": 273390000.0
-    },
-    "revenue_qoq_change": 11.107498608057417,
-    "revenue_yoy_change": 34.618509491099786,
-    "gross_margin": 86.59,
-    "margin_change": -1.94,
-    "operating_margin": 76.0,
+    "fetch_date": "2026-12-17T02:17:32.734076",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 18.14696104790538,
     "free_cash_flow_yoy_change": 31.17247869657601,
-    "free_cash_flow_margin": 65.25805625662973,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:46.482545",
-  "extended_fetched_at": "2026-12-05T03:21:46.482545"
+  "fetched_at": "2026-12-17T02:17:32.770182",
+  "extended_fetched_at": "2026-12-17T02:17:32.770182"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "JAKK",
-    "fetch_date": "2026-12-05T03:12:15.554403",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 211210000.0,
-      "2025-12-31 00:00:00": 127114000.0,
-      "2026-03-31 00:00:00": 106676000.0,
-      "2026-06-30 00:00:00": 139238000.0,
-      "2026-09-30 00:00:00": 254222000.0
-    },
-    "revenue_qoq_change": 82.58090463810167,
-    "revenue_yoy_change": 20.364566071682212,
-    "gross_margin": 32.06,
-    "margin_change": -0.23,
-    "operating_margin": 14.7,
+    "fetch_date": "2026-12-17T02:06:59.681618",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 63770000.0
     },
     "inventory_qoq_change": 9.44,
-    "inventory_to_sales_ratio": 0.251,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -7254.658385093168,
     "free_cash_flow_yoy_change": 2.9585313882970006,
-    "free_cash_flow_margin": -4.657740085437138,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:15.596074",
-  "extended_fetched_at": "2026-12-05T03:12:15.596074"
+  "fetched_at": "2026-12-17T02:06:59.722148",
+  "extended_fetched_at": "2026-12-17T02:06:59.722148"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CRL",
-    "fetch_date": "2026-12-05T03:06:25.386853",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1004852000.0,
-      "2025-12-31 00:00:00": 994227000.0,
-      "2026-03-31 00:00:00": 995830000.0,
-      "2026-06-30 00:00:00": 1004078000.0,
-      "2026-09-30 00:00:00": 982732000.0
-    },
-    "revenue_qoq_change": -2.125930455602055,
-    "revenue_yoy_change": -2.2013191992452623,
-    "gross_margin": 36.42,
-    "margin_change": 0.23,
-    "operating_margin": 20.62,
+    "fetch_date": "2026-12-17T02:00:21.248041",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 319638000.0
     },
     "inventory_qoq_change": -7.69,
-    "inventory_to_sales_ratio": 0.325,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 39.466424438164445,
     "free_cash_flow_yoy_change": 16.285919459623216,
-    "free_cash_flow_margin": 21.091711677242625,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -101,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:25.426359",
-  "extended_fetched_at": "2026-12-05T03:06:25.426359"
+  "fetched_at": "2026-12-17T02:00:21.286659",
+  "extended_fetched_at": "2026-12-17T02:00:21.286659"
 }

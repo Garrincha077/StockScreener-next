@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "GEF",
-    "fetch_date": "2026-12-05T03:09:52.051361",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 1134700000.0,
-      "2025-12-31 00:00:00": 994800000.0,
-      "2026-03-31 00:00:00": 1072800000.0,
-      "2026-06-30 00:00:00": 1165600000.0,
-      "2026-09-30 00:00:00": 1143600000.0
-    },
-    "revenue_qoq_change": -1.887439945092656,
-    "revenue_yoy_change": 0.7843482858905437,
-    "gross_margin": 22.26,
-    "margin_change": -1.12,
-    "operating_margin": 8.83,
+    "fetch_date": "2026-12-17T02:04:12.884572",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 333000000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 383500000.0
     },
     "inventory_qoq_change": 1.03,
-    "inventory_to_sales_ratio": 0.335,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 45.41751527494908,
     "free_cash_flow_yoy_change": -54.46428571428571,
-    "free_cash_flow_margin": 6.243441762854145,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 285200000.0,
@@ -100,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:52.096878",
-  "extended_fetched_at": "2026-12-05T03:09:52.096878"
+  "fetched_at": "2026-12-17T02:04:12.926952",
+  "extended_fetched_at": "2026-12-17T02:04:12.926952"
 }

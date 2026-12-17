@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "PFLT",
-    "fetch_date": "2026-12-05T03:17:27.065134",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 24594000.0,
-      "2025-09-30 00:00:00": 20792000.0,
-      "2025-12-31 00:00:00": -1391000.0,
-      "2026-03-31 00:00:00": 33652000.0,
-      "2026-06-30 00:00:00": 8959000.0
-    },
-    "revenue_qoq_change": -73.37751099488887,
-    "revenue_yoy_change": -63.57241603643165,
+    "fetch_date": "2026-12-17T02:12:36.218094",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": 325.1966234301009,
     "free_cash_flow_yoy_change": 392.800431010038,
-    "free_cash_flow_margin": 1152.5728317892622,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 102730000.0,
@@ -74,6 +64,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:27.087269",
-  "extended_fetched_at": "2026-12-05T03:17:27.087269"
+  "fetched_at": "2026-12-17T02:12:36.239160",
+  "extended_fetched_at": "2026-12-17T02:12:36.239160"
 }

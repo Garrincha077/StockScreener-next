@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "FTRE",
-    "fetch_date": "2026-12-05T03:09:35.354136",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 701300000.0,
-      "2025-12-31 00:00:00": 660500000.0,
-      "2026-03-31 00:00:00": 636500000.0,
-      "2026-06-30 00:00:00": 678200000.0,
-      "2026-09-30 00:00:00": 691500000.0
-    },
-    "revenue_qoq_change": 1.961073429666765,
-    "revenue_yoy_change": -1.3974048196207045,
-    "gross_margin": 20.17,
-    "margin_change": -0.35,
-    "operating_margin": 2.27,
+    "fetch_date": "2026-12-17T02:03:54.189538",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 163.81909547738692,
     "free_cash_flow_yoy_change": -33.9622641509434,
-    "free_cash_flow_margin": 7.592190889370933,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 131300000.0,
@@ -92,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:35.394401",
-  "extended_fetched_at": "2026-12-05T03:09:35.394401"
+  "fetched_at": "2026-12-17T02:03:54.227990",
+  "extended_fetched_at": "2026-12-17T02:03:54.227990"
 }

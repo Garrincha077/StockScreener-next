@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "IA",
-    "fetch_date": "2026-11-27T03:47:07.160395",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 24144832.0,
-      "2025-09-30 00:00:00": 22247114.0,
-      "2025-12-31 00:00:00": 21807083.0,
-      "2026-03-31 00:00:00": 22365029.0,
-      "2026-06-30 00:00:00": 26731981.0
-    },
-    "revenue_qoq_change": 19.525805220283864,
-    "revenue_yoy_change": 10.715125290579781,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 0.14,
-      "2025-09-30 00:00:00": 0.39,
-      "2025-12-31 00:00:00": 0.22,
-      "2026-03-31 00:00:00": 0.19,
-      "2026-06-30 00:00:00": 0.25
-    },
-    "eps_qoq_change": 31.57894736842105,
-    "eps_yoy_change": 78.57142857142856,
-    "gross_margin": 51.65,
-    "margin_change": 0.52,
-    "operating_margin": 22.55,
+    "fetch_date": "2026-12-17T02:06:04.034001",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 20722664.0,
@@ -32,7 +11,6 @@
       "2026-06-30 00:00:00": 32084294.0
     },
     "inventory_qoq_change": 14.31,
-    "inventory_to_sales_ratio": 1.2,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -64,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 591.9658027374006,
     "free_cash_flow_yoy_change": 31.12773425278132,
-    "free_cash_flow_margin": 17.261287145161443,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 601759.0,
@@ -105,6 +83,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:07.188022",
-  "extended_fetched_at": "2026-11-27T03:47:07.188022"
+  "fetched_at": "2026-12-17T02:06:04.069023",
+  "extended_fetched_at": "2026-12-17T02:06:04.069023"
 }

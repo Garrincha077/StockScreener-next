@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "LKFN",
-    "fetch_date": "2026-12-05T03:13:26.750582",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 69027000.0,
-      "2025-12-31 00:00:00": 69796000.0,
-      "2026-03-31 00:00:00": 69706000.0,
-      "2026-06-30 00:00:00": 70873000.0,
-      "2026-09-30 00:00:00": 72995000.0
-    },
-    "revenue_qoq_change": 2.994088016593061,
-    "revenue_yoy_change": 5.7484752343285965,
+    "fetch_date": "2026-12-17T02:08:19.802550",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 109.74334849197638,
     "free_cash_flow_yoy_change": 29.201146279421707,
-    "free_cash_flow_margin": 54.97088841701486,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:26.784711",
-  "extended_fetched_at": "2026-12-05T03:13:26.784711"
+  "fetched_at": "2026-12-17T02:08:19.836237",
+  "extended_fetched_at": "2026-12-17T02:08:19.836237"
 }

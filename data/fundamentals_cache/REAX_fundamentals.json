@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "REAX",
-    "fetch_date": "2026-12-05T03:18:34.935896",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 568549000.0,
-      "2025-12-31 00:00:00": 505139000.0,
-      "2026-03-31 00:00:00": 465551000.0,
-      "2026-06-30 00:00:00": 700575000.0,
-      "2026-09-30 00:00:00": 727928000.0
-    },
-    "revenue_qoq_change": 3.9043642722049743,
-    "revenue_yoy_change": 28.032588220188586,
-    "gross_margin": 11.23,
-    "margin_change": 2.92,
-    "operating_margin": -2.67,
+    "fetch_date": "2026-12-17T02:13:58.539700",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -219.43212444029453,
     "free_cash_flow_yoy_change": -1093.6440677966102,
-    "free_cash_flow_margin": -7.7315338879669415,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:34.979935",
-  "extended_fetched_at": "2026-12-05T03:18:34.979935"
+  "fetched_at": "2026-12-17T02:13:58.581013",
+  "extended_fetched_at": "2026-12-17T02:13:58.581013"
 }

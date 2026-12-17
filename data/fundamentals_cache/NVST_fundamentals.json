@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "NVST",
-    "fetch_date": "2026-12-05T03:16:11.493412",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 669900000.0,
-      "2025-12-31 00:00:00": 750600000.0,
-      "2026-03-31 00:00:00": 705500000.0,
-      "2026-06-30 00:00:00": 730500000.0,
-      "2026-09-30 00:00:00": 691500000.0
-    },
-    "revenue_qoq_change": -5.338809034907597,
-    "revenue_yoy_change": 3.2243618450515004,
-    "gross_margin": 57.93,
-    "margin_change": 2.22,
-    "operating_margin": 12.6,
+    "fetch_date": "2026-12-17T02:11:12.480910",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 285200000.0
     },
     "inventory_qoq_change": -1.96,
-    "inventory_to_sales_ratio": 0.412,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -40.74784276126558,
     "free_cash_flow_yoy_change": -8.98379970544919,
-    "free_cash_flow_margin": 8.93709327548807,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:11.537925",
-  "extended_fetched_at": "2026-12-05T03:16:11.537925"
+  "fetched_at": "2026-12-17T02:11:12.523426",
+  "extended_fetched_at": "2026-12-17T02:11:12.523426"
 }

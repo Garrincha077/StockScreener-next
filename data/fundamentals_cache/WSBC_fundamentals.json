@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "WSBC",
-    "fetch_date": "2026-12-05T03:23:48.642813",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 260056000.0,
-      "2025-12-31 00:00:00": 262550000.0,
-      "2026-03-31 00:00:00": 255721000.0,
-      "2026-06-30 00:00:00": 273657000.0,
-      "2026-09-30 00:00:00": 270801000.0
-    },
-    "revenue_qoq_change": -1.0436422236595446,
-    "revenue_yoy_change": 4.131802381025626,
+    "fetch_date": "2026-12-17T02:19:55.877291",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 32.396918286266505,
     "free_cash_flow_yoy_change": -14.147576939144965,
-    "free_cash_flow_margin": 36.42564096882951,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:48.674341",
-  "extended_fetched_at": "2026-12-05T03:23:48.674341"
+  "fetched_at": "2026-12-17T02:19:55.907182",
+  "extended_fetched_at": "2026-12-17T02:19:55.907182"
 }

@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "RWAY",
-    "fetch_date": "2026-12-05T03:19:15.923186",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 11644000.0,
-      "2025-12-31 00:00:00": 10386000.0,
-      "2026-03-31 00:00:00": -30006000.0,
-      "2026-06-30 00:00:00": 30494000.0,
-      "2026-09-30 00:00:00": 14792000.0
-    },
-    "revenue_qoq_change": -51.49209680592903,
-    "revenue_yoy_change": 27.03538302988664,
+    "fetch_date": "2026-12-17T02:14:40.734496",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 177.3066869738819,
     "free_cash_flow_yoy_change": 62.57533950116323,
-    "free_cash_flow_margin": 1015.7111952406707,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:15.945732",
-  "extended_fetched_at": "2026-12-05T03:19:15.945732"
+  "fetched_at": "2026-12-17T02:14:40.756099",
+  "extended_fetched_at": "2026-12-17T02:14:40.756099"
 }

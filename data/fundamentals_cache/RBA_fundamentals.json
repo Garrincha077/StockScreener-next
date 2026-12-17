@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "RBA",
-    "fetch_date": "2026-12-05T03:18:25.239957",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1092700000.0,
-      "2025-12-31 00:00:00": 1203400000.0,
-      "2026-03-31 00:00:00": 1234600000.0,
-      "2026-06-30 00:00:00": 1317100000.0,
-      "2026-09-30 00:00:00": 1274400000.0
-    },
-    "revenue_qoq_change": -3.2419709968871,
-    "revenue_yoy_change": 16.62853482200055,
-    "gross_margin": 44.57,
-    "margin_change": 0.94,
-    "operating_margin": 17.51,
+    "fetch_date": "2026-12-17T02:13:46.130191",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 120900000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 189700000.0
     },
     "inventory_qoq_change": 37.56,
-    "inventory_to_sales_ratio": 0.149,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 348.7870619946092,
     "free_cash_flow_yoy_change": 5.047318611987381,
-    "free_cash_flow_margin": 13.064971751412429,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 674700000.0,
@@ -102,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:25.287117",
-  "extended_fetched_at": "2026-12-05T03:18:25.287117"
+  "fetched_at": "2026-12-17T02:13:46.175611",
+  "extended_fetched_at": "2026-12-17T02:13:46.175611"
 }

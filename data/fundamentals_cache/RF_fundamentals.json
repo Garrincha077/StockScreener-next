@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "RF",
-    "fetch_date": "2026-12-05T03:18:41.928123",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1916000000.0,
-      "2025-12-31 00:00:00": 1921000000.0,
-      "2026-03-31 00:00:00": 1873000000.0,
-      "2026-06-30 00:00:00": 1907000000.0,
-      "2026-09-30 00:00:00": 1973000000.0
-    },
-    "revenue_qoq_change": 3.46093340325118,
-    "revenue_yoy_change": 2.9749478079331944,
+    "fetch_date": "2026-12-17T02:14:06.061507",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -151.12359550561797,
     "free_cash_flow_yoy_change": -121.33645955451348,
-    "free_cash_flow_margin": -9.224531170805879,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:41.960943",
-  "extended_fetched_at": "2026-12-05T03:18:41.960943"
+  "fetched_at": "2026-12-17T02:14:06.092595",
+  "extended_fetched_at": "2026-12-17T02:14:06.092595"
 }

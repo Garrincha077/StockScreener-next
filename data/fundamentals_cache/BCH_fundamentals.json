@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "BCH",
-    "fetch_date": "2026-12-05T03:03:48.973928",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 756177000000.0,
-      "2025-09-30 00:00:00": 717031000000.0,
-      "2025-12-31 00:00:00": 760665000000.0,
-      "2026-03-31 00:00:00": 745990000000.0,
-      "2026-09-30 00:00:00": 742883000000.0
-    },
-    "revenue_qoq_change": -0.41649351867987505,
-    "revenue_yoy_change": -1.758054000584519,
+    "fetch_date": "2026-12-17T01:57:24.667214",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 318.19630761057243,
     "free_cash_flow_yoy_change": -4.914259254724479,
-    "free_cash_flow_margin": 57.49599869696843,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 3159932000000.0,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:49.014288",
-  "extended_fetched_at": "2026-12-05T03:03:49.014288"
+  "fetched_at": "2026-12-17T01:57:24.706236",
+  "extended_fetched_at": "2026-12-17T01:57:24.706236"
 }

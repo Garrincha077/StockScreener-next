@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "UTI",
-    "fetch_date": "2026-11-27T03:48:40.589208",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 204298000.0,
-      "2025-09-30 00:00:00": 222442000.0,
-      "2025-12-31 00:00:00": 220844000.0,
-      "2026-03-31 00:00:00": 221402000.0,
-      "2026-06-30 00:00:00": 218907000.0,
-      "2026-09-30 00:00:00": NaN
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": null,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.34,
-      "2025-12-31 00:00:00": 0.23,
-      "2026-03-31 00:00:00": 0.01,
-      "2026-06-30 00:00:00": 0.04,
-      "2026-09-30 00:00:00": 0.32
-    },
-    "eps_qoq_change": 700.0000000000001,
-    "eps_yoy_change": -5.8823529411764754,
-    "gross_margin": NaN,
-    "margin_change": NaN,
-    "operating_margin": NaN,
+    "fetch_date": "2026-12-17T02:18:31.590261",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 22.38614261073801,
     "free_cash_flow_yoy_change": -408.924919661116,
-    "free_cash_flow_margin": -9.661180318582776,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 117834000.0,
@@ -96,10 +71,9 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30",
-      "2026-09-30"
+      "2026-06-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:48:40.625918",
-  "extended_fetched_at": "2026-11-27T03:48:40.625918"
+  "fetched_at": "2026-12-17T02:18:31.631307",
+  "extended_fetched_at": "2026-12-17T02:18:31.631307"
 }

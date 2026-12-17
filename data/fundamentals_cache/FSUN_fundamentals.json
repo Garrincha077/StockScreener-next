@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FSUN",
-    "fetch_date": "2026-12-05T03:09:32.204235",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 107286000.0,
-      "2025-12-31 00:00:00": 99972000.0,
-      "2026-03-31 00:00:00": 109954000.0,
-      "2026-06-30 00:00:00": 181401000.0,
-      "2026-09-30 00:00:00": 176921000.0
-    },
-    "revenue_qoq_change": -2.4696666501287203,
-    "revenue_yoy_change": 64.90595231437466,
+    "fetch_date": "2026-12-17T02:03:50.291579",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -95.62161511177997,
     "free_cash_flow_yoy_change": 1.5392692146157076,
-    "free_cash_flow_margin": 27.33027735542983,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:32.238624",
-  "extended_fetched_at": "2026-12-05T03:09:32.238624"
+  "fetched_at": "2026-12-17T02:03:50.325318",
+  "extended_fetched_at": "2026-12-17T02:03:50.325318"
 }

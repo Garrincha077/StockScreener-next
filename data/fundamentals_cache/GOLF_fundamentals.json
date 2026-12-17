@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "GOLF",
-    "fetch_date": "2026-12-05T03:10:17.403895",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 657658000.0,
-      "2025-12-31 00:00:00": 477224000.0,
-      "2026-03-31 00:00:00": 752975000.0,
-      "2026-06-30 00:00:00": 819951000.0,
-      "2026-09-30 00:00:00": 649230000.0
-    },
-    "revenue_qoq_change": -20.820878320777705,
-    "revenue_yoy_change": -1.2815171411280635,
-    "gross_margin": 49.59,
-    "margin_change": -4.78,
-    "operating_margin": 12.37,
+    "fetch_date": "2026-12-17T02:04:40.158449",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 572481000.0
     },
     "inventory_qoq_change": 7.57,
-    "inventory_to_sales_ratio": 0.882,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -17.871902156420987,
     "free_cash_flow_yoy_change": 39.79474068663258,
-    "free_cash_flow_margin": 29.47784298322628,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:17.444299",
-  "extended_fetched_at": "2026-12-05T03:10:17.444299"
+  "fetched_at": "2026-12-17T02:04:40.196829",
+  "extended_fetched_at": "2026-12-17T02:04:40.196829"
 }

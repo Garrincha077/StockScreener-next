@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "LEVI",
-    "fetch_date": "2026-12-05T03:13:16.041706",
-    "quarterly_revenue": {
-      "2025-08-31 00:00:00": 1543400000.0,
-      "2025-11-30 00:00:00": 1765800000.0,
-      "2026-02-28 00:00:00": 1742500000.0,
-      "2026-05-31 00:00:00": 1562000000.0,
-      "2026-08-31 00:00:00": 1609700000.0
-    },
-    "revenue_qoq_change": 3.0537772087067863,
-    "revenue_yoy_change": 4.295710768433329,
-    "gross_margin": 66.21,
-    "margin_change": 3.53,
-    "operating_margin": 14.28,
+    "fetch_date": "2026-12-17T02:08:06.624848",
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 1286300000.0,
@@ -23,7 +11,6 @@
       "2026-08-31 00:00:00": 1253600000.0
     },
     "inventory_qoq_change": 8.29,
-    "inventory_to_sales_ratio": 0.779,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -80.81420528367259,
     "free_cash_flow_yoy_change": 212.43654822335026,
-    "free_cash_flow_margin": 2.75206560228614,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 707500000.0,
@@ -96,6 +83,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:16.079625",
-  "extended_fetched_at": "2026-12-05T03:13:16.079625"
+  "fetched_at": "2026-12-17T02:08:06.661651",
+  "extended_fetched_at": "2026-12-17T02:08:06.661651"
 }

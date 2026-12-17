@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SEIC",
-    "fetch_date": "2026-12-05T03:19:42.857546",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 578511000.0,
-      "2025-12-31 00:00:00": 607925000.0,
-      "2026-03-31 00:00:00": 622183000.0,
-      "2026-06-30 00:00:00": 641617000.0,
-      "2026-09-30 00:00:00": 662043000.0
-    },
-    "revenue_qoq_change": 3.1835191399230385,
-    "revenue_yoy_change": 14.439137717346776,
-    "gross_margin": 56.02,
-    "margin_change": -0.73,
-    "operating_margin": 29.91,
+    "fetch_date": "2026-12-17T02:15:10.455200",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 81.24031007751938,
     "free_cash_flow_yoy_change": -8.6054257295089,
-    "free_cash_flow_margin": 30.547411572964293,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:42.904263",
-  "extended_fetched_at": "2026-12-05T03:19:42.904263"
+  "fetched_at": "2026-12-17T02:15:10.500101",
+  "extended_fetched_at": "2026-12-17T02:15:10.500101"
 }

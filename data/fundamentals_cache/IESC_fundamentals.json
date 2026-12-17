@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "IESC",
-    "fetch_date": "2026-11-27T03:47:08.932527",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 897803000.0,
-      "2025-12-31 00:00:00": 870958000.0,
-      "2026-03-31 00:00:00": 974284000.0,
-      "2026-06-30 00:00:00": 1242697000.0,
-      "2026-09-30 00:00:00": 1389976000.0
-    },
-    "revenue_qoq_change": 11.85156156327729,
-    "revenue_yoy_change": 54.81970989181369,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": 1.905,
-      "2025-09-30 00:00:00": 2.495,
-      "2025-12-31 00:00:00": 2.255,
-      "2026-03-31 00:00:00": 2.72,
-      "2026-06-30 00:00:00": 3.785,
-      "2026-09-30 00:00:00": NaN
-    },
-    "eps_qoq_change": null,
-    "eps_yoy_change": null,
-    "gross_margin": 26.9,
-    "margin_change": -0.52,
-    "operating_margin": 15.54,
+    "fetch_date": "2026-12-17T02:06:17.531826",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 138490000.0
     },
     "inventory_qoq_change": 3.66,
-    "inventory_to_sales_ratio": 0.1,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -67,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 33.31870405492249,
     "free_cash_flow_yoy_change": null,
-    "free_cash_flow_margin": 6.119242346630446,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -112,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:08.966319",
-  "extended_fetched_at": "2026-11-27T03:47:08.966319"
+  "fetched_at": "2026-12-17T02:06:17.572530",
+  "extended_fetched_at": "2026-12-17T02:06:17.572530"
 }

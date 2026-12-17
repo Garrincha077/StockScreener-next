@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ALNT",
-    "fetch_date": "2026-12-05T03:02:18.826562",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 138743000.0,
-      "2025-12-31 00:00:00": 143354000.0,
-      "2026-03-31 00:00:00": 138915000.0,
-      "2026-06-30 00:00:00": 153770000.0,
-      "2026-09-30 00:00:00": 164399000.0
-    },
-    "revenue_qoq_change": 6.912271574429342,
-    "revenue_yoy_change": 18.491743727611485,
-    "gross_margin": 36.61,
-    "margin_change": 1.76,
-    "operating_margin": 13.57,
+    "fetch_date": "2026-12-17T01:55:41.724993",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 126966000.0
     },
     "inventory_qoq_change": 7.68,
-    "inventory_to_sales_ratio": 0.772,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -117.81926646045073,
     "free_cash_flow_yoy_change": -158.02158273381295,
-    "free_cash_flow_margin": -0.9811495203742115,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:18.864981",
-  "extended_fetched_at": "2026-12-05T03:02:18.864981"
+  "fetched_at": "2026-12-17T01:55:41.761616",
+  "extended_fetched_at": "2026-12-17T01:55:41.761616"
 }

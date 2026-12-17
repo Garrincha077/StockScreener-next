@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "EGBN",
-    "fetch_date": "2026-12-05T03:08:01.181867",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 70654000.0,
-      "2025-12-31 00:00:00": 80495000.0,
-      "2026-03-31 00:00:00": 76402000.0,
-      "2026-06-30 00:00:00": 73109000.0,
-      "2026-09-30 00:00:00": 70873000.0
-    },
-    "revenue_qoq_change": -3.0584469764324504,
-    "revenue_yoy_change": 0.3099612194638662,
+    "fetch_date": "2026-12-17T02:02:08.080514",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 71.99466988165868,
     "free_cash_flow_yoy_change": 242.47899425105817,
-    "free_cash_flow_margin": 76.49034187913591,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:01.213805",
-  "extended_fetched_at": "2026-12-05T03:08:01.213805"
+  "fetched_at": "2026-12-17T02:02:08.111113",
+  "extended_fetched_at": "2026-12-17T02:02:08.111113"
 }

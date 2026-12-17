@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ITT",
-    "fetch_date": "2026-12-05T03:12:13.011865",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 999100000.0,
-      "2025-12-31 00:00:00": 1054000000.0,
-      "2026-03-31 00:00:00": 1211900000.0,
-      "2026-06-30 00:00:00": 1473100000.0,
-      "2026-09-30 00:00:00": 1440600000.0
-    },
-    "revenue_qoq_change": -2.2062317561604776,
-    "revenue_yoy_change": 44.189770793714345,
-    "gross_margin": 38.21,
-    "margin_change": 3.58,
-    "operating_margin": 15.74,
+    "fetch_date": "2026-12-17T02:06:56.468128",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 658200000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 938400000.0
     },
     "inventory_qoq_change": 0.65,
-    "inventory_to_sales_ratio": 0.651,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 74.93827160493827,
     "free_cash_flow_yoy_change": 94.10958904109589,
-    "free_cash_flow_margin": 19.672358739414133,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 516400000.0,
@@ -94,6 +80,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:13.052392",
-  "extended_fetched_at": "2026-12-05T03:12:13.052392"
+  "fetched_at": "2026-12-17T02:06:56.507636",
+  "extended_fetched_at": "2026-12-17T02:06:56.507636"
 }

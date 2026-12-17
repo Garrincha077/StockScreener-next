@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "SPH",
-    "fetch_date": "2026-12-05T03:20:31.937950",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 260150000.0,
-      "2025-09-30 00:00:00": 211376000.0,
-      "2025-12-31 00:00:00": 370386000.0,
-      "2026-03-31 00:00:00": 551206000.0,
-      "2026-06-30 00:00:00": 261379000.0
-    },
-    "revenue_qoq_change": -52.580523434070024,
-    "revenue_yoy_change": 0.47241975783202,
-    "gross_margin": 61.34,
-    "margin_change": -1.02,
-    "operating_margin": 0.85,
+    "fetch_date": "2026-12-17T02:16:03.748254",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": 60419000.0,
       "2025-09-30 00:00:00": 73726000.0,
@@ -23,7 +10,6 @@
       "2026-06-30 00:00:00": 65925000.0
     },
     "inventory_qoq_change": 3.74,
-    "inventory_to_sales_ratio": 0.252,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -45.892827880045886,
     "free_cash_flow_yoy_change": -38.75196319701223,
-    "free_cash_flow_margin": 18.948347036295953,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 1340000.0,
       "2025-09-30 00:00:00": 405000.0,
@@ -90,6 +76,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:31.969917",
-  "extended_fetched_at": "2026-12-05T03:20:31.969917"
+  "fetched_at": "2026-12-17T02:16:03.778309",
+  "extended_fetched_at": "2026-12-17T02:16:03.778309"
 }

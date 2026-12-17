@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "NSIT",
-    "fetch_date": "2026-12-05T03:16:01.222656",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2003845000.0,
-      "2025-12-31 00:00:00": 2048297000.0,
-      "2026-03-31 00:00:00": 2127986000.0,
-      "2026-06-30 00:00:00": 2399497000.0,
-      "2026-09-30 00:00:00": 2441510000.0
-    },
-    "revenue_qoq_change": 1.750908627933271,
-    "revenue_yoy_change": 21.841260177309124,
-    "gross_margin": 21.43,
-    "margin_change": -0.31,
-    "operating_margin": 3.87,
+    "fetch_date": "2026-12-17T02:11:00.400942",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 267240000.0
     },
     "inventory_qoq_change": 7.81,
-    "inventory_to_sales_ratio": 0.109,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 703.1537581455505,
     "free_cash_flow_yoy_change": -50.2014497813007,
-    "free_cash_flow_margin": 4.966270873352966,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:01.258184",
-  "extended_fetched_at": "2026-12-05T03:16:01.258184"
+  "fetched_at": "2026-12-17T02:11:00.435605",
+  "extended_fetched_at": "2026-12-17T02:11:00.435605"
 }

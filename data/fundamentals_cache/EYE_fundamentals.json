@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "EYE",
-    "fetch_date": "2026-11-27T03:46:37.811943",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 487330000.0,
-      "2025-12-31 00:00:00": 503411000.0,
-      "2026-03-31 00:00:00": 543880000.0,
-      "2026-06-30 00:00:00": 498805000.0,
-      "2026-09-30 00:00:00": 510533000.0
-    },
-    "revenue_qoq_change": 2.351219414400417,
-    "revenue_yoy_change": 4.761250076949911,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.04,
-      "2025-12-31 00:00:00": 0.04,
-      "2026-03-31 00:00:00": 0.38,
-      "2026-06-30 00:00:00": 0.15,
-      "2026-09-30 00:00:00": 0.24
-    },
-    "eps_qoq_change": 60.0,
-    "eps_yoy_change": 499.9999999999999,
-    "gross_margin": 58.85,
-    "margin_change": 0.63,
-    "operating_margin": 6.07,
+    "fetch_date": "2026-12-17T02:02:55.655316",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 123783000.0
     },
     "inventory_qoq_change": 0.97,
-    "inventory_to_sales_ratio": 0.242,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -69,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 450.29106914667045,
     "free_cash_flow_yoy_change": 63.017047707149466,
-    "free_cash_flow_margin": 9.664801295900558,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -114,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:37.843432",
-  "extended_fetched_at": "2026-11-27T03:46:37.843432"
+  "fetched_at": "2026-12-17T02:02:55.694442",
+  "extended_fetched_at": "2026-12-17T02:02:55.694442"
 }

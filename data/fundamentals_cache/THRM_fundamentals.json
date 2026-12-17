@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "THRM",
-    "fetch_date": "2026-12-05T03:21:27.407104",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 386870000.0,
-      "2025-12-31 00:00:00": 382788000.0,
-      "2026-03-31 00:00:00": 393706000.0,
-      "2026-06-30 00:00:00": 416166000.0,
-      "2026-09-30 00:00:00": 405102000.0
-    },
-    "revenue_qoq_change": -2.6585545191101625,
-    "revenue_yoy_change": 4.7126941866776955,
-    "gross_margin": 23.28,
-    "margin_change": 0.11,
-    "operating_margin": 4.74,
+    "fetch_date": "2026-12-17T02:17:12.098010",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 253253000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 263487000.0
     },
     "inventory_qoq_change": 7.75,
-    "inventory_to_sales_ratio": 0.65,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 1815.46738399462,
     "free_cash_flow_yoy_change": -44.71870665742025,
-    "free_cash_flow_margin": 6.296932624376083,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 154250000.0,
@@ -101,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:27.448505",
-  "extended_fetched_at": "2026-12-05T03:21:27.448505"
+  "fetched_at": "2026-12-17T02:17:12.137436",
+  "extended_fetched_at": "2026-12-17T02:17:12.137436"
 }

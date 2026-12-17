@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "TIGO",
-    "fetch_date": "2026-12-05T03:21:29.059990",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1415000000.0,
-      "2025-12-31 00:00:00": 1652000000.0,
-      "2026-03-31 00:00:00": 1985000000.0,
-      "2026-06-30 00:00:00": 2179000000.0,
-      "2026-09-30 00:00:00": 2276000000.0
-    },
-    "revenue_qoq_change": 4.45158329508949,
-    "revenue_yoy_change": 60.848056537102465,
-    "gross_margin": 76.41,
-    "margin_change": 1.14,
-    "operating_margin": 25.75,
+    "fetch_date": "2026-12-17T02:17:13.698255",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 111000000.0
     },
     "inventory_qoq_change": 9.9,
-    "inventory_to_sales_ratio": 0.049,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 1.0126582278481013,
     "free_cash_flow_yoy_change": 49.43820224719101,
-    "free_cash_flow_margin": 17.530755711775043,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:29.108477",
-  "extended_fetched_at": "2026-12-05T03:21:29.108477"
+  "fetched_at": "2026-12-17T02:17:13.744643",
+  "extended_fetched_at": "2026-12-17T02:17:13.744643"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SLGN",
-    "fetch_date": "2026-12-05T03:20:10.907372",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 2008739000.0,
-      "2025-12-31 00:00:00": 1468605000.0,
-      "2026-03-31 00:00:00": 1561258000.0,
-      "2026-06-30 00:00:00": 1643269000.0,
-      "2026-09-30 00:00:00": 2040191000.0
-    },
-    "revenue_qoq_change": 24.154414158607022,
-    "revenue_yoy_change": 1.5657584185899711,
-    "gross_margin": 16.11,
-    "margin_change": -1.84,
-    "operating_margin": 10.18,
+    "fetch_date": "2026-12-17T02:15:38.955472",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 916939000.0
     },
     "inventory_qoq_change": -25.58,
-    "inventory_to_sales_ratio": 0.449,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 202.39941822908003,
     "free_cash_flow_yoy_change": 1.5092718990137584,
-    "free_cash_flow_margin": 12.975451808188549,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:10.947160",
-  "extended_fetched_at": "2026-12-05T03:20:10.947160"
+  "fetched_at": "2026-12-17T02:15:38.993183",
+  "extended_fetched_at": "2026-12-17T02:15:38.993183"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HTLD",
-    "fetch_date": "2026-12-05T03:11:18.048593",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 196547000.0,
-      "2025-12-31 00:00:00": 179355000.0,
-      "2026-03-31 00:00:00": 176256000.0,
-      "2026-06-30 00:00:00": 184126000.0,
-      "2026-09-30 00:00:00": 179504000.0
-    },
-    "revenue_qoq_change": -2.510237554717965,
-    "revenue_yoy_change": -8.671208413254845,
-    "gross_margin": 9.95,
-    "margin_change": -0.13,
-    "operating_margin": -3.08,
+    "fetch_date": "2026-12-17T02:05:52.652071",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 78.46354166666667,
     "free_cash_flow_yoy_change": 38.74578224014484,
-    "free_cash_flow_margin": -4.146425706390944,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:18.084906",
-  "extended_fetched_at": "2026-12-05T03:11:18.084906"
+  "fetched_at": "2026-12-17T02:05:52.686811",
+  "extended_fetched_at": "2026-12-17T02:05:52.686811"
 }

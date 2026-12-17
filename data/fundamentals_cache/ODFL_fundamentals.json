@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ODFL",
-    "fetch_date": "2026-12-05T03:16:22.323111",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1406511000.0,
-      "2025-12-31 00:00:00": 1307296000.0,
-      "2026-03-31 00:00:00": 1334696000.0,
-      "2026-06-30 00:00:00": 1554004000.0,
-      "2026-09-30 00:00:00": 1590726000.0
-    },
-    "revenue_qoq_change": 2.3630569805483126,
-    "revenue_yoy_change": 13.09730247399416,
-    "gross_margin": 35.9,
-    "margin_change": -0.36,
-    "operating_margin": 28.46,
+    "fetch_date": "2026-12-17T02:11:25.415805",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 105.67350151279744,
     "free_cash_flow_yoy_change": 17.145568496400596,
-    "free_cash_flow_margin": 25.29844863288838,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:22.352941",
-  "extended_fetched_at": "2026-12-05T03:16:22.352941"
+  "fetched_at": "2026-12-17T02:11:25.444911",
+  "extended_fetched_at": "2026-12-17T02:11:25.444911"
 }

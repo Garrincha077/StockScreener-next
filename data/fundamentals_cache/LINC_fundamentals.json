@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "LINC",
-    "fetch_date": "2026-12-05T03:13:24.313851",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 141389000.0,
-      "2025-12-31 00:00:00": 142872000.0,
-      "2026-03-31 00:00:00": 143957000.0,
-      "2026-06-30 00:00:00": 142560000.0,
-      "2026-09-30 00:00:00": 159177000.0
-    },
-    "revenue_qoq_change": 11.65614478114478,
-    "revenue_yoy_change": 12.580893846055915,
-    "gross_margin": 57.83,
-    "margin_change": -0.34,
-    "operating_margin": 4.85,
+    "fetch_date": "2026-12-17T02:08:16.908994",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 3710000.0
     },
     "inventory_qoq_change": -9.0,
-    "inventory_to_sales_ratio": 0.023,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -144.3387501651473,
     "free_cash_flow_yoy_change": -265.23879862136874,
-    "free_cash_flow_margin": -2.1083447985575807,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:24.349807",
-  "extended_fetched_at": "2026-12-05T03:13:24.349807"
+  "fetched_at": "2026-12-17T02:08:16.944465",
+  "extended_fetched_at": "2026-12-17T02:08:16.944465"
 }

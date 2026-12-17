@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "RDDT",
-    "fetch_date": "2026-12-05T03:18:30.736349",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 584911000.0,
-      "2025-12-31 00:00:00": 725607000.0,
-      "2026-03-31 00:00:00": 663411000.0,
-      "2026-06-30 00:00:00": 804905000.0,
-      "2026-09-30 00:00:00": 894957000.0
-    },
-    "revenue_qoq_change": 11.18790416260304,
-    "revenue_yoy_change": 53.00738061004153,
-    "gross_margin": 91.53,
-    "margin_change": 0.27,
-    "operating_margin": 29.23,
+    "fetch_date": "2026-12-17T02:13:54.687852",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 39.052396621948134,
     "free_cash_flow_yoy_change": 98.01530302947553,
-    "free_cash_flow_margin": 40.51233746425806,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:30.769518",
-  "extended_fetched_at": "2026-12-05T03:18:30.769518"
+  "fetched_at": "2026-12-17T02:13:54.719284",
+  "extended_fetched_at": "2026-12-17T02:13:54.719284"
 }

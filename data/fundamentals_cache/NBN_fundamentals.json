@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "NBN",
-    "fetch_date": "2026-12-05T03:15:28.040830",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 49526000.0,
-      "2025-12-31 00:00:00": 49116000.0,
-      "2026-03-31 00:00:00": 63434000.0,
-      "2026-06-30 00:00:00": 60475000.0,
-      "2026-09-30 00:00:00": 58913000.0
-    },
-    "revenue_qoq_change": -2.582885489871848,
-    "revenue_yoy_change": 18.953680894883497,
+    "fetch_date": "2026-12-17T02:10:26.492575",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 205.7858617418959,
     "free_cash_flow_yoy_change": -9.744370923977721,
-    "free_cash_flow_margin": 32.18304958158641,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:28.072120",
-  "extended_fetched_at": "2026-12-05T03:15:28.072120"
+  "fetched_at": "2026-12-17T02:10:26.523168",
+  "extended_fetched_at": "2026-12-17T02:10:26.523168"
 }

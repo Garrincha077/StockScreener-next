@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "PHI",
-    "fetch_date": "2026-11-27T03:47:54.869954",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 53691000000.0,
-      "2025-12-31 00:00:00": 55105000000.0,
-      "2026-03-31 00:00:00": 56513000000.0,
-      "2026-06-30 00:00:00": 55493000000.0,
-      "2026-09-30 00:00:00": 54201000000.0
-    },
-    "revenue_qoq_change": -2.3282215774962607,
-    "revenue_yoy_change": 0.9498798681343241,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 40.69,
-      "2025-09-30 00:00:00": 28.53,
-      "2025-12-31 00:00:00": NaN,
-      "2026-03-31 00:00:00": 40.98,
-      "2026-06-30 00:00:00": 35.01,
-      "2026-09-30 00:00:00": 24.11
-    },
-    "eps_qoq_change": -31.133961725221365,
-    "eps_yoy_change": -15.492464072905717,
-    "gross_margin": 87.56,
-    "margin_change": 2.62,
-    "operating_margin": 23.48,
+    "fetch_date": "2026-12-17T02:12:42.417747",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 3091000000.0
     },
     "inventory_qoq_change": 10.91,
-    "inventory_to_sales_ratio": 0.057,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 59.80131883189175,
     "free_cash_flow_yoy_change": 68.94522408329561,
-    "free_cash_flow_margin": 34.427409088393205,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:54.915627",
-  "extended_fetched_at": "2026-11-27T03:47:54.915627"
+  "fetched_at": "2026-12-17T02:12:42.469024",
+  "extended_fetched_at": "2026-12-17T02:12:42.469024"
 }

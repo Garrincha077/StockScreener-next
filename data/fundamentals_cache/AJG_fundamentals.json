@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "AJG",
-    "fetch_date": "2026-12-05T03:02:06.721701",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3365000000.0,
-      "2025-12-31 00:00:00": 3628200000.0,
-      "2026-03-31 00:00:00": 4758000000.0,
-      "2026-06-30 00:00:00": 4003000000.0,
-      "2026-09-30 00:00:00": 3976000000.0
-    },
-    "revenue_qoq_change": -0.6744941294029477,
-    "revenue_yoy_change": 18.157503714710252,
-    "gross_margin": 42.58,
-    "margin_change": 1.99,
-    "operating_margin": 17.58,
+    "fetch_date": "2026-12-17T01:55:30.299464",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 3258.5365853658536,
     "free_cash_flow_yoy_change": 87.13872832369943,
-    "free_cash_flow_margin": 32.57042253521127,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 1399300000.0,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:06.759599",
-  "extended_fetched_at": "2026-12-05T03:02:06.759599"
+  "fetched_at": "2026-12-17T01:55:30.405378",
+  "extended_fetched_at": "2026-12-17T01:55:30.405378"
 }

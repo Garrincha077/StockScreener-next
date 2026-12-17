@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "LMAT",
-    "fetch_date": "2026-12-05T03:13:30.695134",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 61046000.0,
-      "2025-12-31 00:00:00": 64453000.0,
-      "2026-03-31 00:00:00": 66551000.0,
-      "2026-06-30 00:00:00": 70382000.0,
-      "2026-09-30 00:00:00": 67970000.0
-    },
-    "revenue_qoq_change": -3.4270125884459093,
-    "revenue_yoy_change": 11.342266487566754,
-    "gross_margin": 71.66,
-    "margin_change": -0.47,
-    "operating_margin": 26.03,
+    "fetch_date": "2026-12-17T02:08:23.565107",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 57075000.0
     },
     "inventory_qoq_change": -1.49,
-    "inventory_to_sales_ratio": 0.84,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 43.98622912393789,
     "free_cash_flow_yoy_change": -25.775025488048936,
-    "free_cash_flow_margin": 28.920111814035604,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:30.734902",
-  "extended_fetched_at": "2026-12-05T03:13:30.734902"
+  "fetched_at": "2026-12-17T02:08:23.604238",
+  "extended_fetched_at": "2026-12-17T02:08:23.604238"
 }

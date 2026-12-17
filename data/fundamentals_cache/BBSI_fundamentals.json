@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "BBSI",
-    "fetch_date": "2026-12-05T03:03:41.304964",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 318949000.0,
-      "2025-12-31 00:00:00": 321126000.0,
-      "2026-03-31 00:00:00": 307005000.0,
-      "2026-06-30 00:00:00": 319268000.0,
-      "2026-09-30 00:00:00": 334062000.0
-    },
-    "revenue_qoq_change": 4.633724645125725,
-    "revenue_yoy_change": 4.7383751007214325,
-    "gross_margin": 21.75,
-    "margin_change": 1.44,
-    "operating_margin": 6.36,
+    "fetch_date": "2026-12-17T01:57:16.242859",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 135.11461574805713,
     "free_cash_flow_yoy_change": -36.74463651571626,
-    "free_cash_flow_margin": 6.451796373128342,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 109752000.0,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:41.341544",
-  "extended_fetched_at": "2026-12-05T03:03:41.341544"
+  "fetched_at": "2026-12-17T01:57:16.277805",
+  "extended_fetched_at": "2026-12-17T01:57:16.277805"
 }

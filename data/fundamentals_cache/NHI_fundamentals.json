@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "NHI",
-    "fetch_date": "2026-12-05T03:15:40.440481",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 89847000.0,
-      "2025-12-31 00:00:00": 105823000.0,
-      "2026-03-31 00:00:00": 115130000.0,
-      "2026-06-30 00:00:00": 121319000.0,
-      "2026-09-30 00:00:00": 113483000.0
-    },
-    "revenue_qoq_change": -6.459004772541811,
-    "revenue_yoy_change": 26.30694402706824,
-    "gross_margin": 97.58,
-    "margin_change": -0.16,
-    "operating_margin": 34.96,
+    "fetch_date": "2026-12-17T02:10:39.689036",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": NaN,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 108309000.0
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": 0.954,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +34,7 @@
     },
     "free_cash_flow_qoq_change": -26.16163637203146,
     "free_cash_flow_yoy_change": -23.27928100812384,
-    "free_cash_flow_margin": 42.27505441343637,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 81625000.0,
@@ -91,6 +76,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:40.478861",
-  "extended_fetched_at": "2026-12-05T03:15:40.478861"
+  "fetched_at": "2026-12-17T02:10:39.726394",
+  "extended_fetched_at": "2026-12-17T02:10:39.726394"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "FRPH",
-    "fetch_date": "2026-12-05T03:09:26.324039",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 10775000.0,
-      "2025-12-31 00:00:00": 10915000.0,
-      "2026-03-31 00:00:00": 10594000.0,
-      "2026-06-30 00:00:00": 11083000.0,
-      "2026-09-30 00:00:00": 10962000.0
-    },
-    "revenue_qoq_change": -1.091762158260399,
-    "revenue_yoy_change": 1.7354988399071927,
-    "gross_margin": 90.49,
-    "margin_change": -0.11,
-    "operating_margin": 12.62,
+    "fetch_date": "2026-12-17T02:03:44.361526",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 210.05338078291814,
     "free_cash_flow_yoy_change": -23.758477357252243,
-    "free_cash_flow_margin": 31.791643860609376,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -84,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:26.355984",
-  "extended_fetched_at": "2026-12-05T03:09:26.355984"
+  "fetched_at": "2026-12-17T02:03:44.391910",
+  "extended_fetched_at": "2026-12-17T02:03:44.391910"
 }

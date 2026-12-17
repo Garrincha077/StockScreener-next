@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "PEP",
-    "fetch_date": "2026-12-05T03:17:23.215377",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 23937000000.0,
-      "2025-12-31 00:00:00": 29343000000.0,
-      "2026-03-31 00:00:00": 19443000000.0,
-      "2026-06-30 00:00:00": 24181000000.0,
-      "2026-09-30 00:00:00": 25274000000.0
-    },
-    "revenue_qoq_change": 4.52007774699144,
-    "revenue_yoy_change": 5.585495258386598,
-    "gross_margin": 54.42,
-    "margin_change": 0.2,
-    "operating_margin": 16.86,
+    "fetch_date": "2026-12-17T02:12:32.403778",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 6093000000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 6434000000.0
     },
     "inventory_qoq_change": -4.46,
-    "inventory_to_sales_ratio": 0.255,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 210.2325581395349,
     "free_cash_flow_yoy_change": 34.166666666666664,
-    "free_cash_flow_margin": 18.47353010999446,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 8661000000.0,
@@ -101,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:23.258644",
-  "extended_fetched_at": "2026-12-05T03:17:23.258644"
+  "fetched_at": "2026-12-17T02:12:32.445027",
+  "extended_fetched_at": "2026-12-17T02:12:32.445027"
 }

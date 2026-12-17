@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "LRCX",
-    "fetch_date": "2026-12-05T03:13:44.797850",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 5324173000.0,
-      "2025-12-31 00:00:00": 5344791000.0,
-      "2026-03-31 00:00:00": 5841488000.0,
-      "2026-06-30 00:00:00": 6722238000.0,
-      "2026-09-30 00:00:00": 8219418000.0
-    },
-    "revenue_qoq_change": 22.272046898666783,
-    "revenue_yoy_change": 54.379243499412965,
-    "gross_margin": 52.3,
-    "margin_change": 0.55,
-    "operating_margin": 39.95,
+    "fetch_date": "2026-12-17T02:08:38.776445",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 4550544000.0
     },
     "inventory_qoq_change": 6.42,
-    "inventory_to_sales_ratio": 0.554,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 155.43093926572044,
     "free_cash_flow_yoy_change": 103.27943216489956,
-    "free_cash_flow_margin": 39.41830187976813,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:44.836043",
-  "extended_fetched_at": "2026-12-05T03:13:44.836043"
+  "fetched_at": "2026-12-17T02:08:38.813779",
+  "extended_fetched_at": "2026-12-17T02:08:38.813779"
 }

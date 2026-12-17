@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ENTG",
-    "fetch_date": "2026-12-05T03:08:16.279511",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 792400000.0,
-      "2025-09-30 00:00:00": 807100000.0,
-      "2025-12-31 00:00:00": 823900000.0,
-      "2026-03-31 00:00:00": 811900000.0,
-      "2026-09-30 00:00:00": 1005700000.0
-    },
-    "revenue_qoq_change": 23.86993472102476,
-    "revenue_yoy_change": 26.918223119636547,
-    "gross_margin": 49.74,
-    "margin_change": 2.83,
-    "operating_margin": 22.93,
+    "fetch_date": "2026-12-17T02:02:23.544137",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 694600000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 769000000.0
     },
     "inventory_qoq_change": 19.34,
-    "inventory_to_sales_ratio": 0.765,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 58.02120141342756,
     "free_cash_flow_yoy_change": 375.74468085106383,
-    "free_cash_flow_margin": 22.233270358953963,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 376800000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:16.324469",
-  "extended_fetched_at": "2026-12-05T03:08:16.324469"
+  "fetched_at": "2026-12-17T02:02:23.587231",
+  "extended_fetched_at": "2026-12-17T02:02:23.587231"
 }

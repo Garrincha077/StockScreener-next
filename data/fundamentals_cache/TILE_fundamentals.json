@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "TILE",
-    "fetch_date": "2026-12-05T03:21:29.953943",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 364526000.0,
-      "2025-12-31 00:00:00": 349393000.0,
-      "2026-03-31 00:00:00": 331037000.0,
-      "2026-06-30 00:00:00": 395698000.0,
-      "2026-09-30 00:00:00": 366736000.0
-    },
-    "revenue_qoq_change": -7.319218191651208,
-    "revenue_yoy_change": 0.6062667683512287,
-    "gross_margin": 40.56,
-    "margin_change": -4.45,
-    "operating_margin": 15.35,
+    "fetch_date": "2026-12-17T02:17:14.591958",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 286814000.0,
       "2025-12-31 00:00:00": 275014000.0,
@@ -22,7 +10,6 @@
       "2026-09-30 00:00:00": 305382000.0
     },
     "inventory_qoq_change": 4.73,
-    "inventory_to_sales_ratio": 0.833,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 195.2925430210325,
     "free_cash_flow_yoy_change": 16.869220407730843,
-    "free_cash_flow_margin": 21.05574582260809,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 187355000.0,
       "2025-12-31 00:00:00": 71323000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:29.986193",
-  "extended_fetched_at": "2026-12-05T03:21:29.986193"
+  "fetched_at": "2026-12-17T02:17:14.622578",
+  "extended_fetched_at": "2026-12-17T02:17:14.622578"
 }

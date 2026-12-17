@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "OKLO",
-    "fetch_date": "2026-12-05T03:16:30.540565",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.0,
-      "2025-12-31 00:00:00": 0.0,
-      "2026-03-31 00:00:00": 0.0,
-      "2026-06-30 00:00:00": 1210000.0,
-      "2026-09-30 00:00:00": 1861000.0
-    },
-    "revenue_qoq_change": 53.80165289256198,
-    "revenue_yoy_change": null,
-    "gross_margin": 41.48,
-    "margin_change": 1.07,
-    "operating_margin": -4430.25,
+    "fetch_date": "2026-12-17T02:11:33.647787",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -41.04091528270858,
     "free_cash_flow_yoy_change": -765.931446895177,
-    "free_cash_flow_margin": -10737.829124126813,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:30.580463",
-  "extended_fetched_at": "2026-12-05T03:16:30.580463"
+  "fetched_at": "2026-12-17T02:11:33.686480",
+  "extended_fetched_at": "2026-12-17T02:11:33.686480"
 }

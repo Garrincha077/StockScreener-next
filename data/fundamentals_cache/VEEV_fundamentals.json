@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "VEEV",
-    "fetch_date": "2026-12-05T03:22:46.608830",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 789081000.0,
-      "2025-10-31 00:00:00": 811236000.0,
-      "2026-01-31 00:00:00": 835951000.0,
-      "2026-04-30 00:00:00": 882948000.0,
-      "2026-07-31 00:00:00": 927963000.0
-    },
-    "revenue_qoq_change": 5.098261732287746,
-    "revenue_yoy_change": 17.600474476004365,
-    "gross_margin": 75.0,
-    "margin_change": 0.02,
-    "operating_margin": 29.64,
+    "fetch_date": "2026-12-17T02:18:40.575600",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": -78.82125708445271,
     "free_cash_flow_yoy_change": 0.11575578883795448,
-    "free_cash_flow_margin": 25.72397821895916,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 6403713000.0,
@@ -78,6 +66,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:46.643401",
-  "extended_fetched_at": "2026-12-05T03:22:46.643401"
+  "fetched_at": "2026-12-17T02:18:40.608958",
+  "extended_fetched_at": "2026-12-17T02:18:40.608958"
 }

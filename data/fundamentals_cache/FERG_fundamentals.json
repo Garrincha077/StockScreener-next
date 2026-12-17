@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "FERG",
-    "fetch_date": "2026-12-05T03:09:02.236659",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": 7621000000.0,
-      "2025-07-31 00:00:00": 8497000000.0,
-      "2025-10-31 00:00:00": 8169000000.0,
-      "2026-03-31 00:00:00": 7472000000.0,
-      "2026-06-30 00:00:00": 8751000000.0
-    },
-    "revenue_qoq_change": 17.117237687366167,
-    "revenue_yoy_change": 14.827450465818135,
-    "gross_margin": 30.99,
-    "margin_change": -0.03,
-    "operating_margin": 10.23,
+    "fetch_date": "2026-12-17T02:03:12.926258",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": 4548000000.0,
       "2025-07-31 00:00:00": 4492000000.0,
@@ -22,7 +10,6 @@
       "2026-06-30 00:00:00": 5101000000.0
     },
     "inventory_qoq_change": 9.09,
-    "inventory_to_sales_ratio": 0.583,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -51,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -129.11764705882354,
     "free_cash_flow_yoy_change": -132.72727272727275,
-    "free_cash_flow_margin": -2.2625985601645526,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": 519000000.0,
       "2025-07-31 00:00:00": 674000000.0,
@@ -88,6 +75,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:02.263360",
-  "extended_fetched_at": "2026-12-05T03:09:02.263360"
+  "fetched_at": "2026-12-17T02:03:12.951593",
+  "extended_fetched_at": "2026-12-17T02:03:12.951593"
 }

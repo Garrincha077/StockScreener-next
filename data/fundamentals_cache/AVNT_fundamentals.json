@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "AVNT",
-    "fetch_date": "2026-12-05T03:03:19.918714",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 806500000.0,
-      "2025-12-31 00:00:00": 760600000.0,
-      "2026-03-31 00:00:00": 847400000.0,
-      "2026-06-30 00:00:00": 917000000.0,
-      "2026-09-30 00:00:00": 891200000.0
-    },
-    "revenue_qoq_change": -2.813522355507088,
-    "revenue_yoy_change": 10.502169869807812,
-    "gross_margin": 30.5,
-    "margin_change": -3.05,
-    "operating_margin": 9.27,
+    "fetch_date": "2026-12-17T01:56:49.441937",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 442300000.0
     },
     "inventory_qoq_change": -0.16,
-    "inventory_to_sales_ratio": 0.496,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 33.70629370629371,
     "free_cash_flow_yoy_change": 101.68776371308017,
-    "free_cash_flow_margin": 10.727109515260324,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:19.958637",
-  "extended_fetched_at": "2026-12-05T03:03:19.958637"
+  "fetched_at": "2026-12-17T01:56:49.479133",
+  "extended_fetched_at": "2026-12-17T01:56:49.479133"
 }

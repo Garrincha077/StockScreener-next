@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "HZN",
-    "fetch_date": "2026-11-27T03:47:06.443583",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 430200000.0,
-      "2025-12-31 00:00:00": 635500000.0,
-      "2026-03-31 00:00:00": 780700000.0,
-      "2026-06-30 00:00:00": 452800000.0,
-      "2026-09-30 00:00:00": 466100000.0
-    },
-    "revenue_qoq_change": 2.937279151943463,
-    "revenue_yoy_change": 8.344955834495584,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.34,
-      "2025-12-31 00:00:00": 1.39,
-      "2026-03-31 00:00:00": 1.73,
-      "2026-06-30 00:00:00": 0.5,
-      "2026-09-30 00:00:00": 0.54
-    },
-    "eps_qoq_change": 8.000000000000007,
-    "eps_yoy_change": 58.82352941176471,
-    "gross_margin": 41.04,
-    "margin_change": -0.65,
-    "operating_margin": 21.05,
+    "fetch_date": "2026-12-17T02:06:03.273117",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -33,7 +12,6 @@
       "2026-09-30 00:00:00": 186300000.0
     },
     "inventory_qoq_change": 17.99,
-    "inventory_to_sales_ratio": 0.4,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -68,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -331.30434782608694,
     "free_cash_flow_yoy_change": -10.837988826815643,
-    "free_cash_flow_margin": -21.282986483587212,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -113,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:06.471261",
-  "extended_fetched_at": "2026-11-27T03:47:06.471261"
+  "fetched_at": "2026-12-17T02:06:03.308119",
+  "extended_fetched_at": "2026-12-17T02:06:03.308119"
 }

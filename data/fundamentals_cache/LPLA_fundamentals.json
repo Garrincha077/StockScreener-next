@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "LPLA",
-    "fetch_date": "2026-12-05T03:13:41.627991",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 4551977000.0,
-      "2025-12-31 00:00:00": 4932470000.0,
-      "2026-03-31 00:00:00": 4938434000.0,
-      "2026-06-30 00:00:00": 5186623000.0,
-      "2026-09-30 00:00:00": 5344030000.0
-    },
-    "revenue_qoq_change": 3.034864882217196,
-    "revenue_yoy_change": 17.40019776022594,
-    "gross_margin": 24.39,
-    "margin_change": -0.13,
-    "operating_margin": 11.06,
+    "fetch_date": "2026-12-17T02:08:34.768175",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -66.68773610528135,
     "free_cash_flow_yoy_change": 103.60403533994422,
-    "free_cash_flow_margin": 1.2623245004238375,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:41.667571",
-  "extended_fetched_at": "2026-12-05T03:13:41.667571"
+  "fetched_at": "2026-12-17T02:08:34.806338",
+  "extended_fetched_at": "2026-12-17T02:08:34.806338"
 }

@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "VECO",
-    "fetch_date": "2026-11-27T03:48:41.634532",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 165881000.0,
-      "2025-12-31 00:00:00": 165017000.0,
-      "2026-03-31 00:00:00": 158341000.0,
-      "2026-06-30 00:00:00": 193481000.0,
-      "2026-09-30 00:00:00": 209384000.0
-    },
-    "revenue_qoq_change": 8.219411725182317,
-    "revenue_yoy_change": 26.225426661281283,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.17,
-      "2025-12-31 00:00:00": 0.02,
-      "2026-03-31 00:00:00": -0.01,
-      "2026-06-30 00:00:00": 0.18,
-      "2026-09-30 00:00:00": 0.21
-    },
-    "eps_qoq_change": 16.666666666666664,
-    "eps_yoy_change": 23.52941176470587,
-    "gross_margin": 38.39,
-    "margin_change": -0.28,
-    "operating_margin": 7.81,
+    "fetch_date": "2026-12-17T02:18:39.611580",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 308265000.0
     },
     "inventory_qoq_change": 5.39,
-    "inventory_to_sales_ratio": 1.472,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -64,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 12.299891040147514,
     "free_cash_flow_yoy_change": 313.6935546121189,
-    "free_cash_flow_margin": 25.59603408092309,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -109,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:48:41.664648",
-  "extended_fetched_at": "2026-11-27T03:48:41.664648"
+  "fetched_at": "2026-12-17T02:18:39.648179",
+  "extended_fetched_at": "2026-12-17T02:18:39.648179"
 }

@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HTGC",
-    "fetch_date": "2026-12-05T03:11:16.502553",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 145121000.0,
-      "2025-12-31 00:00:00": 115987000.0,
-      "2026-03-31 00:00:00": 67782000.0,
-      "2026-06-30 00:00:00": 158252000.0,
-      "2026-09-30 00:00:00": 116450000.0
-    },
-    "revenue_qoq_change": -26.414832040037407,
-    "revenue_yoy_change": -19.75661689211072,
+    "fetch_date": "2026-12-17T02:05:51.134467",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -155.59948979591837,
     "free_cash_flow_yoy_change": -5073.079325421611,
-    "free_cash_flow_margin": -142.24302275654787,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 29404000.0,
       "2025-12-31 00:00:00": 56987000.0,
@@ -84,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:16.524100",
-  "extended_fetched_at": "2026-12-05T03:11:16.524100"
+  "fetched_at": "2026-12-17T02:05:51.155418",
+  "extended_fetched_at": "2026-12-17T02:05:51.155418"
 }

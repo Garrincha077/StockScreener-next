@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "BCSF",
-    "fetch_date": "2026-12-05T03:03:51.162151",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 22364000.0,
-      "2025-12-31 00:00:00": 31440000.0,
-      "2026-03-31 00:00:00": 7245000.0,
-      "2026-06-30 00:00:00": 17340000.0,
-      "2026-09-30 00:00:00": 19932000.0
-    },
-    "revenue_qoq_change": 14.948096885813147,
-    "revenue_yoy_change": -10.87461992487927,
+    "fetch_date": "2026-12-17T01:57:29.211187",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -32,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": 94.82666063910943,
     "free_cash_flow_yoy_change": 1433.0146731880836,
-    "free_cash_flow_margin": 691.9024683925346,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 60604000.0,
@@ -73,6 +64,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:51.182692",
-  "extended_fetched_at": "2026-12-05T03:03:51.182692"
+  "fetched_at": "2026-12-17T01:57:29.231152",
+  "extended_fetched_at": "2026-12-17T01:57:29.231152"
 }

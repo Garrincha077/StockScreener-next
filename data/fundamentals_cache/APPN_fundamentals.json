@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "APPN",
-    "fetch_date": "2026-12-05T03:02:53.021665",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 187004000.0,
-      "2025-12-31 00:00:00": 202867000.0,
-      "2026-03-31 00:00:00": 202180000.0,
-      "2026-06-30 00:00:00": 203256000.0,
-      "2026-09-30 00:00:00": 234632000.0
-    },
-    "revenue_qoq_change": 15.43669067579801,
-    "revenue_yoy_change": 25.46897392569143,
-    "gross_margin": 72.95,
-    "margin_change": 1.73,
-    "operating_margin": 9.08,
+    "fetch_date": "2026-12-17T01:56:22.107118",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -304.5812455261274,
     "free_cash_flow_yoy_change": -210.79359805061748,
-    "free_cash_flow_margin": -8.526543693954789,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:53.059848",
-  "extended_fetched_at": "2026-12-05T03:02:53.059848"
+  "fetched_at": "2026-12-17T01:56:22.143333",
+  "extended_fetched_at": "2026-12-17T01:56:22.143333"
 }

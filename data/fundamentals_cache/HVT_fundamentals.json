@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HVT",
-    "fetch_date": "2026-12-05T03:11:23.376966",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 181025000.0,
-      "2025-09-30 00:00:00": 194484000.0,
-      "2025-12-31 00:00:00": 201919000.0,
-      "2026-03-31 00:00:00": 189050000.0,
-      "2026-09-30 00:00:00": 203153000.0
-    },
-    "revenue_qoq_change": 7.459931235122983,
-    "revenue_yoy_change": 12.223726004695484,
-    "gross_margin": 62.31,
-    "margin_change": 0.84,
-    "operating_margin": 3.72,
+    "fetch_date": "2026-12-17T02:05:58.705925",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 93270000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 86674000.0
     },
     "inventory_qoq_change": -18.89,
-    "inventory_to_sales_ratio": 0.427,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 315.03805175038053,
     "free_cash_flow_yoy_change": 1185.9223300970873,
-    "free_cash_flow_margin": 10.431546666797932,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 107357000.0,
@@ -93,6 +80,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:23.404996",
-  "extended_fetched_at": "2026-12-05T03:11:23.404996"
+  "fetched_at": "2026-12-17T02:05:58.732757",
+  "extended_fetched_at": "2026-12-17T02:05:58.732757"
 }

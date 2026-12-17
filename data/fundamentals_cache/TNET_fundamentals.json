@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "TNET",
-    "fetch_date": "2026-12-05T03:21:40.024242",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1232000000.0,
-      "2025-12-31 00:00:00": 1248000000.0,
-      "2026-03-31 00:00:00": 1226000000.0,
-      "2026-06-30 00:00:00": 1178000000.0,
-      "2026-09-30 00:00:00": 1175000000.0
-    },
-    "revenue_qoq_change": -0.2546689303904924,
-    "revenue_yoy_change": -4.626623376623376,
-    "gross_margin": 18.13,
-    "margin_change": -2.76,
-    "operating_margin": 4.34,
+    "fetch_date": "2026-12-17T02:17:24.905207",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -20.8955223880597,
     "free_cash_flow_yoy_change": -3.6363636363636362,
-    "free_cash_flow_margin": 4.51063829787234,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:40.062301",
-  "extended_fetched_at": "2026-12-05T03:21:40.062301"
+  "fetched_at": "2026-12-17T02:17:24.942060",
+  "extended_fetched_at": "2026-12-17T02:17:24.942060"
 }

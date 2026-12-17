@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "MRVL",
-    "fetch_date": "2026-12-05T03:14:59.302904",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 2006100000.0,
-      "2025-10-31 00:00:00": 2074500000.0,
-      "2026-01-31 00:00:00": 2218700000.0,
-      "2026-04-30 00:00:00": 2417800000.0,
-      "2026-07-31 00:00:00": 2739300000.0
-    },
-    "revenue_qoq_change": 13.297212341798328,
-    "revenue_yoy_change": 36.54852699267235,
-    "gross_margin": 53.14,
-    "margin_change": 0.99,
-    "operating_margin": 16.68,
+    "fetch_date": "2026-12-17T02:09:56.121475",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1051600000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 1360600000.0
     },
     "inventory_qoq_change": -2.88,
-    "inventory_to_sales_ratio": 0.497,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -1.7198508081226689,
     "free_cash_flow_yoy_change": 14.842615012106538,
-    "free_cash_flow_margin": 17.314642426897382,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1224400000.0,
@@ -96,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:59.342729",
-  "extended_fetched_at": "2026-12-05T03:14:59.342729"
+  "fetched_at": "2026-12-17T02:09:56.160035",
+  "extended_fetched_at": "2026-12-17T02:09:56.160035"
 }

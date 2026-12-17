@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "FIZZ",
-    "fetch_date": "2026-12-05T03:09:12.363331",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 330515000.0,
-      "2025-10-31 00:00:00": 288331000.0,
-      "2026-01-31 00:00:00": 264586000.0,
-      "2026-04-30 00:00:00": 297120000.0,
-      "2026-07-31 00:00:00": 330662000.0
-    },
-    "revenue_qoq_change": 11.289041464728056,
-    "revenue_yoy_change": 0.04447604496013797,
-    "gross_margin": 35.02,
-    "margin_change": 0.35,
-    "operating_margin": 17.69,
+    "fetch_date": "2026-12-17T02:03:27.828289",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 93916000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 100444000.0
     },
     "inventory_qoq_change": 5.15,
-    "inventory_to_sales_ratio": 0.304,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": 73.61454586330936,
     "free_cash_flow_yoy_change": 10.331464085437725,
-    "free_cash_flow_margin": 18.68342900000605,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 249831000.0,
@@ -93,6 +80,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:12.394565",
-  "extended_fetched_at": "2026-12-05T03:09:12.394565"
+  "fetched_at": "2026-12-17T02:03:27.858012",
+  "extended_fetched_at": "2026-12-17T02:03:27.858012"
 }

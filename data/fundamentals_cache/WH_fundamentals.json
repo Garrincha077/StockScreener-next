@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "WH",
-    "fetch_date": "2026-12-05T03:23:33.461325",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 382000000.0,
-      "2025-12-31 00:00:00": 334000000.0,
-      "2026-03-31 00:00:00": 327000000.0,
-      "2026-06-30 00:00:00": 375000000.0,
-      "2026-09-30 00:00:00": 410000000.0
-    },
-    "revenue_qoq_change": 9.333333333333334,
-    "revenue_yoy_change": 7.329842931937172,
-    "operating_margin": 42.44,
+    "fetch_date": "2026-12-17T02:19:39.599991",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 151.94805194805195,
     "free_cash_flow_yoy_change": 4.864864864864865,
-    "free_cash_flow_margin": 47.3170731707317,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:33.501103",
-  "extended_fetched_at": "2026-12-05T03:23:33.501103"
+  "fetched_at": "2026-12-17T02:19:39.637762",
+  "extended_fetched_at": "2026-12-17T02:19:39.637762"
 }

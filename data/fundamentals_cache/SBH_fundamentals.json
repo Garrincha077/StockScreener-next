@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SBH",
-    "fetch_date": "2026-12-05T03:19:33.747719",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 947076000.0,
-      "2025-12-31 00:00:00": 943168000.0,
-      "2026-03-31 00:00:00": 903382000.0,
-      "2026-06-30 00:00:00": 935490000.0,
-      "2026-09-30 00:00:00": 952527000.0
-    },
-    "revenue_qoq_change": 1.8211846198249046,
-    "revenue_yoy_change": 0.5755609898255261,
-    "gross_margin": 51.91,
-    "margin_change": -0.5,
-    "operating_margin": 9.68,
+    "fetch_date": "2026-12-17T02:15:00.097764",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 987575000.0,
       "2025-12-31 00:00:00": 978789000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 1001222000.0
     },
     "inventory_qoq_change": 0.52,
-    "inventory_to_sales_ratio": 1.051,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": -23.8857068682968,
     "free_cash_flow_yoy_change": -39.86282930581373,
-    "free_cash_flow_margin": 4.9247947827200695,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 149162000.0,
       "2025-12-31 00:00:00": 157185000.0,
@@ -95,6 +80,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:33.783573",
-  "extended_fetched_at": "2026-12-05T03:19:33.783573"
+  "fetched_at": "2026-12-17T02:15:00.131477",
+  "extended_fetched_at": "2026-12-17T02:15:00.131477"
 }

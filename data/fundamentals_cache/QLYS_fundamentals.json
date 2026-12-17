@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "QLYS",
-    "fetch_date": "2026-12-05T03:18:19.000052",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 169882000.0,
-      "2025-12-31 00:00:00": 175282000.0,
-      "2026-03-31 00:00:00": 175638000.0,
-      "2026-06-30 00:00:00": 182175000.0,
-      "2026-09-30 00:00:00": 188049000.0
-    },
-    "revenue_qoq_change": 3.2243721696171264,
-    "revenue_yoy_change": 10.693893408365806,
-    "gross_margin": 83.32,
-    "margin_change": -0.08,
-    "operating_margin": 35.25,
+    "fetch_date": "2026-12-17T02:13:37.394530",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 78.77633508602496,
     "free_cash_flow_yoy_change": 11.711983549580358,
-    "free_cash_flow_margin": 53.156889959531824,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 418574000.0,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:19.034680",
-  "extended_fetched_at": "2026-12-05T03:18:19.034680"
+  "fetched_at": "2026-12-17T02:13:37.427726",
+  "extended_fetched_at": "2026-12-17T02:13:37.427726"
 }

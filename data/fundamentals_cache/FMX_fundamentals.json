@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "FMX",
-    "fetch_date": "2026-12-05T03:09:16.946213",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 214638000000.0,
-      "2025-12-31 00:00:00": 220104000000.0,
-      "2026-03-31 00:00:00": 207784000000.0,
-      "2026-06-30 00:00:00": 231002000000.0,
-      "2026-09-30 00:00:00": 235609000000.0
-    },
-    "revenue_qoq_change": 1.9943550272292017,
-    "revenue_yoy_change": 9.770404122289623,
-    "gross_margin": 39.92,
-    "margin_change": -0.17,
-    "operating_margin": 8.45,
+    "fetch_date": "2026-12-17T02:03:33.580176",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 66285000000.0
     },
     "inventory_qoq_change": -1.88,
-    "inventory_to_sales_ratio": 0.281,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -73,6 +59,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:16.980817",
-  "extended_fetched_at": "2026-12-05T03:09:16.980817"
+  "fetched_at": "2026-12-17T02:03:33.612713",
+  "extended_fetched_at": "2026-12-17T02:03:33.612713"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "POWL",
-    "fetch_date": "2026-12-05T03:17:50.745914",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 297983000.0,
-      "2025-12-31 00:00:00": 251184000.0,
-      "2026-03-31 00:00:00": 296615000.0,
-      "2026-06-30 00:00:00": 311740000.0,
-      "2026-09-30 00:00:00": 396707000.0
-    },
-    "revenue_qoq_change": 27.255725925450697,
-    "revenue_yoy_change": 33.130749069577796,
-    "gross_margin": 34.87,
-    "margin_change": 4.3,
-    "operating_margin": 25.35,
+    "fetch_date": "2026-12-17T02:13:01.771840",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 116690000.0
     },
     "inventory_qoq_change": 22.35,
-    "inventory_to_sales_ratio": 0.294,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 146.0747902926298,
     "free_cash_flow_yoy_change": 288.7920277880821,
-    "free_cash_flow_margin": 58.12274550234808,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:50.786110",
-  "extended_fetched_at": "2026-12-05T03:17:50.786110"
+  "fetched_at": "2026-12-17T02:13:01.810466",
+  "extended_fetched_at": "2026-12-17T02:13:01.810466"
 }

@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ZETA",
-    "fetch_date": "2026-12-05T03:24:10.275252",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 337169000.0,
-      "2025-12-31 00:00:00": 394638000.0,
-      "2026-03-31 00:00:00": 396304000.0,
-      "2026-06-30 00:00:00": 442766000.0,
-      "2026-09-30 00:00:00": 492658000.0
-    },
-    "revenue_qoq_change": 11.268254563358523,
-    "revenue_yoy_change": 46.1160426966892,
-    "gross_margin": 60.29,
-    "margin_change": 1.17,
-    "operating_margin": 10.13,
+    "fetch_date": "2026-12-17T02:20:20.979039",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 40.95333946450572,
     "free_cash_flow_yoy_change": 71.78082771163322,
-    "free_cash_flow_margin": 16.488111428211862,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 385184000.0,
       "2025-12-31 00:00:00": 319764000.0,
@@ -83,6 +69,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:24:10.306418",
-  "extended_fetched_at": "2026-12-05T03:24:10.306418"
+  "fetched_at": "2026-12-17T02:20:21.009119",
+  "extended_fetched_at": "2026-12-17T02:20:21.009119"
 }

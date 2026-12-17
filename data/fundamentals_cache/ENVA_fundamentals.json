@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ENVA",
-    "fetch_date": "2026-12-05T03:08:17.048510",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 802678000.0,
-      "2025-12-31 00:00:00": 839391000.0,
-      "2026-03-31 00:00:00": 875142000.0,
-      "2026-06-30 00:00:00": 928927000.0,
-      "2026-09-30 00:00:00": 1009172000.0
-    },
-    "revenue_qoq_change": 8.63846136456363,
-    "revenue_yoy_change": 25.725633442052732,
-    "gross_margin": 50.62,
-    "margin_change": -0.0,
-    "operating_margin": 14.24,
+    "fetch_date": "2026-12-17T02:02:24.488789",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -1.3979526551503518,
     "free_cash_flow_yoy_change": 11.379148359998895,
-    "free_cash_flow_margin": 51.92286349601456,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 53600000.0,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:17.085703",
-  "extended_fetched_at": "2026-12-05T03:08:17.085703"
+  "fetched_at": "2026-12-17T02:02:24.524530",
+  "extended_fetched_at": "2026-12-17T02:02:24.524530"
 }

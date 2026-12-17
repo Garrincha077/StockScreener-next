@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "BNL",
-    "fetch_date": "2026-11-27T03:46:00.504121",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 114167000.0,
-      "2025-12-31 00:00:00": 118294000.0,
-      "2026-03-31 00:00:00": 121401000.0,
-      "2026-06-30 00:00:00": 122309000.0,
-      "2026-09-30 00:00:00": 121867000.0
-    },
-    "revenue_qoq_change": -0.3613797839897309,
-    "revenue_yoy_change": 6.744505855457357,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.14,
-      "2025-12-31 00:00:00": 0.17,
-      "2026-03-31 00:00:00": 0.24,
-      "2026-06-30 00:00:00": 0.21,
-      "2026-09-30 00:00:00": 0.14
-    },
-    "eps_qoq_change": -33.33333333333333,
-    "eps_yoy_change": 0.0,
-    "gross_margin": 93.98,
-    "margin_change": -1.27,
-    "operating_margin": 43.46,
+    "fetch_date": "2026-12-17T01:58:00.645722",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -51,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 37.69084792547226,
     "free_cash_flow_yoy_change": 10.040672825037914,
-    "free_cash_flow_margin": 52.39318273199471,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -96,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:00.527920",
-  "extended_fetched_at": "2026-11-27T03:46:00.527920"
+  "fetched_at": "2026-12-17T01:58:00.674126",
+  "extended_fetched_at": "2026-12-17T01:58:00.674126"
 }

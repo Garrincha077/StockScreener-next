@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "OBDC",
-    "fetch_date": "2026-12-05T03:16:18.386893",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 151611000.0,
-      "2025-12-31 00:00:00": 136215000.0,
-      "2026-03-31 00:00:00": -2098000.0,
-      "2026-06-30 00:00:00": 89075000.0,
-      "2026-09-30 00:00:00": 203582000.0
-    },
-    "revenue_qoq_change": 128.55122088127982,
-    "revenue_yoy_change": 34.279174993898856,
+    "fetch_date": "2026-12-17T02:11:19.779662",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -32,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": -88.5700556176778,
     "free_cash_flow_yoy_change": 147.7410443091106,
-    "free_cash_flow_margin": 30.728158678075662,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -77,6 +68,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:18.407194",
-  "extended_fetched_at": "2026-12-05T03:16:18.407194"
+  "fetched_at": "2026-12-17T02:11:19.799752",
+  "extended_fetched_at": "2026-12-17T02:11:19.799752"
 }

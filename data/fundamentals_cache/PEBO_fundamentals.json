@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "PEBO",
-    "fetch_date": "2026-12-05T03:17:19.361609",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 113493000.0,
-      "2025-12-31 00:00:00": 120826000.0,
-      "2026-03-31 00:00:00": 115880000.0,
-      "2026-06-30 00:00:00": 110049000.0,
-      "2026-09-30 00:00:00": 117461000.0
-    },
-    "revenue_qoq_change": 6.735181600923225,
-    "revenue_yoy_change": 3.4962508700977155,
+    "fetch_date": "2026-12-17T02:12:27.119278",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -14.634941920519001,
     "free_cash_flow_yoy_change": 270.27983021537494,
-    "free_cash_flow_margin": 40.104375069171894,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:19.391032",
-  "extended_fetched_at": "2026-12-05T03:17:19.391032"
+  "fetched_at": "2026-12-17T02:12:27.147444",
+  "extended_fetched_at": "2026-12-17T02:12:27.147444"
 }

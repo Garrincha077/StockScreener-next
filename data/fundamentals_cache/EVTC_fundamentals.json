@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "EVTC",
-    "fetch_date": "2026-12-05T03:08:38.629116",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 228587000.0,
-      "2025-12-31 00:00:00": 244832000.0,
-      "2026-03-31 00:00:00": 247923000.0,
-      "2026-06-30 00:00:00": 274820000.0,
-      "2026-09-30 00:00:00": 282994000.0
-    },
-    "revenue_qoq_change": 2.974310457754166,
-    "revenue_yoy_change": 23.801441026830048,
-    "gross_margin": 53.7,
-    "margin_change": -1.09,
-    "operating_margin": 17.89,
+    "fetch_date": "2026-12-17T02:02:46.780534",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 70.51009409502724,
     "free_cash_flow_yoy_change": 29.338842975206614,
-    "free_cash_flow_margin": 20.68277065944861,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 474738000.0,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:38.671588",
-  "extended_fetched_at": "2026-12-05T03:08:38.671588"
+  "fetched_at": "2026-12-17T02:02:46.821458",
+  "extended_fetched_at": "2026-12-17T02:02:46.821458"
 }

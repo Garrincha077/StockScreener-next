@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ROG",
-    "fetch_date": "2026-12-05T03:19:01.455752",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 216000000.0,
-      "2025-12-31 00:00:00": 201500000.0,
-      "2026-03-31 00:00:00": 200500000.0,
-      "2026-06-30 00:00:00": 216800000.0,
-      "2026-09-30 00:00:00": 236100000.0
-    },
-    "revenue_qoq_change": 8.902214022140221,
-    "revenue_yoy_change": 9.305555555555555,
-    "gross_margin": 34.18,
-    "margin_change": 1.71,
-    "operating_margin": 13.17,
+    "fetch_date": "2026-12-17T02:14:25.887936",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 130600000.0
     },
     "inventory_qoq_change": 0.46,
-    "inventory_to_sales_ratio": 0.553,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 93.44262295081968,
     "free_cash_flow_yoy_change": 66.98113207547169,
-    "free_cash_flow_margin": 14.993646759847524,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:01.497528",
-  "extended_fetched_at": "2026-12-05T03:19:01.497528"
+  "fetched_at": "2026-12-17T02:14:25.927336",
+  "extended_fetched_at": "2026-12-17T02:14:25.927336"
 }

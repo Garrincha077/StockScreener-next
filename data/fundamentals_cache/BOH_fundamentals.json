@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "BOH",
-    "fetch_date": "2026-12-05T03:04:21.702658",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 174478000.0,
-      "2025-09-30 00:00:00": 180904000.0,
-      "2025-12-31 00:00:00": 189511000.0,
-      "2026-03-31 00:00:00": 192261000.0,
-      "2026-06-30 00:00:00": 196903000.0
-    },
-    "revenue_qoq_change": 2.4144262226868682,
-    "revenue_yoy_change": 12.852623253361456,
+    "fetch_date": "2026-12-17T01:58:03.545013",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 366.9949383802817,
     "free_cash_flow_yoy_change": 16.898266102932062,
-    "free_cash_flow_margin": 43.10802781064788,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 768683000.0,
@@ -83,6 +74,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:21.733926",
-  "extended_fetched_at": "2026-12-05T03:04:21.733926"
+  "fetched_at": "2026-12-17T01:58:03.574858",
+  "extended_fetched_at": "2026-12-17T01:58:03.574858"
 }

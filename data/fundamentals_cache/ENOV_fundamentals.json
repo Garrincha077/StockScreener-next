@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "ENOV",
-    "fetch_date": "2026-11-27T03:46:34.361288",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 548912000.0,
-      "2025-12-31 00:00:00": 575758000.0,
-      "2026-03-31 00:00:00": 589151000.0,
-      "2026-06-30 00:00:00": 582782000.0,
-      "2026-09-30 00:00:00": 558725000.0
-    },
-    "revenue_qoq_change": -4.1279586534930734,
-    "revenue_yoy_change": 1.7877182499198414,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": -9.99,
-      "2025-12-31 00:00:00": -9.1,
-      "2026-03-31 00:00:00": -0.152915,
-      "2026-06-30 00:00:00": -0.02,
-      "2026-09-30 00:00:00": 0.06
-    },
-    "eps_qoq_change": 400.0,
-    "eps_yoy_change": 100.60060060060061,
-    "gross_margin": 60.83,
-    "margin_change": -0.82,
-    "operating_margin": 1.06,
+    "fetch_date": "2026-12-17T02:02:21.119850",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 613752000.0,
       "2025-12-31 00:00:00": 584379000.0,
@@ -35,7 +10,6 @@
       "2026-09-30 00:00:00": 620155000.0
     },
     "inventory_qoq_change": 3.07,
-    "inventory_to_sales_ratio": 1.11,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -70,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 12.36792240742525,
     "free_cash_flow_yoy_change": 20.29568506102802,
-    "free_cash_flow_margin": 6.26211463600161,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 33617000.0,
       "2025-12-31 00:00:00": 36389000.0,
@@ -109,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:34.402828",
-  "extended_fetched_at": "2026-11-27T03:46:34.402828"
+  "fetched_at": "2026-12-17T02:02:21.155022",
+  "extended_fetched_at": "2026-12-17T02:02:21.155022"
 }

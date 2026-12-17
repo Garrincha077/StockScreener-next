@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "KNOP",
-    "fetch_date": "2026-12-05T03:12:50.213169",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 87060000.0,
-      "2025-09-30 00:00:00": 96867000.0,
-      "2025-12-31 00:00:00": 96487000.0,
-      "2026-03-31 00:00:00": 92007000.0,
-      "2026-06-30 00:00:00": 96776000.0
-    },
-    "revenue_qoq_change": 5.183301270555502,
-    "revenue_yoy_change": 11.160119457845164,
-    "gross_margin": 17.83,
-    "margin_change": -0.86,
-    "operating_margin": 16.08,
+    "fetch_date": "2026-12-17T02:07:37.070633",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": 3598000.0,
       "2025-09-30 00:00:00": 4046000.0,
@@ -23,7 +10,6 @@
       "2026-06-30 00:00:00": 4588000.0
     },
     "inventory_qoq_change": 9.84,
-    "inventory_to_sales_ratio": 0.047,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 0.006054184955350386,
     "free_cash_flow_yoy_change": 3.3730717481773524,
-    "free_cash_flow_margin": 34.13759609820617,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 66322000.0,
       "2025-09-30 00:00:00": 77207000.0,
@@ -93,6 +79,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:50.249646",
-  "extended_fetched_at": "2026-12-05T03:12:50.249646"
+  "fetched_at": "2026-12-17T02:07:37.105824",
+  "extended_fetched_at": "2026-12-17T02:07:37.105824"
 }

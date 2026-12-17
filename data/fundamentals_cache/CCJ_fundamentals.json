@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CCJ",
-    "fetch_date": "2026-12-05T03:05:06.050718",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 877016000.0,
-      "2025-09-30 00:00:00": 614555000.0,
-      "2025-12-31 00:00:00": 1200930000.0,
-      "2026-03-31 00:00:00": 845365000.0,
-      "2026-09-30 00:00:00": 619064000.0
-    },
-    "revenue_qoq_change": -26.76962022321719,
-    "revenue_yoy_change": -29.412462258385254,
-    "gross_margin": 19.75,
-    "margin_change": -15.93,
-    "operating_margin": 9.17,
+    "fetch_date": "2026-12-17T01:58:54.089040",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 734162000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 1061331000.0
     },
     "inventory_qoq_change": 18.01,
-    "inventory_to_sales_ratio": 1.714,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -33.96490526421037,
     "free_cash_flow_yoy_change": -134.33074457372584,
-    "free_cash_flow_margin": -21.64315805797139,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 716292000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:06.088787",
-  "extended_fetched_at": "2026-12-05T03:05:06.088787"
+  "fetched_at": "2026-12-17T01:58:54.125264",
+  "extended_fetched_at": "2026-12-17T01:58:54.125264"
 }

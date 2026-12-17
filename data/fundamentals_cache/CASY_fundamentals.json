@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CASY",
-    "fetch_date": "2026-12-05T03:04:53.640520",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 4567106000.0,
-      "2025-10-31 00:00:00": 4506084000.0,
-      "2026-01-31 00:00:00": 3916132000.0,
-      "2026-04-30 00:00:00": 4571779000.0,
-      "2026-07-31 00:00:00": 5678336000.0
-    },
-    "revenue_qoq_change": 24.204078981070605,
-    "revenue_yoy_change": 24.331162885205643,
-    "gross_margin": 21.82,
-    "margin_change": -1.81,
-    "operating_margin": 6.5,
+    "fetch_date": "2026-12-17T01:58:40.048506",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 478880000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 557968000.0
     },
     "inventory_qoq_change": 0.15,
-    "inventory_to_sales_ratio": 0.098,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +39,7 @@
     },
     "free_cash_flow_qoq_change": -8.557668202942708,
     "free_cash_flow_yoy_change": -27.706568180172354,
-    "free_cash_flow_margin": 3.34036238785447,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 458073000.0,
@@ -93,6 +80,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:53.670515",
-  "extended_fetched_at": "2026-12-05T03:04:53.670515"
+  "fetched_at": "2026-12-17T01:58:40.077774",
+  "extended_fetched_at": "2026-12-17T01:58:40.077774"
 }

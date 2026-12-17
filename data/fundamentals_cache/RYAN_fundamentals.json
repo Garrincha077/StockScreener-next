@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "RYAN",
-    "fetch_date": "2026-12-05T03:19:19.134205",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 754577000.0,
-      "2025-12-31 00:00:00": 751213000.0,
-      "2026-03-31 00:00:00": 795229000.0,
-      "2026-06-30 00:00:00": 916647000.0,
-      "2026-09-30 00:00:00": 789963000.0
-    },
-    "revenue_qoq_change": -13.820369237012722,
-    "revenue_yoy_change": 4.689514787755259,
+    "fetch_date": "2026-12-17T02:14:43.090812",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -42.17616054404014,
     "free_cash_flow_yoy_change": 2.562223122375891,
-    "free_cash_flow_margin": 20.192591298579806,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:19.167317",
-  "extended_fetched_at": "2026-12-05T03:19:19.167317"
+  "fetched_at": "2026-12-17T02:14:43.122815",
+  "extended_fetched_at": "2026-12-17T02:14:43.122815"
 }

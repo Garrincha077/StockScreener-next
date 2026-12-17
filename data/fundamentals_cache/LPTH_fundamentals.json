@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "LPTH",
-    "fetch_date": "2026-12-05T03:13:42.354606",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 15058281.0,
-      "2025-12-31 00:00:00": 16351652.0,
-      "2026-03-31 00:00:00": 19149814.0,
-      "2026-06-30 00:00:00": 21162352.0,
-      "2026-09-30 00:00:00": 20762654.0
-    },
-    "revenue_qoq_change": -1.8887220097274633,
-    "revenue_yoy_change": 37.88196673976266,
-    "gross_margin": 41.43,
-    "margin_change": 1.99,
-    "operating_margin": -9.33,
+    "fetch_date": "2026-12-17T02:08:35.726090",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 31486533.0
     },
     "inventory_qoq_change": 74.87,
-    "inventory_to_sales_ratio": 1.516,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -13.838556071262373,
     "free_cash_flow_yoy_change": -789.5898368331999,
-    "free_cash_flow_margin": -52.26554851802665,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:42.398192",
-  "extended_fetched_at": "2026-12-05T03:13:42.398192"
+  "fetched_at": "2026-12-17T02:08:35.767931",
+  "extended_fetched_at": "2026-12-17T02:08:35.767931"
 }

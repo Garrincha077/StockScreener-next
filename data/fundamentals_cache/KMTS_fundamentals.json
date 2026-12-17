@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "KMTS",
-    "fetch_date": "2026-12-05T03:12:46.993014",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 19371000.0,
-      "2025-10-31 00:00:00": 22565000.0,
-      "2026-01-31 00:00:00": 24552000.0,
-      "2026-04-30 00:00:00": 28638000.0,
-      "2026-07-31 00:00:00": 30971000.0
-    },
-    "revenue_qoq_change": 8.14651861163489,
-    "revenue_yoy_change": 59.88333075215528,
-    "gross_margin": 56.5,
-    "margin_change": 1.74,
-    "operating_margin": -121.59,
+    "fetch_date": "2026-12-17T02:07:33.712770",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 6802000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 7438000.0
     },
     "inventory_qoq_change": 10.92,
-    "inventory_to_sales_ratio": 0.24,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -43.138981856614414,
     "free_cash_flow_yoy_change": -17.621515212923022,
-    "free_cash_flow_margin": -131.18723967582577,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 201214000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:47.032128",
-  "extended_fetched_at": "2026-12-05T03:12:47.032128"
+  "fetched_at": "2026-12-17T02:07:33.750434",
+  "extended_fetched_at": "2026-12-17T02:07:33.750434"
 }

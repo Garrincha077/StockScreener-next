@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HBNC",
-    "fetch_date": "2026-12-05T03:10:37.850039",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": -238185000.0,
-      "2025-12-31 00:00:00": 73755000.0,
-      "2026-03-31 00:00:00": 72264000.0,
-      "2026-06-30 00:00:00": 74087000.0,
-      "2026-09-30 00:00:00": 75584000.0
-    },
-    "revenue_qoq_change": 2.020597405752696,
-    "revenue_yoy_change": -131.73331653966454,
+    "fetch_date": "2026-12-17T02:05:07.256603",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -15.235359821286101,
     "free_cash_flow_yoy_change": 182.44364100382816,
-    "free_cash_flow_margin": 35.14103513971211,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -84,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:37.877764",
-  "extended_fetched_at": "2026-12-05T03:10:37.877764"
+  "fetched_at": "2026-12-17T02:05:07.283600",
+  "extended_fetched_at": "2026-12-17T02:05:07.283600"
 }

@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "VEL",
-    "fetch_date": "2026-12-05T03:22:47.247728",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 77251000.0,
-      "2025-12-31 00:00:00": 94129000.0,
-      "2026-03-31 00:00:00": 77151000.0,
-      "2026-06-30 00:00:00": 78878000.0,
-      "2026-09-30 00:00:00": 91930000.0
-    },
-    "revenue_qoq_change": 16.547072694540937,
-    "revenue_yoy_change": 19.00169577092853,
+    "fetch_date": "2026-12-17T02:18:41.494036",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -478.8484486873508,
     "free_cash_flow_yoy_change": -212.32089156200246,
-    "free_cash_flow_margin": -13.813771347764604,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:47.281627",
-  "extended_fetched_at": "2026-12-05T03:22:47.281627"
+  "fetched_at": "2026-12-17T02:18:41.526762",
+  "extended_fetched_at": "2026-12-17T02:18:41.526762"
 }

@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "DGICA",
-    "fetch_date": "2026-12-05T03:07:18.597294",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 245918841.0,
-      "2025-12-31 00:00:00": 240142444.0,
-      "2026-03-31 00:00:00": 235996234.0,
-      "2026-06-30 00:00:00": 241118645.0,
-      "2026-09-30 00:00:00": 237658433.0
-    },
-    "revenue_qoq_change": -1.4350661268853764,
-    "revenue_yoy_change": -3.35899761336302,
+    "fetch_date": "2026-12-17T02:01:17.779405",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 152.88488754787696,
     "free_cash_flow_yoy_change": -33.24810537808083,
-    "free_cash_flow_margin": 6.278028434194044,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:18.625797",
-  "extended_fetched_at": "2026-12-05T03:07:18.625797"
+  "fetched_at": "2026-12-17T02:01:17.807153",
+  "extended_fetched_at": "2026-12-17T02:01:17.807153"
 }

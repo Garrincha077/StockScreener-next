@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PFE",
-    "fetch_date": "2026-12-05T03:17:24.811484",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 16654000000.0,
-      "2025-12-31 00:00:00": 17557000000.0,
-      "2026-03-31 00:00:00": 14450000000.0,
-      "2026-06-30 00:00:00": 15034000000.0,
-      "2026-09-30 00:00:00": 16583000000.0
-    },
-    "revenue_qoq_change": 10.303312491685512,
-    "revenue_yoy_change": -0.42632400624474603,
-    "gross_margin": 75.71,
-    "margin_change": 2.93,
-    "operating_margin": 30.95,
+    "fetch_date": "2026-12-17T02:12:33.832060",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 10022000000.0
     },
     "inventory_qoq_change": 0.77,
-    "inventory_to_sales_ratio": 0.604,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 1490.0662251655629,
     "free_cash_flow_yoy_change": 20.019995001249686,
-    "free_cash_flow_margin": 28.957365977205573,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:24.857204",
-  "extended_fetched_at": "2026-12-05T03:17:24.857204"
+  "fetched_at": "2026-12-17T02:12:33.875524",
+  "extended_fetched_at": "2026-12-17T02:12:33.875524"
 }

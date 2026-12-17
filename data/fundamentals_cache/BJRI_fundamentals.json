@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "BJRI",
-    "fetch_date": "2026-12-05T03:04:07.663363",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 330157000.0,
-      "2025-12-31 00:00:00": 355399000.0,
-      "2026-03-31 00:00:00": 358118000.0,
-      "2026-06-30 00:00:00": 388888000.0,
-      "2026-09-30 00:00:00": 358625000.0
-    },
-    "revenue_qoq_change": -7.781932072987595,
-    "revenue_yoy_change": 8.622564416323144,
-    "gross_margin": 14.74,
-    "margin_change": -2.45,
-    "operating_margin": 2.22,
+    "fetch_date": "2026-12-17T01:57:47.077369",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 12506000.0,
       "2025-12-31 00:00:00": 13106000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 12987000.0
     },
     "inventory_qoq_change": -1.34,
-    "inventory_to_sales_ratio": 0.036,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 234.6794468887492,
     "free_cash_flow_yoy_change": 491.1462669997224,
-    "free_cash_flow_margin": 5.939072847682119,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 25431000.0,
       "2025-12-31 00:00:00": 23781000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:07.699558",
-  "extended_fetched_at": "2026-12-05T03:04:07.699558"
+  "fetched_at": "2026-12-17T01:57:47.112600",
+  "extended_fetched_at": "2026-12-17T01:57:47.112600"
 }

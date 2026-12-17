@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CNXC",
-    "fetch_date": "2026-12-05T03:06:01.141202",
-    "quarterly_revenue": {
-      "2025-05-31 00:00:00": NaN,
-      "2025-08-31 00:00:00": 2483253000.0,
-      "2025-11-30 00:00:00": 2552925000.0,
-      "2026-02-28 00:00:00": 2500391000.0,
-      "2026-05-31 00:00:00": 2462473000.0,
-      "2026-08-31 00:00:00": 2453679000.0
-    },
-    "revenue_qoq_change": -0.35712066690680466,
-    "revenue_yoy_change": -1.190937854499723,
-    "gross_margin": 34.6,
-    "margin_change": 1.16,
-    "operating_margin": 5.69,
+    "fetch_date": "2026-12-17T01:59:53.180471",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 5.489302250175236,
     "free_cash_flow_yoy_change": 38.48537393035324,
-    "free_cash_flow_margin": 9.016216057601667,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 350259000.0,
@@ -87,6 +74,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:01.181408",
-  "extended_fetched_at": "2026-12-05T03:06:01.181408"
+  "fetched_at": "2026-12-17T01:59:53.219325",
+  "extended_fetched_at": "2026-12-17T01:59:53.219325"
 }

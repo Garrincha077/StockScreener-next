@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "TRC",
-    "fetch_date": "2026-12-05T03:21:48.079447",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 11969000.0,
-      "2025-12-31 00:00:00": 21106000.0,
-      "2026-03-31 00:00:00": 9503000.0,
-      "2026-06-30 00:00:00": 14259000.0,
-      "2026-09-30 00:00:00": 22612000.0
-    },
-    "revenue_qoq_change": 58.58054562030998,
-    "revenue_yoy_change": 88.92138023226669,
-    "gross_margin": 20.41,
-    "margin_change": -1.94,
-    "operating_margin": 10.49,
+    "fetch_date": "2026-12-17T02:17:34.355807",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 8230000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 5768000.0
     },
     "inventory_qoq_change": -38.58,
-    "inventory_to_sales_ratio": 0.255,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 57.16625716625716,
     "free_cash_flow_yoy_change": 77.64001710132536,
-    "free_cash_flow_margin": -13.877587121882188,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 21044000.0,
@@ -100,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:48.115899",
-  "extended_fetched_at": "2026-12-05T03:21:48.115899"
+  "fetched_at": "2026-12-17T02:17:34.390292",
+  "extended_fetched_at": "2026-12-17T02:17:34.390292"
 }

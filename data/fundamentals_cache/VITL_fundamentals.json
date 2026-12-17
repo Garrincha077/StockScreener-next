@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "VITL",
-    "fetch_date": "2026-12-05T03:22:54.126514",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 198936000.0,
-      "2025-12-31 00:00:00": 213552000.0,
-      "2026-03-31 00:00:00": 187155000.0,
-      "2026-06-30 00:00:00": 166029000.0,
-      "2026-09-30 00:00:00": 182164000.0
-    },
-    "revenue_qoq_change": 9.718181763426871,
-    "revenue_yoy_change": -8.430852133349418,
-    "gross_margin": 23.13,
-    "margin_change": 16.55,
-    "operating_margin": -4.22,
+    "fetch_date": "2026-12-17T02:18:49.257788",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 51813000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 50253000.0
     },
     "inventory_qoq_change": -31.99,
-    "inventory_to_sales_ratio": 0.276,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 48.267175052767755,
     "free_cash_flow_yoy_change": -114.87556561085972,
-    "free_cash_flow_margin": -12.512900463318768,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 145053000.0,
@@ -100,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:54.164439",
-  "extended_fetched_at": "2026-12-05T03:22:54.164439"
+  "fetched_at": "2026-12-17T02:18:49.294361",
+  "extended_fetched_at": "2026-12-17T02:18:49.294361"
 }

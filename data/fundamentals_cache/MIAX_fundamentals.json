@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "MIAX",
-    "fetch_date": "2026-12-05T03:14:31.406925",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 339778000.0,
-      "2025-12-31 00:00:00": 369434000.0,
-      "2026-03-31 00:00:00": 369690000.0,
-      "2026-06-30 00:00:00": 387629000.0,
-      "2026-09-30 00:00:00": 376183000.0
-    },
-    "revenue_qoq_change": -2.952823447162106,
-    "revenue_yoy_change": 10.71434878067444,
-    "gross_margin": 34.83,
-    "margin_change": -1.58,
-    "operating_margin": 12.55,
+    "fetch_date": "2026-12-17T02:09:27.376097",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -81.95529221653649,
     "free_cash_flow_yoy_change": -62.613842444050306,
-    "free_cash_flow_margin": 4.986934550471446,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:31.452201",
-  "extended_fetched_at": "2026-12-05T03:14:31.452201"
+  "fetched_at": "2026-12-17T02:09:27.420776",
+  "extended_fetched_at": "2026-12-17T02:09:27.420776"
 }

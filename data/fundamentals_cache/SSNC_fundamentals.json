@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SSNC",
-    "fetch_date": "2026-12-05T03:20:39.036615",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1568000000.0,
-      "2025-12-31 00:00:00": 1653500000.0,
-      "2026-03-31 00:00:00": 1647100000.0,
-      "2026-06-30 00:00:00": 1695700000.0,
-      "2026-09-30 00:00:00": 1690000000.0
-    },
-    "revenue_qoq_change": -0.3361443651589314,
-    "revenue_yoy_change": 7.780612244897959,
-    "gross_margin": 48.15,
-    "margin_change": -0.1,
-    "operating_margin": 24.22,
+    "fetch_date": "2026-12-17T02:16:11.768464",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 23.09278350515464,
     "free_cash_flow_yoy_change": 14.242755604155278,
-    "free_cash_flow_margin": 24.727810650887573,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:39.081660",
-  "extended_fetched_at": "2026-12-05T03:20:39.081660"
+  "fetched_at": "2026-12-17T02:16:11.811415",
+  "extended_fetched_at": "2026-12-17T02:16:11.811415"
 }

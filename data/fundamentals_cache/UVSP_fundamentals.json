@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "UVSP",
-    "fetch_date": "2026-12-05T03:22:41.012678",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 83247000.0,
-      "2025-12-31 00:00:00": 84571000.0,
-      "2026-03-31 00:00:00": 87453000.0,
-      "2026-06-30 00:00:00": 84354000.0,
-      "2026-09-30 00:00:00": 90030000.0
-    },
-    "revenue_qoq_change": 6.728785831140195,
-    "revenue_yoy_change": 8.148041370860211,
+    "fetch_date": "2026-12-17T02:18:34.072917",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 97.51954233809337,
     "free_cash_flow_yoy_change": 44.2191186786557,
-    "free_cash_flow_margin": 50.23880928579363,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:41.049927",
-  "extended_fetched_at": "2026-12-05T03:22:41.049927"
+  "fetched_at": "2026-12-17T02:18:34.108829",
+  "extended_fetched_at": "2026-12-17T02:18:34.108829"
 }

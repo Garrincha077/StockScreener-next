@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MMI",
-    "fetch_date": "2026-12-05T03:14:40.166467",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 193892000.0,
-      "2025-12-31 00:00:00": 243950000.0,
-      "2026-03-31 00:00:00": 171467000.0,
-      "2026-06-30 00:00:00": 202915000.0,
-      "2026-09-30 00:00:00": 208368000.0
-    },
-    "revenue_qoq_change": 2.687332134144839,
-    "revenue_yoy_change": 7.466012006684133,
-    "gross_margin": 35.95,
-    "margin_change": -1.62,
-    "operating_margin": -0.43,
+    "fetch_date": "2026-12-17T02:09:36.661122",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 47.397918334667736,
     "free_cash_flow_yoy_change": -37.353376836542694,
-    "free_cash_flow_margin": 15.020060661905859,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:40.206352",
-  "extended_fetched_at": "2026-12-05T03:14:40.206352"
+  "fetched_at": "2026-12-17T02:09:36.699921",
+  "extended_fetched_at": "2026-12-17T02:09:36.699921"
 }

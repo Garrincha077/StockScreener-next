@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ATI",
-    "fetch_date": "2026-12-05T03:03:11.202964",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1125500000.0,
-      "2025-12-31 00:00:00": 1177100000.0,
-      "2026-03-31 00:00:00": 1151500000.0,
-      "2026-06-30 00:00:00": 1261100000.0,
-      "2026-09-30 00:00:00": 1423700000.0
-    },
-    "revenue_qoq_change": 12.893505669653477,
-    "revenue_yoy_change": 26.494891159484673,
-    "gross_margin": 26.71,
-    "margin_change": 2.14,
-    "operating_margin": 19.14,
+    "fetch_date": "2026-12-17T01:56:41.440785",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 1657200000.0
     },
     "inventory_qoq_change": -0.62,
-    "inventory_to_sales_ratio": 1.164,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -2.2151898734177213,
     "free_cash_flow_yoy_change": -62.9940119760479,
-    "free_cash_flow_margin": 4.340802135281309,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:11.243617",
-  "extended_fetched_at": "2026-12-05T03:03:11.243617"
+  "fetched_at": "2026-12-17T01:56:41.479056",
+  "extended_fetched_at": "2026-12-17T01:56:41.479056"
 }

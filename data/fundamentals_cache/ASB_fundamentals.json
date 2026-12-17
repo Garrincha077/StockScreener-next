@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "ASB",
-    "fetch_date": "2026-12-05T03:03:01.812800",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 384849000.0,
-      "2025-12-31 00:00:00": 388035000.0,
-      "2026-03-31 00:00:00": 381340000.0,
-      "2026-06-30 00:00:00": 448885000.0,
-      "2026-09-30 00:00:00": 462343000.0
-    },
-    "revenue_qoq_change": 2.9980952805284207,
-    "revenue_yoy_change": 20.136209266491534,
+    "fetch_date": "2026-12-17T01:56:29.933814",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 64.45648267008985,
     "free_cash_flow_yoy_change": 117.24434978430149,
-    "free_cash_flow_margin": 69.2730288984585,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:01.847975",
-  "extended_fetched_at": "2026-12-05T03:03:01.847975"
+  "fetched_at": "2026-12-17T01:56:29.967512",
+  "extended_fetched_at": "2026-12-17T01:56:29.967512"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MATX",
-    "fetch_date": "2026-12-05T03:14:02.445159",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 830500000.0,
-      "2025-09-30 00:00:00": 880100000.0,
-      "2025-12-31 00:00:00": 851900000.0,
-      "2026-03-31 00:00:00": 757800000.0,
-      "2026-06-30 00:00:00": NaN,
-      "2026-09-30 00:00:00": 1113500000.0
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": 26.51971366890126,
-    "gross_margin": 29.63,
-    "margin_change": NaN,
-    "operating_margin": 22.25,
+    "fetch_date": "2026-12-17T02:08:56.943726",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 195.61403508771932,
     "free_cash_flow_yoy_change": 598.4455958549223,
-    "free_cash_flow_margin": 12.105972159856309,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 59100000.0,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:02.485317",
-  "extended_fetched_at": "2026-12-05T03:14:02.485317"
+  "fetched_at": "2026-12-17T02:08:56.982743",
+  "extended_fetched_at": "2026-12-17T02:08:56.982743"
 }

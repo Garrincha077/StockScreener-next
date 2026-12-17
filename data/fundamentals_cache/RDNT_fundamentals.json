@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "RDNT",
-    "fetch_date": "2026-12-05T03:18:32.410244",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 522869000.0,
-      "2025-12-31 00:00:00": 547712000.0,
-      "2026-03-31 00:00:00": 575631000.0,
-      "2026-06-30 00:00:00": 622720000.0,
-      "2026-09-30 00:00:00": 638257000.0
-    },
-    "revenue_qoq_change": 2.49502183967112,
-    "revenue_yoy_change": 22.068242714714394,
-    "gross_margin": 13.45,
-    "margin_change": -0.69,
-    "operating_margin": 6.09,
+    "fetch_date": "2026-12-17T02:13:56.179657",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -7.277342923630209,
     "free_cash_flow_yoy_change": 560.2782882646363,
-    "free_cash_flow_margin": 5.49371178067769,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 804716000.0,
       "2025-12-31 00:00:00": 767215000.0,
@@ -89,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:32.446554",
-  "extended_fetched_at": "2026-12-05T03:18:32.446554"
+  "fetched_at": "2026-12-17T02:13:56.214195",
+  "extended_fetched_at": "2026-12-17T02:13:56.214195"
 }

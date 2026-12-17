@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "AFG",
-    "fetch_date": "2026-12-05T03:01:52.428991",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2303000000.0,
-      "2025-12-31 00:00:00": 2041000000.0,
-      "2026-03-31 00:00:00": 1836000000.0,
-      "2026-06-30 00:00:00": 1992000000.0,
-      "2026-09-30 00:00:00": 2538000000.0
-    },
-    "revenue_qoq_change": 27.40963855421687,
-    "revenue_yoy_change": 10.204081632653061,
+    "fetch_date": "2026-12-17T01:55:17.241162",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 340.2173913043478,
     "free_cash_flow_yoy_change": 87.5,
-    "free_cash_flow_margin": 15.957446808510639,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:01:52.457267",
-  "extended_fetched_at": "2026-12-05T03:01:52.457267"
+  "fetched_at": "2026-12-17T01:55:17.268718",
+  "extended_fetched_at": "2026-12-17T01:55:17.268718"
 }

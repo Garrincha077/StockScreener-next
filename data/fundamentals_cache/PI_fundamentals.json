@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PI",
-    "fetch_date": "2026-12-05T03:17:34.986611",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 96055000.0,
-      "2025-12-31 00:00:00": 92849000.0,
-      "2026-03-31 00:00:00": 74250000.0,
-      "2026-06-30 00:00:00": 108371000.0,
-      "2026-09-30 00:00:00": 112083000.0
-    },
-    "revenue_qoq_change": 3.4252705982227716,
-    "revenue_yoy_change": 16.686273489146846,
-    "gross_margin": 52.75,
-    "margin_change": -5.87,
-    "operating_margin": 4.1,
+    "fetch_date": "2026-12-17T02:12:44.673436",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 92638000.0,
       "2025-12-31 00:00:00": 84961000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 83369000.0
     },
     "inventory_qoq_change": -8.89,
-    "inventory_to_sales_ratio": 0.744,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -29.456912797670036,
     "free_cash_flow_yoy_change": 14.677212722107727,
-    "free_cash_flow_margin": 18.368530464031117,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 190081000.0,
       "2025-12-31 00:00:00": 175336000.0,
@@ -92,6 +77,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:35.019868",
-  "extended_fetched_at": "2026-12-05T03:17:35.019868"
+  "fetched_at": "2026-12-17T02:12:44.704899",
+  "extended_fetched_at": "2026-12-17T02:12:44.704899"
 }

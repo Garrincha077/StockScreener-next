@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "JJSF",
-    "fetch_date": "2026-12-05T03:12:21.810008",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 454293000.0,
-      "2025-09-30 00:00:00": 410243000.0,
-      "2025-12-31 00:00:00": 343778000.0,
-      "2026-03-31 00:00:00": 344819000.0,
-      "2026-06-30 00:00:00": 425957000.0
-    },
-    "revenue_qoq_change": 23.53060591208721,
-    "revenue_yoy_change": -6.237384243208679,
-    "gross_margin": 35.45,
-    "margin_change": 6.66,
-    "operating_margin": 10.83,
+    "fetch_date": "2026-12-17T02:07:07.348469",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 194965000.0,
@@ -24,7 +11,6 @@
       "2026-06-30 00:00:00": 171411000.0
     },
     "inventory_qoq_change": -0.09,
-    "inventory_to_sales_ratio": 0.402,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 6219.9203187251,
     "free_cash_flow_yoy_change": 7.830542978484434,
-    "free_cash_flow_margin": 7.212465107980383,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 77377000.0,
@@ -97,6 +83,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:21.849494",
-  "extended_fetched_at": "2026-12-05T03:12:21.849494"
+  "fetched_at": "2026-12-17T02:07:07.386267",
+  "extended_fetched_at": "2026-12-17T02:07:07.386267"
 }

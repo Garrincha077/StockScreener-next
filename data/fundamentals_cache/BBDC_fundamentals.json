@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "BBDC",
-    "fetch_date": "2026-12-05T03:03:39.685735",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 26784000.0,
-      "2025-12-31 00:00:00": 28503000.0,
-      "2026-03-31 00:00:00": 22706000.0,
-      "2026-06-30 00:00:00": 21762000.0,
-      "2026-09-30 00:00:00": 27234000.0
-    },
-    "revenue_qoq_change": 25.144747725392886,
-    "revenue_yoy_change": 1.6801075268817203,
+    "fetch_date": "2026-12-17T01:57:13.681499",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -32,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": -257.336629270457,
     "free_cash_flow_yoy_change": -250.65242459185532,
-    "free_cash_flow_margin": -91.14709554233679,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 70308000.0,
       "2025-12-31 00:00:00": 53847000.0,
@@ -69,6 +60,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:39.703413",
-  "extended_fetched_at": "2026-12-05T03:03:39.703413"
+  "fetched_at": "2026-12-17T01:57:13.698534",
+  "extended_fetched_at": "2026-12-17T01:57:13.698534"
 }

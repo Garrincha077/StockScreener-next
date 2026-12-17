@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "INN",
-    "fetch_date": "2026-12-05T03:11:53.471415",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 177117000.0,
-      "2025-12-31 00:00:00": 174960000.0,
-      "2026-03-31 00:00:00": 185053000.0,
-      "2026-06-30 00:00:00": 199019000.0,
-      "2026-09-30 00:00:00": 185706000.0
-    },
-    "revenue_qoq_change": -6.689311070802286,
-    "revenue_yoy_change": 4.849336879012178,
-    "gross_margin": 32.54,
-    "margin_change": -3.93,
-    "operating_margin": 8.72,
+    "fetch_date": "2026-12-17T02:06:34.593012",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -38,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": -10.492545063422595,
     "free_cash_flow_yoy_change": 5.379677743329986,
-    "free_cash_flow_margin": 25.990544193510175,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 41135000.0,
@@ -79,6 +66,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:53.510792",
-  "extended_fetched_at": "2026-12-05T03:11:53.510792"
+  "fetched_at": "2026-12-17T02:06:34.631434",
+  "extended_fetched_at": "2026-12-17T02:06:34.631434"
 }

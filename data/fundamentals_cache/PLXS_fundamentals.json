@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "PLXS",
-    "fetch_date": "2026-12-05T03:17:43.390008",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1058366000.0,
-      "2025-12-31 00:00:00": 1069852000.0,
-      "2026-03-31 00:00:00": 1163757000.0,
-      "2026-06-30 00:00:00": 1304778000.0,
-      "2026-09-30 00:00:00": 1426570000.0
-    },
-    "revenue_qoq_change": 9.33430821181841,
-    "revenue_yoy_change": 34.78985530525357,
-    "gross_margin": 10.23,
-    "margin_change": 0.16,
-    "operating_margin": 6.05,
+    "fetch_date": "2026-12-17T02:12:54.076849",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 1674611000.0
     },
     "inventory_qoq_change": 12.51,
-    "inventory_to_sales_ratio": 1.174,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 947.0822281167109,
     "free_cash_flow_yoy_change": -93.42867431452235,
-    "free_cash_flow_margin": 0.44771725186986966,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:43.426282",
-  "extended_fetched_at": "2026-12-05T03:17:43.426282"
+  "fetched_at": "2026-12-17T02:12:54.111245",
+  "extended_fetched_at": "2026-12-17T02:12:54.111245"
 }

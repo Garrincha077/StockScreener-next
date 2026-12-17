@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "LPG",
-    "fetch_date": "2026-12-05T03:13:40.802085",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 124064281.0,
-      "2025-12-31 00:00:00": 119964287.0,
-      "2026-03-31 00:00:00": 153270708.0,
-      "2026-06-30 00:00:00": 187884848.0,
-      "2026-09-30 00:00:00": 221347756.0
-    },
-    "revenue_qoq_change": 17.810328164408446,
-    "revenue_yoy_change": 78.41376600570473,
-    "gross_margin": 75.91,
-    "margin_change": 8.28,
-    "operating_margin": 68.59,
+    "fetch_date": "2026-12-17T02:08:33.778073",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 2357200.0
     },
     "inventory_qoq_change": -8.69,
-    "inventory_to_sales_ratio": 0.011,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 387.9788325887174,
     "free_cash_flow_yoy_change": 345.8794609800192,
-    "free_cash_flow_margin": 66.77746848267122,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:40.841521",
-  "extended_fetched_at": "2026-12-05T03:13:40.841521"
+  "fetched_at": "2026-12-17T02:08:33.816639",
+  "extended_fetched_at": "2026-12-17T02:08:33.816639"
 }

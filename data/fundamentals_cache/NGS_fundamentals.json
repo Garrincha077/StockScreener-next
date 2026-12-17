@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "NGS",
-    "fetch_date": "2026-11-27T03:47:41.848819",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 43401000.0,
-      "2025-12-31 00:00:00": 46149000.0,
-      "2026-03-31 00:00:00": 48467000.0,
-      "2026-06-30 00:00:00": 51401000.0,
-      "2026-09-30 00:00:00": 61256000.0
-    },
-    "revenue_qoq_change": 19.172778739713234,
-    "revenue_yoy_change": 41.13960507822401,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.46,
-      "2025-12-31 00:00:00": 0.32,
-      "2026-03-31 00:00:00": 0.53,
-      "2026-06-30 00:00:00": 0.3,
-      "2026-09-30 00:00:00": 0.43
-    },
-    "eps_qoq_change": 43.333333333333336,
-    "eps_yoy_change": -6.521739130434788,
-    "gross_margin": 60.16,
-    "margin_change": 0.22,
-    "operating_margin": 23.73,
+    "fetch_date": "2026-12-17T02:10:37.150857",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -37,7 +12,6 @@
       "2026-09-30 00:00:00": 30533000.0
     },
     "inventory_qoq_change": 4.89,
-    "inventory_to_sales_ratio": 0.498,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -237.99277761059284,
     "free_cash_flow_yoy_change": 63.406751256882934,
-    "free_cash_flow_margin": -14.9715946193026,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -117,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:41.882236",
-  "extended_fetched_at": "2026-11-27T03:47:41.882236"
+  "fetched_at": "2026-12-17T02:10:37.190304",
+  "extended_fetched_at": "2026-12-17T02:10:37.190304"
 }

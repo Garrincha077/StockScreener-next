@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "NLY",
-    "fetch_date": "2026-12-05T03:15:42.865098",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 885580000.0,
-      "2025-12-31 00:00:00": 1061404000.0,
-      "2026-03-31 00:00:00": 332237000.0,
-      "2026-06-30 00:00:00": 892861000.0,
-      "2026-09-30 00:00:00": -931157000.0
-    },
-    "revenue_qoq_change": -204.2891334709434,
-    "revenue_yoy_change": -205.14657060909235,
+    "fetch_date": "2026-12-17T02:10:42.002216",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 90.34123865407211,
     "free_cash_flow_yoy_change": 1017.5428989931485,
-    "free_cash_flow_margin": -287.9258814571549,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 320347000.0,
@@ -85,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:42.896795",
-  "extended_fetched_at": "2026-12-05T03:15:42.896795"
+  "fetched_at": "2026-12-17T02:10:42.032921",
+  "extended_fetched_at": "2026-12-17T02:10:42.032921"
 }

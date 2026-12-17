@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "OLED",
-    "fetch_date": "2026-12-05T03:16:32.166633",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 139613000.0,
-      "2025-12-31 00:00:00": 172927000.0,
-      "2026-03-31 00:00:00": 142211000.0,
-      "2026-06-30 00:00:00": 152157000.0,
-      "2026-09-30 00:00:00": 160432000.0
-    },
-    "revenue_qoq_change": 5.438461589016608,
-    "revenue_yoy_change": 14.911935134980267,
-    "gross_margin": 73.15,
-    "margin_change": -2.67,
-    "operating_margin": 33.48,
+    "fetch_date": "2026-12-17T02:11:35.305340",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 236867000.0
     },
     "inventory_qoq_change": -5.12,
-    "inventory_to_sales_ratio": 1.476,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 371.4847397650759,
     "free_cash_flow_yoy_change": 13.750948586605958,
-    "free_cash_flow_margin": 59.79667398025331,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:32.204251",
-  "extended_fetched_at": "2026-12-05T03:16:32.204251"
+  "fetched_at": "2026-12-17T02:11:35.342218",
+  "extended_fetched_at": "2026-12-17T02:11:35.342218"
 }

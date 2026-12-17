@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "GTY",
-    "fetch_date": "2026-12-05T03:10:29.326685",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 55591000.0,
-      "2025-12-31 00:00:00": 60549000.0,
-      "2026-03-31 00:00:00": 57844000.0,
-      "2026-06-30 00:00:00": 59051000.0,
-      "2026-09-30 00:00:00": 62990000.0
-    },
-    "revenue_qoq_change": 6.670505156559583,
-    "revenue_yoy_change": 13.309708406036949,
-    "gross_margin": 96.47,
-    "margin_change": -0.11,
-    "operating_margin": 53.66,
+    "fetch_date": "2026-12-17T02:04:57.285080",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -25.346496601090536,
     "free_cash_flow_yoy_change": 2.1495480690221855,
-    "free_cash_flow_margin": 49.33957771074774,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:29.363933",
-  "extended_fetched_at": "2026-12-05T03:10:29.363933"
+  "fetched_at": "2026-12-17T02:04:57.320669",
+  "extended_fetched_at": "2026-12-17T02:04:57.320669"
 }

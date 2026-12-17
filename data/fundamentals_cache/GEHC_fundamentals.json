@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "GEHC",
-    "fetch_date": "2026-12-05T03:09:52.832319",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 5144000000.0,
-      "2025-12-31 00:00:00": 5698000000.0,
-      "2026-03-31 00:00:00": 5131000000.0,
-      "2026-06-30 00:00:00": 5294000000.0,
-      "2026-09-30 00:00:00": 5513000000.0
-    },
-    "revenue_qoq_change": 4.136758594635436,
-    "revenue_yoy_change": 7.173405909797823,
-    "gross_margin": 40.34,
-    "margin_change": -0.82,
-    "operating_margin": 14.58,
+    "fetch_date": "2026-12-17T02:04:13.594093",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 2628000000.0
     },
     "inventory_qoq_change": 5.84,
-    "inventory_to_sales_ratio": 0.477,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 1066.1764705882354,
     "free_cash_flow_yoy_change": 64.18219461697723,
-    "free_cash_flow_margin": 14.38418284055868,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -103,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:52.879998",
-  "extended_fetched_at": "2026-12-05T03:09:52.879998"
+  "fetched_at": "2026-12-17T02:04:13.638668",
+  "extended_fetched_at": "2026-12-17T02:04:13.638668"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DT",
-    "fetch_date": "2026-12-05T03:07:39.383457",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 493849000.0,
-      "2025-12-31 00:00:00": 515473000.0,
-      "2026-03-31 00:00:00": 531716000.0,
-      "2026-06-30 00:00:00": 554548000.0,
-      "2026-09-30 00:00:00": 579918000.0
-    },
-    "revenue_qoq_change": 4.57489703325952,
-    "revenue_yoy_change": 17.428201737778146,
-    "gross_margin": 80.56,
-    "margin_change": -0.79,
-    "operating_margin": 16.49,
+    "fetch_date": "2026-12-17T02:01:42.443904",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -88.12032109380414,
     "free_cash_flow_yoy_change": 29.37836866690622,
-    "free_cash_flow_margin": 6.208808831593432,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 1314660000.0,
@@ -85,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:39.419576",
-  "extended_fetched_at": "2026-12-05T03:07:39.419576"
+  "fetched_at": "2026-12-17T02:01:42.478022",
+  "extended_fetched_at": "2026-12-17T02:01:42.478022"
 }

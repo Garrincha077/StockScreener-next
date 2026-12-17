@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "TVTX",
-    "fetch_date": "2026-12-05T03:22:07.421478",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 164859000.0,
-      "2025-12-31 00:00:00": 129689000.0,
-      "2026-03-31 00:00:00": 127199000.0,
-      "2026-06-30 00:00:00": 169584000.0,
-      "2026-09-30 00:00:00": 224563000.0
-    },
-    "revenue_qoq_change": 32.41992169072554,
-    "revenue_yoy_change": 36.215189950199864,
-    "gross_margin": 95.18,
-    "margin_change": 0.62,
-    "operating_margin": 20.04,
+    "fetch_date": "2026-12-17T02:17:56.335936",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 10516000.0
     },
     "inventory_qoq_change": 34.22,
-    "inventory_to_sales_ratio": 0.047,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -218.00270270270272,
     "free_cash_flow_yoy_change": -3847.6491862567814,
-    "free_cash_flow_margin": -19.4426508374042,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:07.460826",
-  "extended_fetched_at": "2026-12-05T03:22:07.460826"
+  "fetched_at": "2026-12-17T02:17:56.373217",
+  "extended_fetched_at": "2026-12-17T02:17:56.373217"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "MTRX",
-    "fetch_date": "2026-12-05T03:15:13.487138",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 211884000.0,
-      "2025-12-31 00:00:00": 210508000.0,
-      "2026-03-31 00:00:00": 206709000.0,
-      "2026-06-30 00:00:00": 244531000.0,
-      "2026-09-30 00:00:00": 219402000.0
-    },
-    "revenue_qoq_change": -10.276406672364649,
-    "revenue_yoy_change": 3.548167865435804,
-    "gross_margin": 8.23,
-    "margin_change": 0.26,
-    "operating_margin": 2.14,
+    "fetch_date": "2026-12-17T02:10:10.418113",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 7529000.0
     },
     "inventory_qoq_change": 21.63,
-    "inventory_to_sales_ratio": 0.034,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -270.1540877416822,
     "free_cash_flow_yoy_change": -35.13077749910426,
-    "free_cash_flow_margin": -17.189907111147573,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:13.522488",
-  "extended_fetched_at": "2026-12-05T03:15:13.522488"
+  "fetched_at": "2026-12-17T02:10:10.452674",
+  "extended_fetched_at": "2026-12-17T02:10:10.452674"
 }

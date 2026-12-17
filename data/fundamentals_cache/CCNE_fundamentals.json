@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "CCNE",
-    "fetch_date": "2026-12-05T03:05:07.685716",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 76395000.0,
-      "2025-12-31 00:00:00": 84893000.0,
-      "2026-03-31 00:00:00": 81814000.0,
-      "2026-06-30 00:00:00": 86176000.0,
-      "2026-09-30 00:00:00": 86341000.0
-    },
-    "revenue_qoq_change": 0.19146862235425177,
-    "revenue_yoy_change": 13.019176647686367,
+    "fetch_date": "2026-12-17T01:58:55.572335",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -89.87521191740086,
     "free_cash_flow_yoy_change": -26.16538305634374,
-    "free_cash_flow_margin": 4.219316431359378,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 438088000.0,
@@ -80,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:07.714818",
-  "extended_fetched_at": "2026-12-05T03:05:07.714818"
+  "fetched_at": "2026-12-17T01:58:55.600513",
+  "extended_fetched_at": "2026-12-17T01:58:55.600513"
 }

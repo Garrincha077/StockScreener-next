@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "AMAT",
-    "fetch_date": "2026-12-05T03:02:24.105847",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 7302000000.0,
-      "2025-10-31 00:00:00": 6800000000.0,
-      "2026-01-31 00:00:00": 7012000000.0,
-      "2026-04-30 00:00:00": 7910000000.0,
-      "2026-07-31 00:00:00": 9115000000.0
-    },
-    "revenue_qoq_change": 15.233881163084703,
-    "revenue_yoy_change": 24.82881402355519,
-    "gross_margin": 50.31,
-    "margin_change": 0.41,
-    "operating_margin": 33.74,
+    "fetch_date": "2026-12-17T01:55:48.968054",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 5807000000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 6564000000.0
     },
     "inventory_qoq_change": 3.48,
-    "inventory_to_sales_ratio": 0.72,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 1009.5238095238095,
     "free_cash_flow_yoy_change": 13.658536585365855,
-    "free_cash_flow_margin": 25.562260010970927,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 7014000000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:24.150376",
-  "extended_fetched_at": "2026-12-05T03:02:24.150376"
+  "fetched_at": "2026-12-17T01:55:49.011478",
+  "extended_fetched_at": "2026-12-17T01:55:49.011478"
 }

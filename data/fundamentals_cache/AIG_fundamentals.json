@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "AIG",
-    "fetch_date": "2026-12-05T03:02:02.274878",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 6402000000.0,
-      "2025-12-31 00:00:00": 6557000000.0,
-      "2026-03-31 00:00:00": 6616000000.0,
-      "2026-06-30 00:00:00": 7086000000.0,
-      "2026-09-30 00:00:00": 7453000000.0
-    },
-    "revenue_qoq_change": 5.179226644086931,
-    "revenue_yoy_change": 16.41674476726023,
+    "fetch_date": "2026-12-17T01:55:25.838017",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -38,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 56.81818181818182,
     "free_cash_flow_yoy_change": 100.3723008190618,
-    "free_cash_flow_margin": 36.10626593318127,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -83,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:02.309085",
-  "extended_fetched_at": "2026-12-05T03:02:02.309085"
+  "fetched_at": "2026-12-17T01:55:25.870989",
+  "extended_fetched_at": "2026-12-17T01:55:25.870989"
 }

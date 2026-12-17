@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "VG",
-    "fetch_date": "2026-12-05T03:22:51.122864",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3329000000.0,
-      "2025-12-31 00:00:00": 4445000000.0,
-      "2026-03-31 00:00:00": 4599000000.0,
-      "2026-06-30 00:00:00": 4578000000.0,
-      "2026-09-30 00:00:00": 4756000000.0
-    },
-    "revenue_qoq_change": 3.888160768894714,
-    "revenue_yoy_change": 42.865725443075995,
-    "gross_margin": 57.7,
-    "margin_change": -0.36,
-    "operating_margin": 48.25,
+    "fetch_date": "2026-12-17T02:18:45.596865",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 304000000.0
     },
     "inventory_qoq_change": 4.83,
-    "inventory_to_sales_ratio": 0.064,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -17.42562234365513,
     "free_cash_flow_yoy_change": -37.06591070163005,
-    "free_cash_flow_margin": -40.66442388561817,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:51.161268",
-  "extended_fetched_at": "2026-12-05T03:22:51.161268"
+  "fetched_at": "2026-12-17T02:18:45.633193",
+  "extended_fetched_at": "2026-12-17T02:18:45.633193"
 }

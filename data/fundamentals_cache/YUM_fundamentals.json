@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "YUM",
-    "fetch_date": "2026-12-05T03:24:05.055896",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1980000000.0,
-      "2025-12-31 00:00:00": 2515000000.0,
-      "2026-03-31 00:00:00": 2059000000.0,
-      "2026-06-30 00:00:00": 2170000000.0,
-      "2026-09-30 00:00:00": 2053000000.0
-    },
-    "revenue_qoq_change": -5.3917050691244235,
-    "revenue_yoy_change": 3.686868686868687,
-    "gross_margin": 44.33,
-    "margin_change": -1.07,
-    "operating_margin": 29.47,
+    "fetch_date": "2026-12-17T02:20:15.621850",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -4.668304668304668,
     "free_cash_flow_yoy_change": -13.585746102449889,
-    "free_cash_flow_margin": 18.89917194349732,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:24:05.096361",
-  "extended_fetched_at": "2026-12-05T03:24:05.096361"
+  "fetched_at": "2026-12-17T02:20:15.660713",
+  "extended_fetched_at": "2026-12-17T02:20:15.660713"
 }

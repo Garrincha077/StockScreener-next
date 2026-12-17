@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DTM",
-    "fetch_date": "2026-12-05T03:07:41.069094",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 314000000.0,
-      "2025-12-31 00:00:00": 317000000.0,
-      "2026-03-31 00:00:00": 336000000.0,
-      "2026-06-30 00:00:00": 343000000.0,
-      "2026-09-30 00:00:00": 336000000.0
-    },
-    "revenue_qoq_change": -2.0408163265306123,
-    "revenue_yoy_change": 7.006369426751593,
-    "gross_margin": 78.87,
-    "margin_change": -1.31,
-    "operating_margin": 49.11,
+    "fetch_date": "2026-12-17T02:01:44.825866",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 57.26495726495726,
     "free_cash_flow_yoy_change": 40.458015267175576,
-    "free_cash_flow_margin": 54.761904761904766,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:41.110417",
-  "extended_fetched_at": "2026-12-05T03:07:41.110417"
+  "fetched_at": "2026-12-17T02:01:44.865598",
+  "extended_fetched_at": "2026-12-17T02:01:44.865598"
 }

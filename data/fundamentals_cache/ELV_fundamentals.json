@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "ELV",
-    "fetch_date": "2026-12-05T03:08:10.914063",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 50711000000.0,
-      "2025-12-31 00:00:00": 49747000000.0,
-      "2026-03-31 00:00:00": 50181000000.0,
-      "2026-06-30 00:00:00": 50474000000.0,
-      "2026-09-30 00:00:00": 51429000000.0
-    },
-    "revenue_qoq_change": 1.8920632404802473,
-    "revenue_yoy_change": 1.4158663800753288,
+    "fetch_date": "2026-12-17T02:02:16.546126",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -38.49938499384994,
     "free_cash_flow_yoy_change": 29.03225806451613,
-    "free_cash_flow_margin": 1.9444282408757705,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 34996000000.0,
@@ -81,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:10.945051",
-  "extended_fetched_at": "2026-12-05T03:08:10.945051"
+  "fetched_at": "2026-12-17T02:02:16.575776",
+  "extended_fetched_at": "2026-12-17T02:02:16.575776"
 }

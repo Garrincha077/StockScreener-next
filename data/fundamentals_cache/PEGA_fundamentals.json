@@ -1,28 +1,7 @@
 {
   "data": {
     "ticker": "PEGA",
-    "fetch_date": "2026-11-27T03:47:52.908831",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 381350000.0,
-      "2025-12-31 00:00:00": 504317000.0,
-      "2026-03-31 00:00:00": 429973000.0,
-      "2026-06-30 00:00:00": 420716000.0,
-      "2026-09-30 00:00:00": 393359000.0
-    },
-    "revenue_qoq_change": -6.502486237747079,
-    "revenue_yoy_change": 3.149075652287924,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.24,
-      "2025-12-31 00:00:00": 1.27,
-      "2026-03-31 00:00:00": 0.18,
-      "2026-06-30 00:00:00": 0.08,
-      "2026-09-30 00:00:00": 0.08
-    },
-    "eps_qoq_change": 0.0,
-    "eps_yoy_change": -66.66666666666666,
-    "gross_margin": 73.6,
-    "margin_change": -0.72,
-    "operating_margin": 8.35,
+    "fetch_date": "2026-12-17T02:12:29.357799",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -98.08278174054543,
     "free_cash_flow_yoy_change": -96.97665444723134,
-    "free_cash_flow_margin": 0.39836383558022065,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:52.938818",
-  "extended_fetched_at": "2026-11-27T03:47:52.938818"
+  "fetched_at": "2026-12-17T02:12:29.393946",
+  "extended_fetched_at": "2026-12-17T02:12:29.393946"
 }

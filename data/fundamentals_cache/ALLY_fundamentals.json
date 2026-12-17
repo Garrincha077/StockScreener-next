@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "ALLY",
-    "fetch_date": "2026-12-05T03:02:17.910295",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2370000000.0,
-      "2025-12-31 00:00:00": 2362000000.0,
-      "2026-03-31 00:00:00": 2353000000.0,
-      "2026-06-30 00:00:00": 2544000000.0,
-      "2026-09-30 00:00:00": 2580000000.0
-    },
-    "revenue_qoq_change": 1.4150943396226416,
-    "revenue_yoy_change": 8.860759493670885,
+    "fetch_date": "2026-12-17T01:55:40.942759",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 80.12718600953896,
     "free_cash_flow_yoy_change": 501.7730496453901,
-    "free_cash_flow_margin": 43.91472868217055,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:17.945153",
-  "extended_fetched_at": "2026-12-05T03:02:17.945153"
+  "fetched_at": "2026-12-17T01:55:40.977396",
+  "extended_fetched_at": "2026-12-17T01:55:40.977396"
 }

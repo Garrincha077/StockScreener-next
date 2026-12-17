@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "MZTI",
-    "fetch_date": "2026-12-05T03:15:21.118886",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 475427000.0,
-      "2025-09-30 00:00:00": NaN,
-      "2025-12-31 00:00:00": 517953000.0,
-      "2026-03-31 00:00:00": 453368000.0,
-      "2026-06-30 00:00:00": 465030000.0,
-      "2026-09-30 00:00:00": 481522000.0
-    },
-    "revenue_qoq_change": 3.5464378642238135,
-    "revenue_yoy_change": null,
-    "gross_margin": 23.0,
-    "margin_change": -1.51,
-    "operating_margin": 8.61,
+    "fetch_date": "2026-12-17T02:10:19.316111",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": 169301000.0,
       "2025-12-31 00:00:00": 162584000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 215794000.0
     },
     "inventory_qoq_change": 5.23,
-    "inventory_to_sales_ratio": 0.448,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 3.325637985898796,
     "free_cash_flow_yoy_change": -55.179040246840074,
-    "free_cash_flow_margin": 6.8781904045921065,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 161476000.0,
       "2025-12-31 00:00:00": 201584000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:21.152828",
-  "extended_fetched_at": "2026-12-05T03:15:21.152828"
+  "fetched_at": "2026-12-17T02:10:19.348460",
+  "extended_fetched_at": "2026-12-17T02:10:19.348460"
 }

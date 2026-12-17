@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "NTAP",
-    "fetch_date": "2026-12-05T03:16:03.402347",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 1559000000.0,
-      "2025-10-31 00:00:00": 1705000000.0,
-      "2026-01-31 00:00:00": 1713000000.0,
-      "2026-04-30 00:00:00": 1948000000.0,
-      "2026-07-31 00:00:00": 2025000000.0
-    },
-    "revenue_qoq_change": 3.9527720739219716,
-    "revenue_yoy_change": 29.890955740859525,
-    "gross_margin": 70.07,
-    "margin_change": 0.0,
-    "operating_margin": 26.67,
+    "fetch_date": "2026-12-17T02:11:02.677352",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 133000000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 375000000.0
     },
     "inventory_qoq_change": 89.39,
-    "inventory_to_sales_ratio": 0.185,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -55.44444444444444,
     "free_cash_flow_yoy_change": -35.32258064516129,
-    "free_cash_flow_margin": 19.80246913580247,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 3324000000.0,
@@ -96,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:03.442183",
-  "extended_fetched_at": "2026-12-05T03:16:03.442183"
+  "fetched_at": "2026-12-17T02:11:02.716181",
+  "extended_fetched_at": "2026-12-17T02:11:02.716181"
 }

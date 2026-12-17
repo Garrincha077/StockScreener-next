@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "KRC",
-    "fetch_date": "2026-12-05T03:12:54.024761",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 289892000.0,
-      "2025-09-30 00:00:00": 279744000.0,
-      "2025-12-31 00:00:00": 272187000.0,
-      "2026-03-31 00:00:00": 270053000.0,
-      "2026-09-30 00:00:00": 271604000.0
-    },
-    "revenue_qoq_change": 0.5743317052578568,
-    "revenue_yoy_change": -6.308556289928663,
-    "gross_margin": 62.78,
-    "margin_change": -2.31,
-    "operating_margin": 21.7,
+    "fetch_date": "2026-12-17T02:07:42.328259",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 255795000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 296.01171076617135,
     "free_cash_flow_yoy_change": -22.11164468394863,
-    "free_cash_flow_margin": 26.395045728339788,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 224758000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:54.063713",
-  "extended_fetched_at": "2026-12-05T03:12:54.063713"
+  "fetched_at": "2026-12-17T02:07:42.365773",
+  "extended_fetched_at": "2026-12-17T02:07:42.365773"
 }

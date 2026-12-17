@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "WLY",
-    "fetch_date": "2026-12-05T03:23:39.962050",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 396800000.0,
-      "2025-10-31 00:00:00": 421751000.0,
-      "2026-01-31 00:00:00": 410036000.0,
-      "2026-04-30 00:00:00": 447941000.0,
-      "2026-07-31 00:00:00": 386361000.0
-    },
-    "revenue_qoq_change": -13.74734619068136,
-    "revenue_yoy_change": -2.630796370967742,
-    "gross_margin": 73.89,
-    "margin_change": -1.53,
-    "operating_margin": 7.89,
+    "fetch_date": "2026-12-17T02:19:46.810562",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 21951000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 18472000.0
     },
     "inventory_qoq_change": -4.12,
-    "inventory_to_sales_ratio": 0.048,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -149.53024013081384,
     "free_cash_flow_yoy_change": 30.639478073768466,
-    "free_cash_flow_margin": -18.188688816935457,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 81850000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:40.004871",
-  "extended_fetched_at": "2026-12-05T03:23:40.004871"
+  "fetched_at": "2026-12-17T02:19:46.851194",
+  "extended_fetched_at": "2026-12-17T02:19:46.851194"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "IVZ",
-    "fetch_date": "2026-12-05T03:12:13.804856",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1640400000.0,
-      "2025-12-31 00:00:00": 1692000000.0,
-      "2026-03-31 00:00:00": 1744500000.0,
-      "2026-06-30 00:00:00": 1825600000.0,
-      "2026-09-30 00:00:00": 1873200000.0
-    },
-    "revenue_qoq_change": 2.607361963190184,
-    "revenue_yoy_change": 14.191660570592537,
-    "gross_margin": 39.28,
-    "margin_change": 3.57,
-    "operating_margin": 23.3,
+    "fetch_date": "2026-12-17T02:06:57.342402",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -37.07545829188575,
     "free_cash_flow_yoy_change": -24.488403819918144,
-    "free_cash_flow_margin": 23.638693145419605,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:13.842835",
-  "extended_fetched_at": "2026-12-05T03:12:13.842835"
+  "fetched_at": "2026-12-17T02:06:57.379369",
+  "extended_fetched_at": "2026-12-17T02:06:57.379369"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HCKT",
-    "fetch_date": "2026-12-05T03:10:41.586900",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 73111000.0,
-      "2025-12-31 00:00:00": 75751000.0,
-      "2026-03-31 00:00:00": 68797000.0,
-      "2026-06-30 00:00:00": 69328000.0,
-      "2026-09-30 00:00:00": 69790000.0
-    },
-    "revenue_qoq_change": 0.6663974151857834,
-    "revenue_yoy_change": -4.5424081191612755,
-    "gross_margin": 39.7,
-    "margin_change": -0.26,
-    "operating_margin": 12.78,
+    "fetch_date": "2026-12-17T02:05:11.131752",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -110.71996185632548,
     "free_cash_flow_yoy_change": -115.00723106018467,
-    "free_cash_flow_margin": -1.9329416821894252,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:41.619899",
-  "extended_fetched_at": "2026-12-05T03:10:41.619899"
+  "fetched_at": "2026-12-17T02:05:11.163464",
+  "extended_fetched_at": "2026-12-17T02:05:11.163464"
 }

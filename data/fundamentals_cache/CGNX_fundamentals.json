@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CGNX",
-    "fetch_date": "2026-12-05T03:05:23.273166",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 276892000.0,
-      "2025-12-31 00:00:00": 252338000.0,
-      "2026-03-31 00:00:00": 268437000.0,
-      "2026-06-30 00:00:00": 291263000.0,
-      "2026-09-30 00:00:00": 313387000.0
-    },
-    "revenue_qoq_change": 7.595884132210408,
-    "revenue_yoy_change": 13.180229114600639,
-    "gross_margin": 70.76,
-    "margin_change": 0.11,
-    "operating_margin": 32.17,
+    "fetch_date": "2026-12-17T01:59:12.479102",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 143679000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 158453000.0
     },
     "inventory_qoq_change": 10.93,
-    "inventory_to_sales_ratio": 0.506,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 53.46711820292512,
     "free_cash_flow_yoy_change": 20.62348168725954,
-    "free_cash_flow_margin": 33.11432829058002,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 300266000.0,
@@ -100,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:23.311630",
-  "extended_fetched_at": "2026-12-05T03:05:23.311630"
+  "fetched_at": "2026-12-17T01:59:12.515906",
+  "extended_fetched_at": "2026-12-17T01:59:12.515906"
 }

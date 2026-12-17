@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "WAFD",
-    "fetch_date": "2026-12-05T03:23:19.139617",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 187616000.0,
-      "2025-12-31 00:00:00": 191522000.0,
-      "2026-03-31 00:00:00": 197663000.0,
-      "2026-06-30 00:00:00": 205683000.0,
-      "2026-09-30 00:00:00": 218574000.0
-    },
-    "revenue_qoq_change": 6.267411502165954,
-    "revenue_yoy_change": 16.500724884871225,
+    "fetch_date": "2026-12-17T02:19:22.057306",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -52.34998895236893,
     "free_cash_flow_yoy_change": -33.79528111569161,
-    "free_cash_flow_margin": 13.81317082544127,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:19.173886",
-  "extended_fetched_at": "2026-12-05T03:23:19.173886"
+  "fetched_at": "2026-12-17T02:19:22.089924",
+  "extended_fetched_at": "2026-12-17T02:19:22.089924"
 }

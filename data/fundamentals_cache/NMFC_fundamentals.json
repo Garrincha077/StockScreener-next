@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "NMFC",
-    "fetch_date": "2026-12-05T03:15:43.607316",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 10170000.0,
-      "2025-12-31 00:00:00": -27968000.0,
-      "2026-03-31 00:00:00": -54454000.0,
-      "2026-06-30 00:00:00": 18673000.0,
-      "2026-09-30 00:00:00": 4905000.0
-    },
-    "revenue_qoq_change": -73.73212659990361,
-    "revenue_yoy_change": -51.76991150442478,
+    "fetch_date": "2026-12-17T02:10:42.623380",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 61.50002048089133,
     "free_cash_flow_yoy_change": -46.09379272627837,
-    "free_cash_flow_margin": 803.8124362895005,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 63684000.0,
@@ -78,6 +69,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:43.630800",
-  "extended_fetched_at": "2026-12-05T03:15:43.630800"
+  "fetched_at": "2026-12-17T02:10:42.645970",
+  "extended_fetched_at": "2026-12-17T02:10:42.645970"
 }

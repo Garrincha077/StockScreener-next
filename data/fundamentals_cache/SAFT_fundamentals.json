@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "SAFT",
-    "fetch_date": "2026-12-05T03:19:23.025778",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 323208000.0,
-      "2025-12-31 00:00:00": 315295000.0,
-      "2026-03-31 00:00:00": 311109000.0,
-      "2026-06-30 00:00:00": 322360000.0,
-      "2026-09-30 00:00:00": 321688000.0
-    },
-    "revenue_qoq_change": -0.20846258841047274,
-    "revenue_yoy_change": -0.4702853889755204,
+    "fetch_date": "2026-12-17T02:14:47.232316",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 50.49998673775231,
     "free_cash_flow_yoy_change": -33.60014979169592,
-    "free_cash_flow_margin": 17.638208450424013,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:23.059007",
-  "extended_fetched_at": "2026-12-05T03:19:23.059007"
+  "fetched_at": "2026-12-17T02:14:47.263440",
+  "extended_fetched_at": "2026-12-17T02:14:47.263440"
 }

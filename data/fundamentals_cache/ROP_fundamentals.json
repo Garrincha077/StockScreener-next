@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ROP",
-    "fetch_date": "2026-12-05T03:19:03.860573",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2017500000.0,
-      "2025-12-31 00:00:00": 2058600000.0,
-      "2026-03-31 00:00:00": 2095300000.0,
-      "2026-06-30 00:00:00": 2108900000.0,
-      "2026-09-30 00:00:00": 2171800000.0
-    },
-    "revenue_qoq_change": 2.982597562710418,
-    "revenue_yoy_change": 7.648079306071871,
-    "gross_margin": 70.11,
-    "margin_change": 0.39,
-    "operating_margin": 28.7,
+    "fetch_date": "2026-12-17T02:14:28.245023",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 140800000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 153300000.0
     },
     "inventory_qoq_change": 5.43,
-    "inventory_to_sales_ratio": 0.071,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 79.36794582392777,
     "free_cash_flow_yoy_change": -5.618244447083977,
-    "free_cash_flow_margin": 36.58716272216594,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 320000000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:03.900335",
-  "extended_fetched_at": "2026-12-05T03:19:03.900335"
+  "fetched_at": "2026-12-17T02:14:28.282790",
+  "extended_fetched_at": "2026-12-17T02:14:28.282790"
 }

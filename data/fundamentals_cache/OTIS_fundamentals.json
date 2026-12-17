@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "OTIS",
-    "fetch_date": "2026-12-05T03:16:54.349736",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3690000000.0,
-      "2025-12-31 00:00:00": 3796000000.0,
-      "2026-03-31 00:00:00": 3566000000.0,
-      "2026-06-30 00:00:00": 3859000000.0,
-      "2026-09-30 00:00:00": 3914000000.0
-    },
-    "revenue_qoq_change": 1.4252396994039906,
-    "revenue_yoy_change": 6.070460704607046,
-    "gross_margin": 29.51,
-    "margin_change": 0.07,
-    "operating_margin": 15.84,
+    "fetch_date": "2026-12-17T02:12:00.236100",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 689000000.0
     },
     "inventory_qoq_change": 0.44,
-    "inventory_to_sales_ratio": 0.176,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 33.6322869955157,
     "free_cash_flow_yoy_change": -11.572700296735905,
-    "free_cash_flow_margin": 7.613694430250383,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:54.384555",
-  "extended_fetched_at": "2026-12-05T03:16:54.384555"
+  "fetched_at": "2026-12-17T02:12:00.269545",
+  "extended_fetched_at": "2026-12-17T02:12:00.269545"
 }

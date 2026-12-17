@@ -1,30 +1,7 @@
 {
   "data": {
     "ticker": "BCRX",
-    "fetch_date": "2026-11-27T03:45:55.554538",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 159395000.0,
-      "2025-12-31 00:00:00": 406555000.0,
-      "2026-03-31 00:00:00": 156413000.0,
-      "2026-06-30 00:00:00": 218250000.0,
-      "2026-09-30 00:00:00": 180292000.0
-    },
-    "revenue_qoq_change": -17.391981672394046,
-    "revenue_yoy_change": 13.110197935945292,
-    "quarterly_eps": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.06,
-      "2025-12-31 00:00:00": 1.12,
-      "2026-03-31 00:00:00": -2.98,
-      "2026-06-30 00:00:00": 0.3,
-      "2026-09-30 00:00:00": 0.14
-    },
-    "eps_qoq_change": -53.333333333333336,
-    "eps_yoy_change": 133.33333333333337,
-    "gross_margin": 99.13,
-    "margin_change": 0.89,
-    "operating_margin": 29.58,
+    "fetch_date": "2026-12-17T01:57:27.693151",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -35,7 +12,6 @@
       "2026-09-30 00:00:00": 13740000.0
     },
     "inventory_qoq_change": 126.88,
-    "inventory_to_sales_ratio": 0.076,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -67,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": -68.54983530677114,
     "free_cash_flow_yoy_change": -18.694141012909633,
-    "free_cash_flow_margin": 18.16497681538837,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -112,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:45:55.586144",
-  "extended_fetched_at": "2026-11-27T03:45:55.586144"
+  "fetched_at": "2026-12-17T01:57:27.732298",
+  "extended_fetched_at": "2026-12-17T01:57:27.732298"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "HNRG",
-    "fetch_date": "2026-12-05T03:10:59.611843",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 146557000.0,
-      "2025-12-31 00:00:00": 101944000.0,
-      "2026-03-31 00:00:00": 101807000.0,
-      "2026-06-30 00:00:00": 101505000.0,
-      "2026-09-30 00:00:00": 130250000.0
-    },
-    "revenue_qoq_change": 28.318802029456673,
-    "revenue_yoy_change": -11.126728849526122,
-    "gross_margin": 45.17,
-    "margin_change": 7.45,
-    "operating_margin": 6.28,
+    "fetch_date": "2026-12-17T02:05:31.401444",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 94953000.0
     },
     "inventory_qoq_change": -4.25,
-    "inventory_to_sales_ratio": 0.729,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": -57.30608175473579,
     "free_cash_flow_yoy_change": -2258.3857729138167,
-    "free_cash_flow_margin": -60.567370441458735,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:59.651571",
-  "extended_fetched_at": "2026-12-05T03:10:59.651571"
+  "fetched_at": "2026-12-17T02:05:31.439189",
+  "extended_fetched_at": "2026-12-17T02:05:31.439189"
 }

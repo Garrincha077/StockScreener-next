@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DBX",
-    "fetch_date": "2026-12-05T03:07:05.449992",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 634400000.0,
-      "2025-12-31 00:00:00": 636200000.0,
-      "2026-03-31 00:00:00": 629500000.0,
-      "2026-06-30 00:00:00": 631500000.0,
-      "2026-09-30 00:00:00": 637300000.0
-    },
-    "revenue_qoq_change": 0.9184481393507521,
-    "revenue_yoy_change": 0.45712484237074397,
-    "gross_margin": 80.61,
-    "margin_change": 0.4,
-    "operating_margin": 27.49,
+    "fetch_date": "2026-12-17T02:01:04.558195",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 8.58128503665373,
     "free_cash_flow_yoy_change": -14.266258086482805,
-    "free_cash_flow_margin": 39.5104346461635,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 925300000.0,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:05.491308",
-  "extended_fetched_at": "2026-12-05T03:07:05.491308"
+  "fetched_at": "2026-12-17T02:01:04.597892",
+  "extended_fetched_at": "2026-12-17T02:01:04.597892"
 }

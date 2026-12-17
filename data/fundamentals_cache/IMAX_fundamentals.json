@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "IMAX",
-    "fetch_date": "2026-12-05T03:11:43.233482",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 106654000.0,
-      "2025-12-31 00:00:00": 125207000.0,
-      "2026-03-31 00:00:00": 81379000.0,
-      "2026-06-30 00:00:00": 102842000.0,
-      "2026-09-30 00:00:00": 174552000.0
-    },
-    "revenue_qoq_change": 69.72832111394177,
-    "revenue_yoy_change": 63.661934854764,
-    "gross_margin": 72.36,
-    "margin_change": 11.2,
-    "operating_margin": 47.47,
+    "fetch_date": "2026-12-17T02:06:23.304666",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 41435000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 45207000.0
     },
     "inventory_qoq_change": 15.19,
-    "inventory_to_sales_ratio": 0.259,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 993.167701863354,
     "free_cash_flow_yoy_change": 63.76059724155384,
-    "free_cash_flow_margin": 14.828818919290526,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 143106000.0,
@@ -99,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:43.276187",
-  "extended_fetched_at": "2026-12-05T03:11:43.276187"
+  "fetched_at": "2026-12-17T02:06:23.346052",
+  "extended_fetched_at": "2026-12-17T02:06:23.346052"
 }

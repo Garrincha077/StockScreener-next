@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "BDC",
-    "fetch_date": "2026-12-05T03:03:51.902981",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 698221000.0,
-      "2025-12-31 00:00:00": 720120000.0,
-      "2026-03-31 00:00:00": 696375000.0,
-      "2026-06-30 00:00:00": 750157000.0,
-      "2026-09-30 00:00:00": 965954000.0
-    },
-    "revenue_qoq_change": 28.766911459867732,
-    "revenue_yoy_change": 38.34502256448889,
-    "gross_margin": 35.07,
-    "margin_change": -4.07,
-    "operating_margin": 1.74,
+    "fetch_date": "2026-12-17T01:57:29.890440",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 555071000.0
     },
     "inventory_qoq_change": 31.97,
-    "inventory_to_sales_ratio": 0.575,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": -7.598066890991621,
     "free_cash_flow_yoy_change": 25.27057022579411,
-    "free_cash_flow_margin": 8.471728467401139,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -103,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:51.945492",
-  "extended_fetched_at": "2026-12-05T03:03:51.945492"
+  "fetched_at": "2026-12-17T01:57:29.931848",
+  "extended_fetched_at": "2026-12-17T01:57:29.931848"
 }

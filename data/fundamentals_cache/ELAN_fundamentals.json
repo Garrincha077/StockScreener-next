@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ELAN",
-    "fetch_date": "2026-12-05T03:08:07.739491",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1137000000.0,
-      "2025-12-31 00:00:00": 1144000000.0,
-      "2026-03-31 00:00:00": 1371000000.0,
-      "2026-06-30 00:00:00": 1368000000.0,
-      "2026-09-30 00:00:00": 1265000000.0
-    },
-    "revenue_qoq_change": -7.529239766081871,
-    "revenue_yoy_change": 11.25769569041337,
-    "gross_margin": 56.92,
-    "margin_change": -1.42,
-    "operating_margin": 6.64,
+    "fetch_date": "2026-12-17T02:02:13.595745",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 1708000000.0,
       "2025-12-31 00:00:00": 1737000000.0,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 1818000000.0
     },
     "inventory_qoq_change": 2.77,
-    "inventory_to_sales_ratio": 1.437,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": -36.0655737704918,
     "free_cash_flow_yoy_change": 22.83464566929134,
-    "free_cash_flow_margin": 12.33201581027668,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 505000000.0,
       "2025-12-31 00:00:00": 545000000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:07.774808",
-  "extended_fetched_at": "2026-12-05T03:08:07.774808"
+  "fetched_at": "2026-12-17T02:02:13.629444",
+  "extended_fetched_at": "2026-12-17T02:02:13.629444"
 }

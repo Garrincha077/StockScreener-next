@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "CIM",
-    "fetch_date": "2026-12-05T03:05:34.930861",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 33829000.0,
-      "2025-12-31 00:00:00": 65982000.0,
-      "2026-03-31 00:00:00": 44321000.0,
-      "2026-06-30 00:00:00": 70872000.0,
-      "2026-09-30 00:00:00": -124160000.0
-    },
-    "revenue_qoq_change": -275.1890732588328,
-    "revenue_yoy_change": -467.02237725028823,
+    "fetch_date": "2026-12-17T01:59:23.591014",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": -18.016626378161664,
     "free_cash_flow_yoy_change": -127.85461416749196,
-    "free_cash_flow_margin": 322.4355670103093,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -82,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:34.961038",
-  "extended_fetched_at": "2026-12-05T03:05:34.961038"
+  "fetched_at": "2026-12-17T01:59:23.620412",
+  "extended_fetched_at": "2026-12-17T01:59:23.620412"
 }

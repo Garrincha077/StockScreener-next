@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "INGM",
-    "fetch_date": "2026-12-05T03:11:52.707033",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 12603755000.0,
-      "2025-12-31 00:00:00": 14877709000.0,
-      "2026-03-31 00:00:00": 13962981000.0,
-      "2026-06-30 00:00:00": 14531069000.0,
-      "2026-09-30 00:00:00": 15220461000.0
-    },
-    "revenue_qoq_change": 4.744262104873358,
-    "revenue_yoy_change": 20.761320733384615,
-    "gross_margin": 6.55,
-    "margin_change": -0.05,
-    "operating_margin": 1.97,
+    "fetch_date": "2026-12-17T02:06:32.822219",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 5366309000.0,
       "2025-12-31 00:00:00": 4970113000.0,
@@ -22,7 +10,6 @@
       "2026-09-30 00:00:00": 6566692000.0
     },
     "inventory_qoq_change": 9.08,
-    "inventory_to_sales_ratio": 0.431,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -51,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": 137.2978625315074,
     "free_cash_flow_yoy_change": 220.657006045507,
-    "free_cash_flow_margin": 1.3873232880396986,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 802630000.0,
       "2025-12-31 00:00:00": 1864724000.0,
@@ -88,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:52.735148",
-  "extended_fetched_at": "2026-12-05T03:11:52.735148"
+  "fetched_at": "2026-12-17T02:06:32.849458",
+  "extended_fetched_at": "2026-12-17T02:06:32.849458"
 }

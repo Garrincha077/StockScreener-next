@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "IRM",
-    "fetch_date": "2026-12-05T03:12:08.911952",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 1754093000.0,
-      "2025-12-31 00:00:00": 1843167000.0,
-      "2026-03-31 00:00:00": 1936149000.0,
-      "2026-06-30 00:00:00": 2029062000.0,
-      "2026-09-30 00:00:00": 1990617000.0
-    },
-    "revenue_qoq_change": -1.8947178548511578,
-    "revenue_yoy_change": 13.4841197131509,
-    "gross_margin": 53.45,
-    "margin_change": 0.69,
-    "operating_margin": 21.27,
+    "fetch_date": "2026-12-17T02:06:51.665315",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -299.52963807164787,
     "free_cash_flow_yoy_change": -13.3252112428667,
-    "free_cash_flow_margin": -15.23341757856986,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 195210000.0,
       "2025-12-31 00:00:00": 158535000.0,
@@ -79,6 +67,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:08.941284",
-  "extended_fetched_at": "2026-12-05T03:12:08.941284"
+  "fetched_at": "2026-12-17T02:06:51.694063",
+  "extended_fetched_at": "2026-12-17T02:06:51.694063"
 }

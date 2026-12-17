@@ -1,25 +1,7 @@
 {
   "data": {
     "ticker": "EFC",
-    "fetch_date": "2026-11-27T03:46:33.451305",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 76583000.0,
-      "2025-12-31 00:00:00": 71369000.0,
-      "2026-03-31 00:00:00": 127945000.0,
-      "2026-06-30 00:00:00": 114859000.0,
-      "2026-09-30 00:00:00": 109475000.0
-    },
-    "revenue_qoq_change": -4.687486396364237,
-    "revenue_yoy_change": 42.94947964953057,
-    "quarterly_eps": {
-      "2025-09-30 00:00:00": 0.29,
-      "2025-12-31 00:00:00": 0.14,
-      "2026-03-31 00:00:00": 0.78,
-      "2026-06-30 00:00:00": 0.43,
-      "2026-09-30 00:00:00": 0.31
-    },
-    "eps_qoq_change": -27.906976744186046,
-    "eps_yoy_change": 6.896551724137938,
+    "fetch_date": "2026-12-17T02:02:04.378731",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 187.01352974977797,
     "free_cash_flow_yoy_change": 105.73521006493729,
-    "free_cash_flow_margin": 15.215345969399408,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 184809000.0,
@@ -87,6 +69,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:46:33.470570",
-  "extended_fetched_at": "2026-11-27T03:46:33.470570"
+  "fetched_at": "2026-12-17T02:02:04.403171",
+  "extended_fetched_at": "2026-12-17T02:02:04.403171"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "REPX",
-    "fetch_date": "2026-12-05T03:18:39.590144",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 106852000.0,
-      "2025-12-31 00:00:00": 97277000.0,
-      "2026-03-31 00:00:00": 113881000.0,
-      "2026-06-30 00:00:00": 165850000.0,
-      "2026-09-30 00:00:00": 201203000.0
-    },
-    "revenue_qoq_change": 21.316249623153453,
-    "revenue_yoy_change": 88.30064013776064,
-    "gross_margin": 60.53,
-    "margin_change": 0.03,
-    "operating_margin": 53.06,
+    "fetch_date": "2026-12-17T02:14:03.154515",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 8901000.0,
       "2025-12-31 00:00:00": 7929000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 5305000.0
     },
     "inventory_qoq_change": -41.24,
-    "inventory_to_sales_ratio": 0.026,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 701.9489247311828,
     "free_cash_flow_yoy_change": 29.436416184971097,
-    "free_cash_flow_margin": 22.258614434178416,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 16459000.0,
       "2025-12-31 00:00:00": 17889000.0,
@@ -97,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:39.627981",
-  "extended_fetched_at": "2026-12-05T03:18:39.627981"
+  "fetched_at": "2026-12-17T02:14:03.190760",
+  "extended_fetched_at": "2026-12-17T02:14:03.190760"
 }

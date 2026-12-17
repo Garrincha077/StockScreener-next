@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "WAY",
-    "fetch_date": "2026-12-05T03:23:21.224143",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 268651000.0,
-      "2025-12-31 00:00:00": 303538000.0,
-      "2026-03-31 00:00:00": 313874000.0,
-      "2026-06-30 00:00:00": 319674000.0,
-      "2026-09-30 00:00:00": 325624000.0
-    },
-    "revenue_qoq_change": 1.861271170004442,
-    "revenue_yoy_change": 21.20706790594489,
-    "gross_margin": 69.53,
-    "margin_change": 0.09,
-    "operating_margin": 18.81,
+    "fetch_date": "2026-12-17T02:19:24.254545",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 116.9707607741697,
     "free_cash_flow_yoy_change": 23.36055886755784,
-    "free_cash_flow_margin": 28.850453283541754,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 421056000.0,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:21.262633",
-  "extended_fetched_at": "2026-12-05T03:23:21.262633"
+  "fetched_at": "2026-12-17T02:19:24.291358",
+  "extended_fetched_at": "2026-12-17T02:19:24.291358"
 }

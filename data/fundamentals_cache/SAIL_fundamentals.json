@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SAIL",
-    "fetch_date": "2026-12-05T03:19:25.368876",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 264359000.0,
-      "2025-10-31 00:00:00": 281942000.0,
-      "2026-01-31 00:00:00": 294647000.0,
-      "2026-04-30 00:00:00": 280142000.0,
-      "2026-07-31 00:00:00": 308813000.0
-    },
-    "revenue_qoq_change": 10.234452527646694,
-    "revenue_yoy_change": 16.81576946500781,
-    "gross_margin": 66.51,
-    "margin_change": 1.86,
-    "operating_margin": -19.09,
+    "fetch_date": "2026-12-17T02:14:50.192741",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 15.033825338253381,
     "free_cash_flow_yoy_change": -18.601766830584445,
-    "free_cash_flow_margin": 12.113803499205021,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 271052000.0,
@@ -86,6 +74,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:25.406897",
-  "extended_fetched_at": "2026-12-05T03:19:25.406897"
+  "fetched_at": "2026-12-17T02:14:50.229271",
+  "extended_fetched_at": "2026-12-17T02:14:50.229271"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "STRL",
-    "fetch_date": "2026-12-05T03:20:51.379557",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 689019000.0,
-      "2025-12-31 00:00:00": 755613000.0,
-      "2026-03-31 00:00:00": 825675000.0,
-      "2026-06-30 00:00:00": 1168179000.0,
-      "2026-09-30 00:00:00": 1563927000.0
-    },
-    "revenue_qoq_change": 33.87734242782998,
-    "revenue_yoy_change": 126.97879158629878,
-    "gross_margin": 24.12,
-    "margin_change": -0.7,
-    "operating_margin": 19.92,
+    "fetch_date": "2026-12-17T02:16:25.333070",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -52.629051193567896,
     "free_cash_flow_yoy_change": -16.732588134135856,
-    "free_cash_flow_margin": 3.405657680953139,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:51.413544",
-  "extended_fetched_at": "2026-12-05T03:20:51.413544"
+  "fetched_at": "2026-12-17T02:16:25.365323",
+  "extended_fetched_at": "2026-12-17T02:16:25.365323"
 }

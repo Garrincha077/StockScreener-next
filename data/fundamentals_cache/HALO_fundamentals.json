@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "HALO",
-    "fetch_date": "2026-12-05T03:10:34.638834",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 354264000.0,
-      "2025-12-31 00:00:00": 451767000.0,
-      "2026-03-31 00:00:00": 376708000.0,
-      "2026-06-30 00:00:00": 480999000.0,
-      "2026-09-30 00:00:00": 492974000.0
-    },
-    "revenue_qoq_change": 2.4896101655096996,
-    "revenue_yoy_change": 39.1544159158142,
-    "gross_margin": 83.27,
-    "margin_change": -0.27,
-    "operating_margin": 59.83,
+    "fetch_date": "2026-12-17T02:05:04.233926",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 132613000.0
     },
     "inventory_qoq_change": -3.3,
-    "inventory_to_sales_ratio": 0.269,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 7.815206279201413,
     "free_cash_flow_yoy_change": 45.36786525941663,
-    "free_cash_flow_margin": 51.77108731900668,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -101,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:34.673578",
-  "extended_fetched_at": "2026-12-05T03:10:34.673578"
+  "fetched_at": "2026-12-17T02:05:04.266707",
+  "extended_fetched_at": "2026-12-17T02:05:04.266707"
 }

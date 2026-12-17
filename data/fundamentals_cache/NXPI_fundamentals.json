@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "NXPI",
-    "fetch_date": "2026-12-05T03:16:15.530594",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3173000000.0,
-      "2025-12-31 00:00:00": 3335000000.0,
-      "2026-03-31 00:00:00": 3181000000.0,
-      "2026-06-30 00:00:00": 3496000000.0,
-      "2026-09-30 00:00:00": 3786000000.0
-    },
-    "revenue_qoq_change": 8.295194508009153,
-    "revenue_yoy_change": 19.319256224393317,
-    "gross_margin": 57.82,
-    "margin_change": 0.55,
-    "operating_margin": 32.51,
+    "fetch_date": "2026-12-17T02:11:16.052240",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 2596000000.0
     },
     "inventory_qoq_change": 1.53,
-    "inventory_to_sales_ratio": 0.686,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 55.03978779840849,
     "free_cash_flow_yoy_change": 141.03092783505156,
-    "free_cash_flow_margin": 30.87691494981511,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:15.571165",
-  "extended_fetched_at": "2026-12-05T03:16:15.571165"
+  "fetched_at": "2026-12-17T02:11:16.091465",
+  "extended_fetched_at": "2026-12-17T02:11:16.091465"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "ASTH",
-    "fetch_date": "2026-12-05T03:03:07.437679",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 956048000.0,
-      "2025-12-31 00:00:00": 950526000.0,
-      "2026-03-31 00:00:00": 965100000.0,
-      "2026-06-30 00:00:00": 972520000.0,
-      "2026-09-30 00:00:00": 1023616000.0
-    },
-    "revenue_qoq_change": 5.253979352609715,
-    "revenue_yoy_change": 7.067427576858066,
-    "gross_margin": 12.07,
-    "margin_change": 1.37,
-    "operating_margin": 3.9,
+    "fetch_date": "2026-12-17T01:56:36.716188",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -56.91028749567024,
     "free_cash_flow_yoy_change": 68.01728795245813,
-    "free_cash_flow_margin": 1.2152994873077405,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:07.478649",
-  "extended_fetched_at": "2026-12-05T03:03:07.478649"
+  "fetched_at": "2026-12-17T01:56:36.754664",
+  "extended_fetched_at": "2026-12-17T01:56:36.754664"
 }

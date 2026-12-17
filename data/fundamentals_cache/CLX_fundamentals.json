@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CLX",
-    "fetch_date": "2026-12-05T03:05:43.381424",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1429000000.0,
-      "2025-12-31 00:00:00": 1673000000.0,
-      "2026-03-31 00:00:00": 1670000000.0,
-      "2026-06-30 00:00:00": 1948000000.0,
-      "2026-09-30 00:00:00": 1905000000.0
-    },
-    "revenue_qoq_change": -2.2073921971252566,
-    "revenue_yoy_change": 33.31000699790063,
-    "gross_margin": 40.42,
-    "margin_change": -0.85,
-    "operating_margin": 13.07,
+    "fetch_date": "2026-12-17T01:59:33.470939",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 774000000.0
     },
     "inventory_qoq_change": -0.39,
-    "inventory_to_sales_ratio": 0.406,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -56.9672131147541,
     "free_cash_flow_yoy_change": 84.21052631578947,
-    "free_cash_flow_margin": 5.511811023622047,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:43.424251",
-  "extended_fetched_at": "2026-12-05T03:05:43.424251"
+  "fetched_at": "2026-12-17T01:59:33.511566",
+  "extended_fetched_at": "2026-12-17T01:59:33.511566"
 }

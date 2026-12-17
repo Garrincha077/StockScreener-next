@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ETSY",
-    "fetch_date": "2026-12-05T03:08:33.860405",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 624153000.0,
-      "2025-12-31 00:00:00": 881636000.0,
-      "2026-03-31 00:00:00": 631277000.0,
-      "2026-06-30 00:00:00": 668313000.0,
-      "2026-09-30 00:00:00": 692469000.0
-    },
-    "revenue_qoq_change": 3.6144740563179227,
-    "revenue_yoy_change": 10.945393196860385,
-    "gross_margin": 72.66,
-    "margin_change": 0.23,
-    "operating_margin": 16.09,
+    "fetch_date": "2026-12-17T02:02:42.011329",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 367.31942410932163,
     "free_cash_flow_yoy_change": -26.052813213439325,
-    "free_cash_flow_margin": 22.12460052363355,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:33.903023",
-  "extended_fetched_at": "2026-12-05T03:08:33.903023"
+  "fetched_at": "2026-12-17T02:02:42.052132",
+  "extended_fetched_at": "2026-12-17T02:02:42.052132"
 }

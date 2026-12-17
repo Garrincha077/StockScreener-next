@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "TIPT",
-    "fetch_date": "2026-12-05T03:21:30.731350",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3000.0,
-      "2025-12-31 00:00:00": -1545991000.0,
-      "2026-03-31 00:00:00": -3095000.0,
-      "2026-06-30 00:00:00": 0.0,
-      "2026-09-30 00:00:00": -3000.0
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": -200.0,
-    "gross_margin": 129166.67,
-    "margin_change": 129166.67,
-    "operating_margin": 199733.33,
+    "fetch_date": "2026-12-17T02:17:15.417320",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -443.45997132724665,
     "free_cash_flow_yoy_change": -234.43817652878894,
-    "free_cash_flow_margin": 6069166.666666666,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:30.776210",
-  "extended_fetched_at": "2026-12-05T03:21:30.776210"
+  "fetched_at": "2026-12-17T02:17:15.460669",
+  "extended_fetched_at": "2026-12-17T02:17:15.460669"
 }

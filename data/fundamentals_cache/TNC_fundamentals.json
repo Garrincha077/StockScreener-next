@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "TNC",
-    "fetch_date": "2026-12-05T03:21:39.387757",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 303300000.0,
-      "2025-12-31 00:00:00": 291600000.0,
-      "2026-03-31 00:00:00": 297900000.0,
-      "2026-06-30 00:00:00": 324000000.0,
-      "2026-09-30 00:00:00": 322300000.0
-    },
-    "revenue_qoq_change": -0.5246913580246914,
-    "revenue_yoy_change": 6.264424662050774,
-    "gross_margin": 42.29,
-    "margin_change": 2.81,
-    "operating_margin": 9.68,
+    "fetch_date": "2026-12-17T02:17:24.247835",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 205900000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 213200000.0
     },
     "inventory_qoq_change": 5.6,
-    "inventory_to_sales_ratio": 0.661,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 1375.0,
     "free_cash_flow_yoy_change": -77.02702702702703,
-    "free_cash_flow_margin": 1.5823766677008997,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 99400000.0,
@@ -101,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:39.428965",
-  "extended_fetched_at": "2026-12-05T03:21:39.428965"
+  "fetched_at": "2026-12-17T02:17:24.287429",
+  "extended_fetched_at": "2026-12-17T02:17:24.287429"
 }

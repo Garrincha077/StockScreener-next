@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "WAL",
-    "fetch_date": "2026-12-05T03:23:19.855111",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 923200000.0,
-      "2025-12-31 00:00:00": 963200000.0,
-      "2026-03-31 00:00:00": 1002200000.0,
-      "2026-06-30 00:00:00": 978100000.0,
-      "2026-09-30 00:00:00": 997200000.0
-    },
-    "revenue_qoq_change": 1.9527655658930578,
-    "revenue_yoy_change": 8.015597920277298,
+    "fetch_date": "2026-12-17T02:19:22.775598",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 297.38945125199785,
     "free_cash_flow_yoy_change": 218.44629156010228,
-    "free_cash_flow_margin": 74.30806257521058,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:19.887611",
-  "extended_fetched_at": "2026-12-05T03:23:19.887611"
+  "fetched_at": "2026-12-17T02:19:22.806780",
+  "extended_fetched_at": "2026-12-17T02:19:22.806780"
 }

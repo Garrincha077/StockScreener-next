@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "CCB",
-    "fetch_date": "2026-12-05T03:05:03.783397",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 109711000.0,
-      "2025-12-31 00:00:00": 105680000.0,
-      "2026-03-31 00:00:00": 109435000.0,
-      "2026-06-30 00:00:00": 133353000.0,
-      "2026-09-30 00:00:00": 109482000.0
-    },
-    "revenue_qoq_change": -17.90060966007514,
-    "revenue_yoy_change": -0.20873020936824932,
+    "fetch_date": "2026-12-17T01:58:51.902124",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -46.97978485404638,
     "free_cash_flow_yoy_change": -31.022343058315034,
-    "free_cash_flow_margin": 36.15023474178404,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 642258000.0,
@@ -83,6 +74,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:03.813676",
-  "extended_fetched_at": "2026-12-05T03:05:03.813676"
+  "fetched_at": "2026-12-17T01:58:51.931457",
+  "extended_fetched_at": "2026-12-17T01:58:51.931457"
 }

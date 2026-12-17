@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "UAL",
-    "fetch_date": "2026-12-05T03:22:16.999231",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 15225000000.0,
-      "2025-12-31 00:00:00": 15396000000.0,
-      "2026-03-31 00:00:00": 14608000000.0,
-      "2026-06-30 00:00:00": 17672000000.0,
-      "2026-09-30 00:00:00": 17876000000.0
-    },
-    "revenue_qoq_change": 1.1543684925305568,
-    "revenue_yoy_change": 17.41215106732348,
-    "gross_margin": 25.74,
-    "margin_change": 1.43,
-    "operating_margin": 6.89,
+    "fetch_date": "2026-12-17T02:18:05.476371",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 1588000000.0,
       "2025-12-31 00:00:00": 1556000000.0,
@@ -23,7 +10,6 @@
       "2026-09-30 00:00:00": 1954000000.0
     },
     "inventory_qoq_change": 8.86,
-    "inventory_to_sales_ratio": 0.109,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -52,7 +38,7 @@
     },
     "free_cash_flow_qoq_change": -726.9662921348314,
     "free_cash_flow_yoy_change": -580.4878048780488,
-    "free_cash_flow_margin": -9.364511076303424,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 13329000000.0,
       "2025-12-31 00:00:00": 12240000000.0,
@@ -90,6 +76,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:17.028363",
-  "extended_fetched_at": "2026-12-05T03:22:17.028363"
+  "fetched_at": "2026-12-17T02:18:05.503414",
+  "extended_fetched_at": "2026-12-17T02:18:05.503414"
 }

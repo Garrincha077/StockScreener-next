@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "OSIS",
-    "fetch_date": "2026-12-05T03:16:50.250881",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 384623000.0,
-      "2025-12-31 00:00:00": 464057000.0,
-      "2026-03-31 00:00:00": 453246000.0,
-      "2026-06-30 00:00:00": 484058000.0,
-      "2026-09-30 00:00:00": 403472000.0
-    },
-    "revenue_qoq_change": -16.648004991137423,
-    "revenue_yoy_change": 4.900642967269248,
-    "gross_margin": 30.68,
-    "margin_change": -4.01,
-    "operating_margin": 8.84,
+    "fetch_date": "2026-12-17T02:11:56.275925",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 463367000.0
     },
     "inventory_qoq_change": 11.5,
-    "inventory_to_sales_ratio": 1.148,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -86.02960809327439,
     "free_cash_flow_yoy_change": 313.0701754385965,
-    "free_cash_flow_margin": 5.83559701788476,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:50.288729",
-  "extended_fetched_at": "2026-12-05T03:16:50.288729"
+  "fetched_at": "2026-12-17T02:11:56.312846",
+  "extended_fetched_at": "2026-12-17T02:11:56.312846"
 }

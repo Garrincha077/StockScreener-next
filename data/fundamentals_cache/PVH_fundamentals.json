@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "PVH",
-    "fetch_date": "2026-12-05T03:18:12.523999",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 2167200000.0,
-      "2025-10-31 00:00:00": 2294300000.0,
-      "2026-01-31 00:00:00": 2505100000.0,
-      "2026-04-30 00:00:00": 2025100000.0,
-      "2026-07-31 00:00:00": 2097000000.0
-    },
-    "revenue_qoq_change": 3.550441953483779,
-    "revenue_yoy_change": -3.2392026578073088,
-    "gross_margin": 63.03,
-    "margin_change": 4.46,
-    "operating_margin": 9.98,
+    "fetch_date": "2026-12-17T02:13:31.488764",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1791000000.0,
@@ -24,7 +11,6 @@
       "2026-07-31 00:00:00": 1738200000.0
     },
     "inventory_qoq_change": 15.1,
-    "inventory_to_sales_ratio": 0.829,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 502.7906976744186,
     "free_cash_flow_yoy_change": 90.43430456294668,
-    "free_cash_flow_margin": 16.518836432999525,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 248800000.0,
@@ -97,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:12.564818",
-  "extended_fetched_at": "2026-12-05T03:18:12.564818"
+  "fetched_at": "2026-12-17T02:13:31.527825",
+  "extended_fetched_at": "2026-12-17T02:13:31.527825"
 }

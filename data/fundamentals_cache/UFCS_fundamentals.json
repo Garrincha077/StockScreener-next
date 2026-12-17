@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "UFCS",
-    "fetch_date": "2026-12-05T03:22:19.973432",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 354018000.0,
-      "2025-12-31 00:00:00": 366186000.0,
-      "2026-03-31 00:00:00": 369442000.0,
-      "2026-06-30 00:00:00": 383724000.0,
-      "2026-09-30 00:00:00": 391629000.0
-    },
-    "revenue_qoq_change": 2.060074428495481,
-    "revenue_yoy_change": 10.624036065962747,
+    "fetch_date": "2026-12-17T02:18:08.564164",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 194.54211259672113,
     "free_cash_flow_yoy_change": 67.57239960194977,
-    "free_cash_flow_margin": 25.368907818368914,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 1238836000.0,
       "2025-12-31 00:00:00": 1274365000.0,
@@ -80,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:19.999634",
-  "extended_fetched_at": "2026-12-05T03:22:19.999634"
+  "fetched_at": "2026-12-17T02:18:08.589168",
+  "extended_fetched_at": "2026-12-17T02:18:08.589168"
 }

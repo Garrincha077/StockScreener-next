@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "CYTK",
-    "fetch_date": "2026-12-05T03:06:58.823171",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1936000.0,
-      "2025-12-31 00:00:00": 17755000.0,
-      "2026-03-31 00:00:00": 19355000.0,
-      "2026-06-30 00:00:00": 28624000.0,
-      "2026-09-30 00:00:00": 47557000.0
-    },
-    "revenue_qoq_change": 66.14379541643376,
-    "revenue_yoy_change": 2356.456611570248,
-    "gross_margin": 95.34,
-    "margin_change": 14.88,
-    "operating_margin": -351.34,
+    "fetch_date": "2026-12-17T02:00:57.595762",
     "quarterly_inventory": {
       "2025-09-30 00:00:00": NaN,
       "2025-12-31 00:00:00": NaN,
@@ -24,7 +10,6 @@
       "2026-09-30 00:00:00": 807000.0
     },
     "inventory_qoq_change": 112.37,
-    "inventory_to_sales_ratio": 0.017,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +44,7 @@
     },
     "free_cash_flow_qoq_change": 24.031210788553608,
     "free_cash_flow_yoy_change": -6.727765940150096,
-    "free_cash_flow_margin": -262.25581933259036,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 962535000.0,
       "2025-12-31 00:00:00": 882221000.0,
@@ -98,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:58.858561",
-  "extended_fetched_at": "2026-12-05T03:06:58.858561"
+  "fetched_at": "2026-12-17T02:00:57.629393",
+  "extended_fetched_at": "2026-12-17T02:00:57.629393"
 }

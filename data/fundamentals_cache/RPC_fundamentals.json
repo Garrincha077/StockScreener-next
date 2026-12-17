@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "RPC",
-    "fetch_date": "2026-12-05T03:19:05.478306",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 75929000.0,
-      "2025-12-31 00:00:00": 81046000.0,
-      "2026-03-31 00:00:00": 75024000.0,
-      "2026-06-30 00:00:00": 80914000.0,
-      "2026-09-30 00:00:00": 88922000.0
-    },
-    "revenue_qoq_change": 9.896927602145487,
-    "revenue_yoy_change": 17.1120388784259,
-    "gross_margin": 52.69,
-    "margin_change": 0.57,
-    "operating_margin": 29.21,
+    "fetch_date": "2026-12-17T02:14:29.872434",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 38.98234510326449,
     "free_cash_flow_yoy_change": 447.90494058786743,
-    "free_cash_flow_margin": 37.53626774026675,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 39991000.0,
@@ -90,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:05.518081",
-  "extended_fetched_at": "2026-12-05T03:19:05.518081"
+  "fetched_at": "2026-12-17T02:14:29.910496",
+  "extended_fetched_at": "2026-12-17T02:14:29.910496"
 }

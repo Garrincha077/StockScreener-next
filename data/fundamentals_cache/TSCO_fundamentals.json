@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "TSCO",
-    "fetch_date": "2026-12-05T03:21:58.916887",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3719044000.0,
-      "2025-12-31 00:00:00": 3898320000.0,
-      "2026-03-31 00:00:00": 3592046000.0,
-      "2026-06-30 00:00:00": 4541314000.0,
-      "2026-09-30 00:00:00": 3910455000.0
-    },
-    "revenue_qoq_change": -13.891552092632221,
-    "revenue_yoy_change": 5.146779656277258,
-    "gross_margin": 36.44,
-    "margin_change": -0.61,
-    "operating_margin": 7.87,
+    "fetch_date": "2026-12-17T02:17:46.919994",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 3618755000.0
     },
     "inventory_qoq_change": 2.85,
-    "inventory_to_sales_ratio": 0.925,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": -95.87793732689191,
     "free_cash_flow_yoy_change": -55.22604933786863,
-    "free_cash_flow_margin": 0.346711571927052,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -102,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:58.955457",
-  "extended_fetched_at": "2026-12-05T03:21:58.955457"
+  "fetched_at": "2026-12-17T02:17:46.956649",
+  "extended_fetched_at": "2026-12-17T02:17:46.956649"
 }

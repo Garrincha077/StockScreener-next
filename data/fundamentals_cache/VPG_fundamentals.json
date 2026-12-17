@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "VPG",
-    "fetch_date": "2026-12-05T03:23:02.619651",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 79728000.0,
-      "2025-12-31 00:00:00": 80572000.0,
-      "2026-03-31 00:00:00": 84353000.0,
-      "2026-06-30 00:00:00": 83936000.0,
-      "2026-09-30 00:00:00": 85071000.0
-    },
-    "revenue_qoq_change": 1.3522207396111323,
-    "revenue_yoy_change": 6.70153521974714,
-    "gross_margin": 40.18,
-    "margin_change": 1.53,
-    "operating_margin": 3.51,
+    "fetch_date": "2026-12-17T02:19:00.876334",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 87333000.0
     },
     "inventory_qoq_change": 3.71,
-    "inventory_to_sales_ratio": 1.027,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 420.0,
     "free_cash_flow_yoy_change": 259.07246376811594,
-    "free_cash_flow_margin": 6.451082037357031,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:02.662434",
-  "extended_fetched_at": "2026-12-05T03:23:02.662434"
+  "fetched_at": "2026-12-17T02:19:00.916549",
+  "extended_fetched_at": "2026-12-17T02:19:00.916549"
 }

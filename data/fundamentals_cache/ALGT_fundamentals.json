@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ALGT",
-    "fetch_date": "2026-12-05T03:02:13.119903",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 561932000.0,
-      "2025-12-31 00:00:00": 656189000.0,
-      "2026-03-31 00:00:00": 732432000.0,
-      "2026-06-30 00:00:00": 943490000.0,
-      "2026-09-30 00:00:00": 961559000.0
-    },
-    "revenue_qoq_change": 1.915123636710511,
-    "revenue_yoy_change": 71.1166119744026,
-    "gross_margin": 12.26,
-    "margin_change": -5.01,
-    "operating_margin": 3.1,
+    "fetch_date": "2026-12-17T01:55:36.545546",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 33758000.0,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 59701000.0
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": 0.062,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -253.9300549376926,
     "free_cash_flow_yoy_change": -116.98142656469486,
-    "free_cash_flow_margin": -27.469765245814347,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:13.160414",
-  "extended_fetched_at": "2026-12-05T03:02:13.160414"
+  "fetched_at": "2026-12-17T01:55:36.584924",
+  "extended_fetched_at": "2026-12-17T01:55:36.584924"
 }

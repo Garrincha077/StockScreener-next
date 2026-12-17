@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DEA",
-    "fetch_date": "2026-12-05T03:07:11.652699",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 86151000.0,
-      "2025-12-31 00:00:00": 87039000.0,
-      "2026-03-31 00:00:00": 91545000.0,
-      "2026-06-30 00:00:00": 92417000.0,
-      "2026-09-30 00:00:00": 93611000.0
-    },
-    "revenue_qoq_change": 1.2919700920826256,
-    "revenue_yoy_change": 8.659214634769183,
-    "gross_margin": 65.93,
-    "margin_change": -2.6,
-    "operating_margin": 25.97,
+    "fetch_date": "2026-12-17T02:01:10.922745",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": 6.29416118974451,
     "free_cash_flow_yoy_change": -69.42083696318524,
-    "free_cash_flow_margin": 50.62118768093493,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +68,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:11.686661",
-  "extended_fetched_at": "2026-12-05T03:07:11.686661"
+  "fetched_at": "2026-12-17T02:01:10.954851",
+  "extended_fetched_at": "2026-12-17T02:01:10.954851"
 }

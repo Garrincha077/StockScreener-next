@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "OFG",
-    "fetch_date": "2026-12-05T03:16:23.083256",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 171232000.0,
-      "2025-12-31 00:00:00": 174394000.0,
-      "2026-03-31 00:00:00": 174812000.0,
-      "2026-06-30 00:00:00": 175596000.0,
-      "2026-09-30 00:00:00": 171207000.0
-    },
-    "revenue_qoq_change": -2.499487459851022,
-    "revenue_yoy_change": -0.014600074752382732,
+    "fetch_date": "2026-12-17T02:11:26.252348",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 84.73914297760913,
     "free_cash_flow_yoy_change": 134.3985809212749,
-    "free_cash_flow_margin": 48.62476417436203,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:23.117354",
-  "extended_fetched_at": "2026-12-05T03:16:23.117354"
+  "fetched_at": "2026-12-17T02:11:26.285689",
+  "extended_fetched_at": "2026-12-17T02:11:26.285689"
 }

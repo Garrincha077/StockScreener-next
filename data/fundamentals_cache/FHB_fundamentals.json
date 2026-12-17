@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FHB",
-    "fetch_date": "2026-12-05T03:09:06.079586",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 217697000.0,
-      "2025-12-31 00:00:00": 217509000.0,
-      "2026-03-31 00:00:00": 211945000.0,
-      "2026-06-30 00:00:00": 222871000.0,
-      "2026-09-30 00:00:00": 221102000.0
-    },
-    "revenue_qoq_change": -0.79373269738997,
-    "revenue_yoy_change": 1.564100561790011,
+    "fetch_date": "2026-12-17T02:03:17.085062",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 1218.1100323624596,
     "free_cash_flow_yoy_change": 105.6385814686162,
-    "free_cash_flow_margin": 46.05295293574911,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:06.110248",
-  "extended_fetched_at": "2026-12-05T03:09:06.110248"
+  "fetched_at": "2026-12-17T02:03:17.114939",
+  "extended_fetched_at": "2026-12-17T02:03:17.114939"
 }

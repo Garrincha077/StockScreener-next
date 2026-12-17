@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "JLL",
-    "fetch_date": "2026-12-05T03:12:23.445198",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 6510400000.0,
-      "2025-12-31 00:00:00": 7608700000.0,
-      "2026-03-31 00:00:00": 6386500000.0,
-      "2026-06-30 00:00:00": 6927900000.0,
-      "2026-09-30 00:00:00": 7281200000.0
-    },
-    "revenue_qoq_change": 5.099669452503645,
-    "revenue_yoy_change": 11.839518309166872,
-    "operating_margin": 5.64,
+    "fetch_date": "2026-12-17T02:07:09.057998",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 26.963470319634702,
     "free_cash_flow_yoy_change": -2.0260747004933055,
-    "free_cash_flow_margin": 7.637477338900181,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:23.484516",
-  "extended_fetched_at": "2026-12-05T03:12:23.484516"
+  "fetched_at": "2026-12-17T02:07:09.096159",
+  "extended_fetched_at": "2026-12-17T02:07:09.096159"
 }

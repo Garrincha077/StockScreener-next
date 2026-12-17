@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "SSB",
-    "fetch_date": "2026-12-05T03:20:37.552491",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 698783000.0,
-      "2025-12-31 00:00:00": 623163000.0,
-      "2026-03-31 00:00:00": 661703000.0,
-      "2026-06-30 00:00:00": 672675000.0,
-      "2026-09-30 00:00:00": 685429000.0
-    },
-    "revenue_qoq_change": 1.8960121901363955,
-    "revenue_yoy_change": -1.911036759623517,
+    "fetch_date": "2026-12-17T02:16:10.254621",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 183.89493540071533,
     "free_cash_flow_yoy_change": 626.4603527260573,
-    "free_cash_flow_margin": 107.8113123314012,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -84,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:37.582542",
-  "extended_fetched_at": "2026-12-05T03:20:37.582542"
+  "fetched_at": "2026-12-17T02:16:10.283932",
+  "extended_fetched_at": "2026-12-17T02:16:10.283932"
 }

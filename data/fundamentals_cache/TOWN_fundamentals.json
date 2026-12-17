@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "TOWN",
-    "fetch_date": "2026-12-05T03:21:43.983201",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 207442000.0,
-      "2025-09-30 00:00:00": 222585000.0,
-      "2025-12-31 00:00:00": 218534000.0,
-      "2026-03-31 00:00:00": 246447000.0,
-      "2026-09-30 00:00:00": 257891000.0
-    },
-    "revenue_qoq_change": 4.643594768854967,
-    "revenue_yoy_change": 24.319568843339344,
+    "fetch_date": "2026-12-17T02:17:29.567223",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -73.73675153506198,
     "free_cash_flow_yoy_change": -75.72216196673898,
-    "free_cash_flow_margin": 10.415640716426708,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1111688000.0,
@@ -81,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:44.014406",
-  "extended_fetched_at": "2026-12-05T03:21:44.014406"
+  "fetched_at": "2026-12-17T02:17:29.597178",
+  "extended_fetched_at": "2026-12-17T02:17:29.597178"
 }

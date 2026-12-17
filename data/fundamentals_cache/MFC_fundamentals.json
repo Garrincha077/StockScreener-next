@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "MFC",
-    "fetch_date": "2026-12-05T03:14:24.023442",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 17309000000.0,
-      "2025-12-31 00:00:00": 8604000000.0,
-      "2026-03-31 00:00:00": 11861000000.0,
-      "2026-06-30 00:00:00": 19707000000.0,
-      "2026-09-30 00:00:00": 11957000000.0
-    },
-    "revenue_qoq_change": -39.32612777185771,
-    "revenue_yoy_change": -30.920330463920504,
+    "fetch_date": "2026-12-17T02:09:18.529724",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -35,7 +25,7 @@
     },
     "free_cash_flow_qoq_change": 156.75904977375566,
     "free_cash_flow_yoy_change": 31.617860249347636,
-    "free_cash_flow_margin": 75.9304173287614,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 25832000000.0,
       "2025-12-31 00:00:00": 26703000000.0,
@@ -74,6 +64,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:24.052184",
-  "extended_fetched_at": "2026-12-05T03:14:24.052184"
+  "fetched_at": "2026-12-17T02:09:18.557889",
+  "extended_fetched_at": "2026-12-17T02:09:18.557889"
 }

@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "AGNC",
-    "fetch_date": "2026-12-05T03:01:57.633742",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 836000000.0,
-      "2025-12-31 00:00:00": 995000000.0,
-      "2026-03-31 00:00:00": -114000000.0,
-      "2026-06-30 00:00:00": 684000000.0,
-      "2026-09-30 00:00:00": -1329000000.0
-    },
-    "revenue_qoq_change": -294.2982456140351,
-    "revenue_yoy_change": -258.9712918660287,
+    "fetch_date": "2026-12-17T01:55:21.898728",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -32,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": 85.3211009174312,
     "free_cash_flow_yoy_change": 164.05228758169935,
-    "free_cash_flow_margin": -30.39879608728367,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -77,6 +68,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:01:57.655769",
-  "extended_fetched_at": "2026-12-05T03:01:57.655769"
+  "fetched_at": "2026-12-17T01:55:21.920369",
+  "extended_fetched_at": "2026-12-17T01:55:21.920369"
 }

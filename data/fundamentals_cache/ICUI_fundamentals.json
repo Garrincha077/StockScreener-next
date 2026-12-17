@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ICUI",
-    "fetch_date": "2026-12-05T03:11:33.766160",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 536990000.0,
-      "2025-12-31 00:00:00": 540704000.0,
-      "2026-03-31 00:00:00": 530225000.0,
-      "2026-06-30 00:00:00": 551683000.0,
-      "2026-09-30 00:00:00": 560439000.0
-    },
-    "revenue_qoq_change": 1.5871433413753915,
-    "revenue_yoy_change": 4.366747984133783,
-    "gross_margin": 41.89,
-    "margin_change": -0.72,
-    "operating_margin": 10.45,
+    "fetch_date": "2026-12-17T02:06:11.956027",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 607268000.0
     },
     "inventory_qoq_change": -0.03,
-    "inventory_to_sales_ratio": 1.084,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 36.201493532471,
     "free_cash_flow_yoy_change": 227.35066704058335,
-    "free_cash_flow_margin": 14.579642030622422,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:33.811863",
-  "extended_fetched_at": "2026-12-05T03:11:33.811863"
+  "fetched_at": "2026-12-17T02:06:11.999838",
+  "extended_fetched_at": "2026-12-17T02:06:11.999838"
 }

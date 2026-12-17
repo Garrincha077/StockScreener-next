@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FNB",
-    "fetch_date": "2026-12-05T03:09:17.631517",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 457000000.0,
-      "2025-12-31 00:00:00": 458000000.0,
-      "2026-03-31 00:00:00": 450000000.0,
-      "2026-06-30 00:00:00": 463000000.0,
-      "2026-09-30 00:00:00": 469000000.0
-    },
-    "revenue_qoq_change": 1.2958963282937366,
-    "revenue_yoy_change": 2.62582056892779,
+    "fetch_date": "2026-12-17T02:03:34.346128",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 3.7344398340248963,
     "free_cash_flow_yoy_change": 67.78523489932886,
-    "free_cash_flow_margin": 53.304904051172706,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:17.662764",
-  "extended_fetched_at": "2026-12-05T03:09:17.662764"
+  "fetched_at": "2026-12-17T02:03:34.375969",
+  "extended_fetched_at": "2026-12-17T02:03:34.375969"
 }

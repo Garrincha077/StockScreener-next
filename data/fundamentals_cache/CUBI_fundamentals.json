@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "CUBI",
-    "fetch_date": "2026-12-05T03:06:45.599384",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 227936000.0,
-      "2025-12-31 00:00:00": 232894000.0,
-      "2026-03-31 00:00:00": 221808000.0,
-      "2026-06-30 00:00:00": 223699000.0,
-      "2026-09-30 00:00:00": 235529000.0
-    },
-    "revenue_qoq_change": 5.288356228682292,
-    "revenue_yoy_change": 3.3311982310824093,
+    "fetch_date": "2026-12-17T02:00:43.622829",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": -60.49776327821853,
     "free_cash_flow_yoy_change": -44.346948013510215,
-    "free_cash_flow_margin": 13.572001749253806,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -89,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:45.633996",
-  "extended_fetched_at": "2026-12-05T03:06:45.633996"
+  "fetched_at": "2026-12-17T02:00:43.656293",
+  "extended_fetched_at": "2026-12-17T02:00:43.656293"
 }

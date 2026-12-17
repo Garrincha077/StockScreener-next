@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CBRL",
-    "fetch_date": "2026-12-05T03:05:01.340824",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 868009000.0,
-      "2025-10-31 00:00:00": 797188000.0,
-      "2026-01-31 00:00:00": 874817000.0,
-      "2026-04-30 00:00:00": 797367000.0,
-      "2026-07-31 00:00:00": 849342000.0
-    },
-    "revenue_qoq_change": 6.5183284485061455,
-    "revenue_yoy_change": -2.150553738498103,
-    "gross_margin": 33.78,
-    "margin_change": 1.89,
-    "operating_margin": 2.37,
+    "fetch_date": "2026-12-17T01:58:48.954713",
     "quarterly_inventory": {
       "2025-07-31 00:00:00": 180585000.0,
       "2025-10-31 00:00:00": 209148000.0,
@@ -23,7 +10,6 @@
       "2026-07-31 00:00:00": 163874000.0
     },
     "inventory_qoq_change": -8.93,
-    "inventory_to_sales_ratio": 0.193,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 28.584672897196263,
     "free_cash_flow_yoy_change": 51.52599118942731,
-    "free_cash_flow_margin": 10.124425731919533,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 39643000.0,
       "2025-10-31 00:00:00": 8937000.0,
@@ -93,6 +79,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:01.375362",
-  "extended_fetched_at": "2026-12-05T03:05:01.375362"
+  "fetched_at": "2026-12-17T01:58:48.987947",
+  "extended_fetched_at": "2026-12-17T01:58:48.987947"
 }

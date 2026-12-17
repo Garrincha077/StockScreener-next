@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HTH",
-    "fetch_date": "2026-12-05T03:11:17.289133",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 315464000.0,
-      "2025-12-31 00:00:00": 267750000.0,
-      "2026-03-31 00:00:00": 300512000.0,
-      "2026-06-30 00:00:00": 315809000.0,
-      "2026-09-30 00:00:00": 296183000.0
-    },
-    "revenue_qoq_change": -6.214515735777004,
-    "revenue_yoy_change": -6.111949382496894,
+    "fetch_date": "2026-12-17T02:05:51.873535",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 409.2906712522263,
     "free_cash_flow_yoy_change": 85.84170070813637,
-    "free_cash_flow_margin": 170.03609255088915,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 1277283000.0,
@@ -87,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:17.320419",
-  "extended_fetched_at": "2026-12-05T03:11:17.320419"
+  "fetched_at": "2026-12-17T02:05:51.903966",
+  "extended_fetched_at": "2026-12-17T02:05:51.903966"
 }

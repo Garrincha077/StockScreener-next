@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "EBAY",
-    "fetch_date": "2026-12-05T03:07:49.575256",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2820000000.0,
-      "2025-12-31 00:00:00": 2965000000.0,
-      "2026-03-31 00:00:00": 3089000000.0,
-      "2026-06-30 00:00:00": 3134000000.0,
-      "2026-09-30 00:00:00": 3206000000.0
-    },
-    "revenue_qoq_change": 2.297383535417996,
-    "revenue_yoy_change": 13.687943262411348,
-    "gross_margin": 72.33,
-    "margin_change": -1.12,
-    "operating_margin": 19.21,
+    "fetch_date": "2026-12-17T02:01:55.785947",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 149.66666666666666,
     "free_cash_flow_yoy_change": -2.091503267973856,
-    "free_cash_flow_margin": 23.362445414847162,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -93,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:49.616253",
-  "extended_fetched_at": "2026-12-05T03:07:49.616253"
+  "fetched_at": "2026-12-17T02:01:55.825196",
+  "extended_fetched_at": "2026-12-17T02:01:55.825196"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "CSX",
-    "fetch_date": "2026-12-05T03:06:37.236121",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3587000000.0,
-      "2025-12-31 00:00:00": 3508000000.0,
-      "2026-03-31 00:00:00": 3482000000.0,
-      "2026-06-30 00:00:00": 3935000000.0,
-      "2026-09-30 00:00:00": 4017000000.0
-    },
-    "revenue_qoq_change": 2.083862770012707,
-    "revenue_yoy_change": 11.987733482018399,
-    "gross_margin": 39.08,
-    "margin_change": 0.81,
-    "operating_margin": 39.08,
+    "fetch_date": "2026-12-17T02:00:33.866793",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 414000000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 401000000.0
     },
     "inventory_qoq_change": -1.23,
-    "inventory_to_sales_ratio": 0.1,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -58,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 36.35153129161118,
     "free_cash_flow_yoy_change": 68.69851729818781,
-    "free_cash_flow_margin": 25.491660443116753,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 618000000.0,
@@ -100,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:06:37.273095",
-  "extended_fetched_at": "2026-12-05T03:06:37.273095"
+  "fetched_at": "2026-12-17T02:00:33.902361",
+  "extended_fetched_at": "2026-12-17T02:00:33.902361"
 }

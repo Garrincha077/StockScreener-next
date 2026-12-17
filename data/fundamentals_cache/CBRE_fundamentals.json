@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CBRE",
-    "fetch_date": "2026-12-05T03:05:00.567296",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 10221000000.0,
-      "2025-12-31 00:00:00": 11629000000.0,
-      "2026-03-31 00:00:00": 10527000000.0,
-      "2026-06-30 00:00:00": 11226000000.0,
-      "2026-09-30 00:00:00": 11517000000.0
-    },
-    "revenue_qoq_change": 2.59219668626403,
-    "revenue_yoy_change": 12.67977692985031,
-    "gross_margin": 18.45,
-    "margin_change": -0.13,
-    "operating_margin": 3.27,
+    "fetch_date": "2026-12-17T01:58:48.062739",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 2995.833333333333,
     "free_cash_flow_yoy_change": 0.0,
-    "free_cash_flow_margin": 6.451332812364331,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:00.610651",
-  "extended_fetched_at": "2026-12-05T03:05:00.610651"
+  "fetched_at": "2026-12-17T01:58:48.104746",
+  "extended_fetched_at": "2026-12-17T01:58:48.104746"
 }

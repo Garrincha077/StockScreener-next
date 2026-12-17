@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "ARCB",
-    "fetch_date": "2026-12-05T03:02:53.870578",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1048137000.0,
-      "2025-12-31 00:00:00": 972688000.0,
-      "2026-03-31 00:00:00": 998786000.0,
-      "2026-06-30 00:00:00": 1184533000.0,
-      "2026-09-30 00:00:00": 1210503000.0
-    },
-    "revenue_qoq_change": 2.1924252004798515,
-    "revenue_yoy_change": 15.490913878624646,
-    "gross_margin": 10.53,
-    "margin_change": 0.82,
-    "operating_margin": 6.41,
+    "fetch_date": "2026-12-17T01:56:22.744899",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -11.803504192862874,
     "free_cash_flow_yoy_change": 227.21889619524322,
-    "free_cash_flow_margin": 8.262763495836028,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:02:53.913526",
-  "extended_fetched_at": "2026-12-05T03:02:53.913526"
+  "fetched_at": "2026-12-17T01:56:22.785326",
+  "extended_fetched_at": "2026-12-17T01:56:22.785326"
 }

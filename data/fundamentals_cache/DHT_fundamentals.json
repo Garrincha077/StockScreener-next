@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "DHT",
-    "fetch_date": "2026-12-05T03:07:22.317692",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 107348000.0,
-      "2025-12-31 00:00:00": 144163000.0,
-      "2026-03-31 00:00:00": 186476000.0,
-      "2026-06-30 00:00:00": 285012000.0,
-      "2026-09-30 00:00:00": 332419000.0
-    },
-    "revenue_qoq_change": 16.633334736783013,
-    "revenue_yoy_change": 209.66482840854047,
-    "gross_margin": 73.06,
-    "margin_change": -0.21,
-    "operating_margin": 72.39,
+    "fetch_date": "2026-12-17T02:01:21.648554",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 23498000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 29015000.0
     },
     "inventory_qoq_change": 8.12,
-    "inventory_to_sales_ratio": 0.087,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": -64.00675001188382,
     "free_cash_flow_yoy_change": 239.36446755109358,
-    "free_cash_flow_margin": 22.77818054924658,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 81250000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:22.353388",
-  "extended_fetched_at": "2026-12-05T03:07:22.353388"
+  "fetched_at": "2026-12-17T02:01:21.682420",
+  "extended_fetched_at": "2026-12-17T02:01:21.682420"
 }

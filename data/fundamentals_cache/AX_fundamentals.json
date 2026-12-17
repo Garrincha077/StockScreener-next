@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "AX",
-    "fetch_date": "2026-12-05T03:03:25.983930",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 319187000.0,
-      "2025-12-31 00:00:00": 380805000.0,
-      "2026-03-31 00:00:00": 387723000.0,
-      "2026-06-30 00:00:00": 375049000.0,
-      "2026-09-30 00:00:00": 390824000.0
-    },
-    "revenue_qoq_change": 4.206117067369863,
-    "revenue_yoy_change": 22.443583228640264,
+    "fetch_date": "2026-12-17T01:56:55.739969",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 19.100418833336704,
     "free_cash_flow_yoy_change": 115.44965411222137,
-    "free_cash_flow_margin": 60.24502077661557,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:26.016839",
-  "extended_fetched_at": "2026-12-05T03:03:26.016839"
+  "fetched_at": "2026-12-17T01:56:55.771493",
+  "extended_fetched_at": "2026-12-17T01:56:55.771493"
 }

@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "MELI",
-    "fetch_date": "2026-12-05T03:14:20.217676",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 7409000000.0,
-      "2025-12-31 00:00:00": 8759000000.0,
-      "2026-03-31 00:00:00": 8845000000.0,
-      "2026-06-30 00:00:00": 10169000000.0,
-      "2026-09-30 00:00:00": 10750000000.0
-    },
-    "revenue_qoq_change": 5.713442816402793,
-    "revenue_yoy_change": 45.09380483196112,
-    "gross_margin": 40.78,
-    "margin_change": -0.12,
-    "operating_margin": 6.29,
+    "fetch_date": "2026-12-17T02:09:14.775914",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 1028000000.0
     },
     "inventory_qoq_change": 25.06,
-    "inventory_to_sales_ratio": 0.096,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -24.029804408568765,
     "free_cash_flow_yoy_change": -5.956956187548039,
-    "free_cash_flow_margin": 22.76279069767442,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:20.258000",
-  "extended_fetched_at": "2026-12-05T03:14:20.258000"
+  "fetched_at": "2026-12-17T02:09:14.815579",
+  "extended_fetched_at": "2026-12-17T02:09:14.815579"
 }

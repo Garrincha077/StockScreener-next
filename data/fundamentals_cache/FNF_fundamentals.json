@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FNF",
-    "fetch_date": "2026-12-05T03:09:19.464811",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3939000000.0,
-      "2025-12-31 00:00:00": 3953000000.0,
-      "2026-03-31 00:00:00": 3125000000.0,
-      "2026-06-30 00:00:00": 3968000000.0,
-      "2026-09-30 00:00:00": 3506000000.0
-    },
-    "revenue_qoq_change": -11.643145161290322,
-    "revenue_yoy_change": -10.992637725310992,
+    "fetch_date": "2026-12-17T02:03:35.945766",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -24.30517711171662,
     "free_cash_flow_yoy_change": 9.112333071484683,
-    "free_cash_flow_margin": 39.61779806046777,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:19.499015",
-  "extended_fetched_at": "2026-12-05T03:09:19.499015"
+  "fetched_at": "2026-12-17T02:03:35.979068",
+  "extended_fetched_at": "2026-12-17T02:03:35.979068"
 }

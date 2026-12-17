@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "FULT",
-    "fetch_date": "2026-12-05T03:09:37.746985",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 334398000.0,
-      "2025-12-31 00:00:00": 336546000.0,
-      "2026-03-31 00:00:00": 331864000.0,
-      "2026-06-30 00:00:00": 363369000.0,
-      "2026-09-30 00:00:00": 367260000.0
-    },
-    "revenue_qoq_change": 1.0708123147544233,
-    "revenue_yoy_change": 9.82721188523855,
+    "fetch_date": "2026-12-17T02:03:56.583533",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 212.41348372212255,
     "free_cash_flow_yoy_change": 153.65223348625045,
-    "free_cash_flow_margin": 79.64221532429342,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:09:37.779545",
-  "extended_fetched_at": "2026-12-05T03:09:37.779545"
+  "fetched_at": "2026-12-17T02:03:56.615090",
+  "extended_fetched_at": "2026-12-17T02:03:56.615090"
 }

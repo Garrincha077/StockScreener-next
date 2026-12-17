@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "MET",
-    "fetch_date": "2026-12-05T03:14:21.685367",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 16881000000.0,
-      "2025-12-31 00:00:00": 23291000000.0,
-      "2026-03-31 00:00:00": 18616000000.0,
-      "2026-06-30 00:00:00": 18877000000.0,
-      "2026-09-30 00:00:00": 19892000000.0
-    },
-    "revenue_qoq_change": 5.376913704508132,
-    "revenue_yoy_change": 17.83662105325514,
+    "fetch_date": "2026-12-17T02:09:16.426158",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -32,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": -10.23339317773788,
     "free_cash_flow_yoy_change": -43.930473787496496,
-    "free_cash_flow_margin": 10.054293183189223,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -77,6 +68,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:14:21.712173",
-  "extended_fetched_at": "2026-12-05T03:14:21.712173"
+  "fetched_at": "2026-12-17T02:09:16.452486",
+  "extended_fetched_at": "2026-12-17T02:09:16.452486"
 }

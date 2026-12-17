@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SBAC",
-    "fetch_date": "2026-12-05T03:19:30.736952",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 732327000.0,
-      "2025-12-31 00:00:00": 719583000.0,
-      "2026-03-31 00:00:00": 703438000.0,
-      "2026-06-30 00:00:00": 715274000.0,
-      "2026-09-30 00:00:00": 713924000.0
-    },
-    "revenue_qoq_change": -0.18873886091204212,
-    "revenue_yoy_change": -2.512948450623833,
-    "gross_margin": 75.97,
-    "margin_change": 0.58,
-    "operating_margin": 54.62,
+    "fetch_date": "2026-12-17T02:14:56.933783",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -24.85678401434045,
     "free_cash_flow_yoy_change": 0.4209677606918446,
-    "free_cash_flow_margin": 36.28719583597134,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 431067000.0,
       "2025-12-31 00:00:00": 271216000.0,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:30.773121",
-  "extended_fetched_at": "2026-12-05T03:19:30.773121"
+  "fetched_at": "2026-12-17T02:14:56.967286",
+  "extended_fetched_at": "2026-12-17T02:14:56.967286"
 }

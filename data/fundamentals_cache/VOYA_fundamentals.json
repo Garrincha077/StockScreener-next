@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "VOYA",
-    "fetch_date": "2026-12-05T03:23:01.153328",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 2074000000.0,
-      "2025-12-31 00:00:00": 2050000000.0,
-      "2026-03-31 00:00:00": 1993000000.0,
-      "2026-06-30 00:00:00": 1901000000.0,
-      "2026-09-30 00:00:00": 1980000000.0
-    },
-    "revenue_qoq_change": 4.155707522356654,
-    "revenue_yoy_change": -4.532304725168756,
+    "fetch_date": "2026-12-17T02:18:59.236711",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -32,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": 28.031809145129227,
     "free_cash_flow_yoy_change": 283.33333333333337,
-    "free_cash_flow_margin": 32.525252525252526,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -77,6 +68,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:01.177966",
-  "extended_fetched_at": "2026-12-05T03:23:01.177966"
+  "fetched_at": "2026-12-17T02:18:59.260611",
+  "extended_fetched_at": "2026-12-17T02:18:59.260611"
 }

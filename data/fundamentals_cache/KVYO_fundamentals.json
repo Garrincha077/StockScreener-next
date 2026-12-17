@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "KVYO",
-    "fetch_date": "2026-12-05T03:13:03.890683",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 310880000.0,
-      "2025-12-31 00:00:00": 350195000.0,
-      "2026-03-31 00:00:00": 358005000.0,
-      "2026-06-30 00:00:00": 370576000.0,
-      "2026-09-30 00:00:00": 387207000.0
-    },
-    "revenue_qoq_change": 4.487878329951211,
-    "revenue_yoy_change": 24.551917138445702,
-    "gross_margin": 74.22,
-    "margin_change": 1.6,
-    "operating_margin": -1.16,
+    "fetch_date": "2026-12-17T02:07:54.245370",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -48,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": -70.08192271032661,
     "free_cash_flow_yoy_change": -47.302093295080226,
-    "free_cash_flow_margin": 6.404068108272836,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 980267000.0,
       "2025-12-31 00:00:00": 1064875000.0,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:03.920671",
-  "extended_fetched_at": "2026-12-05T03:13:03.920671"
+  "fetched_at": "2026-12-17T02:07:54.274741",
+  "extended_fetched_at": "2026-12-17T02:07:54.274741"
 }

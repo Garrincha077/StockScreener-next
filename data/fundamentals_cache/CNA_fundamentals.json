@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "CNA",
-    "fetch_date": "2026-12-05T03:05:51.414250",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3749000000.0,
-      "2025-12-31 00:00:00": 3757000000.0,
-      "2026-03-31 00:00:00": 3622000000.0,
-      "2026-06-30 00:00:00": 3730000000.0,
-      "2026-09-30 00:00:00": 3786000000.0
-    },
-    "revenue_qoq_change": 1.5013404825737267,
-    "revenue_yoy_change": 0.9869298479594559,
+    "fetch_date": "2026-12-17T01:59:42.312750",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 0.7949125596184419,
     "free_cash_flow_yoy_change": -9.943181818181818,
-    "free_cash_flow_margin": 16.745905969360802,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:51.443578",
-  "extended_fetched_at": "2026-12-05T03:05:51.443578"
+  "fetched_at": "2026-12-17T01:59:42.341741",
+  "extended_fetched_at": "2026-12-17T01:59:42.341741"
 }

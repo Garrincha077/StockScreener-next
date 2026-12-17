@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "EOG",
-    "fetch_date": "2026-12-05T03:08:17.828996",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 5355000000.0,
-      "2025-09-30 00:00:00": 5732000000.0,
-      "2025-12-31 00:00:00": 5653000000.0,
-      "2026-03-31 00:00:00": 6758000000.0,
-      "2026-09-30 00:00:00": 8181000000.0
-    },
-    "revenue_qoq_change": 21.05652559928973,
-    "revenue_yoy_change": 52.77310924369748,
-    "gross_margin": 69.71,
-    "margin_change": 3.88,
-    "operating_margin": 39.89,
+    "fetch_date": "2026-12-17T02:02:25.205650",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 934000000.0,
@@ -23,7 +11,6 @@
       "2026-09-30 00:00:00": 938000000.0
     },
     "inventory_qoq_change": -1.78,
-    "inventory_to_sales_ratio": 0.115,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 67.62481089258698,
     "free_cash_flow_yoy_change": 827.1966527196653,
-    "free_cash_flow_margin": 27.08715315976042,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 5216000000.0,
@@ -96,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:17.865536",
-  "extended_fetched_at": "2026-12-05T03:08:17.865536"
+  "fetched_at": "2026-12-17T02:02:25.240715",
+  "extended_fetched_at": "2026-12-17T02:02:25.240715"
 }

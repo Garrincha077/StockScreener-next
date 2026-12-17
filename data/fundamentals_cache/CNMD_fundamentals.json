@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CNMD",
-    "fetch_date": "2026-12-05T03:05:55.099245",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 337926000.0,
-      "2025-12-31 00:00:00": 373198000.0,
-      "2026-03-31 00:00:00": 317046000.0,
-      "2026-06-30 00:00:00": 343488000.0,
-      "2026-09-30 00:00:00": 335557000.0
-    },
-    "revenue_qoq_change": -2.308959847214459,
-    "revenue_yoy_change": -0.7010410563259412,
-    "gross_margin": 56.37,
-    "margin_change": -1.12,
-    "operating_margin": 11.07,
+    "fetch_date": "2026-12-17T01:59:46.943345",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 362829000.0
     },
     "inventory_qoq_change": 0.74,
-    "inventory_to_sales_ratio": 1.081,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 36.78463745206522,
     "free_cash_flow_yoy_change": -3.6536835811047648,
-    "free_cash_flow_margin": 13.925204957727003,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:05:55.137467",
-  "extended_fetched_at": "2026-12-05T03:05:55.137467"
+  "fetched_at": "2026-12-17T01:59:46.980144",
+  "extended_fetched_at": "2026-12-17T01:59:46.980144"
 }

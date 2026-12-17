@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SMHI",
-    "fetch_date": "2026-12-05T03:20:16.012891",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 59194000.0,
-      "2025-12-31 00:00:00": 52329000.0,
-      "2026-03-31 00:00:00": 44282000.0,
-      "2026-06-30 00:00:00": 54630000.0,
-      "2026-09-30 00:00:00": 57251000.0
-    },
-    "revenue_qoq_change": 4.797730184880102,
-    "revenue_yoy_change": -3.2824272730344295,
-    "gross_margin": 15.1,
-    "margin_change": 20.66,
-    "operating_margin": -2.43,
+    "fetch_date": "2026-12-17T02:15:45.891476",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 2038000.0
     },
     "inventory_qoq_change": -1.12,
-    "inventory_to_sales_ratio": 0.036,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 47.870658438312844,
     "free_cash_flow_yoy_change": 48.912880491827856,
-    "free_cash_flow_margin": -17.85296326701717,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:16.050999",
-  "extended_fetched_at": "2026-12-05T03:20:16.050999"
+  "fetched_at": "2026-12-17T02:15:45.927122",
+  "extended_fetched_at": "2026-12-17T02:15:45.927122"
 }

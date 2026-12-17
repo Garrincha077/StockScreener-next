@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "RELL",
-    "fetch_date": "2026-12-05T03:18:38.051332",
-    "quarterly_revenue": {
-      "2025-05-31 00:00:00": NaN,
-      "2025-08-31 00:00:00": 54607000.0,
-      "2025-11-30 00:00:00": 52288000.0,
-      "2026-02-28 00:00:00": 55472000.0,
-      "2026-05-31 00:00:00": 66197000.0,
-      "2026-08-31 00:00:00": 64923000.0
-    },
-    "revenue_qoq_change": -1.9245585147363173,
-    "revenue_yoy_change": 18.891350925705495,
-    "gross_margin": 34.64,
-    "margin_change": 3.43,
-    "operating_margin": 7.88,
+    "fetch_date": "2026-12-17T02:14:01.611963",
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 104635000.0,
@@ -24,7 +11,6 @@
       "2026-08-31 00:00:00": 103280000.0
     },
     "inventory_qoq_change": 0.25,
-    "inventory_to_sales_ratio": 1.591,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 262.8149435273675,
     "free_cash_flow_yoy_change": 1121.0526315789475,
-    "free_cash_flow_margin": 6.4322351092833046,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 35654000.0,
@@ -97,6 +83,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:38.090069",
-  "extended_fetched_at": "2026-12-05T03:18:38.090069"
+  "fetched_at": "2026-12-17T02:14:01.648622",
+  "extended_fetched_at": "2026-12-17T02:14:01.648622"
 }

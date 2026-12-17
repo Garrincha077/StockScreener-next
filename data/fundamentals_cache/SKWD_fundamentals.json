@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "SKWD",
-    "fetch_date": "2026-12-05T03:20:05.540077",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 382181000.0,
-      "2025-12-31 00:00:00": 385727000.0,
-      "2026-03-31 00:00:00": 477164000.0,
-      "2026-06-30 00:00:00": 490590000.0,
-      "2026-09-30 00:00:00": 456082000.0
-    },
-    "revenue_qoq_change": -7.033979494078559,
-    "revenue_yoy_change": 19.336649388640463,
+    "fetch_date": "2026-12-17T02:15:33.940629",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 232.18132588737996,
     "free_cash_flow_yoy_change": 84.97466076207166,
-    "free_cash_flow_margin": 68.50456716116838,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:05.569759",
-  "extended_fetched_at": "2026-12-05T03:20:05.569759"
+  "fetched_at": "2026-12-17T02:15:33.969086",
+  "extended_fetched_at": "2026-12-17T02:15:33.969086"
 }

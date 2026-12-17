@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "UNFI",
-    "fetch_date": "2026-12-05T03:22:29.346037",
-    "quarterly_revenue": {
-      "2025-07-31 00:00:00": 7696000000.0,
-      "2025-10-31 00:00:00": 7840000000.0,
-      "2026-01-31 00:00:00": 7947000000.0,
-      "2026-04-30 00:00:00": 7723000000.0,
-      "2026-07-31 00:00:00": 7642000000.0
-    },
-    "revenue_qoq_change": -1.0488152272432991,
-    "revenue_yoy_change": -0.7016632016632017,
-    "gross_margin": 13.74,
-    "margin_change": 0.16,
-    "operating_margin": 0.86,
+    "fetch_date": "2026-12-17T02:18:19.118683",
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 2095000000.0,
@@ -23,7 +11,6 @@
       "2026-07-31 00:00:00": 1946000000.0
     },
     "inventory_qoq_change": -2.41,
-    "inventory_to_sales_ratio": 0.255,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -55,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 48.148148148148145,
     "free_cash_flow_yoy_change": -6.976744186046512,
-    "free_cash_flow_margin": 1.0468463752944255,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 44000000.0,
@@ -96,6 +83,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:22:29.384393",
-  "extended_fetched_at": "2026-12-05T03:22:29.384393"
+  "fetched_at": "2026-12-17T02:18:19.154895",
+  "extended_fetched_at": "2026-12-17T02:18:19.154895"
 }

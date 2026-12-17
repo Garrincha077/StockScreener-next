@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "VOYG",
-    "fetch_date": "2026-12-05T03:23:01.957349",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 39587000.0,
-      "2025-12-31 00:00:00": 46651000.0,
-      "2026-03-31 00:00:00": 35246000.0,
-      "2026-06-30 00:00:00": 52746000.0,
-      "2026-09-30 00:00:00": 88715000.0
-    },
-    "revenue_qoq_change": 68.19284874682441,
-    "revenue_yoy_change": 124.10134640159649,
-    "gross_margin": 11.53,
-    "margin_change": 3.08,
-    "operating_margin": -69.78,
+    "fetch_date": "2026-12-17T02:19:00.023460",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 12451000.0
     },
     "inventory_qoq_change": 29.48,
-    "inventory_to_sales_ratio": 0.14,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 27.50122102415749,
     "free_cash_flow_yoy_change": -7.68815804159381,
-    "free_cash_flow_margin": -65.2550301527363,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:02.003725",
-  "extended_fetched_at": "2026-12-05T03:23:02.003725"
+  "fetched_at": "2026-12-17T02:19:00.067157",
+  "extended_fetched_at": "2026-12-17T02:19:00.067157"
 }

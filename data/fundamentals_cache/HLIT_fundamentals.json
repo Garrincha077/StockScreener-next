@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "HLIT",
-    "fetch_date": "2026-12-05T03:10:53.766313",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 90492000.0,
-      "2025-12-31 00:00:00": -53021000.0,
-      "2026-03-31 00:00:00": 121695000.0,
-      "2026-06-30 00:00:00": 133462000.0,
-      "2026-09-30 00:00:00": 148838000.0
-    },
-    "revenue_qoq_change": 11.520882348533664,
-    "revenue_yoy_change": 64.47641780488883,
-    "gross_margin": 51.81,
-    "margin_change": -0.55,
-    "operating_margin": 17.64,
+    "fetch_date": "2026-12-17T02:05:24.348097",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 94825000.0
     },
     "inventory_qoq_change": 42.65,
-    "inventory_to_sales_ratio": 0.637,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -54,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 26.98976691301876,
     "free_cash_flow_yoy_change": -124.41772031561935,
-    "free_cash_flow_margin": -3.451403539418697,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -99,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:53.804472",
-  "extended_fetched_at": "2026-12-05T03:10:53.804472"
+  "fetched_at": "2026-12-17T02:05:24.384095",
+  "extended_fetched_at": "2026-12-17T02:05:24.384095"
 }

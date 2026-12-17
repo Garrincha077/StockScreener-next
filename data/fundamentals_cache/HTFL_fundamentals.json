@@ -1,32 +1,7 @@
 {
   "data": {
     "ticker": "HTFL",
-    "fetch_date": "2026-11-27T03:47:02.795410",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 46276000.0,
-      "2025-12-31 00:00:00": 49130000.0,
-      "2026-03-31 00:00:00": 52587000.0,
-      "2026-06-30 00:00:00": 64082000.0,
-      "2026-09-30 00:00:00": 72857000.0
-    },
-    "revenue_qoq_change": 13.693392840423208,
-    "revenue_yoy_change": 57.440141758146765,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": -1.04,
-      "2025-12-31 00:00:00": -0.29,
-      "2026-03-31 00:00:00": -0.32,
-      "2026-06-30 00:00:00": -0.18,
-      "2026-09-30 00:00:00": -0.13
-    },
-    "eps_qoq_change": 27.777777777777775,
-    "eps_yoy_change": 87.5,
-    "gross_margin": 83.61,
-    "margin_change": 0.61,
-    "operating_margin": -19.0,
+    "fetch_date": "2026-12-17T02:05:50.380950",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 89.73431101799828,
     "free_cash_flow_yoy_change": 74.28435114503816,
-    "free_cash_flow_margin": -1.4796107443347928,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-27T03:47:02.830060",
-  "extended_fetched_at": "2026-11-27T03:47:02.830060"
+  "fetched_at": "2026-12-17T02:05:50.421759",
+  "extended_fetched_at": "2026-12-17T02:05:50.421759"
 }

@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "HAFC",
-    "fetch_date": "2026-12-05T03:10:33.989056",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 70959000.0,
-      "2025-12-31 00:00:00": 71179000.0,
-      "2026-03-31 00:00:00": 71742000.0,
-      "2026-06-30 00:00:00": 72205000.0,
-      "2026-09-30 00:00:00": 76600000.0
-    },
-    "revenue_qoq_change": 6.086836091683401,
-    "revenue_yoy_change": 7.949661071886583,
+    "fetch_date": "2026-12-17T02:05:02.804914",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 460.2944141964105,
     "free_cash_flow_yoy_change": -45.50334751643257,
-    "free_cash_flow_margin": 46.65013054830287,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:10:34.021029",
-  "extended_fetched_at": "2026-12-05T03:10:34.021029"
+  "fetched_at": "2026-12-17T02:05:02.835441",
+  "extended_fetched_at": "2026-12-17T02:05:02.835441"
 }

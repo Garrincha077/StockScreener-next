@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "EXPO",
-    "fetch_date": "2026-12-05T03:08:46.441823",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 147120000.0,
-      "2025-12-31 00:00:00": 147425000.0,
-      "2026-03-31 00:00:00": 166303000.0,
-      "2026-06-30 00:00:00": 171612000.0,
-      "2026-09-30 00:00:00": 173733000.0
-    },
-    "revenue_qoq_change": 1.2359275575134605,
-    "revenue_yoy_change": 18.08931484502447,
-    "operating_margin": 24.1,
+    "fetch_date": "2026-12-17T02:02:54.986831",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 113.14487875249021,
     "free_cash_flow_yoy_change": 107.0087066751176,
-    "free_cash_flow_margin": 35.71860268342802,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:46.475398",
-  "extended_fetched_at": "2026-12-05T03:08:46.475398"
+  "fetched_at": "2026-12-17T02:02:55.018476",
+  "extended_fetched_at": "2026-12-17T02:02:55.018476"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "KD",
-    "fetch_date": "2026-12-05T03:12:32.309035",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 3721000000.0,
-      "2025-12-31 00:00:00": 3859000000.0,
-      "2026-03-31 00:00:00": 3769000000.0,
-      "2026-06-30 00:00:00": 3618000000.0,
-      "2026-09-30 00:00:00": 3651000000.0
-    },
-    "revenue_qoq_change": 0.9121061359867331,
-    "revenue_yoy_change": -1.8812147272238646,
-    "gross_margin": 23.47,
-    "margin_change": 2.02,
-    "operating_margin": 5.15,
+    "fetch_date": "2026-12-17T02:07:17.075236",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 91.06753812636165,
     "free_cash_flow_yoy_change": -341.1764705882353,
-    "free_cash_flow_margin": -1.1229800054779513,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:32.348745",
-  "extended_fetched_at": "2026-12-05T03:12:32.348745"
+  "fetched_at": "2026-12-17T02:07:17.113278",
+  "extended_fetched_at": "2026-12-17T02:07:17.113278"
 }

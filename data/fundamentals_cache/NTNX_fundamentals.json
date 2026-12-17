@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "NTNX",
-    "fetch_date": "2026-12-05T03:16:04.815245",
-    "quarterly_revenue": {
-      "2025-04-30 00:00:00": NaN,
-      "2025-07-31 00:00:00": 653267000.0,
-      "2025-10-31 00:00:00": 670576000.0,
-      "2026-01-31 00:00:00": 722825000.0,
-      "2026-04-30 00:00:00": 703066000.0,
-      "2026-07-31 00:00:00": 757078000.0
-    },
-    "revenue_qoq_change": 7.682351301300305,
-    "revenue_yoy_change": 15.891052203769668,
-    "gross_margin": 86.03,
-    "margin_change": -0.84,
-    "operating_margin": 9.24,
+    "fetch_date": "2026-12-17T02:11:04.269712",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +33,7 @@
     },
     "free_cash_flow_qoq_change": 40.7691410430011,
     "free_cash_flow_yoy_change": 33.589053754229255,
-    "free_cash_flow_margin": 36.663329273866104,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 1992736000.0,
       "2025-10-31 00:00:00": 2062196000.0,
@@ -84,6 +71,6 @@
       "2026-07-31"
     ]
   },
-  "fetched_at": "2026-12-05T03:16:04.849329",
-  "extended_fetched_at": "2026-12-05T03:16:04.849329"
+  "fetched_at": "2026-12-17T02:11:04.302832",
+  "extended_fetched_at": "2026-12-17T02:11:04.302832"
 }

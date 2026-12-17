@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "STRA",
-    "fetch_date": "2026-12-05T03:20:48.263504",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 319949000.0,
-      "2025-12-31 00:00:00": 323210000.0,
-      "2026-03-31 00:00:00": 305928000.0,
-      "2026-06-30 00:00:00": 337264000.0,
-      "2026-09-30 00:00:00": 325067000.0
-    },
-    "revenue_qoq_change": -3.6164547654063286,
-    "revenue_yoy_change": 1.5996299410218504,
-    "gross_margin": 49.66,
-    "margin_change": 2.4,
-    "operating_margin": 15.69,
+    "fetch_date": "2026-12-17T02:16:21.282933",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": 194.62908800850838,
     "free_cash_flow_yoy_change": -10.056818181818182,
-    "free_cash_flow_margin": 13.635342867778027,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:48.298823",
-  "extended_fetched_at": "2026-12-05T03:20:48.298823"
+  "fetched_at": "2026-12-17T02:16:21.316486",
+  "extended_fetched_at": "2026-12-17T02:16:21.316486"
 }

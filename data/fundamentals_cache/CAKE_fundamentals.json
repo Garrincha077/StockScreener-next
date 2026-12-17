@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "CAKE",
-    "fetch_date": "2026-12-05T03:04:46.736261",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 955825000.0,
-      "2025-09-30 00:00:00": 907226000.0,
-      "2025-12-31 00:00:00": 961558000.0,
-      "2026-03-31 00:00:00": 978833000.0,
-      "2026-06-30 00:00:00": NaN,
-      "2026-09-30 00:00:00": 1033440000.0
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": 13.912079239351606,
-    "gross_margin": 44.0,
-    "margin_change": NaN,
-    "operating_margin": 7.08,
+    "fetch_date": "2026-12-17T01:58:31.389446",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 66413000.0,
@@ -24,7 +11,6 @@
       "2026-09-30 00:00:00": 51868000.0
     },
     "inventory_qoq_change": 2.58,
-    "inventory_to_sales_ratio": 0.05,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +42,7 @@
     },
     "free_cash_flow_qoq_change": 25.727862422688187,
     "free_cash_flow_yoy_change": 335.9333115397189,
-    "free_cash_flow_margin": 6.451850131599318,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 148763000.0,
@@ -98,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:46.777130",
-  "extended_fetched_at": "2026-12-05T03:04:46.777130"
+  "fetched_at": "2026-12-17T01:58:31.429103",
+  "extended_fetched_at": "2026-12-17T01:58:31.429103"
 }

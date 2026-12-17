@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "LCII",
-    "fetch_date": "2026-12-05T03:13:10.790039",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 1036477000.0,
-      "2025-12-31 00:00:00": 932700000.0,
-      "2026-03-31 00:00:00": 1090517000.0,
-      "2026-06-30 00:00:00": 968675000.0,
-      "2026-09-30 00:00:00": 992483000.0
-    },
-    "revenue_qoq_change": 2.457790280537848,
-    "revenue_yoy_change": -4.244570791247659,
-    "gross_margin": 26.58,
-    "margin_change": -4.51,
-    "operating_margin": 7.56,
+    "fetch_date": "2026-12-17T02:08:01.001504",
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 741279000.0,
@@ -25,7 +11,6 @@
       "2026-09-30 00:00:00": 746726000.0
     },
     "inventory_qoq_change": -2.89,
-    "inventory_to_sales_ratio": 0.752,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": -71.00690595036585,
     "free_cash_flow_yoy_change": -33.705947817484855,
-    "free_cash_flow_margin": 5.401805370973609,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 199721000.0,
@@ -102,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:13:10.829622",
-  "extended_fetched_at": "2026-12-05T03:13:10.829622"
+  "fetched_at": "2026-12-17T02:08:01.039802",
+  "extended_fetched_at": "2026-12-17T02:08:01.039802"
 }

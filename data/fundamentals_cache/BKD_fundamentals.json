@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "BKD",
-    "fetch_date": "2026-12-05T03:04:08.431130",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 813165000.0,
-      "2025-12-31 00:00:00": 754093000.0,
-      "2026-03-31 00:00:00": 764856000.0,
-      "2026-06-30 00:00:00": 718583000.0,
-      "2026-09-30 00:00:00": 712068000.0
-    },
-    "revenue_qoq_change": -0.9066454397056429,
-    "revenue_yoy_change": -12.432532142923023,
-    "gross_margin": 28.68,
-    "margin_change": 0.04,
-    "operating_margin": 6.42,
+    "fetch_date": "2026-12-17T01:57:47.849006",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -40.8052055550446,
     "free_cash_flow_yoy_change": -26.30810625143119,
-    "free_cash_flow_margin": 3.615525483521237,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -87,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:08.465604",
-  "extended_fetched_at": "2026-12-05T03:04:08.465604"
+  "fetched_at": "2026-12-17T01:57:47.882080",
+  "extended_fetched_at": "2026-12-17T01:57:47.882080"
 }

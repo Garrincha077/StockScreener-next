@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "BAC",
-    "fetch_date": "2026-12-05T03:03:31.936673",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 27443000000.0,
-      "2025-09-30 00:00:00": 29040000000.0,
-      "2025-12-31 00:00:00": 31180000000.0,
-      "2026-03-31 00:00:00": 30272000000.0,
-      "2026-09-30 00:00:00": 29958000000.0
-    },
-    "revenue_qoq_change": -1.037262156448203,
-    "revenue_yoy_change": 9.164449950807127,
+    "fetch_date": "2026-12-17T01:57:04.968019",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +23,7 @@
     },
     "free_cash_flow_qoq_change": -115.55901364615752,
     "free_cash_flow_yoy_change": 28.832676303109945,
-    "free_cash_flow_margin": -21.69370451966086,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 275388000000.0,
       "2025-09-30 00:00:00": 254719000000.0,
@@ -71,6 +61,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:03:31.961927",
-  "extended_fetched_at": "2026-12-05T03:03:31.961927"
+  "fetched_at": "2026-12-17T01:57:04.992466",
+  "extended_fetched_at": "2026-12-17T01:57:04.992466"
 }

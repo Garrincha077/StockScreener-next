@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "DXPE",
-    "fetch_date": "2026-12-05T03:07:46.457531",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 513724000.0,
-      "2025-12-31 00:00:00": 527390000.0,
-      "2026-03-31 00:00:00": 521658000.0,
-      "2026-06-30 00:00:00": 576461000.0,
-      "2026-09-30 00:00:00": 587180000.0
-    },
-    "revenue_qoq_change": 1.859449294921946,
-    "revenue_yoy_change": 14.298728500128474,
-    "gross_margin": 30.74,
-    "margin_change": -1.02,
-    "operating_margin": 8.93,
+    "fetch_date": "2026-12-17T02:01:51.930485",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 124100000.0
     },
     "inventory_qoq_change": 2.23,
-    "inventory_to_sales_ratio": 0.211,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -60,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -51.45976818410885,
     "free_cash_flow_yoy_change": -48.667661479428695,
-    "free_cash_flow_margin": 2.460574270240812,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -105,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:07:46.499550",
-  "extended_fetched_at": "2026-12-05T03:07:46.499550"
+  "fetched_at": "2026-12-17T02:01:51.970446",
+  "extended_fetched_at": "2026-12-17T02:01:51.970446"
 }

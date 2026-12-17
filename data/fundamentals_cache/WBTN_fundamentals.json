@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "WBTN",
-    "fetch_date": "2026-12-05T03:23:22.141349",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 378041000.0,
-      "2025-12-31 00:00:00": 330686000.0,
-      "2026-03-31 00:00:00": 320872000.0,
-      "2026-06-30 00:00:00": 338465000.0,
-      "2026-09-30 00:00:00": 362775000.0
-    },
-    "revenue_qoq_change": 7.1824265433648975,
-    "revenue_yoy_change": -4.038186334286493,
-    "gross_margin": 25.52,
-    "margin_change": -0.52,
-    "operating_margin": -2.54,
+    "fetch_date": "2026-12-17T02:19:25.060081",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 99.83379501385042,
     "free_cash_flow_yoy_change": -100.16422158966498,
-    "free_cash_flow_margin": -0.004134794293983874,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -94,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:22.186963",
-  "extended_fetched_at": "2026-12-05T03:23:22.186963"
+  "fetched_at": "2026-12-17T02:19:25.103260",
+  "extended_fetched_at": "2026-12-17T02:19:25.103260"
 }

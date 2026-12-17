@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "PRG",
-    "fetch_date": "2026-12-05T03:17:55.920536",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 577706000.0,
-      "2025-12-31 00:00:00": 525364000.0,
-      "2026-03-31 00:00:00": 742674000.0,
-      "2026-06-30 00:00:00": 719715000.0,
-      "2026-09-30 00:00:00": 725779000.0
-    },
-    "revenue_qoq_change": 0.8425557338668779,
-    "revenue_yoy_change": 25.63120341488577,
-    "gross_margin": 89.55,
-    "margin_change": 0.07,
-    "operating_margin": 14.83,
+    "fetch_date": "2026-12-17T02:13:11.075730",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -26,7 +12,6 @@
       "2026-09-30 00:00:00": 514929000.0
     },
     "inventory_qoq_change": -3.48,
-    "inventory_to_sales_ratio": 0.709,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 2.178037789548581,
     "free_cash_flow_yoy_change": -2.9072606392968483,
-    "free_cash_flow_margin": 14.246209934429075,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -106,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:17:55.964899",
-  "extended_fetched_at": "2026-12-05T03:17:55.964899"
+  "fetched_at": "2026-12-17T02:13:11.117547",
+  "extended_fetched_at": "2026-12-17T02:13:11.117547"
 }

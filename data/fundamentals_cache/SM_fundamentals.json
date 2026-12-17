@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "SM",
-    "fetch_date": "2026-12-05T03:20:12.386171",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 811000000.0,
-      "2025-12-31 00:00:00": 702295000.0,
-      "2026-03-31 00:00:00": 1477000000.0,
-      "2026-06-30 00:00:00": 2156000000.0,
-      "2026-09-30 00:00:00": 2160000000.0
-    },
-    "revenue_qoq_change": 0.1855287569573284,
-    "revenue_yoy_change": 166.33785450061654,
-    "gross_margin": 46.11,
-    "margin_change": -0.64,
-    "operating_margin": 42.92,
+    "fetch_date": "2026-12-17T02:15:41.318596",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 17.765042979942695,
     "free_cash_flow_yoy_change": 284.11214953271025,
-    "free_cash_flow_margin": 19.02777777777778,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 162251000.0,
@@ -92,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:20:12.424874",
-  "extended_fetched_at": "2026-12-05T03:20:12.424874"
+  "fetched_at": "2026-12-17T02:15:41.354840",
+  "extended_fetched_at": "2026-12-17T02:15:41.354840"
 }

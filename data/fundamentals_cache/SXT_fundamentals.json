@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "SXT",
-    "fetch_date": "2026-12-05T03:21:01.211591",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 412109000.0,
-      "2025-12-31 00:00:00": 393447000.0,
-      "2026-03-31 00:00:00": 435834000.0,
-      "2026-06-30 00:00:00": 462081000.0,
-      "2026-09-30 00:00:00": 455841000.0
-    },
-    "revenue_qoq_change": -1.3504125900004544,
-    "revenue_yoy_change": 10.611755627758676,
-    "gross_margin": 36.19,
-    "margin_change": -1.21,
-    "operating_margin": 15.89,
+    "fetch_date": "2026-12-17T02:16:37.679614",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 791096000.0
     },
     "inventory_qoq_change": 10.01,
-    "inventory_to_sales_ratio": 1.735,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -77.17795210569777,
     "free_cash_flow_yoy_change": -90.86590101627695,
-    "free_cash_flow_margin": 0.48503754598642945,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:21:01.248208",
-  "extended_fetched_at": "2026-12-05T03:21:01.248208"
+  "fetched_at": "2026-12-17T02:16:37.714137",
+  "extended_fetched_at": "2026-12-17T02:16:37.714137"
 }

@@ -1,20 +1,7 @@
 {
   "data": {
     "ticker": "ILMN",
-    "fetch_date": "2026-12-05T03:11:42.442337",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": 1059000000.0,
-      "2025-09-30 00:00:00": 1084000000.0,
-      "2025-12-31 00:00:00": 1159000000.0,
-      "2026-03-31 00:00:00": 1091000000.0,
-      "2026-06-30 00:00:00": NaN,
-      "2026-09-30 00:00:00": 1129000000.0
-    },
-    "revenue_qoq_change": null,
-    "revenue_yoy_change": 4.1512915129151295,
-    "gross_margin": 73.52,
-    "margin_change": NaN,
-    "operating_margin": 27.02,
+    "fetch_date": "2026-12-17T02:06:22.459103",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 575000000.0,
@@ -25,7 +12,6 @@
       "2026-09-30 00:00:00": 667000000.0
     },
     "inventory_qoq_change": null,
-    "inventory_to_sales_ratio": 0.591,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -57,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 50.99601593625498,
     "free_cash_flow_yoy_change": 92.38578680203045,
-    "free_cash_flow_margin": 33.56953055801594,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1155000000.0,
@@ -102,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:11:42.484379",
-  "extended_fetched_at": "2026-12-05T03:11:42.484379"
+  "fetched_at": "2026-12-17T02:06:22.500020",
+  "extended_fetched_at": "2026-12-17T02:06:22.500020"
 }

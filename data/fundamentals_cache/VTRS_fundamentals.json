@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "VTRS",
-    "fetch_date": "2026-12-05T03:23:13.100632",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3759900000.0,
-      "2025-12-31 00:00:00": 3703600000.0,
-      "2026-03-31 00:00:00": 3517000000.0,
-      "2026-06-30 00:00:00": 3756800000.0,
-      "2026-09-30 00:00:00": 3749500000.0
-    },
-    "revenue_qoq_change": -0.19431431005110733,
-    "revenue_yoy_change": -0.2766031011463071,
-    "gross_margin": 38.35,
-    "margin_change": -0.42,
-    "operating_margin": 6.81,
+    "fetch_date": "2026-12-17T02:19:15.626335",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 3829200000.0
     },
     "inventory_qoq_change": -2.64,
-    "inventory_to_sales_ratio": 1.021,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -59,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 151.80124223602485,
     "free_cash_flow_yoy_change": 25.666460012399256,
-    "free_cash_flow_margin": 21.624216562208296,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -104,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:13.143168",
-  "extended_fetched_at": "2026-12-05T03:23:13.143168"
+  "fetched_at": "2026-12-17T02:19:15.666403",
+  "extended_fetched_at": "2026-12-17T02:19:15.666403"
 }

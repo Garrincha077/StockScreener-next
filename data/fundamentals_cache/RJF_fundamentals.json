@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "RJF",
-    "fetch_date": "2026-12-05T03:18:52.495514",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": 3342000000.0,
-      "2025-09-30 00:00:00": 3667000000.0,
-      "2025-12-31 00:00:00": 3672000000.0,
-      "2026-03-31 00:00:00": 3796000000.0,
-      "2026-06-30 00:00:00": 3865000000.0
-    },
-    "revenue_qoq_change": 1.8177028451001054,
-    "revenue_yoy_change": 15.649311789347694,
+    "fetch_date": "2026-12-17T02:14:16.263854",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +30,7 @@
     },
     "free_cash_flow_qoq_change": -129.22201138519924,
     "free_cash_flow_yoy_change": -148.58044164037855,
-    "free_cash_flow_margin": -7.968952134540751,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 9195000000.0,
@@ -81,6 +71,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:18:52.527072",
-  "extended_fetched_at": "2026-12-05T03:18:52.527072"
+  "fetched_at": "2026-12-17T02:14:16.294261",
+  "extended_fetched_at": "2026-12-17T02:14:16.294261"
 }

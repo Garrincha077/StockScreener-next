@@ -1,18 +1,7 @@
 {
   "data": {
     "ticker": "FBNC",
-    "fetch_date": "2026-12-05T03:08:52.818822",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 88093000.0,
-      "2025-12-31 00:00:00": 81879000.0,
-      "2026-03-31 00:00:00": 121005000.0,
-      "2026-06-30 00:00:00": 125726000.0,
-      "2026-09-30 00:00:00": 128229000.0
-    },
-    "revenue_qoq_change": 1.990837217441102,
-    "revenue_yoy_change": 45.5609412779676,
+    "fetch_date": "2026-12-17T02:03:02.366550",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 49.64181521025218,
     "free_cash_flow_yoy_change": 103.2298883956354,
-    "free_cash_flow_margin": 76.40159402319289,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 597975000.0,
       "2025-12-31 00:00:00": 309595000.0,
@@ -86,6 +75,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:08:52.851690",
-  "extended_fetched_at": "2026-12-05T03:08:52.851690"
+  "fetched_at": "2026-12-17T02:03:02.398910",
+  "extended_fetched_at": "2026-12-17T02:03:02.398910"
 }

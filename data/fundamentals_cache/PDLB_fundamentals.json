@@ -1,27 +1,7 @@
 {
   "data": {
     "ticker": "PDLB",
-    "fetch_date": "2026-11-21T03:00:42.599627",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 26585000.0,
-      "2025-12-31 00:00:00": 31297000.0,
-      "2026-03-31 00:00:00": 30147000.0,
-      "2026-06-30 00:00:00": 31401000.0,
-      "2026-09-30 00:00:00": 34750000.0
-    },
-    "revenue_qoq_change": 10.665265437406452,
-    "revenue_yoy_change": 30.71280797442167,
-    "quarterly_eps": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-09-30 00:00:00": 0.27,
-      "2025-12-31 00:00:00": 0.42,
-      "2026-03-31 00:00:00": 0.36,
-      "2026-06-30 00:00:00": 0.35,
-      "2026-09-30 00:00:00": 0.76
-    },
-    "eps_qoq_change": 117.14285714285715,
-    "eps_yoy_change": 181.48148148148147,
+    "fetch_date": "2026-12-17T02:12:26.417930",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -56,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 66.52985074626866,
     "free_cash_flow_yoy_change": 1603.435114503817,
-    "free_cash_flow_margin": 38.5294964028777,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -101,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-11-21T03:00:42.628683",
-  "extended_fetched_at": "2026-11-21T03:00:42.628683"
+  "fetched_at": "2026-12-17T02:12:26.450004",
+  "extended_fetched_at": "2026-12-17T02:12:26.450004"
 }

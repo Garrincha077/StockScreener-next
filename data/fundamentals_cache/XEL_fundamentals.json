@@ -1,19 +1,7 @@
 {
   "data": {
     "ticker": "XEL",
-    "fetch_date": "2026-12-05T03:23:57.140862",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 3915000000.0,
-      "2025-12-31 00:00:00": 3561000000.0,
-      "2026-03-31 00:00:00": 4021000000.0,
-      "2026-06-30 00:00:00": 3119000000.0,
-      "2026-09-30 00:00:00": 4172000000.0
-    },
-    "revenue_qoq_change": 33.76082077588971,
-    "revenue_yoy_change": 6.564495530012772,
-    "gross_margin": 54.79,
-    "margin_change": 1.73,
-    "operating_margin": 28.57,
+    "fetch_date": "2026-12-17T02:20:04.924096",
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -24,7 +12,6 @@
       "2026-09-30 00:00:00": 827000000.0
     },
     "inventory_qoq_change": 11.01,
-    "inventory_to_sales_ratio": 0.198,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -53,7 +40,7 @@
     },
     "free_cash_flow_qoq_change": 34.307359307359306,
     "free_cash_flow_yoy_change": 5.891472868217054,
-    "free_cash_flow_margin": -29.09875359539789,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -98,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:23:57.175471",
-  "extended_fetched_at": "2026-12-05T03:23:57.175471"
+  "fetched_at": "2026-12-17T02:20:04.957018",
+  "extended_fetched_at": "2026-12-17T02:20:04.957018"
 }

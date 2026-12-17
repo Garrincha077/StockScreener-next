@@ -1,16 +1,7 @@
 {
   "data": {
     "ticker": "KNSL",
-    "fetch_date": "2026-12-05T03:12:50.994467",
-    "quarterly_revenue": {
-      "2025-09-30 00:00:00": 497501000.0,
-      "2025-12-31 00:00:00": 483262000.0,
-      "2026-03-31 00:00:00": 466736000.0,
-      "2026-06-30 00:00:00": 548519000.0,
-      "2026-09-30 00:00:00": 454797000.0
-    },
-    "revenue_qoq_change": -17.086372577795846,
-    "revenue_yoy_change": -8.58370133929379,
+    "fetch_date": "2026-12-17T02:07:37.746967",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 9.491169594800871,
     "free_cash_flow_yoy_change": -9.57750662250512,
-    "free_cash_flow_margin": 57.56678254254096,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -90,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:12:51.020033",
-  "extended_fetched_at": "2026-12-05T03:12:51.020033"
+  "fetched_at": "2026-12-17T02:07:37.772033",
+  "extended_fetched_at": "2026-12-17T02:07:37.772033"
 }

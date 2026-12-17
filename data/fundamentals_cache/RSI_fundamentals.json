@@ -1,21 +1,7 @@
 {
   "data": {
     "ticker": "RSI",
-    "fetch_date": "2026-12-05T03:19:11.661600",
-    "quarterly_revenue": {
-      "2025-03-31 00:00:00": NaN,
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 277911000.0,
-      "2025-12-31 00:00:00": 324893000.0,
-      "2026-03-31 00:00:00": 370361000.0,
-      "2026-06-30 00:00:00": 393776000.0,
-      "2026-09-30 00:00:00": 385851000.0
-    },
-    "revenue_qoq_change": -2.012565519483158,
-    "revenue_yoy_change": 38.83977244513531,
-    "gross_margin": 36.39,
-    "margin_change": 0.92,
-    "operating_margin": 11.05,
+    "fetch_date": "2026-12-17T02:14:35.725735",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -50,7 +36,7 @@
     },
     "free_cash_flow_qoq_change": 38.73694557070893,
     "free_cash_flow_yoy_change": 86.63515255694027,
-    "free_cash_flow_margin": 14.632332169671713,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -95,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:19:11.699498",
-  "extended_fetched_at": "2026-12-05T03:19:11.699498"
+  "fetched_at": "2026-12-17T02:14:35.761721",
+  "extended_fetched_at": "2026-12-17T02:14:35.761721"
 }

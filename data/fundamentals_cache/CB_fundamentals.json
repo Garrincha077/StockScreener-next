@@ -1,17 +1,7 @@
 {
   "data": {
     "ticker": "CB",
-    "fetch_date": "2026-12-05T03:04:56.737162",
-    "quarterly_revenue": {
-      "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 16342000000.0,
-      "2025-12-31 00:00:00": 15340000000.0,
-      "2026-03-31 00:00:00": 14801000000.0,
-      "2026-06-30 00:00:00": 15954000000.0,
-      "2026-09-30 00:00:00": 16331000000.0
-    },
-    "revenue_qoq_change": 2.3630437507835023,
-    "revenue_yoy_change": -0.0673112226165708,
+    "fetch_date": "2026-12-17T01:58:43.207397",
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +27,7 @@
     },
     "free_cash_flow_qoq_change": 62.761394101876675,
     "free_cash_flow_yoy_change": 66.83154712833196,
-    "free_cash_flow_margin": 37.174698426305795,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -82,6 +72,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:04:56.772134",
-  "extended_fetched_at": "2026-12-05T03:04:56.772134"
+  "fetched_at": "2026-12-17T01:58:43.241681",
+  "extended_fetched_at": "2026-12-17T01:58:43.241681"
 }
