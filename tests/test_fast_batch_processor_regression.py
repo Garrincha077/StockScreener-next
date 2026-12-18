@@ -45,3 +45,35 @@ def test_real_numeric_fundamentals_are_preserved():
     assert result["eps_trend"] == "accelerating"
     assert result["inventory_signal"] == "neutral"
     assert result["supports_breakout"] is True
+
+
+def test_batched_provider_intraday_bar_is_excluded_before_scoring(monkeypatch):
+    from datetime import date
+
+    import pandas as pd
+    from src.screening import fast_batch_processor as module
+
+    processor = FastOptimizedBatchProcessor.__new__(FastOptimizedBatchProcessor)
+    processor.price_cutoff = date(2026, 12, 9)
+    processor.price_history = {}
+    raw = pd.DataFrame(
+        {"Close": [100.0] * 200 + [999.0]},
+        index=pd.date_range(end="2026-12-10", periods=201, freq="D"),
+    )
+    monkeypatch.setattr(module.yf, "download", lambda *a, **kw: raw)
+    processor.price_history = processor._download_chunk(["SPY"])
+    assert processor.fetch_spy_data() is True
+    assert processor.spy_price == 100.0
+    assert processor.spy_data.index[-1].date() == processor.price_cutoff
+
+    processor.price_history = {}
+    monkeypatch.setattr(
+        module.OptimizedBatchProcessor, "fetch_spy_data",
+        lambda *a, **kw: (_ for _ in ()).throw(AssertionError("Unbounded SPY fallback")),
+    )
+    monkeypatch.setattr(
+        module.OptimizedBatchProcessor, "analyze_single_stock",
+        lambda *a, **kw: (_ for _ in ()).throw(AssertionError("Unbounded ticker fallback")),
+    )
+    assert processor.fetch_spy_data() is False
+    assert processor.analyze_single_stock("XYZ", 1., 1000., 0) is None
