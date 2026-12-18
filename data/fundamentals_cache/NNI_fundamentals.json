@@ -1,18 +1,18 @@
 {
   "data": {
     "ticker": "NNI",
-    "fetch_date": "2026-12-05T03:15:48.341731",
-    "quarterly_revenue": {
+    "fetch_date": "2026-12-18T00:57:14.416221",
+    "quarterly_eps": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
-      "2025-09-30 00:00:00": 373925000.0,
-      "2025-12-31 00:00:00": 333264000.0,
-      "2026-03-31 00:00:00": 362891000.0,
-      "2026-06-30 00:00:00": 366304000.0,
-      "2026-09-30 00:00:00": 384094000.0
+      "2025-09-30 00:00:00": 2.94,
+      "2025-12-31 00:00:00": 1.6,
+      "2026-03-31 00:00:00": 1.97,
+      "2026-06-30 00:00:00": 1.85,
+      "2026-09-30 00:00:00": 2.13
     },
-    "revenue_qoq_change": 4.8566218223115225,
-    "revenue_yoy_change": 2.7195293173764794,
+    "eps_qoq_change": 15.135135135135124,
+    "eps_yoy_change": -27.551020408163268,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -47,7 +47,7 @@
     },
     "free_cash_flow_qoq_change": 162.5983316799173,
     "free_cash_flow_yoy_change": 86.50107669865338,
-    "free_cash_flow_margin": 48.93047014532901,
+    "free_cash_flow_margin": null,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -92,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-05T03:15:48.378030",
-  "extended_fetched_at": "2026-12-05T03:15:48.378030"
+  "fetched_at": "2026-12-18T00:57:14.465842",
+  "extended_fetched_at": "2026-12-18T00:57:14.465842"
 }
