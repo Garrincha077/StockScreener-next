@@ -19,6 +19,8 @@ on:
       - 'scripts/sync_persistent_outputs.sh'
       - 'tests/test_sync_persistent_outputs.sh'
       - 'validate_scan_session.py'
+      - 'src/screening/fast_batch_processor.py'
+      - 'tests/test_fast_batch_processor_regression.py'
       - 'tests/test_validate_scan_session.py'
   pull_request:
     branches: [main]
@@ -29,6 +31,8 @@ on:
       - 'scripts/sync_persistent_outputs.sh'
       - 'tests/test_sync_persistent_outputs.sh'
       - 'validate_scan_session.py'
+      - 'src/screening/fast_batch_processor.py'
+      - 'tests/test_fast_batch_processor_regression.py'
       - 'tests/test_validate_scan_session.py'
   workflow_dispatch:
 
@@ -47,7 +51,7 @@ jobs:
           python-version: '3.11'
       - name: LEGACY shadow and canonical scan-path contract tests
         run: |
-          python -m pip install --upgrade pip pytest pandas
+          python -m pip install --upgrade pip pytest 'pandas>=2.2,<3' exchange_calendars==4.11.3
           python -m pytest \
             tests/test_compute_legacy_confirmation.py \
             tests/test_build_legacy_confirmation_sidecar.py \

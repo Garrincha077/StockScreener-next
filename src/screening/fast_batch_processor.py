@@ -11,13 +11,17 @@ The original OptimizedBatchProcessor remains untouched as a fallback.
 from __future__ import annotations
 
 import logging
+import os
 import pickle
 import time
+from datetime import date
 from pathlib import Path
 from typing import Dict, List, Optional
 
 import pandas as pd
 import yfinance as yf
+
+from validate_scan_session import restrict_prices_to_session
 
 from .optimized_batch_processor import OptimizedBatchProcessor
 from .phase_indicators import classify_phase, calculate_relative_strength, detect_vcp_pattern
@@ -32,6 +36,8 @@ class FastOptimizedBatchProcessor(OptimizedBatchProcessor):
 
     def __init__(self, *args, price_chunk_size: int = 100, **kwargs):
         super().__init__(*args, **kwargs)
+        cutoff = os.environ.get("STOCKSCOUT_PRICE_CUTOFF")
+        self.price_cutoff = date.fromisoformat(cutoff) if cutoff else None
         self.price_chunk_size = price_chunk_size
         self.price_history: Dict[str, pd.DataFrame] = {}
         self.price_history_file = Path(self.results_dir) / "price_history_5y.pkl"
@@ -136,6 +142,8 @@ class FastOptimizedBatchProcessor(OptimizedBatchProcessor):
         out: Dict[str, pd.DataFrame] = {}
         for ticker in chunk:
             frame = self._extract_ticker_frame(raw, ticker, len(chunk))
+            if self.price_cutoff is not None and not frame.empty:
+                frame = restrict_prices_to_session(frame, self.price_cutoff)
             if not frame.empty:
                 out[ticker] = frame
         return out
@@ -185,6 +193,9 @@ class FastOptimizedBatchProcessor(OptimizedBatchProcessor):
             self.spy_price = float(self.spy_data["Close"].iloc[-1])
             logger.info("SPY ready from batch cache: %d days, $%.2f", len(self.spy_data), self.spy_price)
             return True
+        if self.price_cutoff is not None:
+            logger.error("SPY missing from the session-bounded batch; refusing unbounded fallback")
+            return False
         logger.warning("SPY missing from batch cache; using legacy fetch fallback")
         return super().fetch_spy_data()
 
@@ -197,6 +208,9 @@ class FastOptimizedBatchProcessor(OptimizedBatchProcessor):
     ) -> Optional[Dict]:
         long_hist = self.price_history.get(ticker)
         if long_hist is None or long_hist.empty:
+            if self.price_cutoff is not None:
+                # A legacy fetch could reintroduce an unfinished day's bar.
+                return None
             # Rare Yahoo omission: retain the proven legacy fallback rather than
             # silently dropping the stock.
             return super().analyze_single_stock(ticker, min_price, max_price, min_volume)
