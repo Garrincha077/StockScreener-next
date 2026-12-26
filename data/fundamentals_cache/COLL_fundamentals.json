@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "COLL",
-    "fetch_date": "2026-12-17T01:59:59.552547",
+    "fetch_date": "2026-12-26T01:36:03.190906",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 209361000.0,
+      "2025-12-31 00:00:00": 205449000.0,
+      "2026-03-31 00:00:00": 193520000.0,
+      "2026-06-30 00:00:00": 199878000.0,
+      "2026-09-30 00:00:00": 216339000.0
+    },
+    "revenue_qoq_change": 8.235523669438358,
+    "revenue_yoy_change": 3.3329989826185393,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.84,
+      "2025-12-31 00:00:00": 0.46,
+      "2026-03-31 00:00:00": 0.4,
+      "2026-06-30 00:00:00": -0.46,
+      "2026-09-30 00:00:00": 0.6
+    },
+    "eps_qoq_change": 230.43478260869566,
+    "eps_yoy_change": -28.57142857142857,
+    "gross_margin": 57.97,
+    "margin_change": 2.79,
+    "operating_margin": 11.94,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 88202000.0
     },
     "inventory_qoq_change": -22.13,
+    "inventory_to_sales_ratio": 0.408,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 21.788301071625227,
     "free_cash_flow_yoy_change": 10.235143769968051,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 39.87214510559816,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:59.589718",
-  "extended_fetched_at": "2026-12-17T01:59:59.589718"
+  "fetched_at": "2026-12-26T01:36:03.231029",
+  "extended_fetched_at": "2026-12-26T01:36:03.231029"
 }

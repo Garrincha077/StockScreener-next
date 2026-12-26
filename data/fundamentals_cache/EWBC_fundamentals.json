@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "EWBC",
-    "fetch_date": "2026-12-17T02:02:47.495591",
+    "fetch_date": "2026-12-26T01:38:45.457762",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.65,
+      "2025-12-31 00:00:00": 2.55,
+      "2026-03-31 00:00:00": 2.57,
+      "2026-06-30 00:00:00": 2.63,
+      "2026-09-30 00:00:00": 2.76
+    },
+    "eps_qoq_change": 4.942965779467677,
+    "eps_yoy_change": 4.150943396226411,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -78,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:47.524866",
-  "extended_fetched_at": "2026-12-17T02:02:47.524866"
+  "fetched_at": "2026-12-26T01:38:45.488219",
+  "extended_fetched_at": "2026-12-26T01:38:45.488219"
 }

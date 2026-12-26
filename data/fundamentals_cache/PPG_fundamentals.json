@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PPG",
-    "fetch_date": "2026-12-17T02:13:03.313900",
+    "fetch_date": "2026-12-26T01:49:00.801744",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4082000000.0,
+      "2025-12-31 00:00:00": 3914000000.0,
+      "2026-03-31 00:00:00": 3930000000.0,
+      "2026-06-30 00:00:00": 4495000000.0,
+      "2026-09-30 00:00:00": 4353000000.0
+    },
+    "revenue_qoq_change": -3.159065628476085,
+    "revenue_yoy_change": 6.638902498775111,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.0,
+      "2025-12-31 00:00:00": 1.33,
+      "2026-03-31 00:00:00": 1.7,
+      "2026-06-30 00:00:00": 1.95,
+      "2026-09-30 00:00:00": 2.02
+    },
+    "eps_qoq_change": 3.589743589743593,
+    "eps_yoy_change": 1.0000000000000009,
+    "gross_margin": 40.52,
+    "margin_change": 0.3,
+    "operating_margin": 14.89,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 2236000000.0
     },
     "inventory_qoq_change": 0.45,
+    "inventory_to_sales_ratio": 0.514,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -7.847533632286996,
     "free_cash_flow_yoy_change": -23.605947955390334,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.441764300482426,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:03.356508",
-  "extended_fetched_at": "2026-12-17T02:13:03.356508"
+  "fetched_at": "2026-12-26T01:49:00.846415",
+  "extended_fetched_at": "2026-12-26T01:49:00.846415"
 }

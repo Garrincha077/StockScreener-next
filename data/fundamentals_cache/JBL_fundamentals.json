@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "JBL",
-    "fetch_date": "2026-12-17T02:07:01.912471",
+    "fetch_date": "2026-12-26T01:42:52.952042",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 8252000000.0,
+      "2025-11-30 00:00:00": 8305000000.0,
+      "2026-02-28 00:00:00": 8282000000.0,
+      "2026-05-31 00:00:00": 8751000000.0,
+      "2026-08-31 00:00:00": 10616000000.0
+    },
+    "revenue_qoq_change": 21.311850074277224,
+    "revenue_yoy_change": 28.647600581677167,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 1.99,
+      "2025-11-30 00:00:00": 1.35,
+      "2026-02-28 00:00:00": 2.08,
+      "2026-05-31 00:00:00": 2.59,
+      "2026-08-31 00:00:00": 3.76
+    },
+    "eps_qoq_change": 45.173745173745175,
+    "eps_yoy_change": 88.94472361809044,
+    "gross_margin": 9.43,
+    "margin_change": -0.03,
+    "operating_margin": 5.85,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 4681000000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 7413000000.0
     },
     "inventory_qoq_change": 24.95,
+    "inventory_to_sales_ratio": 0.698,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 38.74643874643874,
     "free_cash_flow_yoy_change": 16.2291169451074,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 4.587415222305953,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 1933000000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:01.951414",
-  "extended_fetched_at": "2026-12-17T02:07:01.951414"
+  "fetched_at": "2026-12-26T01:42:52.993152",
+  "extended_fetched_at": "2026-12-26T01:42:52.993152"
 }

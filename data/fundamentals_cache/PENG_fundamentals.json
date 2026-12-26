@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PENG",
-    "fetch_date": "2026-12-17T02:12:30.874399",
+    "fetch_date": "2026-12-26T01:48:27.643072",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 337922000.0,
+      "2025-11-30 00:00:00": 343071000.0,
+      "2026-02-28 00:00:00": 342999000.0,
+      "2026-05-31 00:00:00": 478713000.0,
+      "2026-08-31 00:00:00": 566685000.0
+    },
+    "revenue_qoq_change": 18.376772721860487,
+    "revenue_yoy_change": 67.69698332751345,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 0.11,
+      "2025-11-30 00:00:00": 0.04,
+      "2026-02-28 00:00:00": 0.58,
+      "2026-05-31 00:00:00": 0.68,
+      "2026-08-31 00:00:00": 1.29
+    },
+    "eps_qoq_change": 89.70588235294117,
+    "eps_yoy_change": 1072.7272727272727,
+    "gross_margin": 27.51,
+    "margin_change": -0.32,
+    "operating_margin": 11.07,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 255182000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 748785000.0
     },
     "inventory_qoq_change": 50.26,
+    "inventory_to_sales_ratio": 1.321,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -115.65136740135773,
     "free_cash_flow_yoy_change": -128.20687586902588,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -29.541632476596348,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 453754000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:30.915289",
-  "extended_fetched_at": "2026-12-17T02:12:30.915289"
+  "fetched_at": "2026-12-26T01:48:27.685685",
+  "extended_fetched_at": "2026-12-26T01:48:27.685685"
 }

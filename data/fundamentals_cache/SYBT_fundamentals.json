@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "SYBT",
-    "fetch_date": "2026-12-17T02:16:38.506251",
+    "fetch_date": "2026-12-26T01:52:36.736832",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.23,
+      "2025-12-31 00:00:00": 1.24,
+      "2026-03-31 00:00:00": 1.24,
+      "2026-06-30 00:00:00": 1.31,
+      "2026-09-30 00:00:00": 1.4
+    },
+    "eps_qoq_change": 6.8702290076335775,
+    "eps_yoy_change": 13.821138211382108,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -68,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:38.533501",
-  "extended_fetched_at": "2026-12-17T02:16:38.533501"
+  "fetched_at": "2026-12-26T01:52:36.765443",
+  "extended_fetched_at": "2026-12-26T01:52:36.765443"
 }

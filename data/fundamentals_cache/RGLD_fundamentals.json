@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "RGLD",
-    "fetch_date": "2026-12-17T02:14:09.118953",
+    "fetch_date": "2026-12-26T01:50:05.528615",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 252068000.0,
+      "2025-12-31 00:00:00": 375323000.0,
+      "2026-03-31 00:00:00": 469125000.0,
+      "2026-06-30 00:00:00": 450539000.0,
+      "2026-09-30 00:00:00": 464766000.0
+    },
+    "revenue_qoq_change": 3.1577732449355107,
+    "revenue_yoy_change": 84.3811987241538,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.92,
+      "2025-12-31 00:00:00": 1.16,
+      "2026-03-31 00:00:00": 3.3,
+      "2026-06-30 00:00:00": 2.78,
+      "2026-09-30 00:00:00": 2.68
+    },
+    "eps_qoq_change": -3.597122302158261,
+    "eps_yoy_change": 39.58333333333335,
+    "gross_margin": 68.2,
+    "margin_change": 3.65,
+    "operating_margin": 65.35,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 21009000.0,
       "2025-12-31 00:00:00": 25883000.0,
@@ -10,6 +33,7 @@
       "2026-09-30 00:00:00": 31544000.0
     },
     "inventory_qoq_change": 3.47,
+    "inventory_to_sales_ratio": 0.068,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 20.433007624806223,
     "free_cash_flow_yoy_change": 141.89954291097135,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 73.88255595288811,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 172849000.0,
       "2025-12-31 00:00:00": 233719000.0,
@@ -83,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:09.152042",
-  "extended_fetched_at": "2026-12-17T02:14:09.152042"
+  "fetched_at": "2026-12-26T01:50:05.563621",
+  "extended_fetched_at": "2026-12-26T01:50:05.563621"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "GPC",
-    "fetch_date": "2026-12-17T02:04:42.491950",
+    "fetch_date": "2026-12-26T01:40:37.742909",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 6260232000.0,
+      "2025-12-31 00:00:00": 6009415000.0,
+      "2026-03-31 00:00:00": 6264940000.0,
+      "2026-06-30 00:00:00": 6536951000.0,
+      "2026-09-30 00:00:00": 6521308000.0
+    },
+    "revenue_qoq_change": -0.23930116655303063,
+    "revenue_yoy_change": 4.170388573458619,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.62,
+      "2025-12-31 00:00:00": -4.39,
+      "2026-03-31 00:00:00": 1.37,
+      "2026-06-30 00:00:00": 1.65,
+      "2026-09-30 00:00:00": 1.62
+    },
+    "eps_qoq_change": -1.8181818181818064,
+    "eps_yoy_change": 0.0,
+    "gross_margin": 38.09,
+    "margin_change": 0.3,
+    "operating_margin": 6.03,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 6435802000.0
     },
     "inventory_qoq_change": 2.35,
+    "inventory_to_sales_ratio": 0.987,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -16.729774010719698,
     "free_cash_flow_yoy_change": 1.4565352381508045,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 3.733116117196121,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:42.526465",
-  "extended_fetched_at": "2026-12-17T02:04:42.526465"
+  "fetched_at": "2026-12-26T01:40:37.779647",
+  "extended_fetched_at": "2026-12-26T01:40:37.779647"
 }

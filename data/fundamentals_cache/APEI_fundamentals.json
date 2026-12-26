@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "APEI",
-    "fetch_date": "2026-12-17T01:56:16.702141",
+    "fetch_date": "2026-12-26T01:32:18.012191",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 163215000.0,
+      "2025-12-31 00:00:00": 158330000.0,
+      "2026-03-31 00:00:00": 174738000.0,
+      "2026-06-30 00:00:00": 171731000.0,
+      "2026-09-30 00:00:00": 169143000.0
+    },
+    "revenue_qoq_change": -1.5070080532926495,
+    "revenue_yoy_change": 3.632019115890084,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.3,
+      "2025-12-31 00:00:00": 0.67,
+      "2026-03-31 00:00:00": 0.94,
+      "2026-06-30 00:00:00": 0.52,
+      "2026-09-30 00:00:00": 0.32
+    },
+    "eps_qoq_change": -38.46153846153847,
+    "eps_yoy_change": 6.666666666666673,
+    "gross_margin": 55.69,
+    "margin_change": 0.32,
+    "operating_margin": 5.38,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -48.44552581778859,
     "free_cash_flow_yoy_change": -78.22189230857077,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.2548967441750474,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:16.742905",
-  "extended_fetched_at": "2026-12-17T01:56:16.742905"
+  "fetched_at": "2026-12-26T01:32:18.055859",
+  "extended_fetched_at": "2026-12-26T01:32:18.055859"
 }

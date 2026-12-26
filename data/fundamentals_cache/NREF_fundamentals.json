@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "NREF",
-    "fetch_date": "2026-12-17T02:10:56.665160",
+    "fetch_date": "2026-12-26T01:46:51.778012",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.14,
+      "2025-12-31 00:00:00": 0.42,
+      "2026-03-31 00:00:00": 0.42,
+      "2026-06-30 00:00:00": 0.29,
+      "2026-09-30 00:00:00": -0.65
+    },
+    "eps_qoq_change": -324.1379310344828,
+    "eps_yoy_change": -157.01754385964915,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,6 +82,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:56.694853",
-  "extended_fetched_at": "2026-12-17T02:10:56.694853"
+  "fetched_at": "2026-12-26T01:46:51.809279",
+  "extended_fetched_at": "2026-12-26T01:46:51.809279"
 }

@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "MANE",
-    "fetch_date": "2026-12-17T02:08:52.892517",
+    "fetch_date": "2026-12-26T01:44:45.941096",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.009853,
+      "2025-12-31 00:00:00": -1.768156,
+      "2026-03-31 00:00:00": -1.32,
+      "2026-06-30 00:00:00": -0.58,
+      "2026-09-30 00:00:00": -0.5
+    },
+    "eps_qoq_change": 13.793103448275856,
+    "eps_yoy_change": 50.48784328016057,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -75,6 +86,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:52.921480",
-  "extended_fetched_at": "2026-12-17T02:08:52.921480"
+  "fetched_at": "2026-12-26T01:44:45.971317",
+  "extended_fetched_at": "2026-12-26T01:44:45.971317"
 }

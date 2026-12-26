@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "BXP",
-    "fetch_date": "2026-12-17T01:58:25.587259",
+    "fetch_date": "2026-12-26T01:34:26.649343",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 871510000.0,
+      "2025-12-31 00:00:00": 877097000.0,
+      "2026-03-31 00:00:00": 872148000.0,
+      "2026-06-30 00:00:00": 895699000.0,
+      "2026-09-30 00:00:00": 911431000.0
+    },
+    "revenue_qoq_change": 1.7563936099068995,
+    "revenue_yoy_change": 4.580670330805154,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.77,
+      "2025-12-31 00:00:00": 1.56,
+      "2026-03-31 00:00:00": 0.64,
+      "2026-06-30 00:00:00": 0.43,
+      "2026-09-30 00:00:00": 0.71
+    },
+    "eps_qoq_change": 65.11627906976743,
+    "eps_yoy_change": 192.2077922077922,
+    "gross_margin": 62.12,
+    "margin_change": 0.69,
+    "operating_margin": 32.46,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +52,7 @@
     },
     "free_cash_flow_qoq_change": -24.927251613018935,
     "free_cash_flow_yoy_change": 22.11476748935177,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 36.74090523583244,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -72,6 +97,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:25.627989",
-  "extended_fetched_at": "2026-12-17T01:58:25.627989"
+  "fetched_at": "2026-12-26T01:34:26.692151",
+  "extended_fetched_at": "2026-12-26T01:34:26.692151"
 }

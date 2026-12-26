@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "CACI",
-    "fetch_date": "2026-12-17T01:58:28.598232",
+    "fetch_date": "2026-12-26T01:34:30.451975",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 2287623000.0,
+      "2025-12-31 00:00:00": 2220097000.0,
+      "2026-03-31 00:00:00": 2351002000.0,
+      "2026-06-30 00:00:00": 2709057000.0,
+      "2026-09-30 00:00:00": 2474597000.0
+    },
+    "revenue_qoq_change": -8.654672087002968,
+    "revenue_yoy_change": 8.17328729427882,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 5.63,
+      "2025-12-31 00:00:00": 5.59,
+      "2026-03-31 00:00:00": 5.88,
+      "2026-06-30 00:00:00": 7.05,
+      "2026-09-30 00:00:00": 5.84
+    },
+    "eps_qoq_change": -17.163120567375888,
+    "eps_yoy_change": 3.7300177619893424,
+    "gross_margin": 10.0,
+    "margin_change": -0.04,
+    "operating_margin": 10.0,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 202421000.0
     },
     "inventory_qoq_change": 12.01,
+    "inventory_to_sales_ratio": 0.082,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -54.76320481222605,
     "free_cash_flow_yoy_change": -2.658859728271806,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 6.059774581477307,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:28.633865",
-  "extended_fetched_at": "2026-12-17T01:58:28.633865"
+  "fetched_at": "2026-12-26T01:34:30.488906",
+  "extended_fetched_at": "2026-12-26T01:34:30.488906"
 }

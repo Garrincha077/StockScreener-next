@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "FFIV",
-    "fetch_date": "2026-12-17T02:03:15.329149",
+    "fetch_date": "2026-12-26T01:39:12.331259",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 810090000.0,
+      "2025-12-31 00:00:00": 822465000.0,
+      "2026-03-31 00:00:00": 811700000.0,
+      "2026-06-30 00:00:00": 865077000.0,
+      "2026-09-30 00:00:00": 917427000.0
+    },
+    "revenue_qoq_change": 6.051484434333592,
+    "revenue_yoy_change": 13.250009258230566,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": 3.25,
+      "2025-09-30 00:00:00": 3.26,
+      "2025-12-31 00:00:00": 3.1,
+      "2026-03-31 00:00:00": 2.58,
+      "2026-06-30 00:00:00": 3.62,
+      "2026-09-30 00:00:00": NaN
+    },
+    "eps_qoq_change": null,
+    "eps_yoy_change": null,
+    "gross_margin": 82.24,
+    "margin_change": -0.01,
+    "operating_margin": 23.89,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 77229000.0,
       "2025-12-31 00:00:00": 79895000.0,
@@ -10,6 +33,7 @@
       "2026-09-30 00:00:00": 261918000.0
     },
     "inventory_qoq_change": 106.41,
+    "inventory_to_sales_ratio": 0.285,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +65,7 @@
     },
     "free_cash_flow_qoq_change": -67.47182882760882,
     "free_cash_flow_yoy_change": -52.442334846061264,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.949129467521667,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 1344273000.0,
       "2025-12-31 00:00:00": 1199734000.0,
@@ -79,6 +103,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:15.358570",
-  "extended_fetched_at": "2026-12-17T02:03:15.358570"
+  "fetched_at": "2026-12-26T01:39:12.363241",
+  "extended_fetched_at": "2026-12-26T01:39:12.363241"
 }

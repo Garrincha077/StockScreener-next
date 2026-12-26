@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GLXY",
-    "fetch_date": "2026-12-17T02:04:32.279575",
+    "fetch_date": "2026-12-26T01:40:28.062261",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": 12976206000.0,
+      "2025-06-30 00:00:00": 8661555000.0,
+      "2025-09-30 00:00:00": 28401871000.0,
+      "2025-12-31 00:00:00": 60406728000.0,
+      "2026-03-31 00:00:00": 10041444000.0,
+      "2026-06-30 00:00:00": NaN,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.01,
+      "2025-12-31 00:00:00": -1.17,
+      "2026-03-31 00:00:00": -0.49,
+      "2026-06-30 00:00:00": -0.09,
+      "2026-09-30 00:00:00": 0.66
+    },
+    "eps_qoq_change": 833.3333333333334,
+    "eps_yoy_change": -34.65346534653465,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -133.85953127332436,
     "free_cash_flow_yoy_change": -133.0495915278283,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -0.6240636306889726,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 2314223000.0,
@@ -78,6 +103,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:32.321706",
-  "extended_fetched_at": "2026-12-17T02:04:32.321706"
+  "fetched_at": "2026-12-26T01:40:28.106987",
+  "extended_fetched_at": "2026-12-26T01:40:28.106987"
 }

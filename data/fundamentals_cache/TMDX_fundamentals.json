@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TMDX",
-    "fetch_date": "2026-12-17T02:17:21.969703",
+    "fetch_date": "2026-12-26T01:53:17.479009",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 143823000.0,
+      "2025-12-31 00:00:00": 160764000.0,
+      "2026-03-31 00:00:00": 173933000.0,
+      "2026-06-30 00:00:00": 189948000.0,
+      "2026-09-30 00:00:00": 203005000.0
+    },
+    "revenue_qoq_change": 6.873986564744035,
+    "revenue_yoy_change": 41.14919032421796,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.66,
+      "2025-12-31 00:00:00": 2.62,
+      "2026-03-31 00:00:00": 0.2,
+      "2026-06-30 00:00:00": 0.41,
+      "2026-09-30 00:00:00": 0.46
+    },
+    "eps_qoq_change": 12.195121951219525,
+    "eps_yoy_change": -30.303030303030305,
+    "gross_margin": 58.45,
+    "margin_change": -1.14,
+    "operating_margin": 13.86,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 58373000.0
     },
     "inventory_qoq_change": 7.82,
+    "inventory_to_sales_ratio": 0.288,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +69,7 @@
     },
     "free_cash_flow_qoq_change": 170.1771557208574,
     "free_cash_flow_yoy_change": -55.440765791215355,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.597694638063102,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +114,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:22.007332",
-  "extended_fetched_at": "2026-12-17T02:17:22.007332"
+  "fetched_at": "2026-12-26T01:53:17.518443",
+  "extended_fetched_at": "2026-12-26T01:53:17.518443"
 }

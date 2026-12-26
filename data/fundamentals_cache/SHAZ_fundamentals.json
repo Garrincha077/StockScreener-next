@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SHAZ",
-    "fetch_date": "2026-12-17T02:15:21.486793",
+    "fetch_date": "2026-12-26T01:51:17.659974",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 506747.0,
+      "2025-12-31 00:00:00": 357807.0,
+      "2026-03-31 00:00:00": 294014.0,
+      "2026-06-30 00:00:00": 1931381.0,
+      "2026-09-30 00:00:00": 9930669.0
+    },
+    "revenue_qoq_change": 414.1745207185946,
+    "revenue_yoy_change": 1859.6897465599206,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.087279,
+      "2025-12-31 00:00:00": -1.822474,
+      "2026-03-31 00:00:00": -1.43,
+      "2026-06-30 00:00:00": -22.84,
+      "2026-09-30 00:00:00": -1.14
+    },
+    "eps_qoq_change": 95.00875656742556,
+    "eps_yoy_change": -1206.1561200288731,
+    "gross_margin": 91.76,
+    "margin_change": 31.2,
+    "operating_margin": -288.86,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -47.063114336794705,
     "free_cash_flow_yoy_change": -51538.26986227102,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -3702.198925369479,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:21.530982",
-  "extended_fetched_at": "2026-12-17T02:15:21.530982"
+  "fetched_at": "2026-12-26T01:51:17.706322",
+  "extended_fetched_at": "2026-12-26T01:51:17.706322"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "ACAD",
-    "fetch_date": "2026-12-17T01:54:56.008388",
+    "fetch_date": "2026-12-26T01:30:57.724492",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 278633000.0,
+      "2025-12-31 00:00:00": 283989000.0,
+      "2026-03-31 00:00:00": 268062000.0,
+      "2026-06-30 00:00:00": 307959000.0,
+      "2026-09-30 00:00:00": 342291000.0
+    },
+    "revenue_qoq_change": 11.148237265350257,
+    "revenue_yoy_change": 22.846540072425018,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.42,
+      "2025-12-31 00:00:00": 1.6,
+      "2026-03-31 00:00:00": 0.02,
+      "2026-06-30 00:00:00": 0.18,
+      "2026-09-30 00:00:00": 0.31
+    },
+    "eps_qoq_change": 72.22222222222223,
+    "eps_yoy_change": -26.190476190476186,
+    "gross_margin": 89.75,
+    "margin_change": -1.06,
+    "operating_margin": 20.95,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 29097000.0,
@@ -11,6 +32,7 @@
       "2026-09-30 00:00:00": 40360000.0
     },
     "inventory_qoq_change": 24.68,
+    "inventory_to_sales_ratio": 0.118,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -89.27496551435856,
     "free_cash_flow_yoy_change": 141.15406207394338,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.998325985784026,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 847019000.0,
@@ -87,6 +109,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:54:56.040050",
-  "extended_fetched_at": "2026-12-17T01:54:56.040050"
+  "fetched_at": "2026-12-26T01:30:57.757733",
+  "extended_fetched_at": "2026-12-26T01:30:57.757733"
 }

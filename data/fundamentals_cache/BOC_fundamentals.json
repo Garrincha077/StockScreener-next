@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "BOC",
-    "fetch_date": "2026-12-17T01:58:02.835245",
+    "fetch_date": "2026-12-26T01:34:03.030833",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 21944000.0,
+      "2025-12-31 00:00:00": 49656348.0,
+      "2026-03-31 00:00:00": 28249000.0,
+      "2026-06-30 00:00:00": 22200000.0,
+      "2026-09-30 00:00:00": 22178000.0
+    },
+    "revenue_qoq_change": -0.0990990990990991,
+    "revenue_yoy_change": 1.066350710900474,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.08,
+      "2025-12-31 00:00:00": -0.22,
+      "2026-03-31 00:00:00": -0.07,
+      "2026-06-30 00:00:00": -0.05,
+      "2026-09-30 00:00:00": -0.01
+    },
+    "eps_qoq_change": 80.0,
+    "eps_yoy_change": 87.50000000000001,
+    "gross_margin": 70.84,
+    "margin_change": -1.24,
+    "operating_margin": -4.02,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 29.08530318602261,
     "free_cash_flow_yoy_change": 303.23624595469255,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 5.6632699071151595,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:02.877583",
-  "extended_fetched_at": "2026-12-17T01:58:02.877583"
+  "fetched_at": "2026-12-26T01:34:03.075625",
+  "extended_fetched_at": "2026-12-26T01:34:03.075625"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "MCK",
-    "fetch_date": "2026-12-17T02:09:05.463420",
+    "fetch_date": "2026-12-26T01:44:59.140757",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 103150000000.0,
+      "2025-12-31 00:00:00": 106158000000.0,
+      "2026-03-31 00:00:00": 96295000000.0,
+      "2026-06-30 00:00:00": 105380000000.0,
+      "2026-09-30 00:00:00": 110957000000.0
+    },
+    "revenue_qoq_change": 5.292275574112735,
+    "revenue_yoy_change": 7.56858943286476,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 8.92,
+      "2025-12-31 00:00:00": 9.59,
+      "2026-03-31 00:00:00": 13.71,
+      "2026-06-30 00:00:00": 5.15,
+      "2026-09-30 00:00:00": 10.44
+    },
+    "eps_qoq_change": 102.71844660194172,
+    "eps_yoy_change": 17.040358744394617,
+    "gross_margin": 3.57,
+    "margin_change": 0.07,
+    "operating_margin": 1.52,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 28217000000.0
     },
     "inventory_qoq_change": 7.46,
+    "inventory_to_sales_ratio": 0.254,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 892.2043010752689,
     "free_cash_flow_yoy_change": 32.50899280575539,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.6559838495993944,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:05.503011",
-  "extended_fetched_at": "2026-12-17T02:09:05.503011"
+  "fetched_at": "2026-12-26T01:44:59.182074",
+  "extended_fetched_at": "2026-12-26T01:44:59.182074"
 }

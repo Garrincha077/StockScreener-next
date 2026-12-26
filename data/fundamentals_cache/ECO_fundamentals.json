@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "ECO",
-    "fetch_date": "2026-12-17T02:01:59.645111",
+    "fetch_date": "2026-12-26T01:37:58.513231",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 90602272.0,
+      "2025-12-31 00:00:00": 126851761.0,
+      "2026-03-31 00:00:00": 170165016.0,
+      "2026-06-30 00:00:00": 318852577.0,
+      "2026-09-30 00:00:00": 501504401.0
+    },
+    "revenue_qoq_change": 57.284098412665486,
+    "revenue_yoy_change": 453.5229856045994,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.75,
+      "2025-12-31 00:00:00": 1.76,
+      "2026-03-31 00:00:00": 2.31,
+      "2026-06-30 00:00:00": 5.9,
+      "2026-09-30 00:00:00": 7.67
+    },
+    "eps_qoq_change": 29.999999999999993,
+    "eps_yoy_change": 922.6666666666666,
+    "gross_margin": 60.89,
+    "margin_change": -15.83,
+    "operating_margin": 61.04,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 20999324.0
     },
     "inventory_qoq_change": -29.21,
+    "inventory_to_sales_ratio": 0.042,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 42.50457837709772,
     "free_cash_flow_yoy_change": 433.98656120259307,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 31.461681828790173,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:59.682482",
-  "extended_fetched_at": "2026-12-17T02:01:59.682482"
+  "fetched_at": "2026-12-26T01:37:58.553074",
+  "extended_fetched_at": "2026-12-26T01:37:58.553074"
 }

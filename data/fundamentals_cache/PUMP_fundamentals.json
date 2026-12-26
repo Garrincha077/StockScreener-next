@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PUMP",
-    "fetch_date": "2026-12-17T02:13:30.655300",
+    "fetch_date": "2026-12-26T01:49:27.148898",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 293916000.0,
+      "2025-12-31 00:00:00": 289675000.0,
+      "2026-03-31 00:00:00": 270685000.0,
+      "2026-06-30 00:00:00": 305811000.0,
+      "2026-09-30 00:00:00": 355384000.0
+    },
+    "revenue_qoq_change": 16.21033906563204,
+    "revenue_yoy_change": 20.913458266987845,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.02,
+      "2025-12-31 00:00:00": 0.01,
+      "2026-03-31 00:00:00": -0.03,
+      "2026-06-30 00:00:00": -0.07,
+      "2026-09-30 00:00:00": 0.09
+    },
+    "eps_qoq_change": 228.57142857142856,
+    "eps_yoy_change": 550.0,
+    "gross_margin": 11.61,
+    "margin_change": 2.33,
+    "operating_margin": 2.93,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 25903000.0
     },
     "inventory_qoq_change": 12.48,
+    "inventory_to_sales_ratio": 0.073,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -1739.9104095563139,
     "free_cash_flow_yoy_change": -3130.2100840336134,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -21.632656506764512,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +112,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:30.693176",
-  "extended_fetched_at": "2026-12-17T02:13:30.693176"
+  "fetched_at": "2026-12-26T01:49:27.188210",
+  "extended_fetched_at": "2026-12-26T01:49:27.188210"
 }

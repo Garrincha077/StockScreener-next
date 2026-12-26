@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "WLK",
-    "fetch_date": "2026-12-17T02:19:45.106059",
+    "fetch_date": "2026-12-26T01:55:39.820814",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2838000000.0,
+      "2025-12-31 00:00:00": 2533000000.0,
+      "2026-03-31 00:00:00": 2652000000.0,
+      "2026-06-30 00:00:00": 3271000000.0,
+      "2026-09-30 00:00:00": 2981000000.0
+    },
+    "revenue_qoq_change": -8.865790278202384,
+    "revenue_yoy_change": 5.038759689922481,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -6.06,
+      "2025-12-31 00:00:00": -4.22,
+      "2026-03-31 00:00:00": -1.31,
+      "2026-06-30 00:00:00": 2.01,
+      "2026-09-30 00:00:00": 0.05
+    },
+    "eps_qoq_change": -97.51243781094527,
+    "eps_yoy_change": 100.82508250825082,
+    "gross_margin": 12.81,
+    "margin_change": -7.12,
+    "operating_margin": 3.39,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 1809000000.0
     },
     "inventory_qoq_change": 3.14,
+    "inventory_to_sales_ratio": 0.607,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 98.1981981981982,
     "free_cash_flow_yoy_change": 485.9649122807017,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 7.380073800738007,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:45.148323",
-  "extended_fetched_at": "2026-12-17T02:19:45.148323"
+  "fetched_at": "2026-12-26T01:55:39.865083",
+  "extended_fetched_at": "2026-12-26T01:55:39.865083"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HUN",
-    "fetch_date": "2026-12-17T02:05:57.297755",
+    "fetch_date": "2026-12-26T01:41:51.007554",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1460000000.0,
+      "2025-12-31 00:00:00": 1355000000.0,
+      "2026-03-31 00:00:00": 1420000000.0,
+      "2026-06-30 00:00:00": 1663000000.0,
+      "2026-09-30 00:00:00": 1717000000.0
+    },
+    "revenue_qoq_change": 3.2471437161755863,
+    "revenue_yoy_change": 17.602739726027398,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.14,
+      "2025-12-31 00:00:00": -0.56,
+      "2026-03-31 00:00:00": -0.31,
+      "2026-06-30 00:00:00": -0.03,
+      "2026-09-30 00:00:00": -0.1
+    },
+    "eps_qoq_change": -233.33333333333334,
+    "eps_yoy_change": 28.571428571428577,
+    "gross_margin": 13.8,
+    "margin_change": -0.93,
+    "operating_margin": 2.5,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 905000000.0
     },
     "inventory_qoq_change": -3.21,
+    "inventory_to_sales_ratio": 0.527,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 185.55555555555557,
     "free_cash_flow_yoy_change": 37.499761830769685,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 4.48456610366919,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:57.340500",
-  "extended_fetched_at": "2026-12-17T02:05:57.340500"
+  "fetched_at": "2026-12-26T01:41:51.052052",
+  "extended_fetched_at": "2026-12-26T01:41:51.052052"
 }

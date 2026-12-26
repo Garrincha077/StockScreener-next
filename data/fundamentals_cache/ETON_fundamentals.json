@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "ETON",
-    "fetch_date": "2026-12-17T02:02:41.259835",
+    "fetch_date": "2026-12-26T01:38:39.117849",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 22459000.0,
+      "2025-12-31 00:00:00": 21281000.0,
+      "2026-03-31 00:00:00": 24266000.0,
+      "2026-06-30 00:00:00": 37589000.0,
+      "2026-09-30 00:00:00": 57925000.0
+    },
+    "revenue_qoq_change": 54.10093378381974,
+    "revenue_yoy_change": 157.9144218353444,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.07,
+      "2025-12-31 00:00:00": 0.05,
+      "2026-03-31 00:00:00": 0.05,
+      "2026-06-30 00:00:00": 0.35,
+      "2026-09-30 00:00:00": 1.06
+    },
+    "eps_qoq_change": 202.8571428571429,
+    "eps_yoy_change": 1614.2857142857142,
+    "gross_margin": 76.48,
+    "margin_change": 8.87,
+    "operating_margin": 39.73,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 11082000.0
     },
     "inventory_qoq_change": 9.26,
+    "inventory_to_sales_ratio": 0.191,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 340.8126721763085,
     "free_cash_flow_yoy_change": 172.5515244421734,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 55.249028916702635,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:41.293564",
-  "extended_fetched_at": "2026-12-17T02:02:41.293564"
+  "fetched_at": "2026-12-26T01:38:39.154085",
+  "extended_fetched_at": "2026-12-26T01:38:39.154085"
 }

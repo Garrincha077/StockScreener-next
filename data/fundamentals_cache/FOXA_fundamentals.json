@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "FOXA",
-    "fetch_date": "2026-12-17T02:03:39.023283",
+    "fetch_date": "2026-12-26T01:39:35.154032",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3738000000.0,
+      "2025-12-31 00:00:00": 5182000000.0,
+      "2026-03-31 00:00:00": 3994000000.0,
+      "2026-06-30 00:00:00": 4212000000.0,
+      "2026-09-30 00:00:00": 4571000000.0
+    },
+    "revenue_qoq_change": 8.52326685660019,
+    "revenue_yoy_change": 22.284644194756552,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.32,
+      "2025-12-31 00:00:00": 0.52,
+      "2026-03-31 00:00:00": 0.38,
+      "2026-06-30 00:00:00": 1.6,
+      "2026-09-30 00:00:00": 2.2
+    },
+    "eps_qoq_change": 37.50000000000001,
+    "eps_yoy_change": 66.66666666666667,
+    "operating_margin": 33.32,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 689000000.0
     },
     "inventory_qoq_change": 41.48,
+    "inventory_to_sales_ratio": 0.151,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -30.71625344352617,
     "free_cash_flow_yoy_change": 314.95726495726495,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.00415663968497,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:39.061940",
-  "extended_fetched_at": "2026-12-17T02:03:39.061940"
+  "fetched_at": "2026-12-26T01:39:35.194624",
+  "extended_fetched_at": "2026-12-26T01:39:35.194624"
 }

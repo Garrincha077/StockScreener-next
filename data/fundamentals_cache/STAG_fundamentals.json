@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "STAG",
-    "fetch_date": "2026-12-17T02:16:14.308785",
+    "fetch_date": "2026-12-26T01:52:12.355716",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 211121000.0,
+      "2025-12-31 00:00:00": 220896000.0,
+      "2026-03-31 00:00:00": 224207000.0,
+      "2026-06-30 00:00:00": 224369000.0,
+      "2026-09-30 00:00:00": 231045000.0
+    },
+    "revenue_qoq_change": 2.9754556110692656,
+    "revenue_yoy_change": 9.43724215023612,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.26,
+      "2025-12-31 00:00:00": 0.44,
+      "2026-03-31 00:00:00": 0.32,
+      "2026-06-30 00:00:00": 0.28,
+      "2026-09-30 00:00:00": 0.37
+    },
+    "eps_qoq_change": 32.14285714285713,
+    "eps_yoy_change": 42.3076923076923,
+    "gross_margin": 79.99,
+    "margin_change": 0.06,
+    "operating_margin": 38.71,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 86.61641999682956,
     "free_cash_flow_yoy_change": -1.5501695379141514,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 56.04752320976433,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 17319000.0,
       "2025-12-31 00:00:00": 14910000.0,
@@ -75,6 +100,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:14.343190",
-  "extended_fetched_at": "2026-12-17T02:16:14.343190"
+  "fetched_at": "2026-12-26T01:52:12.392347",
+  "extended_fetched_at": "2026-12-26T01:52:12.392347"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "GWRE",
-    "fetch_date": "2026-12-17T02:04:58.823529",
+    "fetch_date": "2026-12-26T01:40:53.757834",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 332639000.0,
+      "2026-01-31 00:00:00": 359095000.0,
+      "2026-04-30 00:00:00": 372541000.0,
+      "2026-07-31 00:00:00": 411087000.0,
+      "2026-10-31 00:00:00": 381369000.0
+    },
+    "revenue_qoq_change": -7.229126681213466,
+    "revenue_yoy_change": 14.649514939619227,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.36,
+      "2026-01-31 00:00:00": 0.7,
+      "2026-04-30 00:00:00": 0.19,
+      "2026-07-31 00:00:00": 0.38,
+      "2026-10-31 00:00:00": 0.42
+    },
+    "eps_qoq_change": 10.52631578947368,
+    "eps_yoy_change": 16.666666666666664,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 415.62529116896184,
     "free_cash_flow_yoy_change": 16.4150721125528,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 72.55440269135667,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1149443000.0,
@@ -71,9 +94,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:58.861100",
-  "extended_fetched_at": "2026-12-17T02:04:58.861100"
+  "fetched_at": "2026-12-26T01:40:53.797604",
+  "extended_fetched_at": "2026-12-26T01:40:53.797604"
 }

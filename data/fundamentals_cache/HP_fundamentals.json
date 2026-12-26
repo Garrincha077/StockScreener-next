@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "HP",
-    "fetch_date": "2026-12-17T02:05:37.684940",
+    "fetch_date": "2026-12-26T01:41:31.458194",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": 1040924000.0,
+      "2025-09-30 00:00:00": 1011748000.0,
+      "2025-12-31 00:00:00": 1017026000.0,
+      "2026-03-31 00:00:00": 932362000.0,
+      "2026-06-30 00:00:00": 1034856000.0,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": -1.64,
+      "2025-09-30 00:00:00": -0.58,
+      "2025-12-31 00:00:00": -0.98,
+      "2026-03-31 00:00:00": -0.59,
+      "2026-06-30 00:00:00": 0.74,
+      "2026-09-30 00:00:00": NaN
+    },
+    "eps_qoq_change": null,
+    "eps_yoy_change": null,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 278848000.0
     },
     "inventory_qoq_change": -14.41,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -60.97715055365508,
     "free_cash_flow_yoy_change": -77.07497426632776,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 3.1636285628145364,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:37.725593",
-  "extended_fetched_at": "2026-12-17T02:05:37.725593"
+  "fetched_at": "2026-12-26T01:41:31.500189",
+  "extended_fetched_at": "2026-12-26T01:41:31.500189"
 }

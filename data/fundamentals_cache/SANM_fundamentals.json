@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SANM",
-    "fetch_date": "2026-12-17T02:14:53.189608",
+    "fetch_date": "2026-12-26T01:50:50.465252",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": 2041562000.0,
+      "2025-09-30 00:00:00": 2096392000.0,
+      "2025-12-31 00:00:00": 3189693000.0,
+      "2026-03-31 00:00:00": 4013271000.0,
+      "2026-06-30 00:00:00": 3464016000.0,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.88,
+      "2025-12-31 00:00:00": 0.89,
+      "2026-03-31 00:00:00": 1.7,
+      "2026-06-30 00:00:00": 2.12,
+      "2026-09-30 00:00:00": 2.14
+    },
+    "eps_qoq_change": 0.9433962264150951,
+    "eps_yoy_change": 143.18181818181822,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 3609268000.0
     },
     "inventory_qoq_change": 14.5,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 251.0973646301161,
     "free_cash_flow_yoy_change": -39.34207829473253,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.3921944933279753,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:53.229825",
-  "extended_fetched_at": "2026-12-17T02:14:53.229825"
+  "fetched_at": "2026-12-26T01:50:50.508291",
+  "extended_fetched_at": "2026-12-26T01:50:50.508291"
 }

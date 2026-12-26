@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OOMA",
-    "fetch_date": "2026-12-17T02:11:44.917440",
+    "fetch_date": "2026-12-26T01:47:41.890240",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 67625000.0,
+      "2026-01-31 00:00:00": 74584000.0,
+      "2026-04-30 00:00:00": 81149000.0,
+      "2026-07-31 00:00:00": 83228000.0,
+      "2026-10-31 00:00:00": 86120000.0
+    },
+    "revenue_qoq_change": 3.474792137261499,
+    "revenue_yoy_change": 27.349353049907577,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.05,
+      "2026-01-31 00:00:00": 0.14,
+      "2026-04-30 00:00:00": 0.09,
+      "2026-07-31 00:00:00": 0.1,
+      "2026-10-31 00:00:00": 0.13
+    },
+    "eps_qoq_change": 30.0,
+    "eps_yoy_change": 160.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-07-31 00:00:00": 14776000.0,
       "2025-10-31 00:00:00": 15287000.0,
@@ -10,6 +35,7 @@
       "2026-07-31 00:00:00": 21355000.0
     },
     "inventory_qoq_change": 18.64,
+    "inventory_to_sales_ratio": 0.248,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": 119.12778904665315,
     "free_cash_flow_yoy_change": 113.96316102198456,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 12.544124477473293,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 19558000.0,
       "2025-10-31 00:00:00": 21720000.0,
@@ -76,9 +102,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:44.948301",
-  "extended_fetched_at": "2026-12-17T02:11:44.948301"
+  "fetched_at": "2026-12-26T01:47:41.923005",
+  "extended_fetched_at": "2026-12-26T01:47:41.923005"
 }

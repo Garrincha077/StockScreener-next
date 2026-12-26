@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GILD",
-    "fetch_date": "2026-12-17T02:04:25.274526",
+    "fetch_date": "2026-12-26T01:40:21.466120",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 7769000000.0,
+      "2025-12-31 00:00:00": 7925000000.0,
+      "2026-03-31 00:00:00": 6960000000.0,
+      "2026-06-30 00:00:00": 7803000000.0,
+      "2026-09-30 00:00:00": 8300000000.0
+    },
+    "revenue_qoq_change": 6.369345123670383,
+    "revenue_yoy_change": 6.834856480885571,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.43,
+      "2025-12-31 00:00:00": 1.74,
+      "2026-03-31 00:00:00": 1.61,
+      "2026-06-30 00:00:00": -8.45,
+      "2026-09-30 00:00:00": 1.94
+    },
+    "eps_qoq_change": 122.95857988165679,
+    "eps_yoy_change": -20.16460905349795,
+    "gross_margin": 81.07,
+    "margin_change": 1.31,
+    "operating_margin": 41.93,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1896000000.0
     },
     "inventory_qoq_change": -2.92,
+    "inventory_to_sales_ratio": 0.228,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 39.76114185843286,
     "free_cash_flow_yoy_change": 21.13102751830346,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 57.80722891566265,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:25.316443",
-  "extended_fetched_at": "2026-12-17T02:04:25.316443"
+  "fetched_at": "2026-12-26T01:40:21.510249",
+  "extended_fetched_at": "2026-12-26T01:40:21.510249"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "SFL",
-    "fetch_date": "2026-12-17T02:15:15.067819",
+    "fetch_date": "2026-12-26T01:51:10.498153",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 178207000.0,
+      "2025-12-31 00:00:00": 175507000.0,
+      "2026-03-31 00:00:00": 174483000.0,
+      "2026-06-30 00:00:00": 200765000.0,
+      "2026-09-30 00:00:00": 201581000.0
+    },
+    "revenue_qoq_change": 0.4064453465494483,
+    "revenue_yoy_change": 13.116207556381063,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.065009,
+      "2025-12-31 00:00:00": -0.04,
+      "2026-03-31 00:00:00": 0.2,
+      "2026-06-30 00:00:00": 0.25,
+      "2026-09-30 00:00:00": 0.26
+    },
+    "eps_qoq_change": 4.0000000000000036,
+    "eps_yoy_change": 299.9446230521928,
+    "gross_margin": 24.97,
+    "margin_change": -7.37,
+    "operating_margin": 27.75,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -48.63436489991816,
     "free_cash_flow_yoy_change": -23.779923018339748,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 18.369786835068783,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:15.104110",
-  "extended_fetched_at": "2026-12-17T02:15:15.104110"
+  "fetched_at": "2026-12-26T01:51:10.536472",
+  "extended_fetched_at": "2026-12-26T01:51:10.536472"
 }

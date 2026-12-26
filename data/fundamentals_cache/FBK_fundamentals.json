@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "FBK",
-    "fetch_date": "2026-12-17T02:03:01.577354",
+    "fetch_date": "2026-12-26T01:38:58.786956",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.43,
+      "2025-12-31 00:00:00": 1.07,
+      "2026-03-31 00:00:00": 1.1,
+      "2026-06-30 00:00:00": 1.13,
+      "2026-09-30 00:00:00": 1.2
+    },
+    "eps_qoq_change": 6.194690265486732,
+    "eps_yoy_change": 179.06976744186048,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,6 +82,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:01.609941",
-  "extended_fetched_at": "2026-12-17T02:03:01.609941"
+  "fetched_at": "2026-12-26T01:38:58.821130",
+  "extended_fetched_at": "2026-12-26T01:38:58.821130"
 }

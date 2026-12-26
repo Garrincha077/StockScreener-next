@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "ESQ",
-    "fetch_date": "2026-12-17T02:02:38.975768",
+    "fetch_date": "2026-12-26T01:38:36.736923",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.62,
+      "2025-12-31 00:00:00": 1.55,
+      "2026-03-31 00:00:00": 1.4,
+      "2026-06-30 00:00:00": 1.49,
+      "2026-09-30 00:00:00": 1.57
+    },
+    "eps_qoq_change": 5.369127516778528,
+    "eps_yoy_change": -3.0864197530864224,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -75,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:39.003754",
-  "extended_fetched_at": "2026-12-17T02:02:39.003754"
+  "fetched_at": "2026-12-26T01:38:36.766693",
+  "extended_fetched_at": "2026-12-26T01:38:36.766693"
 }

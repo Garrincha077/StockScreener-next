@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SGRY",
-    "fetch_date": "2026-12-17T02:15:20.178969",
+    "fetch_date": "2026-12-26T01:51:16.090987",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 821500000.0,
+      "2025-12-31 00:00:00": 885000000.0,
+      "2026-03-31 00:00:00": 810900000.0,
+      "2026-06-30 00:00:00": 848900000.0,
+      "2026-09-30 00:00:00": 815300000.0
+    },
+    "revenue_qoq_change": -3.9580633761338206,
+    "revenue_yoy_change": -0.7547169811320755,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.18,
+      "2025-12-31 00:00:00": -0.12,
+      "2026-03-31 00:00:00": -0.28,
+      "2026-06-30 00:00:00": -0.12,
+      "2026-09-30 00:00:00": -0.16
+    },
+    "eps_qoq_change": -33.33333333333334,
+    "eps_yoy_change": 11.111111111111107,
+    "gross_margin": 22.69,
+    "margin_change": 0.29,
+    "operating_margin": 13.34,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 77500000.0
     },
     "inventory_qoq_change": -21.56,
+    "inventory_to_sales_ratio": 0.095,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 110.66666666666667,
     "free_cash_flow_yoy_change": 23.824451410658305,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.6896847786091,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:20.213115",
-  "extended_fetched_at": "2026-12-17T02:15:20.213115"
+  "fetched_at": "2026-12-26T01:51:16.126798",
+  "extended_fetched_at": "2026-12-26T01:51:16.126798"
 }

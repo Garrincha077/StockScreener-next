@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "AAMI",
-    "fetch_date": "2026-12-17T01:54:45.117443",
+    "fetch_date": "2026-12-26T01:30:46.700199",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 144200000.0,
+      "2025-12-31 00:00:00": 172200000.0,
+      "2026-03-31 00:00:00": 167000000.0,
+      "2026-06-30 00:00:00": 185100000.0,
+      "2026-09-30 00:00:00": 191200000.0
+    },
+    "revenue_qoq_change": 3.2955159373311727,
+    "revenue_yoy_change": 32.593619972260754,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.42,
+      "2025-12-31 00:00:00": 0.97,
+      "2026-03-31 00:00:00": 0.68,
+      "2026-06-30 00:00:00": 0.76,
+      "2026-09-30 00:00:00": 1.0
+    },
+    "eps_qoq_change": 31.57894736842105,
+    "eps_yoy_change": 138.0952380952381,
+    "gross_margin": 43.2,
+    "margin_change": 9.11,
+    "operating_margin": 26.41,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +54,7 @@
     },
     "free_cash_flow_qoq_change": 120.09803921568627,
     "free_cash_flow_yoy_change": 268.1647940074906,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 23.48326359832636,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +99,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:54:45.152402",
-  "extended_fetched_at": "2026-12-17T01:54:45.152402"
+  "fetched_at": "2026-12-26T01:30:46.736840",
+  "extended_fetched_at": "2026-12-26T01:30:46.736840"
 }

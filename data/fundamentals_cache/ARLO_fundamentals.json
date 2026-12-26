@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "ARLO",
-    "fetch_date": "2026-12-17T01:56:27.072296",
+    "fetch_date": "2026-12-26T01:32:28.893420",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 139529000.0,
+      "2025-12-31 00:00:00": 141297000.0,
+      "2026-03-31 00:00:00": 150382000.0,
+      "2026-06-30 00:00:00": 155937000.0,
+      "2026-09-30 00:00:00": 149177000.0
+    },
+    "revenue_qoq_change": -4.335084040349629,
+    "revenue_yoy_change": 6.914691569494513,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.06,
+      "2025-12-31 00:00:00": 0.05,
+      "2026-03-31 00:00:00": 0.13,
+      "2026-06-30 00:00:00": 0.03,
+      "2026-09-30 00:00:00": 0.01
+    },
+    "eps_qoq_change": -66.66666666666666,
+    "eps_yoy_change": -83.33333333333333,
+    "gross_margin": 46.5,
+    "margin_change": -1.74,
+    "operating_margin": 0.69,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 52258000.0
     },
     "inventory_qoq_change": 7.94,
+    "inventory_to_sales_ratio": 0.35,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +69,7 @@
     },
     "free_cash_flow_qoq_change": 95.49517760526935,
     "free_cash_flow_yoy_change": 10.917584250917585,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.141797998350953,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +114,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:27.107941",
-  "extended_fetched_at": "2026-12-17T01:56:27.107941"
+  "fetched_at": "2026-12-26T01:32:28.931736",
+  "extended_fetched_at": "2026-12-26T01:32:28.931736"
 }

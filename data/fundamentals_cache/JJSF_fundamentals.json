@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "JJSF",
-    "fetch_date": "2026-12-17T02:07:07.348469",
+    "fetch_date": "2026-12-26T01:42:58.647415",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 410243000.0,
+      "2025-12-31 00:00:00": 343778000.0,
+      "2026-03-31 00:00:00": 344819000.0,
+      "2026-06-30 00:00:00": 425957000.0,
+      "2026-09-30 00:00:00": 406017000.0
+    },
+    "revenue_qoq_change": -4.681223691593283,
+    "revenue_yoy_change": -1.0301211720858126,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.58,
+      "2025-12-31 00:00:00": 0.05,
+      "2026-03-31 00:00:00": 0.09,
+      "2026-06-30 00:00:00": 1.88,
+      "2026-09-30 00:00:00": 1.8
+    },
+    "eps_qoq_change": -4.255319148936162,
+    "eps_yoy_change": 210.34482758620695,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 194965000.0,
@@ -11,6 +36,7 @@
       "2026-06-30 00:00:00": 171411000.0
     },
     "inventory_qoq_change": -0.09,
+    "inventory_to_sales_ratio": 0.422,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 6219.9203187251,
     "free_cash_flow_yoy_change": 7.830542978484434,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 7.566678242536643,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 77377000.0,
@@ -80,9 +106,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:07.386267",
-  "extended_fetched_at": "2026-12-17T02:07:07.386267"
+  "fetched_at": "2026-12-26T01:42:58.687918",
+  "extended_fetched_at": "2026-12-26T01:42:58.687918"
 }

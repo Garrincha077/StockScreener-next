@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "TJX",
-    "fetch_date": "2026-12-17T02:17:16.998172",
+    "fetch_date": "2026-12-26T01:53:12.805720",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 15117000000.0,
+      "2026-01-31 00:00:00": 17743000000.0,
+      "2026-04-30 00:00:00": 14323000000.0,
+      "2026-07-31 00:00:00": 15180000000.0,
+      "2026-10-31 00:00:00": 15952000000.0
+    },
+    "revenue_qoq_change": 5.085638998682477,
+    "revenue_yoy_change": 5.523582721439439,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 1.28,
+      "2026-01-31 00:00:00": 1.58,
+      "2026-04-30 00:00:00": 1.19,
+      "2026-07-31 00:00:00": 1.36,
+      "2026-10-31 00:00:00": 1.39
+    },
+    "eps_qoq_change": 2.205882352941162,
+    "eps_yoy_change": 8.593749999999991,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 7372000000.0,
@@ -11,6 +34,7 @@
       "2026-07-31 00:00:00": 7862000000.0
     },
     "inventory_qoq_change": 2.44,
+    "inventory_to_sales_ratio": 0.493,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +63,7 @@
     },
     "free_cash_flow_qoq_change": 278.33698030634577,
     "free_cash_flow_yoy_change": 30.0,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 10.83876629889669,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 4639000000.0,
@@ -77,9 +101,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:17.029364",
-  "extended_fetched_at": "2026-12-17T02:17:17.029364"
+  "fetched_at": "2026-12-26T01:53:12.838570",
+  "extended_fetched_at": "2026-12-26T01:53:12.838570"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TGLS",
-    "fetch_date": "2026-12-17T02:17:04.998083",
+    "fetch_date": "2026-12-26T01:53:01.095862",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 260479000.0,
+      "2025-12-31 00:00:00": 245297000.0,
+      "2026-03-31 00:00:00": 249012000.0,
+      "2026-06-30 00:00:00": 295291000.0,
+      "2026-09-30 00:00:00": 310575000.0
+    },
+    "revenue_qoq_change": 5.1759112197798105,
+    "revenue_yoy_change": 19.232260566110895,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.01,
+      "2025-12-31 00:00:00": 0.57,
+      "2026-03-31 00:00:00": 0.71,
+      "2026-06-30 00:00:00": 0.55,
+      "2026-09-30 00:00:00": 0.38
+    },
+    "eps_qoq_change": -30.909090909090914,
+    "eps_yoy_change": -62.37623762376238,
+    "gross_margin": 34.12,
+    "margin_change": -3.14,
+    "operating_margin": 10.28,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 274879000.0
     },
     "inventory_qoq_change": 1.21,
+    "inventory_to_sales_ratio": 0.885,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -43.697777204245575,
     "free_cash_flow_yoy_change": -309.80687706076304,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -14.341785398052002,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:05.038553",
-  "extended_fetched_at": "2026-12-17T02:17:05.038553"
+  "fetched_at": "2026-12-26T01:53:01.138032",
+  "extended_fetched_at": "2026-12-26T01:53:01.138032"
 }

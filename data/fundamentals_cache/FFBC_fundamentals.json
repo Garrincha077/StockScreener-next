@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "FFBC",
-    "fetch_date": "2026-12-17T02:03:14.418089",
+    "fetch_date": "2026-12-26T01:39:11.548287",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.75,
+      "2025-12-31 00:00:00": 0.64,
+      "2026-03-31 00:00:00": 0.71,
+      "2026-06-30 00:00:00": 0.73,
+      "2026-09-30 00:00:00": 0.77
+    },
+    "eps_qoq_change": 5.479452054794526,
+    "eps_yoy_change": 2.6666666666666687,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:14.452721",
-  "extended_fetched_at": "2026-12-17T02:03:14.452721"
+  "fetched_at": "2026-12-26T01:39:11.584347",
+  "extended_fetched_at": "2026-12-26T01:39:11.584347"
 }

@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "GSBD",
-    "fetch_date": "2026-12-17T02:04:52.752367",
+    "fetch_date": "2026-12-26T01:40:47.638069",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 91596000.0,
+      "2025-12-31 00:00:00": 86062000.0,
+      "2026-03-31 00:00:00": 78793000.0,
+      "2026-06-30 00:00:00": 83724000.0,
+      "2026-09-30 00:00:00": 74991000.0
+    },
+    "revenue_qoq_change": -10.430700874301275,
+    "revenue_yoy_change": -18.128520896109002,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.22,
+      "2025-12-31 00:00:00": 0.21,
+      "2026-03-31 00:00:00": -0.12,
+      "2026-06-30 00:00:00": 0.21,
+      "2026-09-30 00:00:00": -0.04
+    },
+    "eps_qoq_change": -119.04761904761905,
+    "eps_yoy_change": -118.18181818181819,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 398.18771674683967,
     "free_cash_flow_yoy_change": 465.7139227642277,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 356.3067568108173,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -72,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:52.774847",
-  "extended_fetched_at": "2026-12-17T02:04:52.774847"
+  "fetched_at": "2026-12-26T01:40:47.661461",
+  "extended_fetched_at": "2026-12-26T01:40:47.661461"
 }

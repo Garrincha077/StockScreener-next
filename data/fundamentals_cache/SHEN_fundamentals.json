@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SHEN",
-    "fetch_date": "2026-12-17T02:15:23.168523",
+    "fetch_date": "2026-12-26T01:51:19.235585",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 89796000.0,
+      "2025-12-31 00:00:00": 91592000.0,
+      "2026-03-31 00:00:00": 92153000.0,
+      "2026-06-30 00:00:00": 93462000.0,
+      "2026-09-30 00:00:00": 93934000.0
+    },
+    "revenue_qoq_change": 0.5050180822152319,
+    "revenue_yoy_change": 4.60822308343356,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.2,
+      "2025-12-31 00:00:00": -0.1,
+      "2026-03-31 00:00:00": -0.31,
+      "2026-06-30 00:00:00": -0.17,
+      "2026-09-30 00:00:00": -0.19
+    },
+    "eps_qoq_change": -11.764705882352935,
+    "eps_yoy_change": 5.000000000000004,
+    "gross_margin": 64.96,
+    "margin_change": -0.05,
+    "operating_margin": -1.94,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 10.794749559198067,
     "free_cash_flow_yoy_change": 20.23512924322641,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -43.62637596610386,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:23.207701",
-  "extended_fetched_at": "2026-12-17T02:15:23.207701"
+  "fetched_at": "2026-12-26T01:51:19.277081",
+  "extended_fetched_at": "2026-12-26T01:51:19.277081"
 }

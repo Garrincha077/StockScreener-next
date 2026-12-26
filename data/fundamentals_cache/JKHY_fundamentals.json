@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "JKHY",
-    "fetch_date": "2026-12-17T02:07:08.172004",
+    "fetch_date": "2026-12-26T01:42:59.588134",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 644738000.0,
+      "2025-12-31 00:00:00": 619334000.0,
+      "2026-03-31 00:00:00": 636245000.0,
+      "2026-06-30 00:00:00": 644023000.0,
+      "2026-09-30 00:00:00": 701547000.0
+    },
+    "revenue_qoq_change": 8.931979137391057,
+    "revenue_yoy_change": 8.811176012581855,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.97,
+      "2025-12-31 00:00:00": 1.72,
+      "2026-03-31 00:00:00": 1.71,
+      "2026-06-30 00:00:00": 1.57,
+      "2026-09-30 00:00:00": 2.28
+    },
+    "eps_qoq_change": 45.22292993630572,
+    "eps_yoy_change": 15.736040609137047,
+    "gross_margin": 46.4,
+    "margin_change": 3.88,
+    "operating_margin": 29.52,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": -64.98351186681136,
     "free_cash_flow_yoy_change": 33.765605342107804,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.821303490714092,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +102,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:08.207620",
-  "extended_fetched_at": "2026-12-17T02:07:08.207620"
+  "fetched_at": "2026-12-26T01:42:59.625747",
+  "extended_fetched_at": "2026-12-26T01:42:59.625747"
 }

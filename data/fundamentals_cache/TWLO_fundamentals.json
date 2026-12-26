@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "TWLO",
-    "fetch_date": "2026-12-17T02:17:57.774467",
+    "fetch_date": "2026-12-26T01:53:53.800411",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1300402000.0,
+      "2025-12-31 00:00:00": 1365930000.0,
+      "2026-03-31 00:00:00": 1406907000.0,
+      "2026-06-30 00:00:00": 1499089000.0,
+      "2026-09-30 00:00:00": 1559536000.0
+    },
+    "revenue_qoq_change": 4.032248919176913,
+    "revenue_yoy_change": 19.92722250504075,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.23,
+      "2025-12-31 00:00:00": -0.3,
+      "2026-03-31 00:00:00": 0.57,
+      "2026-06-30 00:00:00": 6.68,
+      "2026-09-30 00:00:00": 1.0
+    },
+    "eps_qoq_change": -85.02994011976048,
+    "eps_yoy_change": 334.78260869565213,
+    "gross_margin": 48.77,
+    "margin_change": 0.35,
+    "operating_margin": 9.53,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 4.816174906775936,
     "free_cash_flow_yoy_change": 49.335396499620224,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 23.701216259195043,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:57.813278",
-  "extended_fetched_at": "2026-12-17T02:17:57.813278"
+  "fetched_at": "2026-12-26T01:53:53.841551",
+  "extended_fetched_at": "2026-12-26T01:53:53.841551"
 }

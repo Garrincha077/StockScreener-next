@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "MLYS",
-    "fetch_date": "2026-12-17T02:09:35.872917",
+    "fetch_date": "2026-12-26T01:45:29.934829",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.52,
+      "2025-12-31 00:00:00": -0.4,
+      "2026-03-31 00:00:00": -0.47,
+      "2026-06-30 00:00:00": -2.85,
+      "2026-09-30 00:00:00": -0.64
+    },
+    "eps_qoq_change": 77.54385964912281,
+    "eps_yoy_change": -23.076923076923077,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -66,6 +77,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:35.898767",
-  "extended_fetched_at": "2026-12-17T02:09:35.898767"
+  "fetched_at": "2026-12-26T01:45:29.961954",
+  "extended_fetched_at": "2026-12-26T01:45:29.961954"
 }

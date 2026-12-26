@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "TTMI",
-    "fetch_date": "2026-12-17T02:17:54.020829",
+    "fetch_date": "2026-12-26T01:53:49.736405",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 752736000.0,
+      "2025-12-31 00:00:00": 774320000.0,
+      "2026-03-31 00:00:00": 845976000.0,
+      "2026-06-30 00:00:00": 1004054000.0,
+      "2026-09-30 00:00:00": 1203855000.0
+    },
+    "revenue_qoq_change": 19.899427720023027,
+    "revenue_yoy_change": 59.930573268715726,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.5,
+      "2025-12-31 00:00:00": 0.48,
+      "2026-03-31 00:00:00": 0.47,
+      "2026-06-30 00:00:00": 0.77,
+      "2026-09-30 00:00:00": 0.79
+    },
+    "eps_qoq_change": 2.5974025974025996,
+    "eps_yoy_change": 58.00000000000001,
+    "gross_margin": 24.24,
+    "margin_change": 3.14,
+    "operating_margin": 13.51,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 325432000.0
     },
     "inventory_qoq_change": 5.67,
+    "inventory_to_sales_ratio": 0.27,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +62,7 @@
     },
     "free_cash_flow_qoq_change": 112.1389997652031,
     "free_cash_flow_yoy_change": 70.66087408211934,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 6.004045337686017,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:54.055484",
-  "extended_fetched_at": "2026-12-17T02:17:54.055484"
+  "fetched_at": "2026-12-26T01:53:49.837115",
+  "extended_fetched_at": "2026-12-26T01:53:49.837115"
 }

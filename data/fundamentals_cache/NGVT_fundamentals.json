@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "NGVT",
-    "fetch_date": "2026-12-17T02:10:38.889851",
+    "fetch_date": "2026-12-26T01:46:34.122264",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 333100000.0,
+      "2025-12-31 00:00:00": 255100000.0,
+      "2026-03-31 00:00:00": 258000000.0,
+      "2026-06-30 00:00:00": 314100000.0,
+      "2026-09-30 00:00:00": 305100000.0
+    },
+    "revenue_qoq_change": -2.865329512893983,
+    "revenue_yoy_change": -8.405884118883218,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.18,
+      "2025-12-31 00:00:00": -2.37,
+      "2026-03-31 00:00:00": 1.66,
+      "2026-06-30 00:00:00": 1.0,
+      "2026-09-30 00:00:00": 1.41
+    },
+    "eps_qoq_change": 40.99999999999999,
+    "eps_yoy_change": 19.491525423728813,
+    "gross_margin": 43.53,
+    "margin_change": -0.73,
+    "operating_margin": 28.32,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 153900000.0
     },
     "inventory_qoq_change": -0.06,
+    "inventory_to_sales_ratio": 0.504,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 454.7717842323651,
     "free_cash_flow_yoy_change": -27.419354838709676,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 28.023598820058996,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:38.934209",
-  "extended_fetched_at": "2026-12-17T02:10:38.934209"
+  "fetched_at": "2026-12-26T01:46:34.168875",
+  "extended_fetched_at": "2026-12-26T01:46:34.168875"
 }

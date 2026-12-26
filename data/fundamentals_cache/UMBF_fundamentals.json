@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "UMBF",
-    "fetch_date": "2026-12-17T02:18:16.077178",
+    "fetch_date": "2026-12-26T01:54:12.349647",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.36,
+      "2025-12-31 00:00:00": 2.74,
+      "2026-03-31 00:00:00": 3.35,
+      "2026-06-30 00:00:00": 3.56,
+      "2026-09-30 00:00:00": 3.56
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": 50.84745762711865,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:16.108638",
-  "extended_fetched_at": "2026-12-17T02:18:16.108638"
+  "fetched_at": "2026-12-26T01:54:12.382073",
+  "extended_fetched_at": "2026-12-26T01:54:12.382073"
 }

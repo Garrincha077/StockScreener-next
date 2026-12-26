@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "CCAP",
-    "fetch_date": "2026-12-17T01:58:51.189922",
+    "fetch_date": "2026-12-26T01:34:52.592666",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 41352000.0,
+      "2025-12-31 00:00:00": 40812000.0,
+      "2026-03-31 00:00:00": 37912000.0,
+      "2026-06-30 00:00:00": 36323000.0,
+      "2026-09-30 00:00:00": 36886000.0
+    },
+    "revenue_qoq_change": 1.5499821050023401,
+    "revenue_yoy_change": -10.79996130779648,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.19,
+      "2025-12-31 00:00:00": 0.23,
+      "2026-03-31 00:00:00": -0.42,
+      "2026-06-30 00:00:00": -0.09,
+      "2026-09-30 00:00:00": 0.27
+    },
+    "eps_qoq_change": 400.0,
+    "eps_yoy_change": 42.10526315789475,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -23,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 147.8627271804244,
     "free_cash_flow_yoy_change": -20.65782631305252,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 66.18229138426503,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 5786000.0,
       "2025-12-31 00:00:00": 5043000.0,
@@ -60,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:51.207102",
-  "extended_fetched_at": "2026-12-17T01:58:51.207102"
+  "fetched_at": "2026-12-26T01:34:52.611083",
+  "extended_fetched_at": "2026-12-26T01:34:52.611083"
 }

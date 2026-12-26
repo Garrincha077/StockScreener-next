@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CX",
-    "fetch_date": "2026-12-17T02:00:54.559766",
+    "fetch_date": "2026-12-26T01:36:55.403320",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4245421000.0,
+      "2025-12-31 00:00:00": 4179825000.0,
+      "2026-03-31 00:00:00": 4019000000.0,
+      "2026-06-30 00:00:00": 4593416000.0,
+      "2026-09-30 00:00:00": 4590392000.0
+    },
+    "revenue_qoq_change": -0.06583335800632906,
+    "revenue_yoy_change": 8.125719451616224,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.059,
+      "2025-12-31 00:00:00": -0.08333,
+      "2026-03-31 00:00:00": 0.052,
+      "2026-06-30 00:00:00": 0.079,
+      "2026-09-30 00:00:00": 0.093
+    },
+    "eps_qoq_change": 17.72151898734177,
+    "eps_yoy_change": 57.6271186440678,
+    "gross_margin": 35.47,
+    "margin_change": 0.25,
+    "operating_margin": 14.77,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1498934000.0
     },
     "inventory_qoq_change": -4.75,
+    "inventory_to_sales_ratio": 0.327,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 20.889819588936305,
     "free_cash_flow_yoy_change": 43.593847162435104,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 12.978586578226869,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:54.611922",
-  "extended_fetched_at": "2026-12-17T02:00:54.611922"
+  "fetched_at": "2026-12-26T01:36:55.460138",
+  "extended_fetched_at": "2026-12-26T01:36:55.460138"
 }

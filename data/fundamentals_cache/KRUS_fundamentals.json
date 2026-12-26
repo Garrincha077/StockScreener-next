@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "KRUS",
-    "fetch_date": "2026-12-17T02:07:47.925666",
+    "fetch_date": "2026-12-26T01:43:39.040029",
+    "quarterly_revenue": {
+      "2025-08-31 00:00:00": 79448000.0,
+      "2025-11-30 00:00:00": 73455000.0,
+      "2026-02-28 00:00:00": 80018000.0,
+      "2026-05-31 00:00:00": 85922000.0,
+      "2026-08-31 00:00:00": 88881000.0
+    },
+    "revenue_qoq_change": 3.443821140103815,
+    "revenue_yoy_change": 11.873174906857315,
+    "quarterly_eps": {
+      "2025-08-31 00:00:00": 0.18,
+      "2025-11-30 00:00:00": -0.25,
+      "2026-02-28 00:00:00": -0.14,
+      "2026-05-31 00:00:00": 0.03,
+      "2026-08-31 00:00:00": -0.02
+    },
+    "eps_qoq_change": -166.66666666666669,
+    "eps_yoy_change": -111.11111111111111,
+    "gross_margin": 11.96,
+    "margin_change": 0.02,
+    "operating_margin": 0.66,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 2141000.0,
@@ -11,6 +32,7 @@
       "2026-08-31 00:00:00": 2628000.0
     },
     "inventory_qoq_change": 2.66,
+    "inventory_to_sales_ratio": 0.03,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +64,7 @@
     },
     "free_cash_flow_qoq_change": 90.84544964997308,
     "free_cash_flow_yoy_change": 72.92993630573248,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -0.38253394988805256,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 62462000.0,
@@ -83,6 +105,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:47.959937",
-  "extended_fetched_at": "2026-12-17T02:07:47.959937"
+  "fetched_at": "2026-12-26T01:43:39.076323",
+  "extended_fetched_at": "2026-12-26T01:43:39.076323"
 }

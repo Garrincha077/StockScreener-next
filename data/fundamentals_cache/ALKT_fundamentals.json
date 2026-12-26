@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "ALKT",
-    "fetch_date": "2026-12-17T01:55:39.496725",
+    "fetch_date": "2026-12-26T01:31:41.969785",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 112954000.0,
+      "2025-12-31 00:00:00": 120791000.0,
+      "2026-03-31 00:00:00": 126138000.0,
+      "2026-06-30 00:00:00": 129844000.0,
+      "2026-09-30 00:00:00": 134911000.0
+    },
+    "revenue_qoq_change": 3.9023751578817656,
+    "revenue_yoy_change": 19.43888662641429,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.14,
+      "2025-12-31 00:00:00": -0.11,
+      "2026-03-31 00:00:00": -0.09,
+      "2026-06-30 00:00:00": -0.08,
+      "2026-09-30 00:00:00": -0.06
+    },
+    "eps_qoq_change": 25.000000000000007,
+    "eps_yoy_change": 57.14285714285715,
+    "gross_margin": 57.5,
+    "margin_change": 0.66,
+    "operating_margin": -4.63,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 1.4324037050159437,
     "free_cash_flow_yoy_change": -29.64965246085797,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 14.854237237882753,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:39.535228",
-  "extended_fetched_at": "2026-12-17T01:55:39.535228"
+  "fetched_at": "2026-12-26T01:31:42.010139",
+  "extended_fetched_at": "2026-12-26T01:31:42.010139"
 }

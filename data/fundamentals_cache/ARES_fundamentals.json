@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "ARES",
-    "fetch_date": "2026-12-17T01:56:25.613291",
+    "fetch_date": "2026-12-26T01:32:27.460359",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 1657628000.0,
+      "2025-12-31 00:00:00": 1504921000.0,
+      "2026-03-31 00:00:00": 1396436000.0,
+      "2026-06-30 00:00:00": 1428610000.0,
+      "2026-09-30 00:00:00": 1433399000.0
+    },
+    "revenue_qoq_change": 0.3352209490343761,
+    "revenue_yoy_change": -13.527100169639992,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.15,
+      "2025-12-31 00:00:00": 0.08,
+      "2026-03-31 00:00:00": 0.46,
+      "2026-06-30 00:00:00": 0.49,
+      "2026-09-30 00:00:00": 0.21
+    },
+    "eps_qoq_change": -57.14285714285715,
+    "eps_yoy_change": -81.73913043478261,
+    "gross_margin": 51.12,
+    "margin_change": -0.67,
+    "operating_margin": 19.87,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": 68.40869192057114,
     "free_cash_flow_yoy_change": -109.13800328154728,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -8.474053630566228,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +102,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:25.647001",
-  "extended_fetched_at": "2026-12-17T01:56:25.647001"
+  "fetched_at": "2026-12-26T01:32:27.496136",
+  "extended_fetched_at": "2026-12-26T01:32:27.496136"
 }

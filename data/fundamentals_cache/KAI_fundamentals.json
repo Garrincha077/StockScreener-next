@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "KAI",
-    "fetch_date": "2026-12-17T02:07:14.050036",
+    "fetch_date": "2026-12-26T01:43:05.805085",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 271567000.0,
+      "2025-12-31 00:00:00": 286204000.0,
+      "2026-03-31 00:00:00": 281505000.0,
+      "2026-06-30 00:00:00": 312875000.0,
+      "2026-09-30 00:00:00": 313160000.0
+    },
+    "revenue_qoq_change": 0.09109069117059529,
+    "revenue_yoy_change": 15.31592571998807,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.35,
+      "2025-12-31 00:00:00": 2.04,
+      "2026-03-31 00:00:00": 2.16,
+      "2026-06-30 00:00:00": 2.75,
+      "2026-09-30 00:00:00": 2.96
+    },
+    "eps_qoq_change": 7.636363636363636,
+    "eps_yoy_change": 25.957446808510632,
+    "gross_margin": 44.73,
+    "margin_change": 0.94,
+    "operating_margin": 17.1,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 207027000.0
     },
     "inventory_qoq_change": -4.36,
+    "inventory_to_sales_ratio": 0.661,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +65,7 @@
     },
     "free_cash_flow_qoq_change": 36.58341752226112,
     "free_cash_flow_yoy_change": 31.948794770529755,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 18.563673521522546,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:14.086424",
-  "extended_fetched_at": "2026-12-17T02:07:14.086424"
+  "fetched_at": "2026-12-26T01:43:05.842982",
+  "extended_fetched_at": "2026-12-26T01:43:05.842982"
 }

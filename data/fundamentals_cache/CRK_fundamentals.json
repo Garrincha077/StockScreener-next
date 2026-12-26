@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "CRK",
-    "fetch_date": "2026-12-17T02:00:20.375939",
+    "fetch_date": "2026-12-26T01:36:22.107633",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": 470262000.0,
+      "2025-09-30 00:00:00": 449852000.0,
+      "2025-12-31 00:00:00": 2220289000.0,
+      "2026-03-31 00:00:00": 587354000.0,
+      "2026-06-30 00:00:00": 353282000.0,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.4,
+      "2025-12-31 00:00:00": 0.97,
+      "2026-03-31 00:00:00": 0.38,
+      "2026-06-30 00:00:00": 0.03,
+      "2026-09-30 00:00:00": 0.08
+    },
+    "eps_qoq_change": 166.66666666666669,
+    "eps_yoy_change": -80.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": -3.92326179404786,
     "free_cash_flow_yoy_change": -44.36170438622564,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -76.98920409191524,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:20.411053",
-  "extended_fetched_at": "2026-12-17T02:00:20.411053"
+  "fetched_at": "2026-12-26T01:36:22.144087",
+  "extended_fetched_at": "2026-12-26T01:36:22.144087"
 }

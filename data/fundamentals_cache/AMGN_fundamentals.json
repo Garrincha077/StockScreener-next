@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "AMGN",
-    "fetch_date": "2026-12-17T01:55:53.563760",
+    "fetch_date": "2026-12-26T01:31:55.987293",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 9557000000.0,
+      "2025-12-31 00:00:00": 9866000000.0,
+      "2026-03-31 00:00:00": 8618000000.0,
+      "2026-06-30 00:00:00": 10054000000.0,
+      "2026-09-30 00:00:00": 10365000000.0
+    },
+    "revenue_qoq_change": 3.0932962005172073,
+    "revenue_yoy_change": 8.45453594224129,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 5.93,
+      "2025-12-31 00:00:00": 2.45,
+      "2026-03-31 00:00:00": 3.34,
+      "2026-06-30 00:00:00": 4.37,
+      "2026-09-30 00:00:00": 7.08
+    },
+    "eps_qoq_change": 62.013729977116704,
+    "eps_yoy_change": 19.392917369308606,
+    "gross_margin": 73.1,
+    "margin_change": 1.06,
+    "operating_margin": 35.79,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 6346000000.0,
       "2025-12-31 00:00:00": 6225000000.0,
@@ -10,6 +33,7 @@
       "2026-09-30 00:00:00": 6389000000.0
     },
     "inventory_qoq_change": 2.72,
+    "inventory_to_sales_ratio": 0.616,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 4.729148753224419,
     "free_cash_flow_yoy_change": -13.983050847457626,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 35.25325615050651,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 9445000000.0,
       "2025-12-31 00:00:00": 9129000000.0,
@@ -83,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:53.593991",
-  "extended_fetched_at": "2026-12-17T01:55:53.593991"
+  "fetched_at": "2026-12-26T01:31:56.019029",
+  "extended_fetched_at": "2026-12-26T01:31:56.019029"
 }

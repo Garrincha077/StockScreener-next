@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "NATL",
-    "fetch_date": "2026-12-17T02:10:21.733746",
+    "fetch_date": "2026-12-26T01:46:17.746875",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1121000000.0,
+      "2025-12-31 00:00:00": 1152000000.0,
+      "2026-03-31 00:00:00": 1043000000.0,
+      "2026-06-30 00:00:00": 1103000000.0,
+      "2026-09-30 00:00:00": 1099000000.0
+    },
+    "revenue_qoq_change": -0.3626473254759746,
+    "revenue_yoy_change": -1.9625334522747548,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.34,
+      "2025-12-31 00:00:00": 1.09,
+      "2026-03-31 00:00:00": 0.29,
+      "2026-06-30 00:00:00": 0.86,
+      "2026-09-30 00:00:00": 1.27
+    },
+    "eps_qoq_change": 47.67441860465117,
+    "eps_yoy_change": 273.52941176470586,
+    "gross_margin": 25.75,
+    "margin_change": -2.26,
+    "operating_margin": 16.65,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 383000000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 362000000.0
     },
     "inventory_qoq_change": 3.13,
+    "inventory_to_sales_ratio": 0.329,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 2028.5714285714284,
     "free_cash_flow_yoy_change": 943.75,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 12.283894449499545,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 412000000.0,
@@ -84,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:21.774510",
-  "extended_fetched_at": "2026-12-17T02:10:21.774510"
+  "fetched_at": "2026-12-26T01:46:17.789451",
+  "extended_fetched_at": "2026-12-26T01:46:17.789451"
 }

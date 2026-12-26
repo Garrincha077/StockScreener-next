@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CHE",
-    "fetch_date": "2026-12-17T01:59:16.208493",
+    "fetch_date": "2026-12-26T01:35:17.733583",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 624900000.0,
+      "2025-12-31 00:00:00": 639337000.0,
+      "2026-03-31 00:00:00": 657513000.0,
+      "2026-06-30 00:00:00": 673251000.0,
+      "2026-09-30 00:00:00": 690940000.0
+    },
+    "revenue_qoq_change": 2.627400479167502,
+    "revenue_yoy_change": 10.568090894543127,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4.46,
+      "2025-12-31 00:00:00": 5.48,
+      "2026-03-31 00:00:00": 4.84,
+      "2026-06-30 00:00:00": 5.13,
+      "2026-09-30 00:00:00": 5.45
+    },
+    "eps_qoq_change": 6.2378167641325595,
+    "eps_yoy_change": 22.197309417040366,
+    "gross_margin": 33.72,
+    "margin_change": NaN,
+    "operating_margin": 13.96,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 9148000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 7748000.0
     },
     "inventory_qoq_change": 7.49,
+    "inventory_to_sales_ratio": 0.011,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -46.73361180259623,
     "free_cash_flow_yoy_change": -69.15747813482305,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 5.481517932092512,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 249904000.0,
@@ -84,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:16.248489",
-  "extended_fetched_at": "2026-12-17T01:59:16.248489"
+  "fetched_at": "2026-12-26T01:35:17.775728",
+  "extended_fetched_at": "2026-12-26T01:35:17.775728"
 }

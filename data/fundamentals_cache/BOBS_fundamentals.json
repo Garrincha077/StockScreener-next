@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "BOBS",
-    "fetch_date": "2026-12-17T01:58:02.061337",
+    "fetch_date": "2026-12-26T01:34:02.364166",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 616919000.0,
+      "2025-12-31 00:00:00": 648827000.0,
+      "2026-03-31 00:00:00": 578096000.0,
+      "2026-06-30 00:00:00": 619570000.0,
+      "2026-09-30 00:00:00": 680436000.0
+    },
+    "revenue_qoq_change": 9.82391013122004,
+    "revenue_yoy_change": 10.295841107179386,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.235189,
+      "2025-12-31 00:00:00": 0.310732,
+      "2026-03-31 00:00:00": 0.02,
+      "2026-06-30 00:00:00": 0.43,
+      "2026-09-30 00:00:00": 0.31
+    },
+    "eps_qoq_change": -27.906976744186046,
+    "eps_yoy_change": 31.808885619650574,
+    "gross_margin": 46.45,
+    "margin_change": -5.05,
+    "operating_margin": 9.69,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 341276000.0,
       "2025-12-31 00:00:00": 350284000.0,
@@ -10,6 +33,7 @@
       "2026-09-30 00:00:00": 373583000.0
     },
     "inventory_qoq_change": 8.02,
+    "inventory_to_sales_ratio": 0.549,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 125.88166634243949,
     "free_cash_flow_yoy_change": 29.894683010244034,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.945135178032908,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 123379000.0,
       "2025-12-31 00:00:00": 53202000.0,
@@ -83,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:02.095598",
-  "extended_fetched_at": "2026-12-17T01:58:02.095598"
+  "fetched_at": "2026-12-26T01:34:02.400592",
+  "extended_fetched_at": "2026-12-26T01:34:02.400592"
 }

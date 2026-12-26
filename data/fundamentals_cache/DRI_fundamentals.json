@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "DRI",
-    "fetch_date": "2026-12-17T02:01:38.704171",
+    "fetch_date": "2026-12-26T01:37:38.071807",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 3044700000.0,
+      "2025-11-30 00:00:00": 3102100000.0,
+      "2026-02-28 00:00:00": 3345300000.0,
+      "2026-05-31 00:00:00": 3718800000.0,
+      "2026-08-31 00:00:00": 3200300000.0
+    },
+    "revenue_qoq_change": -13.942669678390878,
+    "revenue_yoy_change": 5.110519919860742,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 2.19,
+      "2025-11-30 00:00:00": 2.03,
+      "2026-02-28 00:00:00": 2.65,
+      "2026-05-31 00:00:00": 3.51,
+      "2026-08-31 00:00:00": 2.04
+    },
+    "eps_qoq_change": -41.880341880341874,
+    "eps_yoy_change": -6.849315068493146,
+    "gross_margin": 20.5,
+    "margin_change": -2.79,
+    "operating_margin": 10.12,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 309600000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 321000000.0
     },
     "inventory_qoq_change": -1.62,
+    "inventory_to_sales_ratio": 0.1,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -73.79983726606997,
     "free_cash_flow_yoy_change": -40.699815837937386,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 3.0184670187169953,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 211000000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:38.745263",
-  "extended_fetched_at": "2026-12-17T02:01:38.745263"
+  "fetched_at": "2026-12-26T01:37:38.114643",
+  "extended_fetched_at": "2026-12-26T01:37:38.114643"
 }

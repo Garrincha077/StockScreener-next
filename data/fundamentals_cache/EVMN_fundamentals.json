@@ -1,7 +1,26 @@
 {
   "data": {
     "ticker": "EVMN",
-    "fetch_date": "2026-12-17T02:02:45.242141",
+    "fetch_date": "2026-12-26T01:38:43.102426",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 10000000.0,
+      "2025-12-31 00:00:00": 0.0,
+      "2026-03-31 00:00:00": 0.0,
+      "2026-06-30 00:00:00": 0.0,
+      "2026-09-30 00:00:00": 0.0
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.779683,
+      "2025-12-31 00:00:00": -1.43,
+      "2026-03-31 00:00:00": -0.64,
+      "2026-06-30 00:00:00": -0.89,
+      "2026-09-30 00:00:00": -0.85
+    },
+    "eps_qoq_change": 4.494382022471914,
+    "eps_yoy_change": -9.018665278068132,
+    "operating_margin": 0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -71,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:45.270495",
-  "extended_fetched_at": "2026-12-17T02:02:45.270495"
+  "fetched_at": "2026-12-26T01:38:43.132630",
+  "extended_fetched_at": "2026-12-26T01:38:43.132630"
 }

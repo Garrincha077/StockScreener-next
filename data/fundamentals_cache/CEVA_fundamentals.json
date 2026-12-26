@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "CEVA",
-    "fetch_date": "2026-12-17T01:59:07.896015",
+    "fetch_date": "2026-12-26T01:35:09.312035",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 28384000.0,
+      "2025-12-31 00:00:00": 31291000.0,
+      "2026-03-31 00:00:00": 27024000.0,
+      "2026-06-30 00:00:00": 29033000.0,
+      "2026-09-30 00:00:00": 29063000.0
+    },
+    "revenue_qoq_change": 0.10333069266007645,
+    "revenue_yoy_change": 2.3921927846674182,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.1,
+      "2025-12-31 00:00:00": -0.04,
+      "2026-03-31 00:00:00": -0.16,
+      "2026-06-30 00:00:00": -0.1,
+      "2026-09-30 00:00:00": -0.08
+    },
+    "eps_qoq_change": 20.000000000000004,
+    "eps_yoy_change": 20.000000000000004,
+    "gross_margin": 85.37,
+    "margin_change": -2.07,
+    "operating_margin": -12.1,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": -91.63937584280487,
     "free_cash_flow_yoy_change": 106.90533015115354,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 1.493307642019062,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 152058000.0,
@@ -78,6 +99,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:07.931216",
-  "extended_fetched_at": "2026-12-17T01:59:07.931216"
+  "fetched_at": "2026-12-26T01:35:09.349508",
+  "extended_fetched_at": "2026-12-26T01:35:09.349508"
 }

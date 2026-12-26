@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "RNST",
-    "fetch_date": "2026-12-17T02:14:23.728522",
+    "fetch_date": "2026-12-26T01:50:20.884648",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.63,
+      "2025-12-31 00:00:00": 0.83,
+      "2026-03-31 00:00:00": 0.94,
+      "2026-06-30 00:00:00": 0.94,
+      "2026-09-30 00:00:00": 0.86
+    },
+    "eps_qoq_change": -8.510638297872337,
+    "eps_yoy_change": 36.507936507936506,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:23.760262",
-  "extended_fetched_at": "2026-12-17T02:14:23.760262"
+  "fetched_at": "2026-12-26T01:50:20.917211",
+  "extended_fetched_at": "2026-12-26T01:50:20.917211"
 }

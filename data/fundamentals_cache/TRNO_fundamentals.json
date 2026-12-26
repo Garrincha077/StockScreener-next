@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "TRNO",
-    "fetch_date": "2026-12-17T02:17:41.452708",
+    "fetch_date": "2026-12-26T01:53:36.322005",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 116248000.0,
+      "2025-12-31 00:00:00": 137481000.0,
+      "2026-03-31 00:00:00": 124440000.0,
+      "2026-06-30 00:00:00": 124711000.0,
+      "2026-09-30 00:00:00": 132225000.0
+    },
+    "revenue_qoq_change": 6.025130100793033,
+    "revenue_yoy_change": 13.743892368040742,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.0,
+      "2025-12-31 00:00:00": 1.53,
+      "2026-03-31 00:00:00": 0.66,
+      "2026-06-30 00:00:00": 0.54,
+      "2026-09-30 00:00:00": 0.62
+    },
+    "eps_qoq_change": 14.814814814814806,
+    "eps_yoy_change": -38.0,
+    "gross_margin": 75.26,
+    "margin_change": -0.99,
+    "operating_margin": 43.06,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +53,7 @@
     },
     "free_cash_flow_qoq_change": 0.6854801154884977,
     "free_cash_flow_yoy_change": -17.451130116065976,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 40.879561353753076,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 26153000.0,
@@ -72,6 +95,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:41.482221",
-  "extended_fetched_at": "2026-12-17T02:17:41.482221"
+  "fetched_at": "2026-12-26T01:53:36.353356",
+  "extended_fetched_at": "2026-12-26T01:53:36.353356"
 }

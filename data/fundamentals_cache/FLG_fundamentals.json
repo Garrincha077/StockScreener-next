@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "FLG",
-    "fetch_date": "2026-12-17T02:03:28.726431",
+    "fetch_date": "2026-12-26T01:39:25.039525",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.11,
+      "2025-12-31 00:00:00": 0.05,
+      "2026-03-31 00:00:00": 0.03,
+      "2026-06-30 00:00:00": 0.06,
+      "2026-09-30 00:00:00": 0.01
+    },
+    "eps_qoq_change": -83.33333333333333,
+    "eps_yoy_change": 109.09090909090908,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:28.761964",
-  "extended_fetched_at": "2026-12-17T02:03:28.761964"
+  "fetched_at": "2026-12-26T01:39:25.076375",
+  "extended_fetched_at": "2026-12-26T01:39:25.076375"
 }

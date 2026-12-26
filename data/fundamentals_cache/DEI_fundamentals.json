@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "DEI",
-    "fetch_date": "2026-12-17T02:01:13.262380",
+    "fetch_date": "2026-12-26T01:37:13.112249",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 250580000.0,
+      "2025-12-31 00:00:00": 249433000.0,
+      "2026-03-31 00:00:00": 250959000.0,
+      "2026-06-30 00:00:00": 256548000.0,
+      "2026-09-30 00:00:00": 260864000.0
+    },
+    "revenue_qoq_change": 1.6823362489670548,
+    "revenue_yoy_change": 4.104078537792322,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.07,
+      "2025-12-31 00:00:00": -0.04,
+      "2026-03-31 00:00:00": -0.02,
+      "2026-06-30 00:00:00": -0.02,
+      "2026-09-30 00:00:00": -0.05
+    },
+    "eps_qoq_change": -150.0,
+    "eps_yoy_change": 28.571428571428577,
+    "gross_margin": 61.41,
+    "margin_change": -1.79,
+    "operating_margin": 18.15,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -165.28968563263186,
     "free_cash_flow_yoy_change": -129.34376459598317,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -2.890011653581943,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:13.299712",
-  "extended_fetched_at": "2026-12-17T02:01:13.299712"
+  "fetched_at": "2026-12-26T01:37:13.151847",
+  "extended_fetched_at": "2026-12-26T01:37:13.151847"
 }

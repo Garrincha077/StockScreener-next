@@ -1,7 +1,27 @@
 {
   "data": {
     "ticker": "KINS",
-    "fetch_date": "2026-12-17T02:07:29.021991",
+    "fetch_date": "2026-12-26T01:43:20.448450",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 55652490.0,
+      "2025-12-31 00:00:00": 56421257.0,
+      "2026-03-31 00:00:00": 59775736.0,
+      "2026-06-30 00:00:00": 65853546.0,
+      "2026-09-30 00:00:00": 67543784.0
+    },
+    "revenue_qoq_change": 2.5666620898440304,
+    "revenue_yoy_change": 21.36704754809713,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.74,
+      "2025-12-31 00:00:00": 1.03,
+      "2026-03-31 00:00:00": -0.4,
+      "2026-06-30 00:00:00": 1.05,
+      "2026-09-30 00:00:00": 1.19
+    },
+    "eps_qoq_change": 13.333333333333325,
+    "eps_yoy_change": 60.8108108108108,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": -24.70427734076247,
     "free_cash_flow_yoy_change": -17.07941318820835,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 31.031896288191373,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +101,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:29.054937",
-  "extended_fetched_at": "2026-12-17T02:07:29.054937"
+  "fetched_at": "2026-12-26T01:43:20.483537",
+  "extended_fetched_at": "2026-12-26T01:43:20.483537"
 }

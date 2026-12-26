@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "CATY",
-    "fetch_date": "2026-12-17T01:58:41.674808",
+    "fetch_date": "2026-12-26T01:34:43.640704",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.13,
+      "2025-12-31 00:00:00": 1.33,
+      "2026-03-31 00:00:00": 1.29,
+      "2026-06-30 00:00:00": 1.37,
+      "2026-09-30 00:00:00": 1.43
+    },
+    "eps_qoq_change": 4.379562043795607,
+    "eps_yoy_change": 26.54867256637169,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:41.705454",
-  "extended_fetched_at": "2026-12-17T01:58:41.705454"
+  "fetched_at": "2026-12-26T01:34:43.672009",
+  "extended_fetched_at": "2026-12-26T01:34:43.672009"
 }

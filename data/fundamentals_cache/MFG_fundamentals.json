@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "MFG",
-    "fetch_date": "2026-12-17T02:09:19.356005",
+    "fetch_date": "2026-12-26T01:45:13.226638",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 32.06,
+      "2025-12-31 00:00:00": 26.602,
+      "2026-03-31 00:00:00": 18.742,
+      "2026-06-30 00:00:00": 34.706,
+      "2026-09-30 00:00:00": 39.056
+    },
+    "eps_qoq_change": 12.533855817437889,
+    "eps_yoy_change": 21.821584529008092,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,6 +59,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:19.376729",
-  "extended_fetched_at": "2026-12-17T02:09:19.376729"
+  "fetched_at": "2026-12-26T01:45:13.249267",
+  "extended_fetched_at": "2026-12-26T01:45:13.249267"
 }

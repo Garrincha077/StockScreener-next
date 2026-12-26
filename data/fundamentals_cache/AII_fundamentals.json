@@ -1,7 +1,27 @@
 {
   "data": {
     "ticker": "AII",
-    "fetch_date": "2026-12-17T01:55:26.656114",
+    "fetch_date": "2026-12-26T01:31:28.716844",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 62026000.0,
+      "2025-12-31 00:00:00": 68074000.0,
+      "2026-03-31 00:00:00": 90931000.0,
+      "2026-06-30 00:00:00": 115171000.0,
+      "2026-09-30 00:00:00": 113492000.0
+    },
+    "revenue_qoq_change": -1.4578322668032753,
+    "revenue_yoy_change": 82.9748815013059,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.67,
+      "2025-12-31 00:00:00": 1.07,
+      "2026-03-31 00:00:00": 1.02,
+      "2026-06-30 00:00:00": 1.74,
+      "2026-09-30 00:00:00": 1.44
+    },
+    "eps_qoq_change": -17.241379310344833,
+    "eps_yoy_change": 114.92537313432834,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +53,7 @@
     },
     "free_cash_flow_qoq_change": -2.0985789741578564,
     "free_cash_flow_yoy_change": 1083.0582320904903,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 103.37997391886653,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +98,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:26.685160",
-  "extended_fetched_at": "2026-12-17T01:55:26.685160"
+  "fetched_at": "2026-12-26T01:31:28.747221",
+  "extended_fetched_at": "2026-12-26T01:31:28.747221"
 }

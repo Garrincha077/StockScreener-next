@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "SYF",
-    "fetch_date": "2026-12-17T02:16:39.411845",
+    "fetch_date": "2026-12-26T01:52:37.525824",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.860001,
+      "2025-12-31 00:00:00": 2.040008,
+      "2026-03-31 00:00:00": 2.270007,
+      "2026-06-30 00:00:00": 2.590012,
+      "2026-09-30 00:00:00": 2.680001
+    },
+    "eps_qoq_change": 3.474462666582226,
+    "eps_yoy_change": -6.293704093110462,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,6 +82,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:39.442084",
-  "extended_fetched_at": "2026-12-17T02:16:39.442084"
+  "fetched_at": "2026-12-26T01:52:37.557675",
+  "extended_fetched_at": "2026-12-26T01:52:37.557675"
 }

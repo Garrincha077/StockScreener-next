@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "BUSE",
-    "fetch_date": "2026-12-17T01:58:19.447327",
+    "fetch_date": "2026-12-26T01:34:20.328215",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.58,
+      "2025-12-31 00:00:00": 0.63,
+      "2026-03-31 00:00:00": 0.52,
+      "2026-06-30 00:00:00": 0.69,
+      "2026-09-30 00:00:00": 0.61
+    },
+    "eps_qoq_change": -11.59420289855072,
+    "eps_yoy_change": 5.172413793103453,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:19.482341",
-  "extended_fetched_at": "2026-12-17T01:58:19.482341"
+  "fetched_at": "2026-12-26T01:34:20.365058",
+  "extended_fetched_at": "2026-12-26T01:34:20.365058"
 }

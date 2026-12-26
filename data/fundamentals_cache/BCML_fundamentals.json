@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "BCML",
-    "fetch_date": "2026-12-17T01:54:22.752316",
+    "fetch_date": "2026-12-26T01:33:26.581985",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.46,
+      "2025-12-31 00:00:00": 0.63,
+      "2026-03-31 00:00:00": 0.75,
+      "2026-06-30 00:00:00": -0.64,
+      "2026-09-30 00:00:00": 0.1
+    },
+    "eps_qoq_change": 115.625,
+    "eps_yoy_change": -78.26086956521738,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:54:22.752462",
-  "extended_fetched_at": "2026-12-17T01:57:25.421801"
+  "fetched_at": "2026-12-26T01:33:26.615059",
+  "extended_fetched_at": "2026-12-26T01:33:26.615059"
 }

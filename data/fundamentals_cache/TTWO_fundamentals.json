@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TTWO",
-    "fetch_date": "2026-12-17T02:17:55.511060",
+    "fetch_date": "2026-12-26T01:53:51.427540",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1773800000.0,
+      "2025-12-31 00:00:00": 1699000000.0,
+      "2026-03-31 00:00:00": 1679800000.0,
+      "2026-06-30 00:00:00": 1533900000.0,
+      "2026-09-30 00:00:00": 1497000000.0
+    },
+    "revenue_qoq_change": -2.405632700958342,
+    "revenue_yoy_change": -15.604915999548991,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.73,
+      "2025-12-31 00:00:00": -0.5,
+      "2026-03-31 00:00:00": -0.32,
+      "2026-06-30 00:00:00": -0.18,
+      "2026-09-30 00:00:00": -0.29
+    },
+    "eps_qoq_change": -61.11111111111111,
+    "eps_yoy_change": 60.273972602739725,
+    "gross_margin": 57.47,
+    "margin_change": -0.06,
+    "operating_margin": -7.85,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 34100000.0
     },
     "inventory_qoq_change": null,
+    "inventory_to_sales_ratio": 0.023,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 26.212590299277604,
     "free_cash_flow_yoy_change": -248.1865284974093,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -9.55243820975284,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:55.552641",
-  "extended_fetched_at": "2026-12-17T02:17:55.552641"
+  "fetched_at": "2026-12-26T01:53:51.471472",
+  "extended_fetched_at": "2026-12-26T01:53:51.471472"
 }

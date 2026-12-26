@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "VMET",
-    "fetch_date": "2026-12-17T02:18:54.636295",
+    "fetch_date": "2026-12-26T01:54:49.599743",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 8118000.0,
+      "2025-12-31 00:00:00": 18364000.0,
+      "2026-03-31 00:00:00": 23968000.0,
+      "2026-06-30 00:00:00": 23733000.0,
+      "2026-09-30 00:00:00": 21115000.0
+    },
+    "revenue_qoq_change": -11.03105380693549,
+    "revenue_yoy_change": 160.1010101010101,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.03,
+      "2025-12-31 00:00:00": 0.15,
+      "2026-03-31 00:00:00": 0.13,
+      "2026-06-30 00:00:00": 0.04,
+      "2026-09-30 00:00:00": 0.04
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": 33.33333333333334,
+    "gross_margin": 56.55,
+    "margin_change": -2.41,
+    "operating_margin": 47.26,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -12.806512459048944,
     "free_cash_flow_yoy_change": 312.83196239717984,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 83.19204357092114,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 11073000.0,
@@ -78,6 +103,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:54.672923",
-  "extended_fetched_at": "2026-12-17T02:18:54.672923"
+  "fetched_at": "2026-12-26T01:54:49.638092",
+  "extended_fetched_at": "2026-12-26T01:54:49.638092"
 }

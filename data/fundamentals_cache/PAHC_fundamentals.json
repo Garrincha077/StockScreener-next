@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "PAHC",
-    "fetch_date": "2026-12-17T02:12:10.167157",
+    "fetch_date": "2026-12-26T01:48:06.819689",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 363893000.0,
+      "2025-12-31 00:00:00": 373910000.0,
+      "2026-03-31 00:00:00": 383543000.0,
+      "2026-06-30 00:00:00": 396747000.0,
+      "2026-09-30 00:00:00": 386774000.0
+    },
+    "revenue_qoq_change": -2.513692605111066,
+    "revenue_yoy_change": 6.287837358784038,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.65,
+      "2025-12-31 00:00:00": 0.67,
+      "2026-03-31 00:00:00": 0.59,
+      "2026-06-30 00:00:00": 0.53,
+      "2026-09-30 00:00:00": 0.72
+    },
+    "eps_qoq_change": 35.84905660377357,
+    "eps_yoy_change": 10.769230769230761,
+    "gross_margin": 33.23,
+    "margin_change": -0.64,
+    "operating_margin": 12.83,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 567139000.0
     },
     "inventory_qoq_change": 6.03,
+    "inventory_to_sales_ratio": 1.466,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 39.71291866028708,
     "free_cash_flow_yoy_change": 262.0781527531083,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 1.887407116300475,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:10.205572",
-  "extended_fetched_at": "2026-12-17T02:12:10.205572"
+  "fetched_at": "2026-12-26T01:48:06.859058",
+  "extended_fetched_at": "2026-12-26T01:48:06.859058"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SAMG",
-    "fetch_date": "2026-12-17T02:14:51.664699",
+    "fetch_date": "2026-12-26T01:50:48.870060",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 31295000.0,
+      "2025-12-31 00:00:00": 31959000.0,
+      "2026-03-31 00:00:00": 31406000.0,
+      "2026-06-30 00:00:00": 30783000.0,
+      "2026-09-30 00:00:00": 32709000.0
+    },
+    "revenue_qoq_change": 6.256700126693304,
+    "revenue_yoy_change": 4.518293657133728,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.07,
+      "2025-12-31 00:00:00": -0.01,
+      "2026-03-31 00:00:00": 0.03,
+      "2026-06-30 00:00:00": 0.02,
+      "2026-09-30 00:00:00": 0.08
+    },
+    "eps_qoq_change": 300.0,
+    "eps_yoy_change": 14.285714285714276,
+    "gross_margin": 36.87,
+    "margin_change": 1.51,
+    "operating_margin": 5.75,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": -21.672494606056098,
     "free_cash_flow_yoy_change": -23.65482233502538,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 32.18685988565838,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +101,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:51.701632",
-  "extended_fetched_at": "2026-12-17T02:14:51.701632"
+  "fetched_at": "2026-12-26T01:50:48.909041",
+  "extended_fetched_at": "2026-12-26T01:50:48.909041"
 }

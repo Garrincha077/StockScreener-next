@@ -1,10 +1,24 @@
 {
   "data": {
     "ticker": "TRLN",
-    "fetch_date": "2026-12-17T02:17:38.370248",
+    "fetch_date": "2026-12-26T01:53:33.343248",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2026-03-31 00:00:00": 0.0
+    },
+    "revenue_qoq_change": null,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": -0.016531,
+      "2026-03-31 00:00:00": -0.028603
+    },
+    "eps_qoq_change": -73.0264351823846,
+    "gross_margin": 0,
+    "margin_change": NaN,
+    "operating_margin": 0,
     "quarterly_inventory": {
       "2026-03-31 00:00:00": 0.0
     },
+    "inventory_to_sales_ratio": 0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,6 +55,6 @@
       "2026-03-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:38.390778",
-  "extended_fetched_at": "2026-12-17T02:17:38.390778"
+  "fetched_at": "2026-12-26T01:53:33.365459",
+  "extended_fetched_at": "2026-12-26T01:53:33.365459"
 }

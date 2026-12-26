@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "VLY",
-    "fetch_date": "2026-12-17T02:18:53.248846",
+    "fetch_date": "2026-12-26T01:54:47.964871",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.28,
+      "2025-12-31 00:00:00": 0.33,
+      "2026-03-31 00:00:00": 0.28,
+      "2026-06-30 00:00:00": 0.29,
+      "2026-09-30 00:00:00": 0.36
+    },
+    "eps_qoq_change": 24.13793103448276,
+    "eps_yoy_change": 28.57142857142855,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:53.285086",
-  "extended_fetched_at": "2026-12-17T02:18:53.285086"
+  "fetched_at": "2026-12-26T01:54:48.002376",
+  "extended_fetched_at": "2026-12-26T01:54:48.002376"
 }

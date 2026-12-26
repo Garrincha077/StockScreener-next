@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "FRSH",
-    "fetch_date": "2026-12-17T02:03:45.677674",
+    "fetch_date": "2026-12-26T01:39:42.040655",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 215118000.0,
+      "2025-12-31 00:00:00": 222740000.0,
+      "2026-03-31 00:00:00": 228633000.0,
+      "2026-06-30 00:00:00": 237377000.0,
+      "2026-09-30 00:00:00": 245428000.0
+    },
+    "revenue_qoq_change": 3.3916512551763653,
+    "revenue_yoy_change": 14.08994133452338,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.02,
+      "2025-12-31 00:00:00": 0.67,
+      "2026-03-31 00:00:00": -0.02,
+      "2026-06-30 00:00:00": 0.01,
+      "2026-09-30 00:00:00": 0.07
+    },
+    "eps_qoq_change": 600.0,
+    "eps_yoy_change": 450.0,
+    "gross_margin": 85.33,
+    "margin_change": 0.54,
+    "operating_margin": 11.41,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": 39.86656668781604,
     "free_cash_flow_yoy_change": 27.158314251254172,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 29.64046482063986,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 813235000.0,
       "2025-12-31 00:00:00": 781371000.0,
@@ -75,6 +96,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:45.707911",
-  "extended_fetched_at": "2026-12-17T02:03:45.707911"
+  "fetched_at": "2026-12-26T01:39:42.072816",
+  "extended_fetched_at": "2026-12-26T01:39:42.072816"
 }

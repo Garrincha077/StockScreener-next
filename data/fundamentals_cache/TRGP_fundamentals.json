@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TRGP",
-    "fetch_date": "2026-12-17T02:17:36.036163",
+    "fetch_date": "2026-12-26T01:53:30.947160",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4151200000.0,
+      "2025-12-31 00:00:00": 4055500000.0,
+      "2026-03-31 00:00:00": 4094700000.0,
+      "2026-06-30 00:00:00": 4440100000.0,
+      "2026-09-30 00:00:00": 5598600000.0
+    },
+    "revenue_qoq_change": 26.09175469020968,
+    "revenue_yoy_change": 34.86702640200424,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.2,
+      "2025-12-31 00:00:00": 2.51,
+      "2026-03-31 00:00:00": 2.21,
+      "2026-06-30 00:00:00": 3.54,
+      "2026-09-30 00:00:00": 3.04
+    },
+    "eps_qoq_change": -14.124293785310735,
+    "eps_yoy_change": 38.18181818181817,
+    "gross_margin": 27.87,
+    "margin_change": -10.08,
+    "operating_margin": 19.58,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 341800000.0
     },
     "inventory_qoq_change": 9.66,
+    "inventory_to_sales_ratio": 0.061,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -72.10111317254174,
     "free_cash_flow_yoy_change": 265.702479338843,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.1487514735826814,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:36.072589",
-  "extended_fetched_at": "2026-12-17T02:17:36.072589"
+  "fetched_at": "2026-12-26T01:53:30.985689",
+  "extended_fetched_at": "2026-12-26T01:53:30.985689"
 }

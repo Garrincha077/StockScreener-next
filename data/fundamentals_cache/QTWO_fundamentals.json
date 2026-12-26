@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "QTWO",
-    "fetch_date": "2026-12-17T02:13:39.719586",
+    "fetch_date": "2026-12-26T01:49:36.094607",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 201704000.0,
+      "2025-12-31 00:00:00": 208222000.0,
+      "2026-03-31 00:00:00": 216506000.0,
+      "2026-06-30 00:00:00": 219765000.0,
+      "2026-09-30 00:00:00": 225771000.0
+    },
+    "revenue_qoq_change": 2.732919254658385,
+    "revenue_yoy_change": 11.93184071709039,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.23,
+      "2025-12-31 00:00:00": 0.31,
+      "2026-03-31 00:00:00": 0.4,
+      "2026-06-30 00:00:00": 0.46,
+      "2026-09-30 00:00:00": 0.52
+    },
+    "eps_qoq_change": 13.043478260869565,
+    "eps_yoy_change": 126.08695652173914,
+    "gross_margin": 59.73,
+    "margin_change": 0.48,
+    "operating_margin": 15.64,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +54,7 @@
     },
     "free_cash_flow_qoq_change": 7.827792487986662,
     "free_cash_flow_yoy_change": 47.58657718120806,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 24.350337288668605,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +99,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:39.754626",
-  "extended_fetched_at": "2026-12-17T02:13:39.754626"
+  "fetched_at": "2026-12-26T01:49:36.131438",
+  "extended_fetched_at": "2026-12-26T01:49:36.131438"
 }

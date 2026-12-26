@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "BKD",
-    "fetch_date": "2026-12-17T01:57:47.849006",
+    "fetch_date": "2026-12-26T01:33:47.707184",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": 812944000.0,
+      "2025-09-30 00:00:00": 813165000.0,
+      "2025-12-31 00:00:00": NaN,
+      "2026-03-31 00:00:00": 764856000.0,
+      "2026-06-30 00:00:00": 718583000.0,
+      "2026-09-30 00:00:00": 712068000.0
+    },
+    "revenue_qoq_change": -0.9066454397056429,
+    "revenue_yoy_change": -12.432532142923023,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.483083,
+      "2025-12-31 00:00:00": -0.17,
+      "2026-03-31 00:00:00": -0.03,
+      "2026-06-30 00:00:00": 0.1,
+      "2026-09-30 00:00:00": -0.06
+    },
+    "eps_qoq_change": -160.0,
+    "eps_yoy_change": 87.57977407609044,
+    "gross_margin": 28.68,
+    "margin_change": 0.04,
+    "operating_margin": 6.42,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +53,7 @@
     },
     "free_cash_flow_qoq_change": -40.8052055550446,
     "free_cash_flow_yoy_change": -26.30810625143119,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 3.615525483521237,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -75,6 +98,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:47.882080",
-  "extended_fetched_at": "2026-12-17T01:57:47.882080"
+  "fetched_at": "2026-12-26T01:33:47.742252",
+  "extended_fetched_at": "2026-12-26T01:33:47.742252"
 }

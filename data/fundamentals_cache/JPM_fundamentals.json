@@ -1,7 +1,27 @@
 {
   "data": {
     "ticker": "JPM",
-    "fetch_date": "2026-12-17T02:07:11.783236",
+    "fetch_date": "2026-12-26T01:43:03.569135",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 46427000000.0,
+      "2025-12-31 00:00:00": 45798000000.0,
+      "2026-03-31 00:00:00": 49836000000.0,
+      "2026-06-30 00:00:00": 57347000000.0,
+      "2026-09-30 00:00:00": 50172000000.0
+    },
+    "revenue_qoq_change": -12.511552478769596,
+    "revenue_yoy_change": 8.066426863678464,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 5.07,
+      "2025-12-31 00:00:00": 4.63,
+      "2026-03-31 00:00:00": 5.94,
+      "2026-06-30 00:00:00": 7.7,
+      "2026-09-30 00:00:00": 5.57
+    },
+    "eps_qoq_change": -27.66233766233766,
+    "eps_yoy_change": 9.861932938856015,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -23,7 +43,7 @@
     },
     "free_cash_flow_qoq_change": 231.15927698453507,
     "free_cash_flow_yoy_change": 173.34232759764674,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 66.09463445746631,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -68,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:11.813796",
-  "extended_fetched_at": "2026-12-17T02:07:11.813796"
+  "fetched_at": "2026-12-26T01:43:03.601315",
+  "extended_fetched_at": "2026-12-26T01:43:03.601315"
 }

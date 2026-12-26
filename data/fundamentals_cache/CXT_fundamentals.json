@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CXT",
-    "fetch_date": "2026-12-17T02:00:56.163812",
+    "fetch_date": "2026-12-26T01:36:57.060315",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 445100000.0,
+      "2025-12-31 00:00:00": 476900000.0,
+      "2026-03-31 00:00:00": 387700000.0,
+      "2026-06-30 00:00:00": 493200000.0,
+      "2026-09-30 00:00:00": 497100000.0
+    },
+    "revenue_qoq_change": 0.7907542579075426,
+    "revenue_yoy_change": 11.68276791732195,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.87,
+      "2025-12-31 00:00:00": 0.83,
+      "2026-03-31 00:00:00": 0.11,
+      "2026-06-30 00:00:00": 0.61,
+      "2026-09-30 00:00:00": 0.66
+    },
+    "eps_qoq_change": 8.196721311475418,
+    "eps_yoy_change": -24.137931034482754,
+    "gross_margin": 39.81,
+    "margin_change": -2.48,
+    "operating_margin": 14.44,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 216800000.0
     },
     "inventory_qoq_change": -9.1,
+    "inventory_to_sales_ratio": 0.436,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 22.888283378746593,
     "free_cash_flow_yoy_change": 14.612452350698856,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 18.145242405954537,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:56.206207",
-  "extended_fetched_at": "2026-12-17T02:00:56.206207"
+  "fetched_at": "2026-12-26T01:36:57.105818",
+  "extended_fetched_at": "2026-12-26T01:36:57.105818"
 }

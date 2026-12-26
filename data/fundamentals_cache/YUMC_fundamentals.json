@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "YUMC",
-    "fetch_date": "2026-12-17T02:20:16.342123",
+    "fetch_date": "2026-12-26T01:56:12.880107",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3206000000.0,
+      "2025-12-31 00:00:00": 2823000000.0,
+      "2026-03-31 00:00:00": 3271000000.0,
+      "2026-06-30 00:00:00": 3138000000.0,
+      "2026-09-30 00:00:00": 3477000000.0
+    },
+    "revenue_qoq_change": 10.803059273422562,
+    "revenue_yoy_change": 8.452900810979413,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.76,
+      "2025-12-31 00:00:00": 0.4,
+      "2026-03-31 00:00:00": 0.87,
+      "2026-06-30 00:00:00": 0.7,
+      "2026-09-30 00:00:00": 0.91
+    },
+    "eps_qoq_change": 30.00000000000001,
+    "eps_yoy_change": 19.73684210526316,
+    "gross_margin": 18.75,
+    "margin_change": 1.64,
+    "operating_margin": 13.09,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 389000000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 434000000.0
     },
     "inventory_qoq_change": -5.45,
+    "inventory_to_sales_ratio": 0.125,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +71,7 @@
     },
     "free_cash_flow_qoq_change": -381.9397993311037,
     "free_cash_flow_yoy_change": -340.1709401709402,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -24.245038826574632,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 2115000000.0,
@@ -87,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:20:16.386367",
-  "extended_fetched_at": "2026-12-17T02:20:16.386367"
+  "fetched_at": "2026-12-26T01:56:12.926489",
+  "extended_fetched_at": "2026-12-26T01:56:12.926489"
 }

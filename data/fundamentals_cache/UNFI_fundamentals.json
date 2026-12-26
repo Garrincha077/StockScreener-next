@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "UNFI",
-    "fetch_date": "2026-12-17T02:18:19.118683",
+    "fetch_date": "2026-12-26T01:54:15.345788",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 7840000000.0,
+      "2026-01-31 00:00:00": 7947000000.0,
+      "2026-04-30 00:00:00": 7723000000.0,
+      "2026-07-31 00:00:00": 7642000000.0,
+      "2026-10-31 00:00:00": 7777000000.0
+    },
+    "revenue_qoq_change": 1.7665532583093433,
+    "revenue_yoy_change": -0.8035714285714285,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": -0.06,
+      "2026-01-31 00:00:00": 0.31,
+      "2026-04-30 00:00:00": 0.52,
+      "2026-07-31 00:00:00": 0.57,
+      "2026-10-31 00:00:00": 0.82
+    },
+    "eps_qoq_change": 43.85964912280702,
+    "eps_yoy_change": 1466.6666666666665,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 2095000000.0,
@@ -11,6 +34,7 @@
       "2026-07-31 00:00:00": 1946000000.0
     },
     "inventory_qoq_change": -2.41,
+    "inventory_to_sales_ratio": 0.25,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 48.148148148148145,
     "free_cash_flow_yoy_change": -6.976744186046512,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 1.0286742960010287,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 44000000.0,
@@ -80,9 +104,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:19.154895",
-  "extended_fetched_at": "2026-12-17T02:18:19.154895"
+  "fetched_at": "2026-12-26T01:54:15.384354",
+  "extended_fetched_at": "2026-12-26T01:54:15.384354"
 }

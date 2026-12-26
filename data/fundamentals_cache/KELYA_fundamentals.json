@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "KELYA",
-    "fetch_date": "2026-12-17T02:07:19.527570",
+    "fetch_date": "2026-12-26T01:43:11.222183",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 935000000.0,
+      "2025-12-31 00:00:00": 1049200000.0,
+      "2026-03-31 00:00:00": 1040700000.0,
+      "2026-06-30 00:00:00": 1038200000.0,
+      "2026-09-30 00:00:00": 927200000.0
+    },
+    "revenue_qoq_change": -10.69158158350992,
+    "revenue_yoy_change": -0.8342245989304813,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -4.26,
+      "2025-12-31 00:00:00": -3.69,
+      "2026-03-31 00:00:00": -0.17,
+      "2026-06-30 00:00:00": 0.31,
+      "2026-09-30 00:00:00": -0.05
+    },
+    "eps_qoq_change": -116.1290322580645,
+    "eps_yoy_change": 98.82629107981221,
+    "gross_margin": 20.97,
+    "margin_change": 0.55,
+    "operating_margin": 0.09,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -217.81970649895177,
     "free_cash_flow_yoy_change": -103.6231884057971,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -6.061259706643658,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:19.565790",
-  "extended_fetched_at": "2026-12-17T02:07:19.565790"
+  "fetched_at": "2026-12-26T01:43:11.262127",
+  "extended_fetched_at": "2026-12-26T01:43:11.262127"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "SHAK",
-    "fetch_date": "2026-12-17T02:15:20.815671",
+    "fetch_date": "2026-12-26T01:51:16.944240",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 367411000.0,
+      "2025-12-31 00:00:00": 400531000.0,
+      "2026-03-31 00:00:00": 366737000.0,
+      "2026-06-30 00:00:00": 417618000.0,
+      "2026-09-30 00:00:00": 423273000.0
+    },
+    "revenue_qoq_change": 1.3541082999296008,
+    "revenue_yoy_change": 15.204226329641738,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.3,
+      "2025-12-31 00:00:00": 0.28,
+      "2026-03-31 00:00:00": -0.01,
+      "2026-06-30 00:00:00": 0.37,
+      "2026-09-30 00:00:00": 0.39
+    },
+    "eps_qoq_change": 5.405405405405411,
+    "eps_yoy_change": 30.00000000000001,
+    "gross_margin": 48.24,
+    "margin_change": 0.32,
+    "operating_margin": 6.87,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 6311000.0,
       "2025-12-31 00:00:00": 7182000.0,
@@ -10,6 +31,7 @@
       "2026-09-30 00:00:00": 7562000.0
     },
     "inventory_qoq_change": 2.76,
+    "inventory_to_sales_ratio": 0.018,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 1875.2717391304348,
     "free_cash_flow_yoy_change": -44.962089300758215,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 3.0868966364497616,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 357757000.0,
       "2025-12-31 00:00:00": 360123000.0,
@@ -83,6 +105,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:20.846564",
-  "extended_fetched_at": "2026-12-17T02:15:20.846564"
+  "fetched_at": "2026-12-26T01:51:16.976828",
+  "extended_fetched_at": "2026-12-26T01:51:16.976828"
 }

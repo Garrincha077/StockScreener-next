@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "PAG",
-    "fetch_date": "2026-12-17T02:12:09.446239",
+    "fetch_date": "2026-12-26T01:48:06.071779",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 8053000000.0,
+      "2025-12-31 00:00:00": 7769200000.0,
+      "2026-03-31 00:00:00": 7863600000.0,
+      "2026-06-30 00:00:00": 8512700000.0,
+      "2026-09-30 00:00:00": 8415600000.0
+    },
+    "revenue_qoq_change": -1.1406486778577891,
+    "revenue_yoy_change": 4.502669812492239,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3.41,
+      "2025-12-31 00:00:00": 2.83,
+      "2026-03-31 00:00:00": 3.56,
+      "2026-06-30 00:00:00": 3.96,
+      "2026-09-30 00:00:00": 3.36
+    },
+    "eps_qoq_change": -15.151515151515154,
+    "eps_yoy_change": -1.4662756598240547,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": 4849600000.0,
       "2025-09-30 00:00:00": 4705100000.0,
@@ -10,6 +35,7 @@
       "2026-06-30 00:00:00": 5109700000.0
     },
     "inventory_qoq_change": 4.46,
+    "inventory_to_sales_ratio": 0.607,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -13.517060367454068,
     "free_cash_flow_yoy_change": -3.301540719002201,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 1.5661390750510957,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 155300000.0,
       "2025-09-30 00:00:00": 80300000.0,
@@ -80,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:09.482668",
-  "extended_fetched_at": "2026-12-17T02:12:09.482668"
+  "fetched_at": "2026-12-26T01:48:06.109491",
+  "extended_fetched_at": "2026-12-26T01:48:06.109491"
 }

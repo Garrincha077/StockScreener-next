@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "DKS",
-    "fetch_date": "2026-12-17T02:01:28.707815",
+    "fetch_date": "2026-12-26T01:37:28.045782",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 4167773000.0,
+      "2026-01-31 00:00:00": 6226054000.0,
+      "2026-04-30 00:00:00": 5164504000.0,
+      "2026-07-31 00:00:00": 5586815000.0,
+      "2026-10-31 00:00:00": 5133468000.0
+    },
+    "revenue_qoq_change": -8.114587649671593,
+    "revenue_yoy_change": 23.170527761468776,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.86,
+      "2026-01-31 00:00:00": 1.31,
+      "2026-04-30 00:00:00": 3.54,
+      "2026-07-31 00:00:00": 3.5,
+      "2026-10-31 00:00:00": 1.87
+    },
+    "eps_qoq_change": -46.57142857142857,
+    "eps_yoy_change": 117.4418604651163,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 3403914000.0,
@@ -11,6 +34,7 @@
       "2026-07-31 00:00:00": 5565341000.0
     },
     "inventory_qoq_change": 2.69,
+    "inventory_to_sales_ratio": 1.084,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 257.94341481947595,
     "free_cash_flow_yoy_change": -55.094111610699294,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.591445003650554,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1231022000.0,
@@ -80,9 +104,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:28.743389",
-  "extended_fetched_at": "2026-12-17T02:01:28.743389"
+  "fetched_at": "2026-12-26T01:37:28.082910",
+  "extended_fetched_at": "2026-12-26T01:37:28.082910"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SLG",
-    "fetch_date": "2026-12-17T02:15:38.231742",
+    "fetch_date": "2026-12-26T01:51:34.628646",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 244817000.0,
+      "2025-12-31 00:00:00": 276467000.0,
+      "2026-03-31 00:00:00": 253080000.0,
+      "2026-06-30 00:00:00": 264001000.0,
+      "2026-09-30 00:00:00": 273025000.0
+    },
+    "revenue_qoq_change": 3.41816887057246,
+    "revenue_yoy_change": 11.522075672849516,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.34,
+      "2025-12-31 00:00:00": -1.49,
+      "2026-03-31 00:00:00": -1.2,
+      "2026-06-30 00:00:00": -0.38,
+      "2026-09-30 00:00:00": 1.01
+    },
+    "eps_qoq_change": 365.7894736842106,
+    "eps_yoy_change": 197.05882352941174,
+    "gross_margin": 39.19,
+    "margin_change": -3.59,
+    "operating_margin": 7.37,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +52,7 @@
     },
     "free_cash_flow_qoq_change": -105.40144492911669,
     "free_cash_flow_yoy_change": 29.846562407789907,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -1.7415987546927938,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -72,6 +97,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:38.272369",
-  "extended_fetched_at": "2026-12-17T02:15:38.272369"
+  "fetched_at": "2026-12-26T01:51:34.670787",
+  "extended_fetched_at": "2026-12-26T01:51:34.670787"
 }

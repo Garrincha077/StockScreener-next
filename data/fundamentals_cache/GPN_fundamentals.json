@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GPN",
-    "fetch_date": "2026-12-17T02:04:45.630311",
+    "fetch_date": "2026-12-26T01:40:41.186332",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2019509000.0,
+      "2025-12-31 00:00:00": 1896764000.0,
+      "2026-03-31 00:00:00": 2969682000.0,
+      "2026-06-30 00:00:00": 3320791000.0,
+      "2026-09-30 00:00:00": 3306284000.0
+    },
+    "revenue_qoq_change": -0.43685374960363355,
+    "revenue_yoy_change": 63.71722037386315,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.64,
+      "2025-12-31 00:00:00": 0.92,
+      "2026-03-31 00:00:00": -6.59,
+      "2026-06-30 00:00:00": 0.05,
+      "2026-09-30 00:00:00": 1.06
+    },
+    "eps_qoq_change": 2020.0,
+    "eps_yoy_change": -59.84848484848485,
+    "gross_margin": 60.78,
+    "margin_change": -0.26,
+    "operating_margin": 7.45,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -192.00641753814804,
     "free_cash_flow_yoy_change": -165.58884128484178,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -11.881193509087543,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 2603047000.0,
@@ -78,6 +103,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:45.671194",
-  "extended_fetched_at": "2026-12-17T02:04:45.671194"
+  "fetched_at": "2026-12-26T01:40:41.229948",
+  "extended_fetched_at": "2026-12-26T01:40:41.229948"
 }

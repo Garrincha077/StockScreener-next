@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "USAC",
-    "fetch_date": "2026-12-17T02:18:25.925981",
+    "fetch_date": "2026-12-26T01:54:22.222358",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 250256000.0,
+      "2025-12-31 00:00:00": 252484000.0,
+      "2026-03-31 00:00:00": 331275000.0,
+      "2026-06-30 00:00:00": 342146000.0,
+      "2026-09-30 00:00:00": 357191000.0
+    },
+    "revenue_qoq_change": 4.397245620290753,
+    "revenue_yoy_change": 42.73024422990858,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.26,
+      "2025-12-31 00:00:00": 0.22,
+      "2026-03-31 00:00:00": 0.27,
+      "2026-06-30 00:00:00": 0.31,
+      "2026-09-30 00:00:00": 0.33
+    },
+    "eps_qoq_change": 6.451612903225811,
+    "eps_yoy_change": 26.923076923076927,
+    "gross_margin": 37.26,
+    "margin_change": -0.23,
+    "operating_margin": 28.6,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 156819000.0
     },
     "inventory_qoq_change": -1.62,
+    "inventory_to_sales_ratio": 0.439,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -86.87704267223074,
     "free_cash_flow_yoy_change": -72.6063829787234,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 3.979383579093538,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:25.963372",
-  "extended_fetched_at": "2026-12-17T02:18:25.963372"
+  "fetched_at": "2026-12-26T01:54:22.261962",
+  "extended_fetched_at": "2026-12-26T01:54:22.261962"
 }

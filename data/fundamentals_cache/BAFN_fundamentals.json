@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "BAFN",
-    "fetch_date": "2026-12-17T01:57:05.690891",
+    "fetch_date": "2026-12-26T01:33:06.654743",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -3.603864,
+      "2025-12-31 00:00:00": -0.527955,
+      "2026-03-31 00:00:00": -1.178333,
+      "2026-06-30 00:00:00": -6.15947,
+      "2026-09-30 00:00:00": -0.04
+    },
+    "eps_qoq_change": 99.35059347638676,
+    "eps_yoy_change": 98.89008020280454,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:05.727222",
-  "extended_fetched_at": "2026-12-17T01:57:05.727222"
+  "fetched_at": "2026-12-26T01:33:06.692977",
+  "extended_fetched_at": "2026-12-26T01:33:06.692977"
 }

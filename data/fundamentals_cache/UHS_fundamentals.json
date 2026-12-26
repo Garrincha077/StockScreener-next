@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "UHS",
-    "fetch_date": "2026-12-17T02:18:11.499716",
+    "fetch_date": "2026-12-26T01:54:07.585934",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4495245000.0,
+      "2025-12-31 00:00:00": 4486048000.0,
+      "2026-03-31 00:00:00": 4495182000.0,
+      "2026-06-30 00:00:00": 4638012000.0,
+      "2026-09-30 00:00:00": 4733352000.0
+    },
+    "revenue_qoq_change": 2.0556221070579377,
+    "revenue_yoy_change": 5.296863685961499,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 5.86,
+      "2025-12-31 00:00:00": 7.06,
+      "2026-03-31 00:00:00": 5.65,
+      "2026-06-30 00:00:00": 5.98,
+      "2026-09-30 00:00:00": 5.22
+    },
+    "eps_qoq_change": -12.70903010033446,
+    "eps_yoy_change": -10.92150170648465,
+    "gross_margin": 90.99,
+    "margin_change": 0.12,
+    "operating_margin": 9.6,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 226655000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 235557000.0
     },
     "inventory_qoq_change": 0.62,
+    "inventory_to_sales_ratio": 0.05,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +65,7 @@
     },
     "free_cash_flow_qoq_change": 97.81522354138238,
     "free_cash_flow_yoy_change": 212.5557809330629,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 8.789606181834776,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 112895000.0,
@@ -81,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:11.535306",
-  "extended_fetched_at": "2026-12-17T02:18:11.535306"
+  "fetched_at": "2026-12-26T01:54:07.623660",
+  "extended_fetched_at": "2026-12-26T01:54:07.623660"
 }

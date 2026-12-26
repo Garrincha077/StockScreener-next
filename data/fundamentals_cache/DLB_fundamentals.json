@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "DLB",
-    "fetch_date": "2026-12-17T02:01:29.520126",
+    "fetch_date": "2026-12-26T01:37:28.715612",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 307024000.0,
+      "2025-12-31 00:00:00": 346706000.0,
+      "2026-03-31 00:00:00": 395630000.0,
+      "2026-06-30 00:00:00": 304995000.0,
+      "2026-09-30 00:00:00": 373536000.0
+    },
+    "revenue_qoq_change": 22.472827423400386,
+    "revenue_yoy_change": 21.663453019959352,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.51,
+      "2025-12-31 00:00:00": 0.55,
+      "2026-03-31 00:00:00": 0.99,
+      "2026-06-30 00:00:00": 0.3,
+      "2026-09-30 00:00:00": 0.86
+    },
+    "eps_qoq_change": 186.66666666666669,
+    "eps_yoy_change": 68.62745098039214,
+    "gross_margin": 84.41,
+    "margin_change": -2.37,
+    "operating_margin": 25.15,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 30424000.0,
       "2025-12-31 00:00:00": 31264000.0,
@@ -10,6 +31,7 @@
       "2026-09-30 00:00:00": 28454000.0
     },
     "inventory_qoq_change": -7.52,
+    "inventory_to_sales_ratio": 0.076,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -62.60064603070339,
     "free_cash_flow_yoy_change": -45.315563300790146,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 14.785188040777864,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 702596000.0,
       "2025-12-31 00:00:00": 644584000.0,
@@ -83,6 +105,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:29.553583",
-  "extended_fetched_at": "2026-12-17T02:01:29.553583"
+  "fetched_at": "2026-12-26T01:37:28.750503",
+  "extended_fetched_at": "2026-12-26T01:37:28.750503"
 }

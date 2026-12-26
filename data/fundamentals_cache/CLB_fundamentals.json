@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CLB",
-    "fetch_date": "2026-12-17T01:59:26.172544",
+    "fetch_date": "2026-12-26T01:35:29.254795",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 134521000.0,
+      "2025-12-31 00:00:00": 138255000.0,
+      "2026-03-31 00:00:00": 121797000.0,
+      "2026-06-30 00:00:00": 124609000.0,
+      "2026-09-30 00:00:00": 132077000.0
+    },
+    "revenue_qoq_change": 5.993146562447335,
+    "revenue_yoy_change": -1.8168167051984447,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.3,
+      "2025-12-31 00:00:00": 0.15,
+      "2026-03-31 00:00:00": -0.02,
+      "2026-06-30 00:00:00": 0.13,
+      "2026-09-30 00:00:00": 0.12
+    },
+    "eps_qoq_change": -7.692307692307699,
+    "eps_yoy_change": -60.0,
+    "gross_margin": 17.61,
+    "margin_change": 2.03,
+    "operating_margin": 9.08,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 60699000.0
     },
     "inventory_qoq_change": 4.72,
+    "inventory_to_sales_ratio": 0.46,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -38.412542871141596,
     "free_cash_flow_yoy_change": -77.02010968921388,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 0.9517175586968207,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:26.214765",
-  "extended_fetched_at": "2026-12-17T01:59:26.214765"
+  "fetched_at": "2026-12-26T01:35:29.300159",
+  "extended_fetched_at": "2026-12-26T01:35:29.300159"
 }

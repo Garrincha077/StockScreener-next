@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "MRK",
-    "fetch_date": "2026-12-17T02:09:53.110905",
+    "fetch_date": "2026-12-26T01:45:47.563861",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 17276000000.0,
+      "2025-12-31 00:00:00": 16400000000.0,
+      "2026-03-31 00:00:00": 16286000000.0,
+      "2026-06-30 00:00:00": 16607000000.0,
+      "2026-09-30 00:00:00": 18085000000.0
+    },
+    "revenue_qoq_change": 8.899861504184981,
+    "revenue_yoy_change": 4.682796943736976,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.32,
+      "2025-12-31 00:00:00": 1.19,
+      "2026-03-31 00:00:00": -1.72,
+      "2026-06-30 00:00:00": -0.54,
+      "2026-09-30 00:00:00": 2.04
+    },
+    "eps_qoq_change": 477.77777777777777,
+    "eps_yoy_change": -12.068965517241372,
+    "gross_margin": 72.95,
+    "margin_change": -0.59,
+    "operating_margin": 31.9,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 6164000000.0
     },
     "inventory_qoq_change": -0.69,
+    "inventory_to_sales_ratio": 0.341,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 23.252177797632342,
     "free_cash_flow_yoy_change": -19.26847110460863,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 30.51147359690351,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:53.146065",
-  "extended_fetched_at": "2026-12-17T02:09:53.146065"
+  "fetched_at": "2026-12-26T01:45:47.600863",
+  "extended_fetched_at": "2026-12-26T01:45:47.600863"
 }

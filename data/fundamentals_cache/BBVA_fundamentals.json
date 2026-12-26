@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "BBVA",
-    "fetch_date": "2026-12-17T01:57:17.696235",
+    "fetch_date": "2026-12-26T01:33:18.775947",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.42,
+      "2025-12-31 00:00:00": 0.43,
+      "2026-03-31 00:00:00": 0.508217,
+      "2026-06-30 00:00:00": 0.53,
+      "2026-09-30 00:00:00": 0.52
+    },
+    "eps_qoq_change": -1.8867924528301903,
+    "eps_yoy_change": 23.80952380952382,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -69,6 +79,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:17.730360",
-  "extended_fetched_at": "2026-12-17T01:57:17.730360"
+  "fetched_at": "2026-12-26T01:33:18.811250",
+  "extended_fetched_at": "2026-12-26T01:33:18.811250"
 }

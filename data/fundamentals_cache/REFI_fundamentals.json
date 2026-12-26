@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "REFI",
-    "fetch_date": "2026-12-17T02:13:59.307412",
+    "fetch_date": "2026-12-26T01:49:54.783010",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 13685274.0,
+      "2025-12-31 00:00:00": 14238204.0,
+      "2026-03-31 00:00:00": 13124086.0,
+      "2026-06-30 00:00:00": 12834645.0,
+      "2026-09-30 00:00:00": 12469833.0
+    },
+    "revenue_qoq_change": -2.8424003936221065,
+    "revenue_yoy_change": -8.88137862639798,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.42,
+      "2025-12-31 00:00:00": 0.38,
+      "2026-03-31 00:00:00": 0.23,
+      "2026-06-30 00:00:00": 0.34,
+      "2026-09-30 00:00:00": 0.25
+    },
+    "eps_qoq_change": -26.470588235294123,
+    "eps_yoy_change": -40.476190476190474,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": -21.80991770400786,
     "free_cash_flow_yoy_change": -13.497381853545065,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 56.78019104185277,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 28920537.0,
@@ -69,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:59.332386",
-  "extended_fetched_at": "2026-12-17T02:13:59.332386"
+  "fetched_at": "2026-12-26T01:49:54.809469",
+  "extended_fetched_at": "2026-12-26T01:49:54.809469"
 }

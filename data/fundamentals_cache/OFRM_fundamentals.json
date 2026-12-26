@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OFRM",
-    "fetch_date": "2026-12-17T02:11:27.998038",
+    "fetch_date": "2026-12-26T01:47:24.761619",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 66036000.0,
+      "2025-12-31 00:00:00": 64025000.0,
+      "2026-03-31 00:00:00": 72720000.0,
+      "2026-06-30 00:00:00": 85392000.0,
+      "2026-09-30 00:00:00": 89067000.0
+    },
+    "revenue_qoq_change": 4.303681843732434,
+    "revenue_yoy_change": 34.876431037615845,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.353696,
+      "2025-12-31 00:00:00": 0.147938,
+      "2026-03-31 00:00:00": -0.59,
+      "2026-06-30 00:00:00": -0.12,
+      "2026-09-30 00:00:00": -0.09
+    },
+    "eps_qoq_change": 25.0,
+    "eps_yoy_change": 74.55441961458429,
+    "gross_margin": 36.1,
+    "margin_change": 0.21,
+    "operating_margin": -5.23,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 41500000.0,
       "2025-12-31 00:00:00": 46981000.0,
@@ -10,6 +35,7 @@
       "2026-09-30 00:00:00": 45591000.0
     },
     "inventory_qoq_change": -12.13,
+    "inventory_to_sales_ratio": 0.512,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": 304.0639573617588,
     "free_cash_flow_yoy_change": 261.67854315122725,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.75593654215366,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 7412000.0,
       "2025-12-31 00:00:00": 10860000.0,
@@ -80,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:28.029712",
-  "extended_fetched_at": "2026-12-17T02:11:28.029712"
+  "fetched_at": "2026-12-26T01:47:24.795012",
+  "extended_fetched_at": "2026-12-26T01:47:24.795012"
 }

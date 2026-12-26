@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CALY",
-    "fetch_date": "2026-12-17T01:58:34.516368",
+    "fetch_date": "2026-12-26T01:34:36.626723",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 462600000.0,
+      "2025-12-31 00:00:00": 367500000.0,
+      "2026-03-31 00:00:00": 687500000.0,
+      "2026-06-30 00:00:00": 612200000.0,
+      "2026-09-30 00:00:00": 436900000.0
+    },
+    "revenue_qoq_change": -28.634433191767393,
+    "revenue_yoy_change": -5.555555555555555,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.08,
+      "2025-12-31 00:00:00": -0.36,
+      "2026-03-31 00:00:00": 0.47,
+      "2026-06-30 00:00:00": 0.4,
+      "2026-09-30 00:00:00": 0.25
+    },
+    "eps_qoq_change": -37.50000000000001,
+    "eps_yoy_change": 412.5,
+    "gross_margin": 51.89,
+    "margin_change": 1.79,
+    "operating_margin": 10.23,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 536200000.0
     },
     "inventory_qoq_change": 3.47,
+    "inventory_to_sales_ratio": 1.227,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -24.06551868962621,
     "free_cash_flow_yoy_change": -18.4115523465704,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 41.38246738384069,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:34.562011",
-  "extended_fetched_at": "2026-12-17T01:58:34.562011"
+  "fetched_at": "2026-12-26T01:34:36.674648",
+  "extended_fetched_at": "2026-12-26T01:34:36.674648"
 }

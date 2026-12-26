@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "BRX",
-    "fetch_date": "2026-12-17T01:58:11.609489",
+    "fetch_date": "2026-12-26T01:34:12.632586",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 340843000.0,
+      "2025-12-31 00:00:00": 353750000.0,
+      "2026-03-31 00:00:00": 354819000.0,
+      "2026-06-30 00:00:00": 354199000.0,
+      "2026-09-30 00:00:00": 359598000.0
+    },
+    "revenue_qoq_change": 1.5242843712150516,
+    "revenue_yoy_change": 5.502533424479893,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.31,
+      "2025-12-31 00:00:00": 0.44,
+      "2026-03-31 00:00:00": 0.41,
+      "2026-06-30 00:00:00": 0.24,
+      "2026-09-30 00:00:00": 0.28
+    },
+    "eps_qoq_change": 16.666666666666682,
+    "eps_yoy_change": -9.677419354838701,
+    "gross_margin": 75.75,
+    "margin_change": 0.74,
+    "operating_margin": 38.56,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -25,7 +48,7 @@
     },
     "free_cash_flow_qoq_change": -15.995993636952807,
     "free_cash_flow_yoy_change": 1.6812565743728716,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 47.5797974404752,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -70,6 +93,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:11.643314",
-  "extended_fetched_at": "2026-12-17T01:58:11.643314"
+  "fetched_at": "2026-12-26T01:34:12.668370",
+  "extended_fetched_at": "2026-12-26T01:34:12.668370"
 }

@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "TFIN",
-    "fetch_date": "2026-12-17T02:17:01.442898",
+    "fetch_date": "2026-12-26T01:52:57.947174",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.04,
+      "2025-12-31 00:00:00": 0.77,
+      "2026-03-31 00:00:00": 0.23,
+      "2026-06-30 00:00:00": 0.44,
+      "2026-09-30 00:00:00": 0.52
+    },
+    "eps_qoq_change": 18.181818181818183,
+    "eps_yoy_change": 1200.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -78,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:01.477409",
-  "extended_fetched_at": "2026-12-17T02:17:01.477409"
+  "fetched_at": "2026-12-26T01:52:57.982737",
+  "extended_fetched_at": "2026-12-26T01:52:57.982737"
 }

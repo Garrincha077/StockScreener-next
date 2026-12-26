@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "RYZ",
-    "fetch_date": "2026-12-17T02:14:45.730457",
+    "fetch_date": "2026-12-26T01:50:42.837038",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1161500000.0,
+      "2025-12-31 00:00:00": 1104800000.0,
+      "2026-03-31 00:00:00": 1566500000.0,
+      "2026-06-30 00:00:00": 2006200000.0,
+      "2026-09-30 00:00:00": 2177800000.0
+    },
+    "revenue_qoq_change": 8.553484198983153,
+    "revenue_yoy_change": 87.49892380542403,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.46,
+      "2025-12-31 00:00:00": -1.18,
+      "2026-03-31 00:00:00": 0.1,
+      "2026-06-30 00:00:00": 0.3,
+      "2026-09-30 00:00:00": 0.61
+    },
+    "eps_qoq_change": 103.33333333333334,
+    "eps_yoy_change": 232.60869565217394,
+    "gross_margin": 17.16,
+    "margin_change": -0.55,
+    "operating_margin": 2.19,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 1302600000.0
     },
     "inventory_qoq_change": 9.12,
+    "inventory_to_sales_ratio": 0.598,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -874.5098039215685,
     "free_cash_flow_yoy_change": -431.93277310924367,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -1.8137570024795664,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:45.769730",
-  "extended_fetched_at": "2026-12-17T02:14:45.769730"
+  "fetched_at": "2026-12-26T01:50:42.878064",
+  "extended_fetched_at": "2026-12-26T01:50:42.878064"
 }

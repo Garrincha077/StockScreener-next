@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "AFG",
-    "fetch_date": "2026-12-17T01:55:17.241162",
+    "fetch_date": "2026-12-26T01:31:20.672636",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 2331000000.0,
+      "2025-12-31 00:00:00": 2063000000.0,
+      "2026-03-31 00:00:00": 1854000000.0,
+      "2026-06-30 00:00:00": 2030000000.0,
+      "2026-09-30 00:00:00": 2583000000.0
+    },
+    "revenue_qoq_change": 27.241379310344826,
+    "revenue_yoy_change": 10.81081081081081,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.58,
+      "2025-12-31 00:00:00": 3.58,
+      "2026-03-31 00:00:00": 2.29,
+      "2026-06-30 00:00:00": 2.99,
+      "2026-09-30 00:00:00": 3.4
+    },
+    "eps_qoq_change": 13.712374581939788,
+    "eps_yoy_change": 31.782945736434105,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": 340.2173913043478,
     "free_cash_flow_yoy_change": 87.5,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.6794425087108,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -72,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:17.268718",
-  "extended_fetched_at": "2026-12-17T01:55:17.268718"
+  "fetched_at": "2026-12-26T01:31:20.701358",
+  "extended_fetched_at": "2026-12-26T01:31:20.701358"
 }

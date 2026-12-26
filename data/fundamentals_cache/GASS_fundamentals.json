@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GASS",
-    "fetch_date": "2026-12-17T02:04:03.401646",
+    "fetch_date": "2026-12-26T01:40:00.018779",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 44529746.0,
+      "2025-12-31 00:00:00": 39371480.0,
+      "2026-03-31 00:00:00": 42843440.0,
+      "2026-06-30 00:00:00": 42908853.0,
+      "2026-09-30 00:00:00": 40236782.0
+    },
+    "revenue_qoq_change": -6.227318637484903,
+    "revenue_yoy_change": -9.64066581471181,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.36,
+      "2025-12-31 00:00:00": 0.34,
+      "2026-03-31 00:00:00": 0.43,
+      "2026-06-30 00:00:00": 0.46,
+      "2026-09-30 00:00:00": 0.65
+    },
+    "eps_qoq_change": 41.30434782608695,
+    "eps_yoy_change": 80.55555555555557,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 3427988.0,
@@ -11,6 +36,7 @@
       "2026-06-30 00:00:00": 3404844.0
     },
     "inventory_qoq_change": 25.98,
+    "inventory_to_sales_ratio": 0.085,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -34,7 +60,7 @@
     },
     "free_cash_flow_qoq_change": 20.53818438587836,
     "free_cash_flow_yoy_change": -16.237892150082935,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 53.914082890624805,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 86253860.0,
@@ -72,9 +98,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:03.439440",
-  "extended_fetched_at": "2026-12-17T02:04:03.439440"
+  "fetched_at": "2026-12-26T01:40:00.058611",
+  "extended_fetched_at": "2026-12-26T01:40:00.058611"
 }

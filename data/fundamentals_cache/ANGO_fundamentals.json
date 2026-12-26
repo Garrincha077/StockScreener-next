@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "ANGO",
-    "fetch_date": "2026-12-17T01:56:07.890667",
+    "fetch_date": "2026-12-26T01:32:10.164212",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 75711000.0,
+      "2025-11-30 00:00:00": 79433000.0,
+      "2026-02-28 00:00:00": 78423000.0,
+      "2026-05-31 00:00:00": 86607000.0,
+      "2026-08-31 00:00:00": 80915000.0
+    },
+    "revenue_qoq_change": -6.572217026337363,
+    "revenue_yoy_change": 6.873505831385135,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": -0.26,
+      "2025-11-30 00:00:00": -0.15,
+      "2026-02-28 00:00:00": -0.19,
+      "2026-05-31 00:00:00": -0.27,
+      "2026-08-31 00:00:00": -0.17
+    },
+    "eps_qoq_change": 37.03703703703704,
+    "eps_yoy_change": 34.61538461538461,
+    "gross_margin": 59.37,
+    "margin_change": 5.36,
+    "operating_margin": -6.33,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 62255000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 54953000.0
     },
     "inventory_qoq_change": 4.8,
+    "inventory_to_sales_ratio": 0.679,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -192.1943776043195,
     "free_cash_flow_yoy_change": 5.623310303394413,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -19.414200086510537,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 38762000.0,
@@ -72,6 +96,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:07.929455",
-  "extended_fetched_at": "2026-12-17T01:56:07.929455"
+  "fetched_at": "2026-12-26T01:32:10.204830",
+  "extended_fetched_at": "2026-12-26T01:32:10.204830"
 }

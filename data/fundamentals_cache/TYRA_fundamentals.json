@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "TYRA",
-    "fetch_date": "2026-12-17T02:18:04.676336",
+    "fetch_date": "2026-12-26T01:54:00.802007",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.5,
+      "2025-12-31 00:00:00": -0.57,
+      "2026-03-31 00:00:00": -0.64,
+      "2026-06-30 00:00:00": -0.69,
+      "2026-09-30 00:00:00": -0.74
+    },
+    "eps_qoq_change": -7.24637681159421,
+    "eps_yoy_change": -48.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:04.703112",
-  "extended_fetched_at": "2026-12-17T02:18:04.703112"
+  "fetched_at": "2026-12-26T01:54:00.830186",
+  "extended_fetched_at": "2026-12-26T01:54:00.830186"
 }

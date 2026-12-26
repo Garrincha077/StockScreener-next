@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "PBT",
-    "fetch_date": "2026-12-17T02:12:20.155009",
+    "fetch_date": "2026-12-26T01:48:17.174952",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2026-03-31 00:00:00": NaN,
+      "2026-06-30 00:00:00": NaN,
+      "2026-09-30 00:00:00": 0.0
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2026-03-31 00:00:00": 0.324946,
+      "2026-06-30 00:00:00": 0.316534,
+      "2026-09-30 00:00:00": -0.006108
+    },
+    "eps_qoq_change": -101.92965052727354,
+    "eps_yoy_change": null,
+    "gross_margin": 0,
+    "margin_change": NaN,
+    "operating_margin": 0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -51,9 +72,10 @@
       "2025-03-31",
       "2025-06-30",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:20.176392",
-  "extended_fetched_at": "2026-12-17T02:12:20.176392"
+  "fetched_at": "2026-12-26T01:48:17.197884",
+  "extended_fetched_at": "2026-12-26T01:48:17.197884"
 }

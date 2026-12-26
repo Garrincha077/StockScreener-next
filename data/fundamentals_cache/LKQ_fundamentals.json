@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "LKQ",
-    "fetch_date": "2026-12-17T02:08:20.601558",
+    "fetch_date": "2026-12-26T01:44:13.071624",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3499000000.0,
+      "2025-12-31 00:00:00": 3312000000.0,
+      "2026-03-31 00:00:00": 3469000000.0,
+      "2026-06-30 00:00:00": 3408000000.0,
+      "2026-09-30 00:00:00": 3319000000.0
+    },
+    "revenue_qoq_change": -2.61150234741784,
+    "revenue_yoy_change": -5.144326950557302,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.7,
+      "2025-12-31 00:00:00": 0.26,
+      "2026-03-31 00:00:00": 0.31,
+      "2026-06-30 00:00:00": 0.53,
+      "2026-09-30 00:00:00": -0.1
+    },
+    "eps_qoq_change": -118.86792452830188,
+    "eps_yoy_change": -114.28571428571428,
+    "gross_margin": 37.24,
+    "margin_change": -1.52,
+    "operating_margin": 5.66,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 3262000000.0
     },
     "inventory_qoq_change": -0.67,
+    "inventory_to_sales_ratio": 0.983,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 520.0,
     "free_cash_flow_yoy_change": -3.875968992248062,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.20819523952998,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:20.641710",
-  "extended_fetched_at": "2026-12-17T02:08:20.641710"
+  "fetched_at": "2026-12-26T01:44:13.113621",
+  "extended_fetched_at": "2026-12-26T01:44:13.113621"
 }

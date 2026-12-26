@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "NFG",
-    "fetch_date": "2026-12-17T02:10:34.865394",
+    "fetch_date": "2026-12-26T01:46:30.921579",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": 531830000.0,
+      "2025-09-30 00:00:00": 466279000.0,
+      "2025-12-31 00:00:00": 651507000.0,
+      "2026-03-31 00:00:00": 858373000.0,
+      "2026-06-30 00:00:00": 537497000.0,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": 1.64,
+      "2025-09-30 00:00:00": 1.18,
+      "2025-12-31 00:00:00": 1.98,
+      "2026-03-31 00:00:00": 2.59,
+      "2026-06-30 00:00:00": 1.45,
+      "2026-09-30 00:00:00": NaN
+    },
+    "eps_qoq_change": null,
+    "eps_yoy_change": null,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 103698000.0
     },
     "inventory_qoq_change": 56.63,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -179.969011242433,
     "free_cash_flow_yoy_change": -85.89437534028563,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -16.51581311151504,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +112,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:34.901752",
-  "extended_fetched_at": "2026-12-17T02:10:34.901752"
+  "fetched_at": "2026-12-26T01:46:30.960182",
+  "extended_fetched_at": "2026-12-26T01:46:30.960182"
 }

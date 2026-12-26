@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "BCE",
-    "fetch_date": "2026-12-17T01:57:23.833039",
+    "fetch_date": "2026-12-26T01:33:24.977532",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 6049000000.0,
+      "2025-12-31 00:00:00": 6404000000.0,
+      "2026-03-31 00:00:00": 6168000000.0,
+      "2026-06-30 00:00:00": 6176000000.0,
+      "2026-09-30 00:00:00": 6182000000.0
+    },
+    "revenue_qoq_change": 0.09715025906735751,
+    "revenue_yoy_change": 2.198710530666226,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4.84,
+      "2025-12-31 00:00:00": 0.64,
+      "2026-03-31 00:00:00": 0.66,
+      "2026-06-30 00:00:00": 0.6,
+      "2026-09-30 00:00:00": 0.67
+    },
+    "eps_qoq_change": 11.666666666666679,
+    "eps_yoy_change": -86.15702479338843,
+    "gross_margin": 70.17,
+    "margin_change": 0.84,
+    "operating_margin": 23.29,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 368000000.0
     },
     "inventory_qoq_change": -18.04,
+    "inventory_to_sales_ratio": 0.06,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -20.609981515711645,
     "free_cash_flow_yoy_change": -15.784313725490195,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.895179553542542,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:23.880518",
-  "extended_fetched_at": "2026-12-17T01:57:23.880518"
+  "fetched_at": "2026-12-26T01:33:25.027357",
+  "extended_fetched_at": "2026-12-26T01:33:25.027357"
 }

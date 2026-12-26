@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "SCII",
-    "fetch_date": "2026-12-17T01:54:34.147915",
+    "fetch_date": "2026-12-26T01:51:01.723079",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.001491,
+      "2025-12-31 00:00:00": NaN,
+      "2026-03-31 00:00:00": 0.06,
+      "2026-06-30 00:00:00": 0.04,
+      "2026-09-30 00:00:00": 0.06
+    },
+    "eps_qoq_change": 49.999999999999986,
+    "eps_yoy_change": 4124.144869215292,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,6 +70,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:54:34.148053",
-  "extended_fetched_at": "2026-12-17T02:15:04.881385"
+  "fetched_at": "2026-12-26T01:51:01.744171",
+  "extended_fetched_at": "2026-12-26T01:51:01.744171"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TNK",
-    "fetch_date": "2026-12-17T02:17:25.809890",
+    "fetch_date": "2026-12-26T01:53:21.398252",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 229023000.0,
+      "2025-12-31 00:00:00": 258269000.0,
+      "2026-03-31 00:00:00": 286094000.0,
+      "2026-06-30 00:00:00": 379508000.0,
+      "2026-09-30 00:00:00": 369246000.0
+    },
+    "revenue_qoq_change": -2.7040273195821958,
+    "revenue_yoy_change": 61.22660169502626,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.64,
+      "2025-12-31 00:00:00": 3.46,
+      "2026-03-31 00:00:00": 4.4,
+      "2026-06-30 00:00:00": 6.47,
+      "2026-09-30 00:00:00": 5.58
+    },
+    "eps_qoq_change": -13.755795981452856,
+    "eps_yoy_change": 111.36363636363636,
+    "gross_margin": 49.03,
+    "margin_change": -4.97,
+    "operating_margin": 45.37,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 44174000.0
     },
     "inventory_qoq_change": 16.9,
+    "inventory_to_sales_ratio": 0.12,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -61.92735091837237,
     "free_cash_flow_yoy_change": 274.009264989966,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 25.126880182859125,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:25.847108",
-  "extended_fetched_at": "2026-12-17T02:17:25.847108"
+  "fetched_at": "2026-12-26T01:53:21.437379",
+  "extended_fetched_at": "2026-12-26T01:53:21.437379"
 }

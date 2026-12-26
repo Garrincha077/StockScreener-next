@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PLD",
-    "fetch_date": "2026-12-17T02:12:51.854330",
+    "fetch_date": "2026-12-26T01:48:49.069189",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2213881000.0,
+      "2025-12-31 00:00:00": 2252712000.0,
+      "2026-03-31 00:00:00": 2297723000.0,
+      "2026-06-30 00:00:00": 2425452000.0,
+      "2026-09-30 00:00:00": 2387518000.0
+    },
+    "revenue_qoq_change": -1.563997143625188,
+    "revenue_yoy_change": 7.843104484839068,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.819996,
+      "2025-12-31 00:00:00": 1.5,
+      "2026-03-31 00:00:00": 1.05,
+      "2026-06-30 00:00:00": 1.130004,
+      "2026-09-30 00:00:00": 0.860004
+    },
+    "eps_qoq_change": -23.893720730192104,
+    "eps_yoy_change": 4.879048190478984,
+    "gross_margin": 75.04,
+    "margin_change": 0.87,
+    "operating_margin": 39.24,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -23,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": 30.516788863109053,
     "free_cash_flow_yoy_change": 21.42460462186267,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 73.62868049581198,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 1186022000.0,
       "2025-12-31 00:00:00": 1145647000.0,
@@ -61,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:51.885897",
-  "extended_fetched_at": "2026-12-17T02:12:51.885897"
+  "fetched_at": "2026-12-26T01:48:49.102609",
+  "extended_fetched_at": "2026-12-26T01:48:49.102609"
 }

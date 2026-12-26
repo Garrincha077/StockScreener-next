@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FPI",
-    "fetch_date": "2026-12-17T02:03:39.977225",
+    "fetch_date": "2026-12-26T01:39:35.932365",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 11251000.0,
+      "2025-12-31 00:00:00": 20715000.0,
+      "2026-03-31 00:00:00": 10102000.0,
+      "2026-06-30 00:00:00": 9397000.0,
+      "2026-09-30 00:00:00": 9777000.0
+    },
+    "revenue_qoq_change": 4.043843779929765,
+    "revenue_yoy_change": -13.101057683761445,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.0,
+      "2025-12-31 00:00:00": 0.43,
+      "2026-03-31 00:00:00": 0.01,
+      "2026-06-30 00:00:00": 0.07,
+      "2026-09-30 00:00:00": -0.36
+    },
+    "eps_qoq_change": -614.2857142857142,
+    "eps_yoy_change": null,
+    "gross_margin": 67.1,
+    "margin_change": -8.37,
+    "operating_margin": -4.85,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 2237000.0
     },
     "inventory_qoq_change": -24.53,
+    "inventory_to_sales_ratio": 0.229,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +63,7 @@
     },
     "free_cash_flow_qoq_change": 25.603392041748208,
     "free_cash_flow_yoy_change": -16.794674859190987,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -23.33026490743582,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -82,6 +108,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:40.016956",
-  "extended_fetched_at": "2026-12-17T02:03:40.016956"
+  "fetched_at": "2026-12-26T01:39:35.974328",
+  "extended_fetched_at": "2026-12-26T01:39:35.974328"
 }

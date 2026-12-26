@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "BSM",
-    "fetch_date": "2026-12-17T01:58:13.990495",
+    "fetch_date": "2026-12-26T01:34:14.968899",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 132470000.0,
+      "2025-12-31 00:00:00": 118703000.0,
+      "2026-03-31 00:00:00": 59359000.0,
+      "2026-06-30 00:00:00": 148972000.0,
+      "2026-09-30 00:00:00": 99727000.0
+    },
+    "revenue_qoq_change": -33.056547539134876,
+    "revenue_yoy_change": -24.717294481769457,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.4,
+      "2025-12-31 00:00:00": 0.31,
+      "2026-03-31 00:00:00": 0.03,
+      "2026-06-30 00:00:00": 0.47,
+      "2026-09-30 00:00:00": 0.21
+    },
+    "eps_qoq_change": -55.319148936170215,
+    "eps_yoy_change": -47.5,
+    "gross_margin": 108.27,
+    "margin_change": 38.11,
+    "operating_margin": 86.6,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +58,7 @@
     },
     "free_cash_flow_qoq_change": 53.87902947602438,
     "free_cash_flow_yoy_change": 1.567322774882356,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 80.51079446890009,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +103,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:14.023918",
-  "extended_fetched_at": "2026-12-17T01:58:14.023918"
+  "fetched_at": "2026-12-26T01:34:15.004624",
+  "extended_fetched_at": "2026-12-26T01:34:15.004624"
 }

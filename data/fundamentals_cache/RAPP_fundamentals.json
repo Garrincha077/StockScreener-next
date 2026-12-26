@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "RAPP",
-    "fetch_date": "2026-12-17T02:13:44.465944",
+    "fetch_date": "2026-12-26T01:49:40.686393",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": 0.0,
+      "2025-06-30 00:00:00": 0.0,
+      "2025-09-30 00:00:00": NaN,
+      "2025-12-31 00:00:00": NaN,
+      "2026-03-31 00:00:00": 20000000.0,
+      "2026-06-30 00:00:00": 0.0,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.71,
+      "2025-12-31 00:00:00": -0.72,
+      "2026-03-31 00:00:00": -0.42,
+      "2026-06-30 00:00:00": -1.19,
+      "2026-09-30 00:00:00": -0.84
+    },
+    "eps_qoq_change": 29.411764705882355,
+    "eps_yoy_change": -18.30985915492958,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -78,6 +101,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:44.495578",
-  "extended_fetched_at": "2026-12-17T02:13:44.495578"
+  "fetched_at": "2026-12-26T01:49:40.717794",
+  "extended_fetched_at": "2026-12-26T01:49:40.717794"
 }

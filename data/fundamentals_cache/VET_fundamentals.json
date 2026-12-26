@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "VET",
-    "fetch_date": "2026-12-17T02:18:43.988344",
+    "fetch_date": "2026-12-26T01:54:39.150871",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 437140000.0,
+      "2025-12-31 00:00:00": 430086000.0,
+      "2026-03-31 00:00:00": 487855000.0,
+      "2026-06-30 00:00:00": 518876000.0,
+      "2026-09-30 00:00:00": 565819000.0
+    },
+    "revenue_qoq_change": 9.04705555855349,
+    "revenue_yoy_change": 29.43656494486892,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.02,
+      "2025-12-31 00:00:00": -2.85,
+      "2026-03-31 00:00:00": -0.95,
+      "2026-06-30 00:00:00": 0.86,
+      "2026-09-30 00:00:00": -0.23
+    },
+    "eps_qoq_change": -126.74418604651163,
+    "eps_yoy_change": -1250.0,
+    "gross_margin": 70.99,
+    "margin_change": 4.62,
+    "operating_margin": 27.77,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 27968000.0
     },
     "inventory_qoq_change": -50.6,
+    "inventory_to_sales_ratio": 0.049,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 107.54066203514508,
     "free_cash_flow_yoy_change": -47.71376681780556,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 22.438801100705348,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:44.023754",
-  "extended_fetched_at": "2026-12-17T02:18:44.023754"
+  "fetched_at": "2026-12-26T01:54:39.187817",
+  "extended_fetched_at": "2026-12-26T01:54:39.187817"
 }

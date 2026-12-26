@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PRIM",
-    "fetch_date": "2026-12-17T02:13:13.198698",
+    "fetch_date": "2026-12-26T01:49:09.572038",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2178400000.0,
+      "2025-12-31 00:00:00": 1857600000.0,
+      "2026-03-31 00:00:00": 1559900000.0,
+      "2026-06-30 00:00:00": 1688200000.0,
+      "2026-09-30 00:00:00": 1952400000.0
+    },
+    "revenue_qoq_change": 15.64980452553015,
+    "revenue_yoy_change": -10.374586852735954,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.73,
+      "2025-12-31 00:00:00": 0.95,
+      "2026-03-31 00:00:00": 0.32,
+      "2026-06-30 00:00:00": -0.45,
+      "2026-09-30 00:00:00": 0.95
+    },
+    "eps_qoq_change": 311.1111111111111,
+    "eps_yoy_change": -45.08670520231214,
+    "gross_margin": 10.48,
+    "margin_change": 5.6,
+    "operating_margin": 4.9,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 414.4230769230769,
     "free_cash_flow_yoy_change": -33.894878706199464,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 5.024585125998771,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 431418000.0,
@@ -75,6 +98,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:13.235431",
-  "extended_fetched_at": "2026-12-17T02:13:13.235431"
+  "fetched_at": "2026-12-26T01:49:09.610418",
+  "extended_fetched_at": "2026-12-26T01:49:09.610418"
 }

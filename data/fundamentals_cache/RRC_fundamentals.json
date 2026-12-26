@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "RRC",
-    "fetch_date": "2026-12-17T02:14:31.525331",
+    "fetch_date": "2026-12-26T01:50:28.958914",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.6,
+      "2025-12-31 00:00:00": 0.75,
+      "2026-03-31 00:00:00": 1.44,
+      "2026-06-30 00:00:00": 0.83,
+      "2026-09-30 00:00:00": 0.75
+    },
+    "eps_qoq_change": -9.638554216867465,
+    "eps_yoy_change": 25.000000000000007,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:31.564528",
-  "extended_fetched_at": "2026-12-17T02:14:31.564528"
+  "fetched_at": "2026-12-26T01:50:28.999204",
+  "extended_fetched_at": "2026-12-26T01:50:28.999204"
 }

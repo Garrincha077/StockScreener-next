@@ -1,7 +1,26 @@
 {
   "data": {
     "ticker": "KROS",
-    "fetch_date": "2026-12-17T02:07:45.553602",
+    "fetch_date": "2026-12-26T01:43:36.594894",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 14262000.0,
+      "2025-12-31 00:00:00": 385000.0,
+      "2026-03-31 00:00:00": 367000.0,
+      "2026-06-30 00:00:00": 0.0,
+      "2026-09-30 00:00:00": 40009000.0
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": 180.528677604824,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.18,
+      "2025-12-31 00:00:00": -0.86,
+      "2026-03-31 00:00:00": -1.21,
+      "2026-06-30 00:00:00": -1.45,
+      "2026-09-30 00:00:00": 0.7
+    },
+    "eps_qoq_change": 148.27586206896552,
+    "eps_yoy_change": 488.88888888888886,
+    "operating_margin": 32.04,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +55,7 @@
     },
     "free_cash_flow_qoq_change": 116.1887636080871,
     "free_cash_flow_yoy_change": 6.865575874238049,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 8.325626733984853,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +100,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:45.583971",
-  "extended_fetched_at": "2026-12-17T02:07:45.583971"
+  "fetched_at": "2026-12-26T01:43:36.626907",
+  "extended_fetched_at": "2026-12-26T01:43:36.626907"
 }

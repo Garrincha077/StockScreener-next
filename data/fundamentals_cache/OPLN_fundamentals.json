@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OPLN",
-    "fetch_date": "2026-12-17T02:11:48.075420",
+    "fetch_date": "2026-12-26T01:47:45.021762",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 498400000.0,
+      "2025-12-31 00:00:00": 494300000.0,
+      "2026-03-31 00:00:00": 527900000.0,
+      "2026-06-30 00:00:00": 554600000.0,
+      "2026-09-30 00:00:00": 561200000.0
+    },
+    "revenue_qoq_change": 1.1900468806346918,
+    "revenue_yoy_change": 12.60032102728732,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.25,
+      "2025-12-31 00:00:00": -1.77,
+      "2026-03-31 00:00:00": 0.35,
+      "2026-06-30 00:00:00": 0.32,
+      "2026-09-30 00:00:00": 0.36
+    },
+    "eps_qoq_change": 12.499999999999993,
+    "eps_yoy_change": 43.99999999999999,
+    "gross_margin": 44.89,
+    "margin_change": 4.77,
+    "operating_margin": 17.57,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 113.58974358974359,
     "free_cash_flow_yoy_change": 44.61805555555556,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 14.843193157519602,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:48.116212",
-  "extended_fetched_at": "2026-12-17T02:11:48.116212"
+  "fetched_at": "2026-12-26T01:47:45.064200",
+  "extended_fetched_at": "2026-12-26T01:47:45.064200"
 }

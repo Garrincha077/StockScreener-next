@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "JNJ",
-    "fetch_date": "2026-12-17T02:07:10.430195",
+    "fetch_date": "2026-12-26T01:43:02.038216",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 23993000000.0,
+      "2025-12-31 00:00:00": 24564000000.0,
+      "2026-03-31 00:00:00": 24062000000.0,
+      "2026-06-30 00:00:00": 25310000000.0,
+      "2026-09-30 00:00:00": 25399000000.0
+    },
+    "revenue_qoq_change": 0.35163966811536945,
+    "revenue_yoy_change": 5.86004251239945,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.12,
+      "2025-12-31 00:00:00": 2.09,
+      "2026-03-31 00:00:00": 2.14,
+      "2026-06-30 00:00:00": 2.27,
+      "2026-09-30 00:00:00": 0.09
+    },
+    "eps_qoq_change": -96.0352422907489,
+    "eps_yoy_change": -95.75471698113208,
+    "gross_margin": 68.12,
+    "margin_change": -0.07,
+    "operating_margin": 25.06,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 15377000000.0
     },
     "inventory_qoq_change": 1.54,
+    "inventory_to_sales_ratio": 0.605,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -26.48389307745031,
     "free_cash_flow_yoy_change": -32.92896448224112,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 21.115004527737312,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:10.471536",
-  "extended_fetched_at": "2026-12-17T02:07:10.471536"
+  "fetched_at": "2026-12-26T01:43:02.082586",
+  "extended_fetched_at": "2026-12-26T01:43:02.082586"
 }

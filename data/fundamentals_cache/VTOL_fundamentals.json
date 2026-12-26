@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "VTOL",
-    "fetch_date": "2026-12-17T02:19:14.862168",
+    "fetch_date": "2026-12-26T01:55:10.454424",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 386289000.0,
+      "2025-12-31 00:00:00": 377264000.0,
+      "2026-03-31 00:00:00": 388705000.0,
+      "2026-06-30 00:00:00": 411755000.0,
+      "2026-09-30 00:00:00": 437920000.0
+    },
+    "revenue_qoq_change": 6.354506927663294,
+    "revenue_yoy_change": 13.365899624374498,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.72,
+      "2025-12-31 00:00:00": 0.61,
+      "2026-03-31 00:00:00": 0.44,
+      "2026-06-30 00:00:00": 0.7,
+      "2026-09-30 00:00:00": 0.93
+    },
+    "eps_qoq_change": 32.857142857142875,
+    "eps_yoy_change": -45.93023255813954,
+    "gross_margin": 65.71,
+    "margin_change": 2.54,
+    "operating_margin": 10.35,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 151145000.0
     },
     "inventory_qoq_change": 10.19,
+    "inventory_to_sales_ratio": 0.345,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +65,7 @@
     },
     "free_cash_flow_qoq_change": 253.39344137563722,
     "free_cash_flow_yoy_change": 754.6679655788278,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.207389477530143,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:14.898743",
-  "extended_fetched_at": "2026-12-17T02:19:14.898743"
+  "fetched_at": "2026-12-26T01:55:10.492360",
+  "extended_fetched_at": "2026-12-26T01:55:10.492360"
 }

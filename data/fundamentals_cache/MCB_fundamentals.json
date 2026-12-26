@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "MCB",
-    "fetch_date": "2026-12-17T02:09:02.231296",
+    "fetch_date": "2026-12-26T01:44:55.792661",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.67,
+      "2025-12-31 00:00:00": 2.77,
+      "2026-03-31 00:00:00": 2.92,
+      "2026-06-30 00:00:00": 1.54,
+      "2026-09-30 00:00:00": 2.58
+    },
+    "eps_qoq_change": 67.53246753246754,
+    "eps_yoy_change": 285.07462686567163,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:02.256360",
-  "extended_fetched_at": "2026-12-17T02:09:02.256360"
+  "fetched_at": "2026-12-26T01:44:55.818400",
+  "extended_fetched_at": "2026-12-26T01:44:55.818400"
 }

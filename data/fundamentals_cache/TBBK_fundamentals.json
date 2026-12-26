@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "TBBK",
-    "fetch_date": "2026-12-17T02:16:47.266338",
+    "fetch_date": "2026-12-26T01:52:45.063406",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.18,
+      "2025-12-31 00:00:00": 1.28,
+      "2026-03-31 00:00:00": 1.41,
+      "2026-06-30 00:00:00": 1.45,
+      "2026-09-30 00:00:00": 1.53
+    },
+    "eps_qoq_change": 5.51724137931035,
+    "eps_yoy_change": 29.661016949152554,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:47.298783",
-  "extended_fetched_at": "2026-12-17T02:16:47.298783"
+  "fetched_at": "2026-12-26T01:52:45.097772",
+  "extended_fetched_at": "2026-12-26T01:52:45.097772"
 }

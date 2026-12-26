@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "MPLT",
-    "fetch_date": "2026-12-17T02:09:49.451289",
+    "fetch_date": "2026-12-26T01:45:43.877393",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": 0.0,
+      "2025-09-30 00:00:00": 0.0,
+      "2025-12-31 00:00:00": 0.0,
+      "2026-03-31 00:00:00": 0.0,
+      "2026-06-30 00:00:00": NaN,
+      "2026-09-30 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.123884,
+      "2025-12-31 00:00:00": -2.47,
+      "2026-03-31 00:00:00": -1.341948,
+      "2026-06-30 00:00:00": -1.32,
+      "2026-09-30 00:00:00": -0.97
+    },
+    "eps_qoq_change": 26.51515151515152,
+    "eps_yoy_change": 13.692160400895476,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -71,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:49.478432",
-  "extended_fetched_at": "2026-12-17T02:09:49.478432"
+  "fetched_at": "2026-12-26T01:45:43.906447",
+  "extended_fetched_at": "2026-12-26T01:45:43.906447"
 }

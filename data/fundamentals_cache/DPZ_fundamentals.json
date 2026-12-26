@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "DPZ",
-    "fetch_date": "2026-12-17T02:01:37.248397",
+    "fetch_date": "2026-12-26T01:37:36.502921",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1147054000.0,
+      "2025-12-31 00:00:00": 1535740000.0,
+      "2026-03-31 00:00:00": 1150594000.0,
+      "2026-06-30 00:00:00": 1194427000.0,
+      "2026-09-30 00:00:00": 1185598000.0
+    },
+    "revenue_qoq_change": -0.7391828885314884,
+    "revenue_yoy_change": 3.360260284171451,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4.08,
+      "2025-12-31 00:00:00": 5.35,
+      "2026-03-31 00:00:00": 4.13,
+      "2026-06-30 00:00:00": 4.07,
+      "2026-09-30 00:00:00": 4.6
+    },
+    "eps_qoq_change": 13.022113022113006,
+    "eps_yoy_change": 12.745098039215675,
+    "gross_margin": 40.18,
+    "margin_change": 0.14,
+    "operating_margin": 20.41,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 71155000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 89535000.0
     },
     "inventory_qoq_change": 19.29,
+    "inventory_to_sales_ratio": 0.076,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +63,7 @@
     },
     "free_cash_flow_qoq_change": -12.302394365352196,
     "free_cash_flow_yoy_change": -10.845938033666748,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 12.329389894382413,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 139728000.0,
@@ -82,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:37.283777",
-  "extended_fetched_at": "2026-12-17T02:01:37.283777"
+  "fetched_at": "2026-12-26T01:37:36.540731",
+  "extended_fetched_at": "2026-12-26T01:37:36.540731"
 }

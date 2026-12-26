@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "RBC",
-    "fetch_date": "2026-12-17T02:13:46.812311",
+    "fetch_date": "2026-12-26T01:49:43.033426",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 455300000.0,
+      "2025-12-31 00:00:00": 461600000.0,
+      "2026-03-31 00:00:00": 518000000.0,
+      "2026-06-30 00:00:00": 519500000.0,
+      "2026-09-30 00:00:00": 524600000.0
+    },
+    "revenue_qoq_change": 0.9817131857555342,
+    "revenue_yoy_change": 15.220733582253459,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.9,
+      "2025-12-31 00:00:00": 2.13,
+      "2026-03-31 00:00:00": 2.89,
+      "2026-06-30 00:00:00": 3.2,
+      "2026-09-30 00:00:00": 2.96
+    },
+    "eps_qoq_change": -7.500000000000007,
+    "eps_yoy_change": 55.789473684210535,
+    "gross_margin": 45.56,
+    "margin_change": -2.14,
+    "operating_margin": 25.6,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 790000000.0
     },
     "inventory_qoq_change": 1.75,
+    "inventory_to_sales_ratio": 1.506,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -41.660993873383255,
     "free_cash_flow_yoy_change": 19.525801952580196,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 16.33625619519634,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:46.852993",
-  "extended_fetched_at": "2026-12-17T02:13:46.852993"
+  "fetched_at": "2026-12-26T01:49:43.075346",
+  "extended_fetched_at": "2026-12-26T01:49:43.075346"
 }

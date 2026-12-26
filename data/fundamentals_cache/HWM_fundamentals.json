@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HWM",
-    "fetch_date": "2026-12-17T02:06:01.059406",
+    "fetch_date": "2026-12-26T01:41:54.937679",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2089000000.0,
+      "2025-12-31 00:00:00": 2168000000.0,
+      "2026-03-31 00:00:00": 2313000000.0,
+      "2026-06-30 00:00:00": 2547000000.0,
+      "2026-09-30 00:00:00": 2703000000.0
+    },
+    "revenue_qoq_change": 6.124852767962309,
+    "revenue_yoy_change": 29.392053614169463,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.95,
+      "2025-12-31 00:00:00": 0.92,
+      "2026-03-31 00:00:00": 1.44,
+      "2026-06-30 00:00:00": 1.33,
+      "2026-09-30 00:00:00": 1.42
+    },
+    "eps_qoq_change": 6.766917293233071,
+    "eps_yoy_change": 49.473684210526315,
+    "gross_margin": 37.11,
+    "margin_change": -0.23,
+    "operating_margin": 28.78,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 2113000000.0
     },
     "inventory_qoq_change": -3.21,
+    "inventory_to_sales_ratio": 0.782,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 17.32776617954071,
     "free_cash_flow_yoy_change": 32.860520094562645,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 20.791712911579726,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:01.101938",
-  "extended_fetched_at": "2026-12-17T02:06:01.101938"
+  "fetched_at": "2026-12-26T01:41:54.981711",
+  "extended_fetched_at": "2026-12-26T01:41:54.981711"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "MLKN",
-    "fetch_date": "2026-12-17T02:09:34.405965",
+    "fetch_date": "2026-12-26T01:45:28.374641",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 955700000.0,
+      "2025-11-30 00:00:00": 955200000.0,
+      "2026-02-28 00:00:00": 926600000.0,
+      "2026-05-31 00:00:00": 1004200000.0,
+      "2026-08-31 00:00:00": 923400000.0
+    },
+    "revenue_qoq_change": -8.046205935072695,
+    "revenue_yoy_change": -3.3797216699801194,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 0.29,
+      "2025-11-30 00:00:00": 0.35,
+      "2026-02-28 00:00:00": 0.34,
+      "2026-05-31 00:00:00": 0.34,
+      "2026-08-31 00:00:00": 0.38
+    },
+    "eps_qoq_change": 11.764705882352935,
+    "eps_yoy_change": 31.0344827586207,
+    "gross_margin": 41.73,
+    "margin_change": 2.33,
+    "operating_margin": 6.26,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 465800000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 514700000.0
     },
     "inventory_qoq_change": 5.38,
+    "inventory_to_sales_ratio": 0.557,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -35.907335907335906,
     "free_cash_flow_yoy_change": 177.93427230046947,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 1.7977041368854234,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 167200000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:34.446053",
-  "extended_fetched_at": "2026-12-17T02:09:34.446053"
+  "fetched_at": "2026-12-26T01:45:28.415601",
+  "extended_fetched_at": "2026-12-26T01:45:28.415601"
 }

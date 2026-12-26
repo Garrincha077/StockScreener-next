@@ -1,12 +1,26 @@
 {
   "data": {
     "ticker": "HOS",
-    "fetch_date": "2026-12-17T02:05:36.197734",
+    "fetch_date": "2026-12-26T01:41:29.903814",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 199116000.0,
+      "2026-09-30 00:00:00": 293341000.0
+    },
+    "revenue_qoq_change": 47.32166174491251,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.158795,
+      "2026-09-30 00:00:00": -0.4
+    },
+    "eps_qoq_change": -351.8971000346359,
+    "gross_margin": 59.64,
+    "margin_change": -29.68,
+    "operating_margin": -21.03,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": NaN,
       "2026-09-30 00:00:00": 21615000.0
     },
     "inventory_qoq_change": null,
+    "inventory_to_sales_ratio": 0.074,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -34,6 +48,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:36.218092",
-  "extended_fetched_at": "2026-12-17T02:05:36.218092"
+  "fetched_at": "2026-12-26T01:41:29.924774",
+  "extended_fetched_at": "2026-12-26T01:41:29.924774"
 }

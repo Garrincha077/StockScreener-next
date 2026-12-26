@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "INSP",
-    "fetch_date": "2026-12-17T02:06:37.799174",
+    "fetch_date": "2026-12-26T01:42:29.754800",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 224501000.0,
+      "2025-12-31 00:00:00": 269077000.0,
+      "2026-03-31 00:00:00": 204583000.0,
+      "2026-06-30 00:00:00": 200581000.0,
+      "2026-09-30 00:00:00": 206695000.0
+    },
+    "revenue_qoq_change": 3.0481451383730263,
+    "revenue_yoy_change": -7.931367789007622,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.34,
+      "2025-12-31 00:00:00": 4.66,
+      "2026-03-31 00:00:00": -0.39,
+      "2026-06-30 00:00:00": 0.01,
+      "2026-09-30 00:00:00": -0.84
+    },
+    "eps_qoq_change": -8500.0,
+    "eps_yoy_change": -347.0588235294117,
+    "gross_margin": 86.05,
+    "margin_change": 0.57,
+    "operating_margin": -13.89,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 178960000.0
     },
     "inventory_qoq_change": 4.99,
+    "inventory_to_sales_ratio": 0.866,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 176.40034119988627,
     "free_cash_flow_yoy_change": -33.059032141443005,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 18.812259609569658,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:37.834951",
-  "extended_fetched_at": "2026-12-17T02:06:37.834951"
+  "fetched_at": "2026-12-26T01:42:29.792862",
+  "extended_fetched_at": "2026-12-26T01:42:29.792862"
 }

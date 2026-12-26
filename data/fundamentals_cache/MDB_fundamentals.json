@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "MDB",
-    "fetch_date": "2026-12-17T02:09:10.121450",
+    "fetch_date": "2026-12-26T01:45:03.887536",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 628309000.0,
+      "2026-01-31 00:00:00": 695072000.0,
+      "2026-04-30 00:00:00": 687616000.0,
+      "2026-07-31 00:00:00": 771773000.0,
+      "2026-10-31 00:00:00": 781702000.0
+    },
+    "revenue_qoq_change": 1.2865181860469335,
+    "revenue_yoy_change": 24.413624506413246,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": -0.02,
+      "2026-01-31 00:00:00": 0.18,
+      "2026-04-30 00:00:00": 0.05,
+      "2026-07-31 00:00:00": 0.5,
+      "2026-10-31 00:00:00": 0.74
+    },
+    "eps_qoq_change": 48.0,
+    "eps_yoy_change": 3800.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": -30.05639399534398,
     "free_cash_flow_yoy_change": 94.78817348535658,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 17.833650163361487,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 2345386000.0,
@@ -71,9 +94,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:10.156837",
-  "extended_fetched_at": "2026-12-17T02:09:10.156837"
+  "fetched_at": "2026-12-26T01:45:03.924841",
+  "extended_fetched_at": "2026-12-26T01:45:03.924841"
 }

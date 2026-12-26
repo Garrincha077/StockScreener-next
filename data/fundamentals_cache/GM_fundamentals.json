@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "GM",
-    "fetch_date": "2026-12-17T02:04:32.972498",
+    "fetch_date": "2026-12-26T01:40:28.785641",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 48591000000.0,
+      "2025-12-31 00:00:00": 45287000000.0,
+      "2026-03-31 00:00:00": 43624000000.0,
+      "2026-06-30 00:00:00": 48026000000.0,
+      "2026-09-30 00:00:00": 50015000000.0
+    },
+    "revenue_qoq_change": 4.141506683879565,
+    "revenue_yoy_change": 2.9305838529768886,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.35,
+      "2025-12-31 00:00:00": -3.37,
+      "2026-03-31 00:00:00": 2.82,
+      "2026-06-30 00:00:00": 1.41,
+      "2026-09-30 00:00:00": 3.73
+    },
+    "eps_qoq_change": 164.53900709219863,
+    "eps_yoy_change": 176.29629629629628,
+    "gross_margin": 11.25,
+    "margin_change": 3.63,
+    "operating_margin": 7.19,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 15318000000.0,
@@ -11,6 +34,7 @@
       "2026-09-30 00:00:00": 15640000000.0
     },
     "inventory_qoq_change": -1.94,
+    "inventory_to_sales_ratio": 0.313,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -39,7 +63,7 @@
     },
     "free_cash_flow_qoq_change": 159.640522875817,
     "free_cash_flow_yoy_change": 157.64705882352942,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.1893431970408876,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 29702000000.0,
@@ -81,6 +105,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:33.007226",
-  "extended_fetched_at": "2026-12-17T02:04:33.007226"
+  "fetched_at": "2026-12-26T01:40:28.822649",
+  "extended_fetched_at": "2026-12-26T01:40:28.822649"
 }

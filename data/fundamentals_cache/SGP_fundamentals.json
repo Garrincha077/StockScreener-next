@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "SGP",
-    "fetch_date": "2026-12-17T02:15:19.413440",
+    "fetch_date": "2026-12-26T01:51:15.313697",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.546681,
+      "2025-12-31 00:00:00": -0.70042,
+      "2026-03-31 00:00:00": -0.69,
+      "2026-06-30 00:00:00": -0.59,
+      "2026-09-30 00:00:00": -0.73
+    },
+    "eps_qoq_change": -23.728813559322038,
+    "eps_yoy_change": -33.533084193524196,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -75,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:19.442012",
-  "extended_fetched_at": "2026-12-17T02:15:19.442012"
+  "fetched_at": "2026-12-26T01:51:15.343692",
+  "extended_fetched_at": "2026-12-26T01:51:15.343692"
 }

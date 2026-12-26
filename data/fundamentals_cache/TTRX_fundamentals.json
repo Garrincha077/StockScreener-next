@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "TTRX",
-    "fetch_date": "2026-12-17T02:17:54.733203",
+    "fetch_date": "2026-12-26T01:53:50.590463",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.067951,
+      "2025-12-31 00:00:00": 0.010415,
+      "2026-03-31 00:00:00": -0.032941,
+      "2026-06-30 00:00:00": -0.2,
+      "2026-09-30 00:00:00": -0.21
+    },
+    "eps_qoq_change": -4.99999999999999,
+    "eps_yoy_change": -209.04622448529088,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -74,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:54.763190",
-  "extended_fetched_at": "2026-12-17T02:17:54.763190"
+  "fetched_at": "2026-12-26T01:53:50.622060",
+  "extended_fetched_at": "2026-12-26T01:53:50.622060"
 }

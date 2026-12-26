@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "IQV",
-    "fetch_date": "2026-12-17T02:06:49.297119",
+    "fetch_date": "2026-12-26T01:42:41.497863",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4100000000.0,
+      "2025-12-31 00:00:00": 4364000000.0,
+      "2026-03-31 00:00:00": 4151000000.0,
+      "2026-06-30 00:00:00": 4368000000.0,
+      "2026-09-30 00:00:00": 4428000000.0
+    },
+    "revenue_qoq_change": 1.3736263736263736,
+    "revenue_yoy_change": 8.0,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.93,
+      "2025-12-31 00:00:00": 2.99,
+      "2026-03-31 00:00:00": 1.61,
+      "2026-06-30 00:00:00": 1.53,
+      "2026-09-30 00:00:00": 2.1
+    },
+    "eps_qoq_change": 37.254901960784316,
+    "eps_yoy_change": 8.808290155440423,
+    "gross_margin": 33.83,
+    "margin_change": 0.98,
+    "operating_margin": 13.73,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 85.27777777777777,
     "free_cash_flow_yoy_change": -13.601036269430052,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.063233965672989,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +101,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:49.336228",
-  "extended_fetched_at": "2026-12-17T02:06:49.336228"
+  "fetched_at": "2026-12-26T01:42:41.539806",
+  "extended_fetched_at": "2026-12-26T01:42:41.539806"
 }

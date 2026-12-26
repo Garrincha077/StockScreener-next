@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "INTC",
-    "fetch_date": "2026-12-17T02:06:39.306690",
+    "fetch_date": "2026-12-26T01:42:31.369856",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 13653000000.0,
+      "2025-12-31 00:00:00": 13674000000.0,
+      "2026-03-31 00:00:00": 13577000000.0,
+      "2026-06-30 00:00:00": 16128000000.0,
+      "2026-09-30 00:00:00": 16513000000.0
+    },
+    "revenue_qoq_change": 2.3871527777777777,
+    "revenue_yoy_change": 20.94777704533802,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.9,
+      "2025-12-31 00:00:00": -0.12,
+      "2026-03-31 00:00:00": -0.73,
+      "2026-06-30 00:00:00": -2.16,
+      "2026-09-30 00:00:00": 0.6
+    },
+    "eps_qoq_change": 127.77777777777779,
+    "eps_yoy_change": -33.333333333333336,
+    "gross_margin": 42.97,
+    "margin_change": 2.61,
+    "operating_margin": 15.6,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 13068000000.0
     },
     "inventory_qoq_change": 4.61,
+    "inventory_to_sales_ratio": 0.791,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -76.2247191011236,
     "free_cash_flow_yoy_change": 774.3801652892562,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 6.407073215042694,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:39.346952",
-  "extended_fetched_at": "2026-12-17T02:06:39.346952"
+  "fetched_at": "2026-12-26T01:42:31.412611",
+  "extended_fetched_at": "2026-12-26T01:42:31.412611"
 }

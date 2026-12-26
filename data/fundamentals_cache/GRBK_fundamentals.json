@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "GRBK",
-    "fetch_date": "2026-12-17T02:04:47.181209",
+    "fetch_date": "2026-12-26T01:40:42.779461",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 491566000.0,
+      "2025-12-31 00:00:00": 518230000.0,
+      "2026-03-31 00:00:00": 465488000.0,
+      "2026-06-30 00:00:00": 493839000.0,
+      "2026-09-30 00:00:00": 448204000.0
+    },
+    "revenue_qoq_change": -9.240865950238843,
+    "revenue_yoy_change": -8.821195932997806,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.77,
+      "2025-12-31 00:00:00": 1.78,
+      "2026-03-31 00:00:00": 1.39,
+      "2026-06-30 00:00:00": 1.7,
+      "2026-09-30 00:00:00": 1.35
+    },
+    "eps_qoq_change": -20.58823529411764,
+    "eps_yoy_change": -23.728813559322028,
+    "gross_margin": 28.6,
+    "margin_change": -1.96,
+    "operating_margin": 17.05,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 2338484000.0
     },
     "inventory_qoq_change": 3.75,
+    "inventory_to_sales_ratio": 5.217,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -447.2938538375293,
     "free_cash_flow_yoy_change": -346.825330781393,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -11.980035876520514,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:47.219942",
-  "extended_fetched_at": "2026-12-17T02:04:47.219942"
+  "fetched_at": "2026-12-26T01:40:42.821343",
+  "extended_fetched_at": "2026-12-26T01:40:42.821343"
 }

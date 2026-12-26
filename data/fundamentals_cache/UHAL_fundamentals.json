@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "UHAL",
-    "fetch_date": "2026-12-17T02:18:10.747377",
+    "fetch_date": "2026-12-26T01:54:06.851546",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1719922000.0,
+      "2025-12-31 00:00:00": 1415608000.0,
+      "2026-03-31 00:00:00": 1271819000.0,
+      "2026-06-30 00:00:00": 1682027000.0,
+      "2026-09-30 00:00:00": 1772675000.0
+    },
+    "revenue_qoq_change": 5.389211944873655,
+    "revenue_yoy_change": 3.0671739764942827,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.49,
+      "2025-12-31 00:00:00": -0.23,
+      "2026-03-31 00:00:00": -0.7,
+      "2026-06-30 00:00:00": 0.58,
+      "2026-09-30 00:00:00": 0.66
+    },
+    "eps_qoq_change": 13.793103448275875,
+    "eps_yoy_change": 34.69387755102042,
+    "gross_margin": 87.91,
+    "margin_change": 1.83,
+    "operating_margin": 16.23,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 182905000.0
     },
     "inventory_qoq_change": 1.43,
+    "inventory_to_sales_ratio": 0.103,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -78.3882135512924,
     "free_cash_flow_yoy_change": 23.2246124339306,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -19.329939216156376,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +112,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:10.790248",
-  "extended_fetched_at": "2026-12-17T02:18:10.790248"
+  "fetched_at": "2026-12-26T01:54:06.896710",
+  "extended_fetched_at": "2026-12-26T01:54:06.896710"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "SOLS",
-    "fetch_date": "2026-12-17T02:15:56.961666",
+    "fetch_date": "2026-12-26T01:51:54.484772",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 969000000.0,
+      "2025-12-31 00:00:00": 987000000.0,
+      "2026-03-31 00:00:00": 991000000.0,
+      "2026-06-30 00:00:00": 1148000000.0,
+      "2026-09-30 00:00:00": 1046000000.0
+    },
+    "revenue_qoq_change": -8.885017421602788,
+    "revenue_yoy_change": 7.946336429308566,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.220512,
+      "2025-12-31 00:00:00": 0.26,
+      "2026-03-31 00:00:00": 0.53,
+      "2026-06-30 00:00:00": 0.75,
+      "2026-09-30 00:00:00": 0.5
+    },
+    "eps_qoq_change": -33.33333333333333,
+    "eps_yoy_change": 326.7450297489479,
+    "gross_margin": 32.98,
+    "margin_change": 0.75,
+    "operating_margin": 18.64,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 732000000.0,
@@ -11,6 +32,7 @@
       "2026-09-30 00:00:00": 664000000.0
     },
     "inventory_qoq_change": -0.3,
+    "inventory_to_sales_ratio": 0.635,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -3.2520325203252036,
     "free_cash_flow_yoy_change": 190.83969465648855,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.376673040152964,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 417000000.0,
@@ -87,6 +109,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:56.999727",
-  "extended_fetched_at": "2026-12-17T02:15:56.999727"
+  "fetched_at": "2026-12-26T01:51:54.524759",
+  "extended_fetched_at": "2026-12-26T01:51:54.524759"
 }

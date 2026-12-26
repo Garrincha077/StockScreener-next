@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "CECO",
-    "fetch_date": "2026-12-17T01:59:01.943154",
+    "fetch_date": "2026-12-26T01:35:03.098392",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 197599000.0,
+      "2025-12-31 00:00:00": 214694000.0,
+      "2026-03-31 00:00:00": 205919000.0,
+      "2026-06-30 00:00:00": 284961000.0,
+      "2026-09-30 00:00:00": 404428000.0
+    },
+    "revenue_qoq_change": 41.92398258007236,
+    "revenue_yoy_change": 104.6710762706289,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.04,
+      "2025-12-31 00:00:00": 0.08,
+      "2026-03-31 00:00:00": -0.01,
+      "2026-06-30 00:00:00": -0.8,
+      "2026-09-30 00:00:00": -0.03
+    },
+    "eps_qoq_change": 96.25,
+    "eps_yoy_change": -175.00000000000003,
+    "gross_margin": 32.17,
+    "margin_change": 1.83,
+    "operating_margin": 5.67,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 182887000.0
     },
     "inventory_qoq_change": -13.48,
+    "inventory_to_sales_ratio": 0.452,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 712.8307806630063,
     "free_cash_flow_yoy_change": 1246.8154599891127,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 36.70517372684384,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:01.982392",
-  "extended_fetched_at": "2026-12-17T01:59:01.982392"
+  "fetched_at": "2026-12-26T01:35:03.139310",
+  "extended_fetched_at": "2026-12-26T01:35:03.139310"
 }

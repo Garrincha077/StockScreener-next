@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "FRPT",
-    "fetch_date": "2026-12-17T02:03:45.029189",
+    "fetch_date": "2026-12-26T01:39:41.254361",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 288848000.0,
+      "2025-12-31 00:00:00": 285229000.0,
+      "2026-03-31 00:00:00": 297644000.0,
+      "2026-06-30 00:00:00": 305587000.0,
+      "2026-09-30 00:00:00": 317840000.0
+    },
+    "revenue_qoq_change": 4.009660096797312,
+    "revenue_yoy_change": 10.037112945216862,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.86,
+      "2025-12-31 00:00:00": 0.64,
+      "2026-03-31 00:00:00": 0.91,
+      "2026-06-30 00:00:00": 0.39,
+      "2026-09-30 00:00:00": 0.58
+    },
+    "eps_qoq_change": 48.7179487179487,
+    "eps_yoy_change": -68.81720430107528,
+    "gross_margin": 44.46,
+    "margin_change": 2.34,
+    "operating_margin": 11.05,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 95151000.0
     },
     "inventory_qoq_change": 9.7,
+    "inventory_to_sales_ratio": 0.299,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": 157.3265306122449,
     "free_cash_flow_yoy_change": 19.857414448669203,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.901271079788572,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +112,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:45.066011",
-  "extended_fetched_at": "2026-12-17T02:03:45.066011"
+  "fetched_at": "2026-12-26T01:39:41.293608",
+  "extended_fetched_at": "2026-12-26T01:39:41.293608"
 }

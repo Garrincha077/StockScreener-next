@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "NOG",
-    "fetch_date": "2026-12-17T02:10:49.181784",
+    "fetch_date": "2026-12-26T01:46:45.468520",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 556637000.0,
+      "2025-12-31 00:00:00": 610178000.0,
+      "2026-03-31 00:00:00": 5029000.0,
+      "2026-06-30 00:00:00": 745235000.0,
+      "2026-09-30 00:00:00": 345905000.0
+    },
+    "revenue_qoq_change": -53.584439807577475,
+    "revenue_yoy_change": -37.85806548971772,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.33,
+      "2025-12-31 00:00:00": -0.73,
+      "2026-03-31 00:00:00": -5.31,
+      "2026-06-30 00:00:00": 2.19,
+      "2026-09-30 00:00:00": -1.06
+    },
+    "eps_qoq_change": -148.40182648401827,
+    "eps_yoy_change": 20.30075187969925,
+    "gross_margin": 88.36,
+    "margin_change": 46.84,
+    "operating_margin": 81.7,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 372.1139636388631,
     "free_cash_flow_yoy_change": 124.47868675843104,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 45.77962157239705,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:49.219091",
-  "extended_fetched_at": "2026-12-17T02:10:49.219091"
+  "fetched_at": "2026-12-26T01:46:45.507703",
+  "extended_fetched_at": "2026-12-26T01:46:45.507703"
 }

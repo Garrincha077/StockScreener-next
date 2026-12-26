@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "MFA",
-    "fetch_date": "2026-12-17T02:09:17.835245",
+    "fetch_date": "2026-12-26T01:45:11.917440",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.35,
+      "2025-12-31 00:00:00": 0.42,
+      "2026-03-31 00:00:00": -0.11,
+      "2026-06-30 00:00:00": 0.34,
+      "2026-09-30 00:00:00": -1.19
+    },
+    "eps_qoq_change": -450.0,
+    "eps_yoy_change": -440.00000000000006,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -68,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:17.863359",
-  "extended_fetched_at": "2026-12-17T02:09:17.863359"
+  "fetched_at": "2026-12-26T01:45:11.946920",
+  "extended_fetched_at": "2026-12-26T01:45:11.946920"
 }

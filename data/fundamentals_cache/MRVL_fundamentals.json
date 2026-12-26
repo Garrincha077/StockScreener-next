@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "MRVL",
-    "fetch_date": "2026-12-17T02:09:56.121475",
+    "fetch_date": "2026-12-26T01:45:50.789759",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 2074500000.0,
+      "2026-01-31 00:00:00": 2218700000.0,
+      "2026-04-30 00:00:00": 2417800000.0,
+      "2026-07-31 00:00:00": 2739300000.0,
+      "2026-10-31 00:00:00": 3155200000.0
+    },
+    "revenue_qoq_change": 15.182710911546746,
+    "revenue_yoy_change": 52.094480597734396,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 2.2,
+      "2026-01-31 00:00:00": 0.46,
+      "2026-04-30 00:00:00": 0.04,
+      "2026-07-31 00:00:00": 0.33,
+      "2026-10-31 00:00:00": 0.75
+    },
+    "eps_qoq_change": 127.27272727272727,
+    "eps_yoy_change": -65.90909090909092,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1051600000.0,
@@ -11,6 +34,7 @@
       "2026-07-31 00:00:00": 1360600000.0
     },
     "inventory_qoq_change": -2.88,
+    "inventory_to_sales_ratio": 0.431,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -1.7198508081226689,
     "free_cash_flow_yoy_change": 14.842615012106538,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.032327586206899,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 1224400000.0,
@@ -80,9 +104,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:56.160035",
-  "extended_fetched_at": "2026-12-17T02:09:56.160035"
+  "fetched_at": "2026-12-26T01:45:50.830680",
+  "extended_fetched_at": "2026-12-26T01:45:50.830680"
 }

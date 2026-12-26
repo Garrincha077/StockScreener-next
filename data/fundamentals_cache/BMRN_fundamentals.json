@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "BMRN",
-    "fetch_date": "2026-12-17T01:57:59.229325",
+    "fetch_date": "2026-12-26T01:33:59.313220",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 776133000.0,
+      "2025-12-31 00:00:00": 874565000.0,
+      "2026-03-31 00:00:00": 766208000.0,
+      "2026-06-30 00:00:00": 989708000.0,
+      "2026-09-30 00:00:00": 1024646000.0
+    },
+    "revenue_qoq_change": 3.5301321197767423,
+    "revenue_yoy_change": 32.019383275804536,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.16,
+      "2025-12-31 00:00:00": -0.24,
+      "2026-03-31 00:00:00": 0.54,
+      "2026-06-30 00:00:00": 0.23,
+      "2026-09-30 00:00:00": -0.63
+    },
+    "eps_qoq_change": -373.9130434782608,
+    "eps_yoy_change": -293.74999999999994,
+    "gross_margin": 79.95,
+    "margin_change": 0.44,
+    "operating_margin": 20.07,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1796069000.0
     },
     "inventory_qoq_change": 0.76,
+    "inventory_to_sales_ratio": 1.753,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 22.637830569251456,
     "free_cash_flow_yoy_change": -50.98660934211116,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 16.02143569584032,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:59.270662",
-  "extended_fetched_at": "2026-12-17T01:57:59.270662"
+  "fetched_at": "2026-12-26T01:33:59.357141",
+  "extended_fetched_at": "2026-12-26T01:33:59.357141"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "DRVN",
-    "fetch_date": "2026-12-17T02:01:40.132118",
+    "fetch_date": "2026-12-26T01:37:39.657517",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": 475213000.0,
+      "2025-09-30 00:00:00": 535684000.0,
+      "2025-12-31 00:00:00": 259603000.0,
+      "2026-03-31 00:00:00": 484441000.0,
+      "2026-06-30 00:00:00": 507416000.0
+    },
+    "revenue_qoq_change": 4.7425795917356295,
+    "revenue_yoy_change": 6.776540204076909,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": 0.33,
+      "2025-09-30 00:00:00": 0.37,
+      "2025-12-31 00:00:00": 0.13,
+      "2026-03-31 00:00:00": 0.33,
+      "2026-06-30 00:00:00": 0.21
+    },
+    "eps_qoq_change": -36.36363636363637,
+    "eps_yoy_change": -36.36363636363637,
+    "gross_margin": 50.26,
+    "margin_change": -1.23,
+    "operating_margin": 14.4,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 67165000.0,
@@ -11,6 +34,7 @@
       "2026-06-30 00:00:00": 52087000.0
     },
     "inventory_qoq_change": 5.29,
+    "inventory_to_sales_ratio": 0.103,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 25.371839902866313,
     "free_cash_flow_yoy_change": 66.23735050597976,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 5.6978889116622256,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 166131000.0,
@@ -83,6 +107,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:40.173261",
-  "extended_fetched_at": "2026-12-17T02:01:40.173261"
+  "fetched_at": "2026-12-26T01:37:39.700640",
+  "extended_fetched_at": "2026-12-26T01:37:39.700640"
 }

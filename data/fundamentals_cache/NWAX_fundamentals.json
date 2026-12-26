@@ -1,7 +1,14 @@
 {
   "data": {
     "ticker": "NWAX",
-    "fetch_date": "2026-12-17T02:11:13.162321",
+    "fetch_date": "2026-12-26T01:47:09.258904",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.0,
+      "2026-03-31 00:00:00": 0.04,
+      "2026-06-30 00:00:00": 0.04,
+      "2026-09-30 00:00:00": 0.04
+    },
+    "eps_qoq_change": 0.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -35,11 +42,12 @@
     "shares_outstanding_latest": 49800000.0,
     "share_dilution_yoy_change": null,
     "fundamental_periods": [
+      "2025-09-30",
       "2026-03-31",
       "2026-06-30",
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:13.177591",
-  "extended_fetched_at": "2026-12-17T02:11:13.177591"
+  "fetched_at": "2026-12-26T01:47:09.275465",
+  "extended_fetched_at": "2026-12-26T01:47:09.275465"
 }

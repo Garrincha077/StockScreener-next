@@ -1,7 +1,20 @@
 {
   "data": {
     "ticker": "SATA",
-    "fetch_date": "2026-12-17T02:14:55.493284",
+    "fetch_date": "2026-12-26T01:50:52.711182",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": 1511000.0,
+      "2025-12-31 00:00:00": 1512000.0,
+      "2026-03-31 00:00:00": 2760000.0,
+      "2026-06-30 00:00:00": 2941000.0,
+      "2026-09-30 00:00:00": 2696000.0
+    },
+    "revenue_qoq_change": -8.3304998299898,
+    "revenue_yoy_change": 78.42488418266049,
+    "gross_margin": -538.58,
+    "margin_change": -33.24,
+    "operating_margin": -792.03,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +46,7 @@
     },
     "free_cash_flow_qoq_change": -20.35429794316966,
     "free_cash_flow_yoy_change": -124.905576538547,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -375.48219584569733,
     "quarterly_cash": {
       "2025-06-30 00:00:00": 12615491.0,
       "2025-09-30 00:00:00": 109069000.0,
@@ -72,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:55.527743",
-  "extended_fetched_at": "2026-12-17T02:14:55.527743"
+  "fetched_at": "2026-12-26T01:50:52.747592",
+  "extended_fetched_at": "2026-12-26T01:50:52.747592"
 }

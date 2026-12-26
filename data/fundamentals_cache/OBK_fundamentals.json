@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "OBK",
-    "fetch_date": "2026-12-17T02:11:20.569646",
+    "fetch_date": "2026-12-26T01:47:17.796374",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.27,
+      "2025-12-31 00:00:00": 0.95,
+      "2026-03-31 00:00:00": 0.89,
+      "2026-06-30 00:00:00": 1.09,
+      "2026-09-30 00:00:00": 1.22
+    },
+    "eps_qoq_change": 11.926605504587146,
+    "eps_yoy_change": 351.8518518518518,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -78,6 +88,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:20.602265",
-  "extended_fetched_at": "2026-12-17T02:11:20.602265"
+  "fetched_at": "2026-12-26T01:47:17.830292",
+  "extended_fetched_at": "2026-12-26T01:47:17.830292"
 }

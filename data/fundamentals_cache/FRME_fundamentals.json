@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "FRME",
-    "fetch_date": "2026-12-17T02:03:42.880994",
+    "fetch_date": "2026-12-26T01:39:38.916170",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.98,
+      "2025-12-31 00:00:00": 0.99,
+      "2026-03-31 00:00:00": 0.45,
+      "2026-06-30 00:00:00": 0.7,
+      "2026-09-30 00:00:00": 1.09
+    },
+    "eps_qoq_change": 55.71428571428574,
+    "eps_yoy_change": 11.224489795918377,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -61,6 +71,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:42.907564",
-  "extended_fetched_at": "2026-12-17T02:03:42.907564"
+  "fetched_at": "2026-12-26T01:39:38.944058",
+  "extended_fetched_at": "2026-12-26T01:39:38.944058"
 }

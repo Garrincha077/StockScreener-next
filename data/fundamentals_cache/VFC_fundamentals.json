@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "VFC",
-    "fetch_date": "2026-12-17T02:18:44.728868",
+    "fetch_date": "2026-12-26T01:54:39.805083",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2802706000.0,
+      "2025-12-31 00:00:00": 2875801000.0,
+      "2026-03-31 00:00:00": 2166034000.0,
+      "2026-06-30 00:00:00": 1669379000.0,
+      "2026-09-30 00:00:00": 2695132000.0
+    },
+    "revenue_qoq_change": 61.445184107383646,
+    "revenue_yoy_change": -3.838219206723788,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.48,
+      "2025-12-31 00:00:00": 0.76,
+      "2026-03-31 00:00:00": -0.31,
+      "2026-06-30 00:00:00": -0.25,
+      "2026-09-30 00:00:00": 0.71
+    },
+    "eps_qoq_change": 384.0,
+    "eps_yoy_change": 47.916666666666664,
+    "gross_margin": 55.38,
+    "margin_change": 0.45,
+    "operating_margin": 13.65,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1984403000.0
     },
     "inventory_qoq_change": 4.47,
+    "inventory_to_sales_ratio": 0.736,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -78.7192688446986,
     "free_cash_flow_yoy_change": 21.09737307786185,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -7.676395812895249,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:44.772729",
-  "extended_fetched_at": "2026-12-17T02:18:44.772729"
+  "fetched_at": "2026-12-26T01:54:39.850852",
+  "extended_fetched_at": "2026-12-26T01:54:39.850852"
 }

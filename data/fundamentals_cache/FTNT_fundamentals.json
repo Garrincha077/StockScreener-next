@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "FTNT",
-    "fetch_date": "2026-12-17T02:03:53.554609",
+    "fetch_date": "2026-12-26T01:39:49.945543",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 1724900000.0,
+      "2025-12-31 00:00:00": 1905000000.0,
+      "2026-03-31 00:00:00": 1849600000.0,
+      "2026-06-30 00:00:00": 2047900000.0,
+      "2026-09-30 00:00:00": 2078400000.0
+    },
+    "revenue_qoq_change": 1.4893305337174667,
+    "revenue_yoy_change": 20.49394167777842,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.62,
+      "2025-12-31 00:00:00": 0.68,
+      "2026-03-31 00:00:00": 0.72,
+      "2026-06-30 00:00:00": 0.82,
+      "2026-09-30 00:00:00": 0.86
+    },
+    "eps_qoq_change": 4.878048780487809,
+    "eps_yoy_change": 38.70967741935484,
+    "gross_margin": 78.95,
+    "margin_change": -1.29,
+    "operating_margin": 33.89,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 591200000.0
     },
     "inventory_qoq_change": 38.68,
+    "inventory_to_sales_ratio": 0.284,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -8.67854183927092,
     "free_cash_flow_yoy_change": 55.38325991189428,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 42.426866820631254,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:53.590850",
-  "extended_fetched_at": "2026-12-17T02:03:53.590850"
+  "fetched_at": "2026-12-26T01:39:49.983606",
+  "extended_fetched_at": "2026-12-26T01:39:49.983606"
 }

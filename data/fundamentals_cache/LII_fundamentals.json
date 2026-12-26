@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "LII",
-    "fetch_date": "2026-12-17T02:08:14.539163",
+    "fetch_date": "2026-12-26T01:44:06.895498",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 1426800000.0,
+      "2025-12-31 00:00:00": 1195000000.0,
+      "2026-03-31 00:00:00": 1135100000.0,
+      "2026-06-30 00:00:00": 1545300000.0,
+      "2026-09-30 00:00:00": 1572500000.0
+    },
+    "revenue_qoq_change": 1.76017601760176,
+    "revenue_yoy_change": 10.211662461452201,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 7.38,
+      "2025-12-31 00:00:00": 4.07,
+      "2026-03-31 00:00:00": 3.35,
+      "2026-06-30 00:00:00": 7.72,
+      "2026-09-30 00:00:00": 6.41
+    },
+    "eps_qoq_change": -16.968911917098442,
+    "eps_yoy_change": -13.14363143631436,
+    "gross_margin": 31.62,
+    "margin_change": -3.29,
+    "operating_margin": 20.6,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 1176800000.0
     },
     "inventory_qoq_change": 2.12,
+    "inventory_to_sales_ratio": 0.748,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 165.6639765223771,
     "free_cash_flow_yoy_change": 36.58996605054696,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 23.027027027027028,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:14.579754",
-  "extended_fetched_at": "2026-12-17T02:08:14.579754"
+  "fetched_at": "2026-12-26T01:44:06.937336",
+  "extended_fetched_at": "2026-12-26T01:44:06.937336"
 }

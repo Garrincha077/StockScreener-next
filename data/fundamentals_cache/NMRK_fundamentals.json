@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "NMRK",
-    "fetch_date": "2026-12-17T02:10:45.184127",
+    "fetch_date": "2026-12-26T01:46:40.601381",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 863460000.0,
+      "2025-12-31 00:00:00": 1005958000.0,
+      "2026-03-31 00:00:00": 846519000.0,
+      "2026-06-30 00:00:00": 888419000.0,
+      "2026-09-30 00:00:00": 973195000.0
+    },
+    "revenue_qoq_change": 9.542344321767095,
+    "revenue_yoy_change": 12.708753155907626,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.25,
+      "2025-12-31 00:00:00": 0.37,
+      "2026-03-31 00:00:00": 0.08,
+      "2026-06-30 00:00:00": 0.11,
+      "2026-09-30 00:00:00": 0.27
+    },
+    "eps_qoq_change": 145.45454545454547,
+    "eps_yoy_change": 8.000000000000007,
+    "operating_margin": 8.75,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": -189.7023832170943,
     "free_cash_flow_yoy_change": -392.1820036415981,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -31.493791069621196,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +102,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:45.225618",
-  "extended_fetched_at": "2026-12-17T02:10:45.225618"
+  "fetched_at": "2026-12-26T01:46:40.645333",
+  "extended_fetched_at": "2026-12-26T01:46:40.645333"
 }

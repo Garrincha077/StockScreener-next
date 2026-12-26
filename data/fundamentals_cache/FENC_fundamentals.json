@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FENC",
-    "fetch_date": "2026-12-17T02:03:12.185763",
+    "fetch_date": "2026-12-26T01:39:09.604516",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 12462000.0,
+      "2025-12-31 00:00:00": 13777000.0,
+      "2026-03-31 00:00:00": 15108000.0,
+      "2026-06-30 00:00:00": 17874000.0,
+      "2026-09-30 00:00:00": 19608000.0
+    },
+    "revenue_qoq_change": 9.701242027526016,
+    "revenue_yoy_change": 57.34232065479057,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.02,
+      "2025-12-31 00:00:00": -0.17,
+      "2026-03-31 00:00:00": 0.01,
+      "2026-06-30 00:00:00": 0.05,
+      "2026-09-30 00:00:00": 0.12
+    },
+    "eps_qoq_change": 139.99999999999997,
+    "eps_yoy_change": 699.9999999999999,
+    "gross_margin": 95.73,
+    "margin_change": -0.24,
+    "operating_margin": 23.74,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 2117000.0
     },
     "inventory_qoq_change": -10.83,
+    "inventory_to_sales_ratio": 0.108,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +63,7 @@
     },
     "free_cash_flow_qoq_change": 13263.999999999998,
     "free_cash_flow_yoy_change": 347.5552578700603,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 34.07792737658099,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -82,6 +108,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:12.218247",
-  "extended_fetched_at": "2026-12-17T02:03:12.218247"
+  "fetched_at": "2026-12-26T01:39:09.639129",
+  "extended_fetched_at": "2026-12-26T01:39:09.639129"
 }

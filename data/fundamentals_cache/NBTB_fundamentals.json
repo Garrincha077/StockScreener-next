@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "NBTB",
-    "fetch_date": "2026-12-17T02:10:27.128933",
+    "fetch_date": "2026-12-26T01:46:22.481851",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.03,
+      "2025-12-31 00:00:00": 1.06,
+      "2026-03-31 00:00:00": 0.98,
+      "2026-06-30 00:00:00": 1.02,
+      "2026-09-30 00:00:00": 1.11
+    },
+    "eps_qoq_change": 8.823529411764714,
+    "eps_yoy_change": 7.766990291262142,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:27.159231",
-  "extended_fetched_at": "2026-12-17T02:10:27.159231"
+  "fetched_at": "2026-12-26T01:46:22.513075",
+  "extended_fetched_at": "2026-12-26T01:46:22.513075"
 }

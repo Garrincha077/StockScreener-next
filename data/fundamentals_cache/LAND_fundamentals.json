@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "LAND",
-    "fetch_date": "2026-12-17T02:07:57.373582",
+    "fetch_date": "2026-12-26T01:43:49.758259",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 17785000.0,
+      "2025-12-31 00:00:00": 41454000.0,
+      "2026-03-31 00:00:00": 16552000.0,
+      "2026-06-30 00:00:00": 12692000.0,
+      "2026-09-30 00:00:00": 31471000.0
+    },
+    "revenue_qoq_change": 147.95934446895683,
+    "revenue_yoy_change": 76.95248805172898,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.11,
+      "2025-12-31 00:00:00": -0.05,
+      "2026-03-31 00:00:00": -0.24,
+      "2026-06-30 00:00:00": -0.32,
+      "2026-09-30 00:00:00": 0.14
+    },
+    "eps_qoq_change": 143.75,
+    "eps_yoy_change": 227.27272727272728,
+    "gross_margin": 92.28,
+    "margin_change": 2.91,
+    "operating_margin": 58.57,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 37895000.0
     },
     "inventory_qoq_change": 291.6,
+    "inventory_to_sales_ratio": 1.204,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -132.0540156361052,
     "free_cash_flow_yoy_change": 53.16718587746625,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -20.062915064662707,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:57.410424",
-  "extended_fetched_at": "2026-12-17T02:07:57.410424"
+  "fetched_at": "2026-12-26T01:43:49.796777",
+  "extended_fetched_at": "2026-12-26T01:43:49.796777"
 }

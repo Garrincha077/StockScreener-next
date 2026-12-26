@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "HCA",
-    "fetch_date": "2026-12-17T02:05:08.772808",
+    "fetch_date": "2026-12-26T01:41:03.643328",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 19161000000.0,
+      "2025-12-31 00:00:00": 19513000000.0,
+      "2026-03-31 00:00:00": 19109000000.0,
+      "2026-06-30 00:00:00": 20230000000.0,
+      "2026-09-30 00:00:00": 19849000000.0
+    },
+    "revenue_qoq_change": -1.8833415719228868,
+    "revenue_yoy_change": 3.590626794008663,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 6.96,
+      "2025-12-31 00:00:00": 8.14,
+      "2026-03-31 00:00:00": 7.15,
+      "2026-06-30 00:00:00": 7.62,
+      "2026-09-30 00:00:00": 7.27
+    },
+    "eps_qoq_change": -4.59317585301838,
+    "eps_yoy_change": 4.454022988505741,
+    "gross_margin": 42.55,
+    "margin_change": -2.2,
+    "operating_margin": 14.83,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 1734000000.0,
@@ -11,6 +34,7 @@
       "2026-09-30 00:00:00": 1670000000.0
     },
     "inventory_qoq_change": 0.48,
+    "inventory_to_sales_ratio": 0.084,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +69,7 @@
     },
     "free_cash_flow_qoq_change": 181.15942028985506,
     "free_cash_flow_yoy_change": -0.7672634271099744,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.638067408937479,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 997000000.0,
@@ -87,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:08.809652",
-  "extended_fetched_at": "2026-12-17T02:05:08.809652"
+  "fetched_at": "2026-12-26T01:41:03.682090",
+  "extended_fetched_at": "2026-12-26T01:41:03.682090"
 }

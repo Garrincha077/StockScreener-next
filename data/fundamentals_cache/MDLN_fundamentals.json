@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "MDLN",
-    "fetch_date": "2026-12-17T02:09:11.446414",
+    "fetch_date": "2026-12-26T01:45:05.460021",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 7115000000.0,
+      "2025-12-31 00:00:00": 7787000000.0,
+      "2026-03-31 00:00:00": 7352000000.0,
+      "2026-06-30 00:00:00": 7685000000.0,
+      "2026-09-30 00:00:00": 7856000000.0
+    },
+    "revenue_qoq_change": 2.225113858165257,
+    "revenue_yoy_change": 10.414617006324667,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.176184,
+      "2025-12-31 00:00:00": -0.01,
+      "2026-03-31 00:00:00": 0.16,
+      "2026-06-30 00:00:00": 0.07,
+      "2026-09-30 00:00:00": 0.22
+    },
+    "eps_qoq_change": 214.28571428571428,
+    "eps_yoy_change": 24.869454661036187,
+    "gross_margin": 24.5,
+    "margin_change": -4.32,
+    "operating_margin": 6.36,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": NaN,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 4806000000.0
     },
     "inventory_qoq_change": 3.02,
+    "inventory_to_sales_ratio": 0.612,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 46.35761589403973,
     "free_cash_flow_yoy_change": 916.0919540229886,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.25254582484725,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": NaN,
@@ -84,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:11.484986",
-  "extended_fetched_at": "2026-12-17T02:09:11.484986"
+  "fetched_at": "2026-12-26T01:45:05.501485",
+  "extended_fetched_at": "2026-12-26T01:45:05.501485"
 }

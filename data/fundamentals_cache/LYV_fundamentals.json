@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "LYV",
-    "fetch_date": "2026-12-17T02:08:45.467259",
+    "fetch_date": "2026-12-26T01:44:37.968125",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 8499143000.0,
+      "2025-12-31 00:00:00": 6313505000.0,
+      "2026-03-31 00:00:00": 3793029000.0,
+      "2026-06-30 00:00:00": 7666858000.0,
+      "2026-09-30 00:00:00": 10105035000.0
+    },
+    "revenue_qoq_change": 31.801515040450727,
+    "revenue_yoy_change": 18.89475209441705,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.73,
+      "2025-12-31 00:00:00": -1.06,
+      "2026-03-31 00:00:00": -1.85,
+      "2026-06-30 00:00:00": 1.05,
+      "2026-09-30 00:00:00": 1.69
+    },
+    "eps_qoq_change": 60.952380952380935,
+    "eps_yoy_change": 131.50684931506848,
+    "gross_margin": 23.33,
+    "margin_change": -2.0,
+    "operating_margin": 8.9,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -800.250483626078,
     "free_cash_flow_yoy_change": -144.72157428905422,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -8.991240505352035,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:45.509476",
-  "extended_fetched_at": "2026-12-17T02:08:45.509476"
+  "fetched_at": "2026-12-26T01:44:38.012204",
+  "extended_fetched_at": "2026-12-26T01:44:38.012204"
 }

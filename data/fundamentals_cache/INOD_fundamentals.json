@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "INOD",
-    "fetch_date": "2026-12-17T02:06:36.159129",
+    "fetch_date": "2026-12-26T01:42:28.297227",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 62550000.0,
+      "2025-12-31 00:00:00": 72376000.0,
+      "2026-03-31 00:00:00": 90096000.0,
+      "2026-06-30 00:00:00": 92142000.0,
+      "2026-09-30 00:00:00": 95618000.0
+    },
+    "revenue_qoq_change": 3.7724381932235027,
+    "revenue_yoy_change": 52.86650679456435,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.24,
+      "2025-12-31 00:00:00": 0.25,
+      "2026-03-31 00:00:00": 0.42,
+      "2026-06-30 00:00:00": 0.41,
+      "2026-09-30 00:00:00": 0.29
+    },
+    "eps_qoq_change": -29.268292682926827,
+    "eps_yoy_change": 20.83333333333333,
+    "gross_margin": 37.17,
+    "margin_change": -8.92,
+    "operating_margin": 9.05,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": -169.48203453103125,
     "free_cash_flow_yoy_change": -695.0254926278077,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -90.31981426091322,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:36.193819",
-  "extended_fetched_at": "2026-12-17T02:06:36.193819"
+  "fetched_at": "2026-12-26T01:42:28.333742",
+  "extended_fetched_at": "2026-12-26T01:42:28.333742"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "MSEX",
-    "fetch_date": "2026-12-17T02:10:00.079826",
+    "fetch_date": "2026-12-26T01:45:54.547702",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 54091000.0,
+      "2025-12-31 00:00:00": 46979000.0,
+      "2026-03-31 00:00:00": 48714000.0,
+      "2026-06-30 00:00:00": 56357000.0,
+      "2026-09-30 00:00:00": 60205000.0
+    },
+    "revenue_qoq_change": 6.827900704437781,
+    "revenue_yoy_change": 11.303174280379361,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.77,
+      "2025-12-31 00:00:00": 0.46,
+      "2026-03-31 00:00:00": 0.57,
+      "2026-06-30 00:00:00": 0.79,
+      "2026-09-30 00:00:00": 0.95
+    },
+    "eps_qoq_change": 20.253164556962012,
+    "eps_yoy_change": 23.376623376623368,
+    "gross_margin": 58.69,
+    "margin_change": 3.76,
+    "operating_margin": 36.99,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 7309000.0,
@@ -11,6 +32,7 @@
       "2026-09-30 00:00:00": 9333000.0
     },
     "inventory_qoq_change": 3.94,
+    "inventory_to_sales_ratio": 0.155,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +64,7 @@
     },
     "free_cash_flow_qoq_change": 54.16692031411701,
     "free_cash_flow_yoy_change": 15.96160285746177,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -12.505605846690473,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 3384000.0,
@@ -83,6 +105,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:10:00.114277",
-  "extended_fetched_at": "2026-12-17T02:10:00.114277"
+  "fetched_at": "2026-12-26T01:45:54.583755",
+  "extended_fetched_at": "2026-12-26T01:45:54.583755"
 }

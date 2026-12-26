@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "WING",
-    "fetch_date": "2026-12-17T02:19:41.217975",
+    "fetch_date": "2026-12-26T01:55:36.034232",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 175736000.0,
+      "2025-12-31 00:00:00": 175694000.0,
+      "2026-03-31 00:00:00": 183725000.0,
+      "2026-06-30 00:00:00": 185564000.0,
+      "2026-09-30 00:00:00": 185131000.0
+    },
+    "revenue_qoq_change": -0.2333426742256041,
+    "revenue_yoy_change": 5.346087312787363,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.02,
+      "2025-12-31 00:00:00": 0.96,
+      "2026-03-31 00:00:00": 1.08,
+      "2026-06-30 00:00:00": 1.15,
+      "2026-09-30 00:00:00": 1.07
+    },
+    "eps_qoq_change": -6.956521739130422,
+    "eps_yoy_change": 4.901960784313729,
+    "gross_margin": 48.71,
+    "margin_change": -0.91,
+    "operating_margin": 27.38,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": 540.5278540430431,
     "free_cash_flow_yoy_change": -19.323969247737374,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 26.867461419211264,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 237640000.0,
       "2025-12-31 00:00:00": 196572000.0,
@@ -75,6 +96,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:41.247734",
-  "extended_fetched_at": "2026-12-17T02:19:41.247734"
+  "fetched_at": "2026-12-26T01:55:36.065470",
+  "extended_fetched_at": "2026-12-26T01:55:36.065470"
 }

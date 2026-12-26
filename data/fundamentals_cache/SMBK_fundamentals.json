@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "SMBK",
-    "fetch_date": "2026-12-17T02:15:42.849431",
+    "fetch_date": "2026-12-26T01:51:39.523490",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.81,
+      "2025-12-31 00:00:00": 0.81,
+      "2026-03-31 00:00:00": 0.81,
+      "2026-06-30 00:00:00": 0.96,
+      "2026-09-30 00:00:00": 1.1
+    },
+    "eps_qoq_change": 14.583333333333348,
+    "eps_yoy_change": 35.802469135802475,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:42.881953",
-  "extended_fetched_at": "2026-12-17T02:15:42.881953"
+  "fetched_at": "2026-12-26T01:51:39.558017",
+  "extended_fetched_at": "2026-12-26T01:51:39.558017"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "KNTK",
-    "fetch_date": "2026-12-17T02:07:38.429282",
+    "fetch_date": "2026-12-26T01:43:29.471493",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 463969000.0,
+      "2025-12-31 00:00:00": 430419000.0,
+      "2026-03-31 00:00:00": 409976000.0,
+      "2026-06-30 00:00:00": 581440000.0,
+      "2026-09-30 00:00:00": 569401000.0
+    },
+    "revenue_qoq_change": -2.070548981838195,
+    "revenue_yoy_change": 22.72393198683533,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.03,
+      "2025-12-31 00:00:00": 2.16,
+      "2026-03-31 00:00:00": -0.07,
+      "2026-06-30 00:00:00": 0.64,
+      "2026-09-30 00:00:00": 0.26
+    },
+    "eps_qoq_change": -59.375,
+    "eps_yoy_change": 766.6666666666667,
+    "gross_margin": 29.02,
+    "margin_change": -12.34,
+    "operating_margin": 11.19,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 182.02474837697704,
     "free_cash_flow_yoy_change": 694.3486531263422,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 22.735295512301523,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:38.469950",
-  "extended_fetched_at": "2026-12-17T02:07:38.469950"
+  "fetched_at": "2026-12-26T01:43:29.514584",
+  "extended_fetched_at": "2026-12-26T01:43:29.514584"
 }

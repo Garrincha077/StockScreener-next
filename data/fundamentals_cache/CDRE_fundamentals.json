@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CDRE",
-    "fetch_date": "2026-12-17T01:59:00.422367",
+    "fetch_date": "2026-12-26T01:35:01.498055",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 155869000.0,
+      "2025-12-31 00:00:00": 167224000.0,
+      "2026-03-31 00:00:00": 155429000.0,
+      "2026-06-30 00:00:00": 207126000.0,
+      "2026-09-30 00:00:00": 202876000.0
+    },
+    "revenue_qoq_change": -2.051891119415235,
+    "revenue_yoy_change": 30.15801730940726,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.27,
+      "2025-12-31 00:00:00": 0.27,
+      "2026-03-31 00:00:00": 0.05,
+      "2026-06-30 00:00:00": 0.26,
+      "2026-09-30 00:00:00": 0.37
+    },
+    "eps_qoq_change": 42.3076923076923,
+    "eps_yoy_change": 37.037037037037024,
+    "gross_margin": 43.42,
+    "margin_change": 1.35,
+    "operating_margin": 14.4,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 112201000.0,
       "2025-12-31 00:00:00": 100263000.0,
@@ -10,6 +35,7 @@
       "2026-09-30 00:00:00": 126668000.0
     },
     "inventory_qoq_change": -1.9,
+    "inventory_to_sales_ratio": 0.624,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 6.3390084591498015,
     "free_cash_flow_yoy_change": -8.16109492763675,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.790216684082887,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 150875000.0,
       "2025-12-31 00:00:00": 122898000.0,
@@ -83,6 +109,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:00.457751",
-  "extended_fetched_at": "2026-12-17T01:59:00.457751"
+  "fetched_at": "2026-12-26T01:35:01.535787",
+  "extended_fetched_at": "2026-12-26T01:35:01.535787"
 }

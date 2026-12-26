@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TXO",
-    "fetch_date": "2026-12-17T02:18:00.874957",
+    "fetch_date": "2026-12-26T01:53:57.122043",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 100876000.0,
+      "2025-12-31 00:00:00": 125932000.0,
+      "2026-03-31 00:00:00": 28276000.0,
+      "2026-06-30 00:00:00": 150872000.0,
+      "2026-09-30 00:00:00": 55093000.0
+    },
+    "revenue_qoq_change": -63.48361525001326,
+    "revenue_yoy_change": -45.385423688488835,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.08,
+      "2025-12-31 00:00:00": -0.57,
+      "2026-03-31 00:00:00": -1.35,
+      "2026-06-30 00:00:00": 1.07,
+      "2026-09-30 00:00:00": -0.58
+    },
+    "eps_qoq_change": -154.2056074766355,
+    "eps_yoy_change": -824.9999999999998,
+    "gross_margin": -23.29,
+    "margin_change": -79.93,
+    "operating_margin": -70.05,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +58,7 @@
     },
     "free_cash_flow_qoq_change": -31.790504488292775,
     "free_cash_flow_yoy_change": 115.7834341243288,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 59.169041439021285,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 5308000.0,
       "2025-12-31 00:00:00": 9374000.0,
@@ -63,6 +88,7 @@
     "shares_outstanding_latest": 55446407.0,
     "share_dilution_yoy_change": 1.208585482860671,
     "fundamental_periods": [
+      "2025-03-31",
       "2025-06-30",
       "2025-09-30",
       "2025-12-31",
@@ -71,6 +97,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:00.901054",
-  "extended_fetched_at": "2026-12-17T02:18:00.901054"
+  "fetched_at": "2026-12-26T01:53:57.150492",
+  "extended_fetched_at": "2026-12-26T01:53:57.150492"
 }

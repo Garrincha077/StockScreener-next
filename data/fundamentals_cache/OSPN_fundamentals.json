@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OSPN",
-    "fetch_date": "2026-12-17T02:11:58.098138",
+    "fetch_date": "2026-12-26T01:47:54.613638",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 57056000.0,
+      "2025-12-31 00:00:00": 62915000.0,
+      "2026-03-31 00:00:00": 65947000.0,
+      "2026-06-30 00:00:00": 60466000.0,
+      "2026-09-30 00:00:00": 63885000.0
+    },
+    "revenue_qoq_change": 5.65441735851553,
+    "revenue_yoy_change": 11.968942793045429,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.17,
+      "2025-12-31 00:00:00": 1.13,
+      "2026-03-31 00:00:00": 0.3,
+      "2026-06-30 00:00:00": 0.18,
+      "2026-09-30 00:00:00": 0.2
+    },
+    "eps_qoq_change": 11.111111111111121,
+    "eps_yoy_change": 17.64705882352941,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 11447000.0,
@@ -11,6 +36,7 @@
       "2026-06-30 00:00:00": 9512000.0
     },
     "inventory_qoq_change": 4.1,
+    "inventory_to_sales_ratio": 0.149,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -113.30690373218005,
     "free_cash_flow_yoy_change": -175.9716506630087,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -5.201534006417782,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 92886000.0,
@@ -80,9 +106,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:58.137920",
-  "extended_fetched_at": "2026-12-17T02:11:58.137920"
+  "fetched_at": "2026-12-26T01:47:54.655693",
+  "extended_fetched_at": "2026-12-26T01:47:54.655693"
 }

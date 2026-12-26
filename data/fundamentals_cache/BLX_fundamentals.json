@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "BLX",
-    "fetch_date": "2026-12-17T01:57:55.384729",
+    "fetch_date": "2026-12-26T01:33:55.324880",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 82777000.0,
+      "2025-12-31 00:00:00": 88802000.0,
+      "2026-03-31 00:00:00": 83100000.0,
+      "2026-06-30 00:00:00": 98902000.0,
+      "2026-09-30 00:00:00": 99120000.0
+    },
+    "revenue_qoq_change": 0.2204202139491618,
+    "revenue_yoy_change": 19.743406985032074,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.476285,
+      "2025-12-31 00:00:00": 1.51,
+      "2026-03-31 00:00:00": 1.31,
+      "2026-06-30 00:00:00": 1.768381,
+      "2026-09-30 00:00:00": 1.48
+    },
+    "eps_qoq_change": -16.307628276938058,
+    "eps_yoy_change": 0.2516451769136659,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +54,7 @@
     },
     "free_cash_flow_qoq_change": -1069.5993952125455,
     "free_cash_flow_yoy_change": -666.2503522369883,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -1763.7681598062954,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 1959783000.0,
@@ -78,6 +96,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:55.416890",
-  "extended_fetched_at": "2026-12-17T01:57:55.416890"
+  "fetched_at": "2026-12-26T01:33:55.358936",
+  "extended_fetched_at": "2026-12-26T01:33:55.358936"
 }

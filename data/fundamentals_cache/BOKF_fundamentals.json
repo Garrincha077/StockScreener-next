@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "BOKF",
-    "fetch_date": "2026-12-17T01:58:04.214417",
+    "fetch_date": "2026-12-26T01:34:04.635073",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.22,
+      "2025-12-31 00:00:00": 2.89,
+      "2026-03-31 00:00:00": 2.58,
+      "2026-06-30 00:00:00": 2.92,
+      "2026-09-30 00:00:00": 2.64
+    },
+    "eps_qoq_change": -9.589041095890405,
+    "eps_yoy_change": 18.918918918918916,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,6 +83,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:04.246653",
-  "extended_fetched_at": "2026-12-17T01:58:04.246653"
+  "fetched_at": "2026-12-26T01:34:04.668541",
+  "extended_fetched_at": "2026-12-26T01:34:04.668541"
 }

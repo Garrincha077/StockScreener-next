@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "JACK",
-    "fetch_date": "2026-12-17T02:06:58.929929",
+    "fetch_date": "2026-12-26T01:42:50.120419",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 254770000.0,
+      "2026-01-31 00:00:00": 349517000.0,
+      "2026-03-31 00:00:00": 254264000.0,
+      "2026-06-30 00:00:00": 257657000.0,
+      "2026-09-30 00:00:00": 253377000.0
+    },
+    "revenue_qoq_change": -1.6611231210485258,
+    "revenue_yoy_change": -0.5467676728029203,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.3,
+      "2026-01-31 00:00:00": -0.13,
+      "2026-03-31 00:00:00": 0.53,
+      "2026-06-30 00:00:00": 1.03,
+      "2026-09-30 00:00:00": 0.18
+    },
+    "eps_qoq_change": -82.5242718446602,
+    "eps_yoy_change": -40.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 3741000.0,
@@ -11,6 +36,7 @@
       "2026-06-30 00:00:00": 2343000.0
     },
     "inventory_qoq_change": -1.06,
+    "inventory_to_sales_ratio": 0.009,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +62,7 @@
     },
     "free_cash_flow_qoq_change": 701.8583296895496,
     "free_cash_flow_yoy_change": null,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 10.864837771384144,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 38014000.0,
@@ -74,9 +100,10 @@
       "2025-09-30",
       "2026-01-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:58.971661",
-  "extended_fetched_at": "2026-12-17T02:06:58.971661"
+  "fetched_at": "2026-12-26T01:42:50.163833",
+  "extended_fetched_at": "2026-12-26T01:42:50.163833"
 }

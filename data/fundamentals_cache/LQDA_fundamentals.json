@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "LQDA",
-    "fetch_date": "2026-12-17T02:08:37.288042",
+    "fetch_date": "2026-12-26T01:44:29.625385",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 54342000.0,
+      "2025-12-31 00:00:00": 92021000.0,
+      "2026-03-31 00:00:00": 132865000.0,
+      "2026-06-30 00:00:00": 171679000.0,
+      "2026-09-30 00:00:00": 225300000.0
+    },
+    "revenue_qoq_change": 31.23329003547318,
+    "revenue_yoy_change": 314.596444738876,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.04,
+      "2025-12-31 00:00:00": 0.15,
+      "2026-03-31 00:00:00": 0.52,
+      "2026-06-30 00:00:00": 0.74,
+      "2026-09-30 00:00:00": -2.64
+    },
+    "eps_qoq_change": -456.7567567567568,
+    "eps_yoy_change": -6500.0,
+    "gross_margin": 93.44,
+    "margin_change": 0.17,
+    "operating_margin": 56.03,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 24534000.0,
@@ -11,6 +34,7 @@
       "2026-09-30 00:00:00": 36174000.0
     },
     "inventory_qoq_change": -0.01,
+    "inventory_to_sales_ratio": 0.161,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +69,7 @@
     },
     "free_cash_flow_qoq_change": 90.8218029966622,
     "free_cash_flow_yoy_change": 1315.0173204756109,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 57.601420328450956,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 157496000.0,
@@ -87,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:37.324826",
-  "extended_fetched_at": "2026-12-17T02:08:37.324826"
+  "fetched_at": "2026-12-26T01:44:29.664180",
+  "extended_fetched_at": "2026-12-26T01:44:29.664180"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CTO",
-    "fetch_date": "2026-12-17T02:00:37.872533",
+    "fetch_date": "2026-12-26T01:36:39.057333",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 37757000.0,
+      "2025-12-31 00:00:00": 38339000.0,
+      "2026-03-31 00:00:00": 41173000.0,
+      "2026-06-30 00:00:00": 43831000.0,
+      "2026-09-30 00:00:00": 46914000.0
+    },
+    "revenue_qoq_change": 7.033834500695854,
+    "revenue_yoy_change": 24.252456498132798,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.03,
+      "2025-12-31 00:00:00": 0.82,
+      "2026-03-31 00:00:00": 0.13,
+      "2026-06-30 00:00:00": 0.38,
+      "2026-09-30 00:00:00": -0.19
+    },
+    "eps_qoq_change": -150.00000000000003,
+    "eps_yoy_change": -733.3333333333334,
+    "gross_margin": 75.31,
+    "margin_change": NaN,
+    "operating_margin": 25.86,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -25,7 +50,7 @@
     },
     "free_cash_flow_qoq_change": 68.39222130923035,
     "free_cash_flow_yoy_change": 43.477246207701285,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 52.41932045871168,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 43303000.0,
@@ -67,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:37.915444",
-  "extended_fetched_at": "2026-12-17T02:00:37.915444"
+  "fetched_at": "2026-12-26T01:36:39.102655",
+  "extended_fetched_at": "2026-12-26T01:36:39.102655"
 }

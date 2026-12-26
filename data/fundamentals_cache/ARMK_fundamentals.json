@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "ARMK",
-    "fetch_date": "2026-12-17T01:56:28.560043",
+    "fetch_date": "2026-12-26T01:32:30.578021",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 5048464000.0,
+      "2025-12-31 00:00:00": 4831549000.0,
+      "2026-03-31 00:00:00": 4907342000.0,
+      "2026-06-30 00:00:00": 5057909000.0,
+      "2026-09-30 00:00:00": 5293209000.0
+    },
+    "revenue_qoq_change": 4.652120075707175,
+    "revenue_yoy_change": 4.847910176243705,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.33,
+      "2025-12-31 00:00:00": 0.36,
+      "2026-03-31 00:00:00": 0.38,
+      "2026-06-30 00:00:00": 0.36,
+      "2026-09-30 00:00:00": 0.51
+    },
+    "eps_qoq_change": 41.66666666666667,
+    "eps_yoy_change": 54.54545454545454,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 394214000.0,
@@ -11,6 +34,7 @@
       "2026-06-30 00:00:00": 433618000.0
     },
     "inventory_qoq_change": -4.35,
+    "inventory_to_sales_ratio": 0.082,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -98.38649256127582,
     "free_cash_flow_yoy_change": 113.90161666810754,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 0.09113564191400716,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 501485000.0,
@@ -80,9 +104,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:28.596598",
-  "extended_fetched_at": "2026-12-17T01:56:28.596598"
+  "fetched_at": "2026-12-26T01:32:30.617490",
+  "extended_fetched_at": "2026-12-26T01:32:30.617490"
 }

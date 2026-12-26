@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FEIM",
-    "fetch_date": "2026-12-17T02:03:10.547574",
+    "fetch_date": "2026-12-26T01:39:08.022085",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 17127000.0,
+      "2026-01-31 00:00:00": 16890000.0,
+      "2026-04-30 00:00:00": 15398000.0,
+      "2026-07-31 00:00:00": 23451000.0,
+      "2026-10-31 00:00:00": 23095000.0
+    },
+    "revenue_qoq_change": -1.5180589313888533,
+    "revenue_yoy_change": 34.84556548140363,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.18,
+      "2026-01-31 00:00:00": 0.16,
+      "2026-04-30 00:00:00": -0.5,
+      "2026-07-31 00:00:00": 0.41,
+      "2026-10-31 00:00:00": 0.45
+    },
+    "eps_qoq_change": 9.756097560975618,
+    "eps_yoy_change": 150.00000000000003,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 24772000.0,
@@ -11,6 +36,7 @@
       "2026-07-31 00:00:00": 22206000.0
     },
     "inventory_qoq_change": -1.82,
+    "inventory_to_sales_ratio": 0.962,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 22.115384615384613,
     "free_cash_flow_yoy_change": 361.8181818181818,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 7.698636068413077,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 4512000.0,
@@ -80,9 +106,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:10.581004",
-  "extended_fetched_at": "2026-12-17T02:03:10.581004"
+  "fetched_at": "2026-12-26T01:39:08.057971",
+  "extended_fetched_at": "2026-12-26T01:39:08.057971"
 }

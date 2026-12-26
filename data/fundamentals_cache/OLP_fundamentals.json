@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OLP",
-    "fetch_date": "2026-12-17T02:11:38.068645",
+    "fetch_date": "2026-12-26T01:47:35.111179",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 23771000.0,
+      "2025-12-31 00:00:00": 24741000.0,
+      "2026-03-31 00:00:00": 28290000.0,
+      "2026-06-30 00:00:00": 27000000.0,
+      "2026-09-30 00:00:00": 26602000.0
+    },
+    "revenue_qoq_change": -1.474074074074074,
+    "revenue_yoy_change": 11.909469521686088,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.48,
+      "2025-12-31 00:00:00": 0.1,
+      "2026-03-31 00:00:00": 0.28,
+      "2026-06-30 00:00:00": 0.71,
+      "2026-09-30 00:00:00": 0.04
+    },
+    "eps_qoq_change": -94.36619718309859,
+    "eps_yoy_change": -91.66666666666667,
+    "gross_margin": 80.15,
+    "margin_change": -1.6,
+    "operating_margin": 32.67,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 7419000.0
     },
     "inventory_qoq_change": 603.89,
+    "inventory_to_sales_ratio": 0.279,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -35,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -28.176382660687594,
     "free_cash_flow_yoy_change": -20.45433642968822,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 32.51259303811743,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -80,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:38.103637",
-  "extended_fetched_at": "2026-12-17T02:11:38.103637"
+  "fetched_at": "2026-12-26T01:47:35.148461",
+  "extended_fetched_at": "2026-12-26T01:47:35.148461"
 }

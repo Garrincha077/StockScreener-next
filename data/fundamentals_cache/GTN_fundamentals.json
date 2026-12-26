@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GTN",
-    "fetch_date": "2026-12-17T02:04:55.877798",
+    "fetch_date": "2026-12-26T01:40:50.745052",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 749000000.0,
+      "2025-12-31 00:00:00": 792000000.0,
+      "2026-03-31 00:00:00": 768000000.0,
+      "2026-06-30 00:00:00": 839000000.0,
+      "2026-09-30 00:00:00": 972000000.0
+    },
+    "revenue_qoq_change": 15.852205005959474,
+    "revenue_yoy_change": 29.773030707610147,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.24,
+      "2025-12-31 00:00:00": -0.24,
+      "2026-03-31 00:00:00": -0.34,
+      "2026-06-30 00:00:00": 0.21,
+      "2026-09-30 00:00:00": 0.66
+    },
+    "eps_qoq_change": 214.28571428571433,
+    "eps_yoy_change": 375.00000000000006,
+    "gross_margin": 35.7,
+    "margin_change": 6.14,
+    "operating_margin": 27.37,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -6.60377358490566,
     "free_cash_flow_yoy_change": 1000.0,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 10.185185185185185,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:55.920080",
-  "extended_fetched_at": "2026-12-17T02:04:55.920080"
+  "fetched_at": "2026-12-26T01:40:50.789954",
+  "extended_fetched_at": "2026-12-26T01:40:50.789954"
 }

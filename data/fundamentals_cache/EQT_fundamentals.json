@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "EQT",
-    "fetch_date": "2026-12-17T02:02:32.825133",
+    "fetch_date": "2026-12-26T01:38:30.694695",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1958571000.0,
+      "2025-12-31 00:00:00": 2388071000.0,
+      "2026-03-31 00:00:00": 3378736000.0,
+      "2026-06-30 00:00:00": 1809940000.0,
+      "2026-09-30 00:00:00": 1770394000.0
+    },
+    "revenue_qoq_change": -2.184934307214604,
+    "revenue_yoy_change": -9.607872270139811,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.53,
+      "2025-12-31 00:00:00": 1.08,
+      "2026-03-31 00:00:00": 2.36,
+      "2026-06-30 00:00:00": 0.34,
+      "2026-09-30 00:00:00": 0.44
+    },
+    "eps_qoq_change": 29.411764705882344,
+    "eps_yoy_change": -16.981132075471702,
+    "gross_margin": 31.59,
+    "margin_change": -1.03,
+    "operating_margin": 20.46,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 9.556833006150699,
     "free_cash_flow_yoy_change": 11.389047194330649,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 24.61949148042752,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:32.863265",
-  "extended_fetched_at": "2026-12-17T02:02:32.863265"
+  "fetched_at": "2026-12-26T01:38:30.735167",
+  "extended_fetched_at": "2026-12-26T01:38:30.735167"
 }

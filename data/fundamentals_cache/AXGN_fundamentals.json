@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "AXGN",
-    "fetch_date": "2026-12-17T01:56:56.415569",
+    "fetch_date": "2026-12-26T01:32:57.374172",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 60082000.0,
+      "2025-12-31 00:00:00": 59904000.0,
+      "2026-03-31 00:00:00": 61457000.0,
+      "2026-06-30 00:00:00": 69731000.0,
+      "2026-09-30 00:00:00": 75834000.0
+    },
+    "revenue_qoq_change": 8.752204901693652,
+    "revenue_yoy_change": 26.217502746246797,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.01,
+      "2025-12-31 00:00:00": -0.28,
+      "2026-03-31 00:00:00": -0.38,
+      "2026-06-30 00:00:00": -0.03,
+      "2026-09-30 00:00:00": 0.04
+    },
+    "eps_qoq_change": 233.33333333333334,
+    "eps_yoy_change": 300.0,
+    "gross_margin": 74.81,
+    "margin_change": 2.14,
+    "operating_margin": 1.26,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 49063000.0
     },
     "inventory_qoq_change": 3.7,
+    "inventory_to_sales_ratio": 0.647,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": 171.79674648144763,
     "free_cash_flow_yoy_change": 994.9926362297497,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 19.608618825329007,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +112,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:56.452777",
-  "extended_fetched_at": "2026-12-17T01:56:56.452777"
+  "fetched_at": "2026-12-26T01:32:57.413835",
+  "extended_fetched_at": "2026-12-26T01:32:57.413835"
 }

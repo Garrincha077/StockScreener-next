@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "OCFC",
-    "fetch_date": "2026-12-17T02:11:23.091552",
+    "fetch_date": "2026-12-26T01:47:20.063608",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.3,
+      "2025-12-31 00:00:00": 0.23,
+      "2026-03-31 00:00:00": 0.36,
+      "2026-06-30 00:00:00": -0.04,
+      "2026-09-30 00:00:00": 0.17
+    },
+    "eps_qoq_change": 525.0,
+    "eps_yoy_change": -43.33333333333333,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:23.128918",
-  "extended_fetched_at": "2026-12-17T02:11:23.128918"
+  "fetched_at": "2026-12-26T01:47:20.101803",
+  "extended_fetched_at": "2026-12-26T01:47:20.101803"
 }

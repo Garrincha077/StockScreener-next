@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "RARE",
-    "fetch_date": "2026-12-17T02:13:45.258071",
+    "fetch_date": "2026-12-26T01:49:41.442213",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 160000000.0,
+      "2025-12-31 00:00:00": 207000000.0,
+      "2026-03-31 00:00:00": 136000000.0,
+      "2026-06-30 00:00:00": 214000000.0,
+      "2026-09-30 00:00:00": 173000000.0
+    },
+    "revenue_qoq_change": -19.158878504672895,
+    "revenue_yoy_change": 8.125,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.81,
+      "2025-12-31 00:00:00": -1.29,
+      "2026-03-31 00:00:00": -1.84,
+      "2026-06-30 00:00:00": -0.9,
+      "2026-09-30 00:00:00": -1.16
+    },
+    "eps_qoq_change": -28.888888888888875,
+    "eps_yoy_change": 35.91160220994476,
+    "gross_margin": 81.5,
+    "margin_change": -2.61,
+    "operating_margin": -63.58,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 59000000.0
     },
     "inventory_qoq_change": 0.0,
+    "inventory_to_sales_ratio": 0.341,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 54.08163265306123,
     "free_cash_flow_yoy_change": 51.08695652173913,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -26.011560693641616,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:45.294561",
-  "extended_fetched_at": "2026-12-17T02:13:45.294561"
+  "fetched_at": "2026-12-26T01:49:41.480475",
+  "extended_fetched_at": "2026-12-26T01:49:41.480475"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SBC",
-    "fetch_date": "2026-12-17T02:14:57.709305",
+    "fetch_date": "2026-12-26T01:50:55.145048",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 43353235.0,
+      "2025-12-31 00:00:00": 39566706.0,
+      "2026-03-31 00:00:00": 43060562.0,
+      "2026-06-30 00:00:00": 49188068.0,
+      "2026-09-30 00:00:00": 58581520.0
+    },
+    "revenue_qoq_change": 19.0970135277523,
+    "revenue_yoy_change": 35.12606383352938,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.12,
+      "2025-12-31 00:00:00": 0.14,
+      "2026-03-31 00:00:00": 0.11,
+      "2026-06-30 00:00:00": 0.1,
+      "2026-09-30 00:00:00": 0.15
+    },
+    "eps_qoq_change": 49.999999999999986,
+    "eps_yoy_change": 25.0,
+    "gross_margin": 72.0,
+    "margin_change": -1.14,
+    "operating_margin": 45.09,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 2949218.0
     },
     "inventory_qoq_change": -1.03,
+    "inventory_to_sales_ratio": 0.05,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -20.989159086988277,
     "free_cash_flow_yoy_change": 182.70179646018371,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 29.73196154691787,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:57.755392",
-  "extended_fetched_at": "2026-12-17T02:14:57.755392"
+  "fetched_at": "2026-12-26T01:50:55.193083",
+  "extended_fetched_at": "2026-12-26T01:50:55.193083"
 }

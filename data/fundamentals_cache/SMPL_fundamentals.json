@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SMPL",
-    "fetch_date": "2026-12-17T02:15:48.178852",
+    "fetch_date": "2026-12-26T01:51:44.853497",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 369041000.0,
+      "2025-11-30 00:00:00": 340198000.0,
+      "2026-02-28 00:00:00": 326013000.0,
+      "2026-05-31 00:00:00": 356983000.0,
+      "2026-08-31 00:00:00": 333305000.0
+    },
+    "revenue_qoq_change": -6.632808845239128,
+    "revenue_yoy_change": -9.683476903650272,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": -0.12,
+      "2025-11-30 00:00:00": 0.26,
+      "2026-02-28 00:00:00": -1.73,
+      "2026-05-31 00:00:00": -0.58,
+      "2026-08-31 00:00:00": 0.34
+    },
+    "eps_qoq_change": 158.6206896551724,
+    "eps_yoy_change": 383.33333333333337,
+    "gross_margin": 34.0,
+    "margin_change": 1.48,
+    "operating_margin": 13.77,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 167217000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 132458000.0
     },
     "inventory_qoq_change": -19.39,
+    "inventory_to_sales_ratio": 0.397,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 56.23449505045882,
     "free_cash_flow_yoy_change": 143.58618099887346,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 19.461754249111173,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 98468000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:48.218708",
-  "extended_fetched_at": "2026-12-17T02:15:48.218708"
+  "fetched_at": "2026-12-26T01:51:44.895553",
+  "extended_fetched_at": "2026-12-26T01:51:44.895553"
 }

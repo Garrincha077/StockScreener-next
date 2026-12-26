@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "MNTN",
-    "fetch_date": "2026-12-17T02:09:41.173769",
+    "fetch_date": "2026-12-26T01:45:35.134952",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 70023000.0,
+      "2025-12-31 00:00:00": 87098000.0,
+      "2026-03-31 00:00:00": 73673000.0,
+      "2026-06-30 00:00:00": 82537000.0,
+      "2026-09-30 00:00:00": 80251000.0
+    },
+    "revenue_qoq_change": -2.7696669372523837,
+    "revenue_yoy_change": 14.606629250389158,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.08,
+      "2025-12-31 00:00:00": 0.43,
+      "2026-03-31 00:00:00": 0.11,
+      "2026-06-30 00:00:00": 0.09,
+      "2026-09-30 00:00:00": 0.1
+    },
+    "eps_qoq_change": 11.111111111111121,
+    "eps_yoy_change": 25.000000000000007,
+    "gross_margin": 78.82,
+    "margin_change": -1.5,
+    "operating_margin": 10.88,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -69.42898724424279,
     "free_cash_flow_yoy_change": 13.077897403419886,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 8.899577575357316,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:41.211142",
-  "extended_fetched_at": "2026-12-17T02:09:41.211142"
+  "fetched_at": "2026-12-26T01:45:35.173725",
+  "extended_fetched_at": "2026-12-26T01:45:35.173725"
 }

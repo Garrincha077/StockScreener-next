@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "KB",
-    "fetch_date": "2026-12-17T02:07:14.781028",
+    "fetch_date": "2026-12-26T01:43:06.546983",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4458.0,
+      "2025-12-31 00:00:00": 1858.0,
+      "2026-03-31 00:00:00": 5120.0,
+      "2026-06-30 00:00:00": 5508.0,
+      "2026-09-30 00:00:00": 4851.0
+    },
+    "eps_qoq_change": -11.928104575163399,
+    "eps_yoy_change": 8.815612382234187,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -75,6 +85,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:14.816955",
-  "extended_fetched_at": "2026-12-17T02:07:14.816955"
+  "fetched_at": "2026-12-26T01:43:06.584114",
+  "extended_fetched_at": "2026-12-26T01:43:06.584114"
 }

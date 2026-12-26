@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "AVA",
-    "fetch_date": "2026-12-17T01:56:45.556908",
+    "fetch_date": "2026-12-26T01:32:47.501595",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 403000000.0,
+      "2025-12-31 00:00:00": 533000000.0,
+      "2026-03-31 00:00:00": 570000000.0,
+      "2026-06-30 00:00:00": 413000000.0,
+      "2026-09-30 00:00:00": 421000000.0
+    },
+    "revenue_qoq_change": 1.937046004842615,
+    "revenue_yoy_change": 4.466501240694789,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.36,
+      "2025-12-31 00:00:00": 0.87,
+      "2026-03-31 00:00:00": 1.11,
+      "2026-06-30 00:00:00": 0.43,
+      "2026-09-30 00:00:00": 0.57
+    },
+    "eps_qoq_change": 32.558139534883715,
+    "eps_yoy_change": 58.33333333333333,
+    "gross_margin": 68.65,
+    "margin_change": NaN,
+    "operating_margin": 15.68,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 216000000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 276000000.0
     },
     "inventory_qoq_change": 14.52,
+    "inventory_to_sales_ratio": 0.656,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -275.86206896551727,
     "free_cash_flow_yoy_change": 50.48543689320388,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -12.114014251781473,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 9000000.0,
@@ -84,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:45.596805",
-  "extended_fetched_at": "2026-12-17T01:56:45.596805"
+  "fetched_at": "2026-12-26T01:32:47.544766",
+  "extended_fetched_at": "2026-12-26T01:32:47.544766"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CNX",
-    "fetch_date": "2026-12-17T01:59:52.315637",
+    "fetch_date": "2026-12-26T01:35:56.126636",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": 82388000.0,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 583840000.0,
+      "2025-12-31 00:00:00": NaN,
+      "2026-03-31 00:00:00": 786654000.0,
+      "2026-06-30 00:00:00": NaN,
+      "2026-09-30 00:00:00": 580004000.0
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": -0.6570293231022197,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.21,
+      "2025-12-31 00:00:00": 1.28,
+      "2026-03-31 00:00:00": 2.18,
+      "2026-06-30 00:00:00": 1.32,
+      "2026-09-30 00:00:00": 1.12
+    },
+    "eps_qoq_change": -15.151515151515147,
+    "eps_yoy_change": -7.438016528925609,
+    "gross_margin": 26.62,
+    "margin_change": NaN,
+    "operating_margin": 15.98,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 33996000.0
     },
     "inventory_qoq_change": 4.57,
+    "inventory_to_sales_ratio": 0.059,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -16.83040161723107,
     "free_cash_flow_yoy_change": -27.71067584393586,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 19.719519175729822,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:52.357779",
-  "extended_fetched_at": "2026-12-17T01:59:52.357779"
+  "fetched_at": "2026-12-26T01:35:56.170216",
+  "extended_fetched_at": "2026-12-26T01:35:56.170216"
 }

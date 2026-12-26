@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HURN",
-    "fetch_date": "2026-12-17T02:05:58.017975",
+    "fetch_date": "2026-12-26T01:41:51.803288",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 441284000.0,
+      "2025-12-31 00:00:00": 441963000.0,
+      "2026-03-31 00:00:00": 451767000.0,
+      "2026-06-30 00:00:00": 475042000.0,
+      "2026-09-30 00:00:00": 491451000.0
+    },
+    "revenue_qoq_change": 3.454220889942363,
+    "revenue_yoy_change": 11.368415804787846,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.71,
+      "2025-12-31 00:00:00": 1.72,
+      "2026-03-31 00:00:00": 1.34,
+      "2026-06-30 00:00:00": 1.91,
+      "2026-09-30 00:00:00": 1.75
+    },
+    "eps_qoq_change": -8.376963350785337,
+    "eps_yoy_change": 2.3391812865497097,
+    "gross_margin": 32.24,
+    "margin_change": NaN,
+    "operating_margin": 12.22,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +58,7 @@
     },
     "free_cash_flow_qoq_change": 128.2154862807068,
     "free_cash_flow_yoy_change": -33.43455568358978,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.991230051419164,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 61011000.0,
@@ -75,6 +100,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:58.057258",
-  "extended_fetched_at": "2026-12-17T02:05:58.057258"
+  "fetched_at": "2026-12-26T01:41:51.843813",
+  "extended_fetched_at": "2026-12-26T01:41:51.843813"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CPRT",
-    "fetch_date": "2026-12-17T02:00:12.653571",
+    "fetch_date": "2026-12-26T01:36:15.486146",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 1155030000.0,
+      "2026-01-31 00:00:00": 1121674000.0,
+      "2026-04-30 00:00:00": 1237066000.0,
+      "2026-07-31 00:00:00": 1152439000.0,
+      "2026-10-31 00:00:00": 1210944000.0
+    },
+    "revenue_qoq_change": 5.076624446066126,
+    "revenue_yoy_change": 4.8409132230331675,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.41,
+      "2026-01-31 00:00:00": 0.36,
+      "2026-04-30 00:00:00": 0.43,
+      "2026-07-31 00:00:00": 0.35,
+      "2026-10-31 00:00:00": 0.35
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": -14.634146341463413,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 39661000.0,
@@ -11,6 +36,7 @@
       "2026-07-31 00:00:00": 51382000.0
     },
     "inventory_qoq_change": 3.53,
+    "inventory_to_sales_ratio": 0.042,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -44.61986270750341,
     "free_cash_flow_yoy_change": -20.552111391394813,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 23.017662253580678,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 4789070000.0,
@@ -80,9 +106,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:12.691824",
-  "extended_fetched_at": "2026-12-17T02:00:12.691824"
+  "fetched_at": "2026-12-26T01:36:15.527492",
+  "extended_fetched_at": "2026-12-26T01:36:15.527492"
 }

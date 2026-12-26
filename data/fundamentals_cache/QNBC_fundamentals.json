@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "QNBC",
-    "fetch_date": "2026-12-17T02:13:38.194857",
+    "fetch_date": "2026-12-26T01:49:34.572114",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.98,
+      "2025-12-31 00:00:00": 1.06,
+      "2026-03-31 00:00:00": 0.73,
+      "2026-06-30 00:00:00": 0.6,
+      "2026-09-30 00:00:00": -2.67
+    },
+    "eps_qoq_change": -545.0,
+    "eps_yoy_change": -372.44897959183675,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:38.228579",
-  "extended_fetched_at": "2026-12-17T02:13:38.228579"
+  "fetched_at": "2026-12-26T01:49:34.606679",
+  "extended_fetched_at": "2026-12-26T01:49:34.606679"
 }

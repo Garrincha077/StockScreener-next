@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "COKE",
-    "fetch_date": "2026-12-17T01:59:57.933906",
+    "fetch_date": "2026-12-26T01:36:01.608782",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1888317000.0,
+      "2025-12-31 00:00:00": 1904242000.0,
+      "2026-03-31 00:00:00": 1846668000.0,
+      "2026-06-30 00:00:00": 2052420000.0,
+      "2026-09-30 00:00:00": 1989543000.0
+    },
+    "revenue_qoq_change": -3.0635542432835385,
+    "revenue_yoy_change": 5.360646543985994,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.64,
+      "2025-12-31 00:00:00": 1.84,
+      "2026-03-31 00:00:00": 1.67,
+      "2026-06-30 00:00:00": 2.38,
+      "2026-09-30 00:00:00": 2.64
+    },
+    "eps_qoq_change": 10.924369747899169,
+    "eps_yoy_change": 60.97560975609758,
+    "gross_margin": 38.78,
+    "margin_change": 0.86,
+    "operating_margin": 13.65,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 384259000.0
     },
     "inventory_qoq_change": 3.52,
+    "inventory_to_sales_ratio": 0.193,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 31.3409389012598,
     "free_cash_flow_yoy_change": -34.78137389664535,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 8.656761879486897,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:57.971866",
-  "extended_fetched_at": "2026-12-17T01:59:57.971866"
+  "fetched_at": "2026-12-26T01:36:01.649909",
+  "extended_fetched_at": "2026-12-26T01:36:01.649909"
 }

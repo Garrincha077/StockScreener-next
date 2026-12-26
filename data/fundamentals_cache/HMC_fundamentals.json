@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "HMC",
-    "fetch_date": "2026-12-17T02:05:27.592816",
+    "fetch_date": "2026-12-26T01:41:21.309280",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 5292412000000.0,
+      "2025-12-31 00:00:00": 5342984000000.0,
+      "2026-03-31 00:00:00": 5820946000000.0,
+      "2026-06-30 00:00:00": 6061514000000.0,
+      "2026-09-30 00:00:00": 5976144000000.0
+    },
+    "revenue_qoq_change": -1.4083940084935875,
+    "revenue_yoy_change": 12.91910002471463,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 88.5,
+      "2025-12-31 00:00:00": 117.69,
+      "2026-03-31 00:00:00": -664.77,
+      "2026-06-30 00:00:00": 347.52,
+      "2026-09-30 00:00:00": 50.73
+    },
+    "eps_qoq_change": -85.40227900552485,
+    "eps_yoy_change": -42.67796610169492,
+    "gross_margin": 14.6,
+    "margin_change": -7.64,
+    "operating_margin": 1.97,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 2550277000000.0
     },
     "inventory_qoq_change": 0.01,
+    "inventory_to_sales_ratio": 0.427,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +64,7 @@
     },
     "free_cash_flow_qoq_change": 115.18194641972663,
     "free_cash_flow_yoy_change": -54.800710577603006,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 0.8770538327055037,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +109,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:27.628002",
-  "extended_fetched_at": "2026-12-17T02:05:27.628002"
+  "fetched_at": "2026-12-26T01:41:21.345600",
+  "extended_fetched_at": "2026-12-26T01:41:21.345600"
 }

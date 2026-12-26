@@ -1,7 +1,27 @@
 {
   "data": {
     "ticker": "UNM",
-    "fetch_date": "2026-12-17T02:18:20.678817",
+    "fetch_date": "2026-12-26T01:54:16.852669",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3378400000.0,
+      "2025-12-31 00:00:00": 3244100000.0,
+      "2026-03-31 00:00:00": 3355200000.0,
+      "2026-06-30 00:00:00": 3370000000.0,
+      "2026-09-30 00:00:00": 2547500000.0
+    },
+    "revenue_qoq_change": -24.40652818991098,
+    "revenue_yoy_change": -24.59448259531139,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.23,
+      "2025-12-31 00:00:00": 1.04,
+      "2026-03-31 00:00:00": 1.41,
+      "2026-06-30 00:00:00": 1.61,
+      "2026-09-30 00:00:00": -2.65
+    },
+    "eps_qoq_change": -264.59627329192546,
+    "eps_yoy_change": -1252.173913043478,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +50,7 @@
     },
     "free_cash_flow_qoq_change": 11.659287370862323,
     "free_cash_flow_yoy_change": 231.54495777446598,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 20.78900883218842,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -75,6 +95,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:20.707503",
-  "extended_fetched_at": "2026-12-17T02:18:20.707503"
+  "fetched_at": "2026-12-26T01:54:16.882878",
+  "extended_fetched_at": "2026-12-26T01:54:16.882878"
 }

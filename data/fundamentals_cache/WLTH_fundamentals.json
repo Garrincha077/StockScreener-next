@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "WLTH",
-    "fetch_date": "2026-12-17T02:19:45.929861",
+    "fetch_date": "2026-12-26T01:55:40.683218",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 93220000.0,
+      "2026-01-31 00:00:00": 96136000.0,
+      "2026-04-30 00:00:00": 90484000.0,
+      "2026-07-31 00:00:00": 91874000.0,
+      "2026-10-31 00:00:00": 93956000.0
+    },
+    "revenue_qoq_change": 2.266147114526417,
+    "revenue_yoy_change": 0.7895301437459772,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.21,
+      "2026-01-31 00:00:00": -1.31,
+      "2026-04-30 00:00:00": 0.07,
+      "2026-07-31 00:00:00": 0.1,
+      "2026-10-31 00:00:00": 0.16
+    },
+    "eps_qoq_change": 60.0,
+    "eps_yoy_change": -23.809523809523807,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 116.79878329799982,
     "free_cash_flow_yoy_change": 22.174895462691218,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 50.06705266294862,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 222749000.0,
       "2025-10-31 00:00:00": 266191000.0,
@@ -68,9 +91,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:45.958457",
-  "extended_fetched_at": "2026-12-17T02:19:45.958457"
+  "fetched_at": "2026-12-26T01:55:40.714245",
+  "extended_fetched_at": "2026-12-26T01:55:40.714245"
 }

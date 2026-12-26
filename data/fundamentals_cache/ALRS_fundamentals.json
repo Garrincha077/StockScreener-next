@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "ALRS",
-    "fetch_date": "2026-12-17T01:55:44.114359",
+    "fetch_date": "2026-12-26T01:31:46.737545",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.65,
+      "2025-12-31 00:00:00": -1.28,
+      "2026-03-31 00:00:00": 0.89,
+      "2026-06-30 00:00:00": 0.81,
+      "2026-09-30 00:00:00": 0.76
+    },
+    "eps_qoq_change": -6.172839506172845,
+    "eps_yoy_change": 16.92307692307692,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -75,6 +84,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:44.141438",
-  "extended_fetched_at": "2026-12-17T01:55:44.141438"
+  "fetched_at": "2026-12-26T01:31:46.765313",
+  "extended_fetched_at": "2026-12-26T01:31:46.765313"
 }

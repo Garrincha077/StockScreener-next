@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PINS",
-    "fetch_date": "2026-12-17T02:12:46.127420",
+    "fetch_date": "2026-12-26T01:48:42.967942",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1049205000.0,
+      "2025-12-31 00:00:00": 1319347000.0,
+      "2026-03-31 00:00:00": 1007514000.0,
+      "2026-06-30 00:00:00": 1179654000.0,
+      "2026-09-30 00:00:00": 1173929000.0
+    },
+    "revenue_qoq_change": -0.48531179481441167,
+    "revenue_yoy_change": 11.887476708555525,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.13,
+      "2025-12-31 00:00:00": 0.41,
+      "2026-03-31 00:00:00": -0.12,
+      "2026-06-30 00:00:00": -0.08,
+      "2026-09-30 00:00:00": 0.04
+    },
+    "eps_qoq_change": 150.0,
+    "eps_yoy_change": -69.23076923076923,
+    "gross_margin": 77.72,
+    "margin_change": -0.47,
+    "operating_margin": 2.93,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 11.237973867589366,
     "free_cash_flow_yoy_change": -5.700943091064974,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 25.57803751334195,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 2671281000.0,
@@ -74,6 +97,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:46.163089",
-  "extended_fetched_at": "2026-12-17T02:12:46.163089"
+  "fetched_at": "2026-12-26T01:48:43.005586",
+  "extended_fetched_at": "2026-12-26T01:48:43.005586"
 }

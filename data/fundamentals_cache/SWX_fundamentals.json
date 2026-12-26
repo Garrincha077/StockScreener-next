@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SWX",
-    "fetch_date": "2026-12-17T02:16:35.302926",
+    "fetch_date": "2026-12-26T01:52:33.442068",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 316911000.0,
+      "2025-12-31 00:00:00": 480735000.0,
+      "2026-03-31 00:00:00": 585119000.0,
+      "2026-06-30 00:00:00": 358154000.0,
+      "2026-09-30 00:00:00": 298183000.0
+    },
+    "revenue_qoq_change": -16.744473047906766,
+    "revenue_yoy_change": -5.909545582198157,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3.63,
+      "2025-12-31 00:00:00": 1.43,
+      "2026-03-31 00:00:00": 1.91,
+      "2026-06-30 00:00:00": 0.58,
+      "2026-09-30 00:00:00": 0.18
+    },
+    "eps_qoq_change": -68.9655172413793,
+    "eps_yoy_change": -95.04132231404958,
+    "gross_margin": 47.36,
+    "margin_change": -4.55,
+    "operating_margin": 11.92,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 92390000.0
     },
     "inventory_qoq_change": -3.4,
+    "inventory_to_sales_ratio": 0.31,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -12.693695606028443,
     "free_cash_flow_yoy_change": -30.090664052928208,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -65.87665963519046,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:35.343781",
-  "extended_fetched_at": "2026-12-17T02:16:35.343781"
+  "fetched_at": "2026-12-26T01:52:33.485019",
+  "extended_fetched_at": "2026-12-26T01:52:33.485019"
 }

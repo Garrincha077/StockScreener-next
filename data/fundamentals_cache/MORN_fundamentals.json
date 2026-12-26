@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "MORN",
-    "fetch_date": "2026-12-17T02:09:44.109094",
+    "fetch_date": "2026-12-26T01:45:38.288348",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 617400000.0,
+      "2025-12-31 00:00:00": 641100000.0,
+      "2026-03-31 00:00:00": 644800000.0,
+      "2026-06-30 00:00:00": 663200000.0,
+      "2026-09-30 00:00:00": 672100000.0
+    },
+    "revenue_qoq_change": 1.3419782870928831,
+    "revenue_yoy_change": 8.859734369938451,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.17,
+      "2025-12-31 00:00:00": 2.83,
+      "2026-03-31 00:00:00": 2.73,
+      "2026-06-30 00:00:00": 2.83,
+      "2026-09-30 00:00:00": 3.06
+    },
+    "eps_qoq_change": 8.12720848056537,
+    "eps_yoy_change": 41.01382488479263,
+    "gross_margin": 64.19,
+    "margin_change": 0.27,
+    "operating_margin": 24.91,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 26.857142857142858,
     "free_cash_flow_yoy_change": -2.9356652092442226,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 23.121559291772055,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:44.151097",
-  "extended_fetched_at": "2026-12-17T02:09:44.151097"
+  "fetched_at": "2026-12-26T01:45:38.332887",
+  "extended_fetched_at": "2026-12-26T01:45:38.332887"
 }

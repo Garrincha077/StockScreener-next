@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FTAI",
-    "fetch_date": "2026-12-17T02:03:51.120374",
+    "fetch_date": "2026-12-26T01:39:47.536870",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 667064000.0,
+      "2025-12-31 00:00:00": 662028000.0,
+      "2026-03-31 00:00:00": 830697000.0,
+      "2026-06-30 00:00:00": 953085000.0,
+      "2026-09-30 00:00:00": 977657000.0
+    },
+    "revenue_qoq_change": 2.578154099581884,
+    "revenue_yoy_change": 46.561199525083055,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.1,
+      "2025-12-31 00:00:00": 1.078057,
+      "2026-03-31 00:00:00": 1.29,
+      "2026-06-30 00:00:00": 1.13,
+      "2026-09-30 00:00:00": 1.43
+    },
+    "eps_qoq_change": 26.54867256637169,
+    "eps_yoy_change": 29.999999999999982,
+    "gross_margin": 31.76,
+    "margin_change": 3.4,
+    "operating_margin": 22.9,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1932298000.0
     },
     "inventory_qoq_change": 25.1,
+    "inventory_to_sales_ratio": 1.976,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -40.56974212783501,
     "free_cash_flow_yoy_change": -102.45548483334419,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -28.597862031366827,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:51.161303",
-  "extended_fetched_at": "2026-12-17T02:03:51.161303"
+  "fetched_at": "2026-12-26T01:39:47.579712",
+  "extended_fetched_at": "2026-12-26T01:39:47.579712"
 }

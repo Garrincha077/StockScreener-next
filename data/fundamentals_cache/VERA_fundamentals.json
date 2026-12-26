@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "VERA",
-    "fetch_date": "2026-12-17T02:18:42.511376",
+    "fetch_date": "2026-12-26T01:54:37.662375",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.0,
+      "2025-12-31 00:00:00": NaN,
+      "2026-03-31 00:00:00": NaN,
+      "2026-06-30 00:00:00": NaN,
+      "2026-09-30 00:00:00": 10277000.0
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.26,
+      "2025-12-31 00:00:00": -1.39,
+      "2026-03-31 00:00:00": -1.69,
+      "2026-06-30 00:00:00": -1.52,
+      "2026-09-30 00:00:00": -1.3
+    },
+    "eps_qoq_change": 14.473684210526313,
+    "eps_yoy_change": -3.174603174603177,
+    "gross_margin": 67.93,
+    "margin_change": NaN,
+    "operating_margin": -931.23,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 7078000.0
     },
     "inventory_qoq_change": null,
+    "inventory_to_sales_ratio": 0.689,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 0.77914055416621,
     "free_cash_flow_yoy_change": -60.51999548670997,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -969.0084655054978,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:42.547902",
-  "extended_fetched_at": "2026-12-17T02:18:42.547902"
+  "fetched_at": "2026-12-26T01:54:37.700831",
+  "extended_fetched_at": "2026-12-26T01:54:37.700831"
 }

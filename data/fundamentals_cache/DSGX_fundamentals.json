@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "DSGX",
-    "fetch_date": "2026-12-17T02:01:40.818447",
+    "fetch_date": "2026-12-26T01:37:40.394344",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 187681000.0,
+      "2026-01-31 00:00:00": 192757000.0,
+      "2026-04-30 00:00:00": 193621000.0,
+      "2026-07-31 00:00:00": 201108000.0,
+      "2026-10-31 00:00:00": 218345000.0
+    },
+    "revenue_qoq_change": 8.571016568212105,
+    "revenue_yoy_change": 16.338361368492283,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.5,
+      "2026-01-31 00:00:00": 0.52,
+      "2026-04-30 00:00:00": 0.55,
+      "2026-07-31 00:00:00": 0.57,
+      "2026-10-31 00:00:00": 0.58
+    },
+    "eps_qoq_change": 1.7543859649122824,
+    "eps_yoy_change": 15.999999999999993,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": NaN,
@@ -11,6 +36,7 @@
       "2026-07-31 00:00:00": 411000.0
     },
     "inventory_qoq_change": 63.75,
+    "inventory_to_sales_ratio": 0.002,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 9.244253348767984,
     "free_cash_flow_yoy_change": 27.66039680494718,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 36.305846252490326,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 240632000.0,
@@ -80,9 +106,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:40.856778",
-  "extended_fetched_at": "2026-12-17T02:01:40.856778"
+  "fetched_at": "2026-12-26T01:37:40.434867",
+  "extended_fetched_at": "2026-12-26T01:37:40.434867"
 }

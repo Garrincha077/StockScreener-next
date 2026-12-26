@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "INVA",
-    "fetch_date": "2026-12-17T02:06:41.026639",
+    "fetch_date": "2026-12-26T01:42:32.780942",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 107800000.0,
+      "2025-12-31 00:00:00": 114613000.0,
+      "2026-03-31 00:00:00": 97994000.0,
+      "2026-06-30 00:00:00": 119591000.0,
+      "2026-09-30 00:00:00": 106120000.0
+    },
+    "revenue_qoq_change": -11.264225568813707,
+    "revenue_yoy_change": -1.5584415584415585,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.08,
+      "2025-12-31 00:00:00": 1.94,
+      "2026-03-31 00:00:00": 2.22,
+      "2026-06-30 00:00:00": -1.14,
+      "2026-09-30 00:00:00": -1.03
+    },
+    "eps_qoq_change": 9.649122807017534,
+    "eps_yoy_change": -195.37037037037038,
+    "gross_margin": 79.52,
+    "margin_change": 3.74,
+    "operating_margin": 39.72,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 42838000.0
     },
     "inventory_qoq_change": 9.93,
+    "inventory_to_sales_ratio": 0.404,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -19.147119880488138,
     "free_cash_flow_yoy_change": 6.2082674957948925,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 39.27063701470034,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:41.069081",
-  "extended_fetched_at": "2026-12-17T02:06:41.069081"
+  "fetched_at": "2026-12-26T01:42:32.825400",
+  "extended_fetched_at": "2026-12-26T01:42:32.825400"
 }

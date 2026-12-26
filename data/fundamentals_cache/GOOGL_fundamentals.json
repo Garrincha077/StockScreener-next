@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GOOGL",
-    "fetch_date": "2026-12-17T02:04:41.827827",
+    "fetch_date": "2026-12-26T01:40:37.108730",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 102346000000.0,
+      "2025-12-31 00:00:00": 113829000000.0,
+      "2026-03-31 00:00:00": 109896000000.0,
+      "2026-06-30 00:00:00": 119796000000.0,
+      "2026-09-30 00:00:00": 127577000000.0
+    },
+    "revenue_qoq_change": 6.495208521152626,
+    "revenue_yoy_change": 24.652648857796102,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.87,
+      "2025-12-31 00:00:00": 2.82,
+      "2026-03-31 00:00:00": 5.11,
+      "2026-06-30 00:00:00": 9.11,
+      "2026-09-30 00:00:00": 2.12
+    },
+    "eps_qoq_change": -76.72886937431393,
+    "eps_yoy_change": -26.132404181184672,
+    "gross_margin": 59.7,
+    "margin_change": -1.95,
+    "operating_margin": 31.81,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 13308000000.0
     },
     "inventory_qoq_change": 33.2,
+    "inventory_to_sales_ratio": 0.104,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -54.824935952177626,
     "free_cash_flow_yoy_change": -137.05899186460078,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -7.105512749163251,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:41.866586",
-  "extended_fetched_at": "2026-12-17T02:04:41.866586"
+  "fetched_at": "2026-12-26T01:40:37.149353",
+  "extended_fetched_at": "2026-12-26T01:40:37.149353"
 }

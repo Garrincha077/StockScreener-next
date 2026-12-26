@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FANG",
-    "fetch_date": "2026-12-17T02:02:58.496907",
+    "fetch_date": "2026-12-26T01:38:56.022828",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3924000000.0,
+      "2025-12-31 00:00:00": 3376000000.0,
+      "2026-03-31 00:00:00": 4240000000.0,
+      "2026-06-30 00:00:00": 5562000000.0,
+      "2026-09-30 00:00:00": 5431000000.0
+    },
+    "revenue_qoq_change": -2.3552678892484717,
+    "revenue_yoy_change": 38.40468909276249,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3.51,
+      "2025-12-31 00:00:00": -5.11,
+      "2026-03-31 00:00:00": 0.08,
+      "2026-06-30 00:00:00": 6.65,
+      "2026-09-30 00:00:00": 5.69
+    },
+    "eps_qoq_change": -14.436090225563907,
+    "eps_yoy_change": 62.108262108262124,
+    "gross_margin": 46.93,
+    "margin_change": 0.84,
+    "operating_margin": 46.03,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 64000000.0
     },
     "inventory_qoq_change": -4.48,
+    "inventory_to_sales_ratio": 0.012,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -80.69605568445476,
     "free_cash_flow_yoy_change": 469.8630136986301,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 7.659731172896336,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:58.537661",
-  "extended_fetched_at": "2026-12-17T02:02:58.537661"
+  "fetched_at": "2026-12-26T01:38:56.066070",
+  "extended_fetched_at": "2026-12-26T01:38:56.066070"
 }

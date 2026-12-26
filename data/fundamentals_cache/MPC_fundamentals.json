@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "MPC",
-    "fetch_date": "2026-12-17T02:09:48.686055",
+    "fetch_date": "2026-12-26T01:45:43.123178",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 34809000000.0,
+      "2025-12-31 00:00:00": 32574000000.0,
+      "2026-03-31 00:00:00": 34200000000.0,
+      "2026-06-30 00:00:00": 51994000000.0,
+      "2026-09-30 00:00:00": 56032000000.0
+    },
+    "revenue_qoq_change": 7.766280724699004,
+    "revenue_yoy_change": 60.96986411560229,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4.51,
+      "2025-12-31 00:00:00": 5.12,
+      "2026-03-31 00:00:00": 1.73,
+      "2026-06-30 00:00:00": 17.73,
+      "2026-09-30 00:00:00": 26.59
+    },
+    "eps_qoq_change": 49.97179921037789,
+    "eps_yoy_change": 489.57871396895786,
+    "gross_margin": 20.35,
+    "margin_change": 4.78,
+    "operating_margin": 17.84,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 10196000000.0
     },
     "inventory_qoq_change": 2.24,
+    "inventory_to_sales_ratio": 0.182,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 5.0760310688108525,
     "free_cash_flow_yoy_change": 477.91817087845965,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 17.141990291262136,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:48.726967",
-  "extended_fetched_at": "2026-12-17T02:09:48.726967"
+  "fetched_at": "2026-12-26T01:45:43.166091",
+  "extended_fetched_at": "2026-12-26T01:45:43.166091"
 }

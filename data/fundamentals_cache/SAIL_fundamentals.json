@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SAIL",
-    "fetch_date": "2026-12-17T02:14:50.192741",
+    "fetch_date": "2026-12-26T01:50:47.238327",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 281942000.0,
+      "2026-01-31 00:00:00": 294647000.0,
+      "2026-04-30 00:00:00": 280142000.0,
+      "2026-07-31 00:00:00": 308813000.0,
+      "2026-10-31 00:00:00": 328554000.0
+    },
+    "revenue_qoq_change": 6.392541764757313,
+    "revenue_yoy_change": 16.532478311142007,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": -0.06,
+      "2026-01-31 00:00:00": -0.06,
+      "2026-04-30 00:00:00": -0.13,
+      "2026-07-31 00:00:00": -0.09,
+      "2026-10-31 00:00:00": -0.09
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": -50.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 15.033825338253381,
     "free_cash_flow_yoy_change": -18.601766830584445,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.385951776572496,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 271052000.0,
@@ -71,9 +94,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:50.229271",
-  "extended_fetched_at": "2026-12-17T02:14:50.229271"
+  "fetched_at": "2026-12-26T01:50:47.276654",
+  "extended_fetched_at": "2026-12-26T01:50:47.276654"
 }

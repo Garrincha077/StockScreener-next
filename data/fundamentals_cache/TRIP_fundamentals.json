@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TRIP",
-    "fetch_date": "2026-12-17T02:17:37.558604",
+    "fetch_date": "2026-12-26T01:53:32.515046",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 490800000.0,
+      "2025-12-31 00:00:00": 571700000.0,
+      "2026-03-31 00:00:00": 382400000.0,
+      "2026-06-30 00:00:00": 441900000.0,
+      "2026-09-30 00:00:00": 436400000.0
+    },
+    "revenue_qoq_change": -1.2446254808780266,
+    "revenue_yoy_change": -11.083944580277098,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.43,
+      "2025-12-31 00:00:00": -0.33,
+      "2026-03-31 00:00:00": -0.28,
+      "2026-06-30 00:00:00": 0.19,
+      "2026-09-30 00:00:00": -2.66
+    },
+    "eps_qoq_change": -1500.0,
+    "eps_yoy_change": -718.6046511627908,
+    "gross_margin": 91.45,
+    "margin_change": -1.53,
+    "operating_margin": 7.72,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -199.27378358750906,
     "free_cash_flow_yoy_change": -548.1967213114755,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -31.32447296058662,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:37.599865",
-  "extended_fetched_at": "2026-12-17T02:17:37.599865"
+  "fetched_at": "2026-12-26T01:53:32.558429",
+  "extended_fetched_at": "2026-12-26T01:53:32.558429"
 }

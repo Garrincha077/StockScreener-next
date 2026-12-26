@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "NTCT",
-    "fetch_date": "2026-12-17T02:11:03.371700",
+    "fetch_date": "2026-12-26T01:46:59.162218",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 219017000.0,
+      "2025-12-31 00:00:00": 250683000.0,
+      "2026-03-31 00:00:00": 203035000.0,
+      "2026-06-30 00:00:00": 210423000.0,
+      "2026-09-30 00:00:00": 222185000.0
+    },
+    "revenue_qoq_change": 5.589693141909392,
+    "revenue_yoy_change": 1.4464630599451185,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.35,
+      "2025-12-31 00:00:00": 0.75,
+      "2026-03-31 00:00:00": 0.25,
+      "2026-06-30 00:00:00": 0.29,
+      "2026-09-30 00:00:00": 0.47
+    },
+    "eps_qoq_change": 62.06896551724138,
+    "eps_yoy_change": 34.285714285714285,
+    "gross_margin": 79.51,
+    "margin_change": 0.65,
+    "operating_margin": 16.93,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 28309000.0
     },
     "inventory_qoq_change": 47.47,
+    "inventory_to_sales_ratio": 0.127,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -140.15023347093455,
     "free_cash_flow_yoy_change": -502.6012214431124,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -8.010891824380584,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:03.416724",
-  "extended_fetched_at": "2026-12-17T02:11:03.416724"
+  "fetched_at": "2026-12-26T01:46:59.208507",
+  "extended_fetched_at": "2026-12-26T01:46:59.208507"
 }

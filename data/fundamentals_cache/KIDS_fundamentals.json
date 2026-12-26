@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "KIDS",
-    "fetch_date": "2026-12-17T02:07:27.373799",
+    "fetch_date": "2026-12-26T01:43:19.021977",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 61250000.0,
+      "2025-12-31 00:00:00": 61605000.0,
+      "2026-03-31 00:00:00": 59362000.0,
+      "2026-06-30 00:00:00": 70508000.0,
+      "2026-09-30 00:00:00": 72661000.0
+    },
+    "revenue_qoq_change": 3.0535542066148524,
+    "revenue_yoy_change": 18.630204081632655,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.5,
+      "2025-12-31 00:00:00": -0.43,
+      "2026-03-31 00:00:00": -0.45,
+      "2026-06-30 00:00:00": -0.3,
+      "2026-09-30 00:00:00": -0.25
+    },
+    "eps_qoq_change": 16.666666666666664,
+    "eps_yoy_change": 50.0,
+    "gross_margin": 74.28,
+    "margin_change": 0.02,
+    "operating_margin": -4.97,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 128807000.0,
       "2025-12-31 00:00:00": 133790000.0,
@@ -10,6 +33,7 @@
       "2026-09-30 00:00:00": 141864000.0
     },
     "inventory_qoq_change": 3.12,
+    "inventory_to_sales_ratio": 1.952,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -38,7 +62,7 @@
     },
     "free_cash_flow_qoq_change": 151.1709977542509,
     "free_cash_flow_yoy_change": 146.63742690058479,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.1951253079368573,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 57728000.0,
       "2025-12-31 00:00:00": 60851000.0,
@@ -76,6 +100,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:27.404198",
-  "extended_fetched_at": "2026-12-17T02:07:27.404198"
+  "fetched_at": "2026-12-26T01:43:19.054536",
+  "extended_fetched_at": "2026-12-26T01:43:19.054536"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "MITK",
-    "fetch_date": "2026-12-17T02:09:29.768565",
+    "fetch_date": "2026-12-26T01:45:24.228638",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 44779000.0,
+      "2025-12-31 00:00:00": 44244000.0,
+      "2026-03-31 00:00:00": 54841000.0,
+      "2026-06-30 00:00:00": 54038000.0,
+      "2026-09-30 00:00:00": 47519000.0
+    },
+    "revenue_qoq_change": -12.06373292867982,
+    "revenue_yoy_change": 6.118939681547154,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.04,
+      "2025-12-31 00:00:00": 0.06,
+      "2026-03-31 00:00:00": 0.2,
+      "2026-06-30 00:00:00": 0.17,
+      "2026-09-30 00:00:00": 0.08
+    },
+    "eps_qoq_change": -52.94117647058824,
+    "eps_yoy_change": 100.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +53,7 @@
     },
     "free_cash_flow_qoq_change": 1113.8566279535444,
     "free_cash_flow_yoy_change": 19.178985029658225,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 53.27553189250616,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 167071000.0,
@@ -68,9 +91,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:29.803149",
-  "extended_fetched_at": "2026-12-17T02:09:29.803149"
+  "fetched_at": "2026-12-26T01:45:24.265058",
+  "extended_fetched_at": "2026-12-26T01:45:24.265058"
 }

@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "FMNB",
-    "fetch_date": "2026-12-17T02:03:32.763256",
+    "fetch_date": "2026-12-26T01:39:29.217330",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.33,
+      "2025-12-31 00:00:00": 0.39,
+      "2026-03-31 00:00:00": 0.36,
+      "2026-06-30 00:00:00": 0.39,
+      "2026-09-30 00:00:00": 0.25
+    },
+    "eps_qoq_change": -35.8974358974359,
+    "eps_yoy_change": -24.242424242424246,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:32.793707",
-  "extended_fetched_at": "2026-12-17T02:03:32.793707"
+  "fetched_at": "2026-12-26T01:39:29.249032",
+  "extended_fetched_at": "2026-12-26T01:39:29.249032"
 }

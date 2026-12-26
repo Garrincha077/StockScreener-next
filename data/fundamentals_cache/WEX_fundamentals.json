@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "WEX",
-    "fetch_date": "2026-12-17T02:19:35.641904",
+    "fetch_date": "2026-12-26T01:55:30.683993",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 691800000.0,
+      "2025-12-31 00:00:00": 672900000.0,
+      "2026-03-31 00:00:00": 673800000.0,
+      "2026-06-30 00:00:00": 753500000.0,
+      "2026-09-30 00:00:00": 780100000.0
+    },
+    "revenue_qoq_change": 3.5301924353019243,
+    "revenue_yoy_change": 12.76380456779416,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.3,
+      "2025-12-31 00:00:00": 2.41,
+      "2026-03-31 00:00:00": 2.22,
+      "2026-06-30 00:00:00": 3.11,
+      "2026-09-30 00:00:00": 3.88
+    },
+    "eps_qoq_change": 24.758842443729908,
+    "eps_yoy_change": 68.69565217391305,
+    "gross_margin": 63.16,
+    "margin_change": 1.61,
+    "operating_margin": 30.61,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +51,7 @@
     },
     "free_cash_flow_qoq_change": 51.94054500412882,
     "free_cash_flow_yoy_change": -117.0374707259953,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -7.4605819766696575,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -75,6 +96,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:35.673140",
-  "extended_fetched_at": "2026-12-17T02:19:35.673140"
+  "fetched_at": "2026-12-26T01:55:30.716778",
+  "extended_fetched_at": "2026-12-26T01:55:30.716778"
 }

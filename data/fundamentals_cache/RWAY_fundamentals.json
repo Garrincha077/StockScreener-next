@@ -1,7 +1,27 @@
 {
   "data": {
     "ticker": "RWAY",
-    "fetch_date": "2026-12-17T02:14:40.734496",
+    "fetch_date": "2026-12-26T01:50:38.005894",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 36747000.0,
+      "2025-12-31 00:00:00": 30037000.0,
+      "2026-03-31 00:00:00": 29450000.0,
+      "2026-06-30 00:00:00": 37026000.0,
+      "2026-09-30 00:00:00": 40564000.0
+    },
+    "revenue_qoq_change": 9.555447523361963,
+    "revenue_yoy_change": 10.387242495986067,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.22,
+      "2025-12-31 00:00:00": 0.21,
+      "2026-03-31 00:00:00": -0.96,
+      "2026-06-30 00:00:00": 0.65,
+      "2026-09-30 00:00:00": 0.26
+    },
+    "eps_qoq_change": -60.0,
+    "eps_yoy_change": 18.181818181818183,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +47,7 @@
     },
     "free_cash_flow_qoq_change": 177.3066869738819,
     "free_cash_flow_yoy_change": 62.57533950116323,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 370.38753574598167,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -72,6 +92,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:40.756099",
-  "extended_fetched_at": "2026-12-17T02:14:40.756099"
+  "fetched_at": "2026-12-26T01:50:38.028917",
+  "extended_fetched_at": "2026-12-26T01:50:38.028917"
 }

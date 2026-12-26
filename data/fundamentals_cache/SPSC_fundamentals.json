@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SPSC",
-    "fetch_date": "2026-12-17T02:16:05.375786",
+    "fetch_date": "2026-12-26T01:52:03.210772",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 189904000.0,
+      "2025-12-31 00:00:00": 192652000.0,
+      "2026-03-31 00:00:00": 192121000.0,
+      "2026-06-30 00:00:00": 197815000.0,
+      "2026-09-30 00:00:00": 197647000.0
+    },
+    "revenue_qoq_change": -0.08492783661501908,
+    "revenue_yoy_change": 4.077323279130509,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.67,
+      "2025-12-31 00:00:00": 0.68,
+      "2026-03-31 00:00:00": 0.53,
+      "2026-06-30 00:00:00": 0.19,
+      "2026-09-30 00:00:00": 0.85
+    },
+    "eps_qoq_change": 347.36842105263156,
+    "eps_yoy_change": 26.86567164179103,
+    "gross_margin": 71.11,
+    "margin_change": 0.95,
+    "operating_margin": 20.2,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 1.8543669034684498,
     "free_cash_flow_yoy_change": 7.2257354962881495,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 29.596705237114655,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:05.412965",
-  "extended_fetched_at": "2026-12-17T02:16:05.412965"
+  "fetched_at": "2026-12-26T01:52:03.249993",
+  "extended_fetched_at": "2026-12-26T01:52:03.249993"
 }

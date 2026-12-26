@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "CMG",
-    "fetch_date": "2026-12-17T01:59:38.300933",
+    "fetch_date": "2026-12-26T01:35:42.563167",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 3003444000.0,
+      "2025-12-31 00:00:00": 2983511000.0,
+      "2026-03-31 00:00:00": 3088242000.0,
+      "2026-06-30 00:00:00": 3348562000.0,
+      "2026-09-30 00:00:00": 3293162000.0
+    },
+    "revenue_qoq_change": -1.6544415184786783,
+    "revenue_yoy_change": 9.646192837289458,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.29,
+      "2025-12-31 00:00:00": 0.25,
+      "2026-03-31 00:00:00": 0.23,
+      "2026-06-30 00:00:00": 0.32,
+      "2026-09-30 00:00:00": 0.27
+    },
+    "eps_qoq_change": -15.624999999999996,
+    "eps_yoy_change": -6.896551724137918,
+    "gross_margin": 23.33,
+    "margin_change": -1.9,
+    "operating_margin": 14.59,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 48867000.0
     },
     "inventory_qoq_change": 4.82,
+    "inventory_to_sales_ratio": 0.015,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +62,7 @@
     },
     "free_cash_flow_qoq_change": -25.086105692039435,
     "free_cash_flow_yoy_change": -14.538619477392576,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 10.541206293525796,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:38.333944",
-  "extended_fetched_at": "2026-12-17T01:59:38.333944"
+  "fetched_at": "2026-12-26T01:35:42.598327",
+  "extended_fetched_at": "2026-12-26T01:35:42.598327"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "OGE",
-    "fetch_date": "2026-12-17T02:11:28.878780",
+    "fetch_date": "2026-12-26T01:47:25.479270",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 1045000000.0,
+      "2025-12-31 00:00:00": 725800000.0,
+      "2026-03-31 00:00:00": 752600000.0,
+      "2026-06-30 00:00:00": 711900000.0,
+      "2026-09-30 00:00:00": 1182800000.0
+    },
+    "revenue_qoq_change": 66.14693074870065,
+    "revenue_yoy_change": 13.186602870813397,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.14,
+      "2025-12-31 00:00:00": 0.33,
+      "2026-03-31 00:00:00": 0.24,
+      "2026-06-30 00:00:00": 0.56,
+      "2026-09-30 00:00:00": 1.52
+    },
+    "eps_qoq_change": 171.4285714285714,
+    "eps_yoy_change": 33.33333333333335,
+    "gross_margin": 51.11,
+    "margin_change": 1.17,
+    "operating_margin": 36.23,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 345800000.0
     },
     "inventory_qoq_change": 6.47,
+    "inventory_to_sales_ratio": 0.292,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -9.465381244522348,
     "free_cash_flow_yoy_change": -38.6215092097445,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 8.733513696313832,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:28.913062",
-  "extended_fetched_at": "2026-12-17T02:11:28.913062"
+  "fetched_at": "2026-12-26T01:47:25.514640",
+  "extended_fetched_at": "2026-12-26T01:47:25.514640"
 }

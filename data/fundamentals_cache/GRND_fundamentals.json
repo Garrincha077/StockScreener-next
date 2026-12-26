@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GRND",
-    "fetch_date": "2026-12-17T02:04:50.403656",
+    "fetch_date": "2026-12-26T01:40:45.013987",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 115766000.0,
+      "2025-12-31 00:00:00": 125974000.0,
+      "2026-03-31 00:00:00": 129941000.0,
+      "2026-06-30 00:00:00": 138138000.0,
+      "2026-09-30 00:00:00": 141377000.0
+    },
+    "revenue_qoq_change": 2.3447566925827794,
+    "revenue_yoy_change": 22.12307585992433,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.16,
+      "2025-12-31 00:00:00": 0.1,
+      "2026-03-31 00:00:00": 0.14,
+      "2026-06-30 00:00:00": 0.1,
+      "2026-09-30 00:00:00": -0.04
+    },
+    "eps_qoq_change": -140.0,
+    "eps_yoy_change": -125.0,
+    "gross_margin": 75.54,
+    "margin_change": 0.56,
+    "operating_margin": 2.89,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 33.900582176444246,
     "free_cash_flow_yoy_change": -0.8059637413890678,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 35.95351436230787,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:50.442918",
-  "extended_fetched_at": "2026-12-17T02:04:50.442918"
+  "fetched_at": "2026-12-26T01:40:45.055410",
+  "extended_fetched_at": "2026-12-26T01:40:45.055410"
 }

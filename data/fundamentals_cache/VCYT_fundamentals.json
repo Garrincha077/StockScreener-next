@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "VCYT",
-    "fetch_date": "2026-12-17T02:18:38.583218",
+    "fetch_date": "2026-12-26T01:54:34.877962",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 131872000.0,
+      "2025-12-31 00:00:00": 140636000.0,
+      "2026-03-31 00:00:00": 139071000.0,
+      "2026-06-30 00:00:00": 150321000.0,
+      "2026-09-30 00:00:00": 151754000.0
+    },
+    "revenue_qoq_change": 0.9532932857019313,
+    "revenue_yoy_change": 15.076741082261588,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.24,
+      "2025-12-31 00:00:00": 0.51,
+      "2026-03-31 00:00:00": 0.35,
+      "2026-06-30 00:00:00": 0.31,
+      "2026-09-30 00:00:00": 0.38
+    },
+    "eps_qoq_change": 22.580645161290324,
+    "eps_yoy_change": 58.333333333333336,
+    "gross_margin": 70.58,
+    "margin_change": -1.63,
+    "operating_margin": 10.92,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 25818000.0
     },
     "inventory_qoq_change": 13.96,
+    "inventory_to_sales_ratio": 0.17,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -11.736914376149137,
     "free_cash_flow_yoy_change": -9.629453115691648,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 24.990445062403627,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:38.623400",
-  "extended_fetched_at": "2026-12-17T02:18:38.623400"
+  "fetched_at": "2026-12-26T01:54:34.920255",
+  "extended_fetched_at": "2026-12-26T01:54:34.920255"
 }

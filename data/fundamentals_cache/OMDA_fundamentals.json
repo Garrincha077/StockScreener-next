@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OMDA",
-    "fetch_date": "2026-12-17T02:11:40.279337",
+    "fetch_date": "2026-12-26T01:47:37.287640",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 68030000.0,
+      "2025-12-31 00:00:00": 75846000.0,
+      "2026-03-31 00:00:00": 78048000.0,
+      "2026-06-30 00:00:00": 87835000.0,
+      "2026-09-30 00:00:00": 91306000.0
+    },
+    "revenue_qoq_change": 3.9517276712016853,
+    "revenue_yoy_change": 34.21431721299427,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.06,
+      "2025-12-31 00:00:00": 0.08,
+      "2026-03-31 00:00:00": -0.05,
+      "2026-06-30 00:00:00": 0.08,
+      "2026-09-30 00:00:00": 0.1
+    },
+    "eps_qoq_change": 25.000000000000007,
+    "eps_yoy_change": 266.6666666666667,
+    "gross_margin": 75.88,
+    "margin_change": 3.26,
+    "operating_margin": 5.28,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 4880000.0
     },
     "inventory_qoq_change": 18.48,
+    "inventory_to_sales_ratio": 0.053,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 476.48314127187365,
     "free_cash_flow_yoy_change": 65.81144119813406,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 14.793113267474208,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:40.317262",
-  "extended_fetched_at": "2026-12-17T02:11:40.317262"
+  "fetched_at": "2026-12-26T01:47:37.391249",
+  "extended_fetched_at": "2026-12-26T01:47:37.391249"
 }

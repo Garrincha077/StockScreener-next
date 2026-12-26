@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "LMND",
-    "fetch_date": "2026-12-17T02:08:25.090722",
+    "fetch_date": "2026-12-26T01:44:17.495330",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 194500000.0,
+      "2025-12-31 00:00:00": 228100000.0,
+      "2026-03-31 00:00:00": 258000000.0,
+      "2026-06-30 00:00:00": 294400000.0,
+      "2026-09-30 00:00:00": 336100000.0
+    },
+    "revenue_qoq_change": 14.164402173913043,
+    "revenue_yoy_change": 72.80205655526993,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.51,
+      "2025-12-31 00:00:00": -0.28,
+      "2026-03-31 00:00:00": -0.47,
+      "2026-06-30 00:00:00": -0.56,
+      "2026-09-30 00:00:00": -0.56
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": -9.803921568627459,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +48,7 @@
     },
     "free_cash_flow_qoq_change": 123.75,
     "free_cash_flow_yoy_change": -26.923076923076923,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 0.5653079440642665,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 586800000.0,
@@ -71,6 +89,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:25.116011",
-  "extended_fetched_at": "2026-12-17T02:08:25.116011"
+  "fetched_at": "2026-12-26T01:44:17.521601",
+  "extended_fetched_at": "2026-12-26T01:44:17.521601"
 }

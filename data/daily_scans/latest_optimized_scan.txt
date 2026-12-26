@@ -1,18 +1,18 @@
 ================================================================================
 OPTIMIZED FULL MARKET SCAN - ALL US STOCKS
-Scan Date: 2026-12-25
-Generated: 2026-12-25 01:35:48
+Scan Date: 2026-12-26
+Generated: 2026-12-26 01:30:42
 ================================================================================
 
 SCANNING STATISTICS
 --------------------------------------------------------------------------------
 Total Universe: 3,720 stocks
-Analyzed: 2,010 stocks
+Analyzed: 2,006 stocks
 Processing Time: 0.3 minutes
-Actual TPS: 224.16
+Actual TPS: 202.82
 🟢 Error Rate: 0.00%
-🟢 Buy Signals: 367
-🔴 Sell Signals: 620
+🟢 Buy Signals: 382
+🔴 Sell Signals: 601
 
 
 ============================================================
@@ -22,16 +22,16 @@ BENCHMARK SUMMARY
 🟡 SPY Trend Classification:
   Phase: 1 - Base Building
   Trend: Consolidating
-  Current Price: $734.44
-  🔴 50 SMA: $736.98 (slope: -0.1382)
-  🟢 200 SMA: $732.49 (slope: 0.0264)
+  Current Price: $740.23
+  🔴 50 SMA: $736.45 (slope: -0.1411)
+  🟢 200 SMA: $732.85 (slope: 0.0265)
   🟡 Confidence: 70%
 
-Market Breadth (n=2010):
-  🟡 Phase 1 (Base Building): 888 stocks (44.2%)
-  🟢 Phase 2 (Uptrend): 436 stocks (21.7%)
+Market Breadth (n=2006):
+  🟡 Phase 1 (Base Building): 897 stocks (44.7%)
+  🟢 Phase 2 (Uptrend): 455 stocks (22.7%)
   🟡 Phase 3 (Distribution): 11 stocks (0.5%)
-  🔴 Phase 4 (Downtrend): 675 stocks (33.6%)
+  🔴 Phase 4 (Downtrend): 643 stocks (32.1%)
   🔴 Breadth Quality: Fair
 
 🟡 Market Regime: TRANSITIONAL / Uncertain
@@ -43,89 +43,27 @@ Interpretation:
 
 
 ================================================================================
-🟢 TOP BUY SIGNALS (Score >= 70) - 367 Total
+🟢 TOP BUY SIGNALS (Score >= 70) - 382 Total
 ================================================================================
 
 
 ################################################################################
-⭐ BUY #1: HAE | Score: 100.5/125
+⭐ BUY #1: ANGX | Score: 102.2/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $123.89
-🟢 Risk/Reward: 4.0:1 (Risk $10.01, Reward $40.17)
-Breakout: $126.09
-🟢 RS: 0.663
-🟡 VCP: 3 contractions: 4.3% → 11.6% → 7.0% (quality: 54/100)
+Stop Loss: $4.62
+🟢 Risk/Reward: 3.0:1 (Risk $0.51, Reward $1.54)
+🟢 RS: 0.843
 
 Key Reasons:
-  • Good Stage 2: 8.8% above 50 SMA
-  • SMAs rising strongly (50:0.337, 200:0.377)
-  • 🟡 VCP Breakout (3 contractions) (low volume)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-0.6% QoQ)
-  • ⚠ Volume heavier on down days (ratio 0.75 - distribution)
-  • ✓ Strong RS: 0.663 (outperforming SPY)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - HAE
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-0.6% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #2: VRSN | Score: 98.0/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $318.40
-🟢 Risk/Reward: 5.2:1 (Risk $19.65, Reward $101.41)
-Breakout: $323.78
-🟡 RS: 0.221
-🟢 VCP: 2 contractions: 7.0% → 6.9% (quality: 65/100)
-
-Key Reasons:
-  • Good Stage 2: 7.0% above 50 SMA
-  • SMAs rising strongly (50:0.242, 200:0.189)
-  • 🟡 VCP Breakout (2 contractions) (low volume)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (1.1M vs 0.7M, ratio 1.59)
-  • ✓ Strong RS: 0.221 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.2:1 ($101.41 upside, $19.65 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - VRSN
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #3: ANGX | Score: 97.1/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $4.83
-🟢 Risk/Reward: 3.0:1 (Risk $0.54, Reward $1.61)
-🟢 RS: 0.893
-
-Key Reasons:
-  • Strong Stage 2: 30.5% above 50 SMA
-  • SMAs rising moderately
-  • ⚠ Over-extended: 30.5% above 50 SMA
+  • Strong Stage 2: 23.7% above 50 SMA
+  • SMAs rising strongly (50:0.094, 200:0.103)
+  • Moderately extended above 50 SMA
   • 🟢 Revenue: 3Q avg 14.7% QoQ (4.7% → -3.0% → 42.4%)
   • 🟢 EPS: +89% YoY (strong earnings)
-  • ✓ Volume heavier on up days (4.0M vs 1.8M, ratio 2.29)
-  • ✓ Strong RS: 0.893 (outperforming SPY)
+  • ✓ Volume heavier on up days (4.2M vs 1.4M, ratio 3.05)
+  • ✓ Strong RS: 0.843 (outperforming SPY)
 
 ============================================================
 FUNDAMENTAL SNAPSHOT - ANGX
@@ -141,22 +79,116 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #4: BIIB | Score: 96.8/125
+⭐ BUY #2: TMO | Score: 100.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $687.88
+🟢 Risk/Reward: 5.4:1 (Risk $40.39, Reward $218.48)
+Breakout: $727.05
+🟡 RS: 0.277
+🟢 VCP: 2 contractions: 8.5% → 8.2% (quality: 77/100)
+
+Key Reasons:
+  • Good Stage 2: 4.8% above 50 SMA
+  • SMAs rising strongly (50:0.088, 200:0.163)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (0.3% QoQ)
+  • Volume pattern neutral (ratio 1.09)
+  • ✓ Strong RS: 0.277 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - TMO
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+0.3% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #3: SLDE | Score: 99.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $25.03
+🟢 Risk/Reward: 4.9:1 (Risk $1.62, Reward $7.99)
+Breakout: $26.57
+🟢 RS: 0.592
+⭐ VCP: 2 contractions: 17.4% → 14.8% (quality: 84/100)
+
+Key Reasons:
+  • Good Stage 2: 5.4% above 50 SMA
+  • SMAs rising strongly (50:0.227, 200:0.200)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
+  • 🔴 Revenue data unavailable
+  • Volume slightly heavier on up days (ratio 1.10)
+  • ✓ Strong RS: 0.592 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.9:1 ($7.99 upside, $1.62 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - SLDE
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #4: HAE | Score: 97.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $124.06
+🟢 Risk/Reward: 3.8:1 (Risk $10.59, Reward $40.39)
+Breakout: $126.09
+🟢 RS: 0.627
+🟡 VCP: 3 contractions: 4.3% → 11.6% → 7.0% (quality: 54/100)
+
+Key Reasons:
+  • Good Stage 2: 9.1% above 50 SMA
+  • SMAs rising strongly (50:0.338, 200:0.378)
+  • 🟡 VCP Breakout (3 contractions) (low volume)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-0.6% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.52 - distribution)
+  • ✓ Strong RS: 0.627 (outperforming SPY)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - HAE
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-0.6% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #5: BIIB | Score: 96.8/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
 Stop Loss: $286.88
-🟢 Risk/Reward: 6.6:1 (Risk $13.75, Reward $90.19)
-🟢 RS: 0.783
+🟢 Risk/Reward: 5.2:1 (Risk $17.55, Reward $91.33)
+🟢 RS: 0.662
 
 Key Reasons:
-  • Strong Stage 2: 13.4% above 50 SMA
-  • SMAs rising strongly (50:0.559, 200:0.243)
+  • Strong Stage 2: 14.2% above 50 SMA
+  • SMAs rising strongly (50:0.568, 200:0.248)
   • 🔴 Revenue data unavailable
   • ✓ Inventory drawing (-6.7% QoQ - strong demand)
-  • ✓ Volume heavier on up days (1.9M vs 1.2M, ratio 1.62)
-  • ✓ Strong RS: 0.783 (outperforming SPY)
-  • 🟢 Outstanding R/R: 6.6:1 ($90.19 upside, $13.75 risk)
+  • ✓ Volume heavier on up days (1.5M vs 1.0M, ratio 1.54)
+  • ✓ Strong RS: 0.662 (outperforming SPY)
+  • 🟢 Outstanding R/R: 5.2:1 ($91.33 upside, $17.55 risk)
 
 ============================================================
 FUNDAMENTAL SNAPSHOT - BIIB
@@ -172,208 +204,57 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #5: PRG | Score: 96.7/125
+⭐ BUY #6: VRSK | Score: 94.6/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $42.15
-🟢 Risk/Reward: 4.2:1 (Risk $3.21, Reward $13.61)
-🟡 RS: 0.360
+Stop Loss: $202.04
+🟢 Risk/Reward: 4.8:1 (Risk $13.41, Reward $64.63)
+Breakout: $213.25
+🟡 RS: 0.313
+🟢 VCP: 2 contractions: 10.5% → 9.4% (quality: 63/100)
 
 Key Reasons:
-  • Strong Stage 2: 16.7% above 50 SMA
-  • SMAs rising strongly (50:0.682, 200:0.122)
+  • Good Stage 2: 6.7% above 50 SMA
+  • SMAs rising strongly (50:0.390, 200:0.027)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
   • 🔴 Revenue data unavailable
-  • Inventory neutral (-3.5% QoQ)
-  • ✓ Volume heavier on up days (0.7M vs 0.4M, ratio 1.81)
-  • ✓ Strong RS: 0.360 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.2:1 ($13.61 upside, $3.21 risk)
+  • Volume slightly heavier on up days (ratio 1.11)
+  • ✓ Strong RS: 0.313 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.8:1 ($64.63 upside, $13.41 risk)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - PRG
+FUNDAMENTAL SNAPSHOT - VRSK
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-• Inventory: Slight draw (-3.5% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
 ✓ Fundamentals SUPPORT technical breakout
 
 
 ################################################################################
-⭐ BUY #6: REGN | Score: 94.5/125
+⭐ BUY #7: VRSN | Score: 93.8/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $992.48
-🟢 Risk/Reward: 6.2:1 (Risk $50.86, Reward $313.00)
-🟡 RS: 0.354
+Stop Loss: $318.40
+🟢 Risk/Reward: 4.3:1 (Risk $23.97, Reward $102.71)
+Breakout: $323.78
+🟡 RS: 0.209
+🟢 VCP: 2 contractions: 7.0% → 6.9% (quality: 66/100)
 
 Key Reasons:
-  • Strong Stage 2: 11.1% above 50 SMA
-  • SMAs rising strongly (50:0.602, 200:0.162)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-35.4% QoQ - strong demand)
-  • Volume slightly heavier on up days (ratio 1.25)
-  • ✓ Strong RS: 0.354 (outperforming SPY)
-  • 🟢 Outstanding R/R: 6.2:1 ($313.00 upside, $50.86 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - REGN
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-35.4% QoQ, ratio: 0.00)
-  → Strong demand signal
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #7: AMT | Score: 93.4/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $186.19
-🟢 Risk/Reward: 4.0:1 (Risk $14.99, Reward $60.35)
-Breakout: $193.74
-🟢 RS: 0.594
-🟢 VCP: 3 contractions: 13.2% → 9.5% → 8.0% (quality: 70/100)
-
-Key Reasons:
-  • Good Stage 2: 7.2% above 50 SMA
-  • SMAs rising strongly (50:0.249, 200:0.021)
-  • 🟡 VCP Breakout (3 contractions) (low volume)
+  • Good Stage 2: 8.1% above 50 SMA
+  • SMAs rising strongly (50:0.244, 200:0.187)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
   • 🔴 Revenue data unavailable
   • Volume pattern neutral (ratio 1.00)
-  • ✓ Strong RS: 0.594 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.0:1 ($60.35 upside, $14.99 risk)
+  • ✓ Strong RS: 0.209 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.3:1 ($102.71 upside, $23.97 risk)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - AMT
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #8: WEN | Score: 92.7/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $9.17
-🟢 Risk/Reward: 5.5:1 (Risk $0.53, Reward $2.91)
-🟡 RS: 0.434
-
-Key Reasons:
-  • Strong Stage 2: 17.5% above 50 SMA
-  • SMAs rising strongly (50:0.826, 200:0.152)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-6.7% QoQ - strong demand)
-  • Volume slightly heavier on up days (ratio 1.10)
-  • ✓ Strong RS: 0.434 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.5:1 ($2.91 upside, $0.53 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - WEN
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-6.7% QoQ, ratio: 0.00)
-  → Strong demand signal
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #9: VSTS | Score: 92.6/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $15.69
-🟢 Risk/Reward: 5.2:1 (Risk $0.96, Reward $4.99)
-🟢 RS: 0.646
-
-Key Reasons:
-  • Strong Stage 2: 10.2% above 50 SMA
-  • SMAs rising strongly (50:0.336, 200:0.342)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-2.9% QoQ)
-  • Volume slightly heavier on up days (ratio 1.15)
-  • ✓ Strong RS: 0.646 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.2:1 ($4.99 upside, $0.96 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - VSTS
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-2.9% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #10: CLMB | Score: 92.4/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $41.62
-🟢 Risk/Reward: 3.3:1 (Risk $4.22, Reward $13.75)
-🟡 RS: 0.398
-
-Key Reasons:
-  • Strong Stage 2: 12.6% above 50 SMA
-  • SMAs rising strongly (50:0.642, 200:0.346)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-14.7% QoQ - strong demand)
-  • ✓ Volume heavier on up days (0.2M vs 0.1M, ratio 1.57)
-  • ✓ Strong RS: 0.398 (outperforming SPY)
-  • 🟢 Good R/R: 3.3:1 ($13.75 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - CLMB
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-14.7% QoQ, ratio: 0.00)
-  → Strong demand signal
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #11: LFST | Score: 92.1/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $14.09
-🟢 Risk/Reward: 5.2:1 (Risk $0.87, Reward $4.49)
-🟡 RS: 0.477
-
-Key Reasons:
-  • Good Stage 2: 8.0% above 50 SMA
-  • SMAs rising strongly (50:0.359, 200:0.357)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (5.2M vs 3.1M, ratio 1.71)
-  • ✓ Strong RS: 0.477 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.2:1 ($4.49 upside, $0.87 risk)
-  • 🟢 At 52W high: 4.5% from high (pivot zone)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - LFST
+FUNDAMENTAL SNAPSHOT - VRSN
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
@@ -383,144 +264,22 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #12: TMO | Score: 92.0/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $686.78
-🟢 Risk/Reward: 6.5:1 (Risk $33.00, Reward $215.93)
-🟡 RS: 0.266
-🟢 VCP: 2 contractions: 8.5% → 8.2% (quality: 76/100)
-
-Key Reasons:
-  • Good Stage 2: 3.8% above 50 SMA
-  • SMAs rising strongly (50:0.083, 200:0.161)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (0.3% QoQ)
-  • ✓ Volume heavier on up days (1.9M vs 1.4M, ratio 1.37)
-  • ✓ Strong RS: 0.266 (outperforming SPY)
-  • 🟢 Outstanding R/R: 6.5:1 ($215.93 upside, $33.00 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - TMO
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+0.3% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #13: IBEX | Score: 91.8/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $58.00
-🟢 Risk/Reward: 5.6:1 (Risk $3.28, Reward $18.38)
-🟡 RS: 0.366
-
-Key Reasons:
-  • Strong Stage 2: 13.6% above 50 SMA
-  • SMAs rising strongly (50:0.697, 200:0.428)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (0.2M vs 0.1M, ratio 1.68)
-  • ✓ Strong RS: 0.366 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.6:1 ($18.38 upside, $3.28 risk)
-  • 🟢 Near 52W high: 5.5% from high
-
-============================================================
-FUNDAMENTAL SNAPSHOT - IBEX
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #14: RTX | Score: 91.8/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $195.95
-🟢 Risk/Reward: 4.7:1 (Risk $13.44, Reward $62.82)
-Breakout: $203.50
-🟡 RS: 0.197
-🟢 VCP: 5 contractions (last 4): 20.8% → 20.9% → 8.7% → 6.8% (quality: 64/100)
-
-Key Reasons:
-  • Good Stage 2: 5.8% above 50 SMA
-  • SMAs rising strongly (50:0.174, 200:0.005)
-  • 🟡 VCP Breakout (5 contractions) (low volume)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (3.8% QoQ)
-  • Volume pattern neutral (ratio 0.95)
-  • ✓ Strong RS: 0.197 (outperforming SPY)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - RTX
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+3.8% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #15: VCEL | Score: 91.7/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $58.81
-🟢 Risk/Reward: 4.5:1 (Risk $4.22, Reward $18.91)
-🟡 RS: 0.164
-
-Key Reasons:
-  • Strong Stage 2: 16.3% above 50 SMA
-  • SMAs rising strongly (50:0.868, 200:0.306)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-7.2% QoQ - strong demand)
-  • Volume slightly heavier on up days (ratio 1.23)
-  • ✓ Strong RS: 0.164 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.5:1 ($18.91 upside, $4.22 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - VCEL
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-7.2% QoQ, ratio: 0.00)
-  → Strong demand signal
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #16: SGRY | Score: 91.6/125
+⭐ BUY #8: SGRY | Score: 93.3/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
 Stop Loss: $25.45
-🟢 Risk/Reward: 3.5:1 (Risk $2.39, Reward $8.35)
-🟡 RS: 0.172
+🟢 Risk/Reward: 3.6:1 (Risk $2.30, Reward $8.33)
+🟡 RS: 0.223
 
 Key Reasons:
-  • Strong Stage 2: 15.8% above 50 SMA
-  • SMAs rising strongly (50:1.128, 200:0.344)
+  • Strong Stage 2: 14.2% above 50 SMA
+  • SMAs rising strongly (50:1.120, 200:0.348)
   • 🔴 Revenue data unavailable
   • ✓ Inventory drawing (-21.6% QoQ - strong demand)
-  • ✓ Volume heavier on up days (3.0M vs 0.8M, ratio 3.52)
-  • ✓ Strong RS: 0.172 (outperforming SPY)
-  • 🟢 Good R/R: 3.5:1 ($8.35 upside)
+  • ✓ Volume heavier on up days (3.7M vs 0.9M, ratio 3.94)
+  • ✓ Strong RS: 0.223 (outperforming SPY)
+  • 🟢 Good R/R: 3.6:1 ($8.33 upside)
 
 ============================================================
 FUNDAMENTAL SNAPSHOT - SGRY
@@ -536,29 +295,29 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #17: ATRC | Score: 91.5/125
+⭐ BUY #9: PRG | Score: 93.2/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $58.05
-🟢 Risk/Reward: 9.6:1 (Risk $1.87, Reward $17.98)
-🟢 RS: 0.747
+Stop Loss: $42.15
+🟢 Risk/Reward: 3.6:1 (Risk $3.88, Reward $13.81)
+🟡 RS: 0.308
 
 Key Reasons:
-  • Weak Stage 2: 2.2% above 50 SMA
-  • SMAs rising strongly (50:0.110, 200:0.346)
+  • Strong Stage 2: 17.4% above 50 SMA
+  • SMAs rising strongly (50:0.699, 200:0.127)
   • 🔴 Revenue data unavailable
-  • Inventory neutral (4.0% QoQ)
-  • ✓ Volume heavier on up days (0.9M vs 0.5M, ratio 2.01)
-  • ✓ Strong RS: 0.747 (outperforming SPY)
-  • 🟢 Outstanding R/R: 9.6:1 ($17.98 upside, $1.87 risk)
+  • Inventory neutral (-3.5% QoQ)
+  • ✓ Volume heavier on up days (0.5M vs 0.4M, ratio 1.42)
+  • ✓ Strong RS: 0.308 (outperforming SPY)
+  • 🟢 Good R/R: 3.6:1 ($13.81 upside)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - ATRC
+FUNDAMENTAL SNAPSHOT - PRG
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-• Inventory: Slight increase (+4.0% QoQ, ratio: 0.00)
+• Inventory: Slight draw (-3.5% QoQ, ratio: 0.00)
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
@@ -566,57 +325,30 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #18: BAH | Score: 91.5/125
+⭐ BUY #10: HMC | Score: 93.0/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $99.32
-🟢 Risk/Reward: 4.6:1 (Risk $7.00, Reward $31.90)
-🟢 RS: 1.137
+Stop Loss: $33.83
+🟢 Risk/Reward: 6.9:1 (Risk $1.53, Reward $10.61)
+🟡 RS: 0.209
+⭐ VCP: 6 contractions (last 4): 5.6% → 5.7% → 3.7% → 10.6% (quality: 81/100)
 
 Key Reasons:
-  • Strong Stage 2: 18.3% above 50 SMA
-  • SMAs rising strongly (50:0.772, 200:0.177)
+  • Good Stage 2: 3.5% above 50 SMA
+  • SMAs rising strongly (50:0.114, 200:0.077)
   • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (3.2M vs 1.8M, ratio 1.74)
-  • ✓ Strong RS: 1.137 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.6:1 ($31.90 upside, $7.00 risk)
-  • 🟢 Near 52W high: 5.6% from high
+  • Inventory neutral (0.0% QoQ)
+  • ✓ Volume heavier on up days (0.8M vs 0.5M, ratio 1.67)
+  • ✓ Strong RS: 0.209 (outperforming SPY)
+  • 🟢 Outstanding R/R: 6.9:1 ($10.61 upside, $1.53 risk)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - BAH
+FUNDAMENTAL SNAPSHOT - HMC
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #19: ULBI | Score: 91.5/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $15.20
-🟢 Risk/Reward: 6.5:1 (Risk $0.74, Reward $4.78)
-🟡 RS: 0.169
-
-Key Reasons:
-  • Strong Stage 2: 15.8% above 50 SMA
-  • SMAs rising strongly (50:1.576, 200:0.636)
-  • 🔴 Revenue data unavailable
-  • ⚠ Inventory building (6.1% QoQ)
-  • ✓ Volume heavier on up days (0.2M vs 0.1M, ratio 3.29)
-  • ✓ Strong RS: 0.169 (outperforming SPY)
-  • 🟢 Outstanding R/R: 6.5:1 ($4.78 upside, $0.74 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - ULBI
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Moderate build (+6.1% QoQ, ratio: 0.00)
+• Inventory: Slight increase (+0.0% QoQ, ratio: 0.00)
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
@@ -624,115 +356,31 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #20: TRUP | Score: 91.2/125
+⭐ BUY #11: RTX | Score: 92.7/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $36.26
-🟢 Risk/Reward: 4.1:1 (Risk $2.86, Reward $11.74)
-🟡 RS: 0.262
+Stop Loss: $196.46
+🟢 Risk/Reward: 4.2:1 (Risk $14.92, Reward $63.41)
+Breakout: $203.50
+🟡 RS: 0.175
+🟢 VCP: 5 contractions (last 4): 20.8% → 20.9% → 8.7% → 6.8% (quality: 69/100)
 
 Key Reasons:
-  • Strong Stage 2: 13.1% above 50 SMA
-  • SMAs rising strongly (50:0.881, 200:0.191)
+  • Good Stage 2: 6.5% above 50 SMA
+  • SMAs rising strongly (50:0.182, 200:0.005)
+  • 🟡 VCP Breakout (5 contractions) (low volume)
   • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (0.7M vs 0.2M, ratio 2.77)
-  • ✓ Strong RS: 0.262 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.1:1 ($11.74 upside, $2.86 risk)
-  • 🟢 At 52W high: 4.6% from high (pivot zone)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - TRUP
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #21: V | Score: 91.1/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $415.49
-🟢 Risk/Reward: 5.2:1 (Risk $25.27, Reward $132.23)
-Breakout: $430.99
-🟡 RS: 0.114
-🟢 VCP: 3 contractions: 5.0% → 9.2% → 7.0% (quality: 62/100)
-
-Key Reasons:
-  • Good Stage 2: 5.0% above 50 SMA
-  • SMAs rising strongly (50:0.306, 200:0.162)
-  • 🟡 VCP Breakout (3 contractions) (low volume)
-  • 🔴 Revenue data unavailable
+  • Inventory neutral (3.8% QoQ)
   • Volume pattern neutral (ratio 1.00)
-  • ✓ Strong RS: 0.114 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.2:1 ($132.23 upside, $25.27 risk)
+  • ✓ Strong RS: 0.175 (outperforming SPY)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - V
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #22: QNST | Score: 90.9/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $19.61
-🟢 Risk/Reward: 5.5:1 (Risk $1.14, Reward $6.23)
-🟢 RS: 0.756
-
-Key Reasons:
-  • Good Stage 2: 9.7% above 50 SMA
-  • SMAs rising strongly (50:0.633, 200:0.300)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (1.2M vs 0.7M, ratio 1.75)
-  • ✓ Strong RS: 0.756 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.5:1 ($6.23 upside, $1.14 risk)
-  • 🟢 Near 52W high: 8.3% from high
-
-============================================================
-FUNDAMENTAL SNAPSHOT - QNST
+FUNDAMENTAL SNAPSHOT - RTX
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #23: CBLL | Score: 90.8/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $28.21
-🟢 Risk/Reward: 3.2:1 (Risk $2.88, Reward $9.33)
-🟡 RS: 0.444
-
-Key Reasons:
-  • Good Stage 2: 10.0% above 50 SMA
-  • SMAs rising strongly (50:0.432, 200:0.249)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (3.2% QoQ)
-  • ✓ Volume heavier on up days (0.5M vs 0.3M, ratio 1.76)
-  • ✓ Strong RS: 0.444 (outperforming SPY)
-  • 🟢 Good R/R: 3.2:1 ($9.33 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - CBLL
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+3.2% QoQ, ratio: 0.00)
+• Inventory: Slight increase (+3.8% QoQ, ratio: 0.00)
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
@@ -740,82 +388,22 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #24: PI | Score: 90.7/125
+⭐ BUY #12: CRL | Score: 92.5/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $185.97
-🟢 Risk/Reward: 3.0:1 (Risk $20.66, Reward $61.99)
-🟢 RS: 1.382
+Stop Loss: $336.41
+🟢 Risk/Reward: 4.5:1 (Risk $23.87, Reward $108.08)
+🟡 RS: 0.020
 
 Key Reasons:
-  • Strong Stage 2: 15.5% above 50 SMA
-  • SMAs rising strongly (50:0.097, 200:0.244)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-8.9% QoQ - strong demand)
-  • ✓ Volume heavier on up days (0.7M vs 0.3M, ratio 2.27)
-  • ✓ Strong RS: 1.382 (outperforming SPY)
-  • 🟡 Acceptable R/R: 3.0:1
-
-============================================================
-FUNDAMENTAL SNAPSHOT - PI
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-8.9% QoQ, ratio: 0.00)
-  → Strong demand signal
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #25: SLDE | Score: 90.7/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $24.98
-🟢 Risk/Reward: 5.5:1 (Risk $1.44, Reward $7.93)
-🟢 RS: 0.595
-⭐ VCP: 2 contractions: 17.4% → 14.8% (quality: 84/100)
-
-Key Reasons:
-  • Good Stage 2: 4.7% above 50 SMA
-  • SMAs rising strongly (50:0.222, 200:0.199)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (1.9M vs 1.4M, ratio 1.31)
-  • ✓ Strong RS: 0.595 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.5:1 ($7.93 upside, $1.44 risk)
-  • 🟢 At 52W high: 3.6% from high (pivot zone)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - SLDE
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #26: CRL | Score: 90.6/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $335.25
-🟢 Risk/Reward: 6.0:1 (Risk $17.48, Reward $105.82)
-🟡 RS: 0.024
-
-Key Reasons:
-  • Good Stage 2: 4.2% above 50 SMA
-  • SMAs rising strongly (50:0.286, 200:0.354)
+  • Good Stage 2: 6.0% above 50 SMA
+  • SMAs rising strongly (50:0.277, 200:0.350)
   • 🔴 Revenue data unavailable
   • ✓ Inventory drawing (-7.7% QoQ - strong demand)
-  • ✓ Volume heavier on up days (0.8M vs 0.4M, ratio 1.89)
-  • Neutral RS: 0.024
-  • 🟢 Outstanding R/R: 6.1:1 ($105.82 upside, $17.48 risk)
+  • ✓ Volume heavier on up days (0.7M vs 0.4M, ratio 1.61)
+  • Neutral RS: 0.020
+  • 🟢 Excellent R/R: 4.5:1 ($108.08 upside, $23.87 risk)
 
 ============================================================
 FUNDAMENTAL SNAPSHOT - CRL
@@ -831,29 +419,206 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #27: FIGS | Score: 90.6/125
+⭐ BUY #13: REGN | Score: 92.5/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $21.12
-🟢 Risk/Reward: 4.1:1 (Risk $1.67, Reward $6.84)
-🟡 RS: 0.199
+Stop Loss: $992.48
+🟢 Risk/Reward: 5.5:1 (Risk $57.03, Reward $314.85)
+🟡 RS: 0.305
+
+Key Reasons:
+  • Strong Stage 2: 11.2% above 50 SMA
+  • SMAs rising strongly (50:0.611, 200:0.165)
+  • 🔴 Revenue data unavailable
+  • ✓ Inventory drawing (-35.4% QoQ - strong demand)
+  • Volume pattern neutral (ratio 1.05)
+  • ✓ Strong RS: 0.305 (outperforming SPY)
+  • 🟢 Outstanding R/R: 5.5:1 ($314.85 upside, $57.03 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - REGN
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+✓ Inventory: DRAWING (-35.4% QoQ, ratio: 0.00)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #14: V | Score: 92.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $416.61
+🟢 Risk/Reward: 4.4:1 (Risk $30.80, Reward $134.22)
+Breakout: $430.99
+🟡 RS: 0.119
+🟢 VCP: 3 contractions: 5.0% → 9.2% → 7.0% (quality: 62/100)
+
+Key Reasons:
+  • Good Stage 2: 6.3% above 50 SMA
+  • SMAs rising strongly (50:0.301, 200:0.162)
+  • 🟡 VCP Breakout (3 contractions) (low volume)
+  • 🔴 Revenue data unavailable
+  • Volume pattern neutral (ratio 1.00)
+  • ✓ Strong RS: 0.119 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.4:1 ($134.22 upside, $30.80 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - V
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #15: ATRC | Score: 91.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $58.38
+🟢 Risk/Reward: 10.0:1 (Risk $1.81, Reward $18.06)
+🟢 RS: 0.634
+
+Key Reasons:
+  • Weak Stage 2: 2.5% above 50 SMA
+  • SMAs rising strongly (50:0.130, 200:0.351)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (4.0% QoQ)
+  • ✓ Volume heavier on up days (0.6M vs 0.4M, ratio 1.48)
+  • ✓ Strong RS: 0.634 (outperforming SPY)
+  • 🟢 Outstanding R/R: 10.0:1 ($18.06 upside, $1.81 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ATRC
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+4.0% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #16: BAH | Score: 91.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $99.32
+🟢 Risk/Reward: 4.1:1 (Risk $7.85, Reward $32.15)
+🟢 RS: 0.972
+
+Key Reasons:
+  • Strong Stage 2: 18.3% above 50 SMA
+  • SMAs rising strongly (50:0.797, 200:0.183)
+  • 🔴 Revenue data unavailable
+  • ✓ Volume heavier on up days (2.6M vs 1.5M, ratio 1.79)
+  • ✓ Strong RS: 0.972 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.1:1 ($32.15 upside, $7.85 risk)
+  • 🟢 At 52W high: 4.8% from high (pivot zone)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - BAH
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #17: UNFI | Score: 91.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $52.39
+🟢 Risk/Reward: 7.6:1 (Risk $2.16, Reward $16.36)
+🟢 RS: 0.763
+
+Key Reasons:
+  • Good Stage 2: 9.2% above 50 SMA
+  • SMAs rising strongly (50:0.351, 200:0.158)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-2.4% QoQ)
+  • ✓ Volume heavier on up days (1.1M vs 0.7M, ratio 1.69)
+  • ✓ Strong RS: 0.763 (outperforming SPY)
+  • 🟢 Outstanding R/R: 7.6:1 ($16.36 upside, $2.16 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - UNFI
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-2.4% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #18: LFST | Score: 91.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $14.09
+🟢 Risk/Reward: 5.9:1 (Risk $0.76, Reward $4.46)
+🟡 RS: 0.480
 
 Key Reasons:
   • Good Stage 2: 6.8% above 50 SMA
-  • SMAs rising strongly (50:0.830, 200:0.301)
+  • SMAs rising strongly (50:0.368, 200:0.359)
   • 🔴 Revenue data unavailable
-  • Inventory neutral (1.5% QoQ)
-  • Volume slightly heavier on up days (ratio 1.10)
-  • ✓ Strong RS: 0.199 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.1:1 ($6.84 upside, $1.67 risk)
+  • ✓ Volume heavier on up days (5.2M vs 2.2M, ratio 2.42)
+  • ✓ Strong RS: 0.480 (outperforming SPY)
+  • 🟢 Outstanding R/R: 5.9:1 ($4.46 upside, $0.76 risk)
+  • 🟢 Near 52W high: 5.2% from high
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - FIGS
+FUNDAMENTAL SNAPSHOT - LFST
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-• Inventory: Slight increase (+1.5% QoQ, ratio: 0.00)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #19: ULBI | Score: 91.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $15.20
+🟢 Risk/Reward: 6.7:1 (Risk $0.72, Reward $4.78)
+🟡 RS: 0.150
+
+Key Reasons:
+  • Strong Stage 2: 14.0% above 50 SMA
+  • SMAs rising strongly (50:1.548, 200:0.636)
+  • 🔴 Revenue data unavailable
+  • ⚠ Inventory building (6.1% QoQ)
+  • ✓ Volume heavier on up days (0.2M vs 0.0M, ratio 4.29)
+  • ✓ Strong RS: 0.150 (outperforming SPY)
+  • 🟢 Outstanding R/R: 6.7:1 ($4.78 upside, $0.72 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ULBI
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Moderate build (+6.1% QoQ, ratio: 0.00)
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
@@ -861,147 +626,29 @@ Overall Assessment:
 
 
 ################################################################################
-⭐ BUY #28: GEN | Score: 90.4/125
+⭐ BUY #20: PI | Score: 91.2/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $29.89
-🟢 Risk/Reward: 4.1:1 (Risk $2.34, Reward $9.67)
-🟡 RS: 0.298
+Stop Loss: $182.70
+🟢 Risk/Reward: 3.1:1 (Risk $19.68, Reward $60.71)
+🟢 RS: 1.149
 
 Key Reasons:
-  • Strong Stage 2: 10.3% above 50 SMA
-  • SMAs rising strongly (50:0.611, 200:0.186)
+  • Strong Stage 2: 13.0% above 50 SMA
+  • SMAs rising strongly (50:0.114, 200:0.255)
   • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (9.8M vs 3.1M, ratio 3.13)
-  • ✓ Strong RS: 0.298 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.1:1 ($9.67 upside, $2.34 risk)
-  • 🟢 At 52W high: 2.5% from high (pivot zone)
+  • ✓ Inventory drawing (-8.9% QoQ - strong demand)
+  • ✓ Volume heavier on up days (0.8M vs 0.3M, ratio 3.01)
+  • ✓ Strong RS: 1.149 (outperforming SPY)
+  • 🟢 Good R/R: 3.1:1 ($60.71 upside)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - GEN
+FUNDAMENTAL SNAPSHOT - PI
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #29: PMTS | Score: 90.3/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $25.82
-🟢 Risk/Reward: 3.5:1 (Risk $2.39, Reward $8.46)
-🟡 RS: 0.336
-
-Key Reasons:
-  • Good Stage 2: 8.2% above 50 SMA
-  • SMAs rising strongly (50:0.160, 200:0.333)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (2.5% QoQ)
-  • ✓ Volume heavier on up days (0.1M vs 0.1M, ratio 2.45)
-  • ✓ Strong RS: 0.336 (outperforming SPY)
-  • 🟢 Good R/R: 3.5:1 ($8.46 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - PMTS
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+2.5% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #30: ATI | Score: 90.2/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $199.64
-🟢 Risk/Reward: 3.0:1 (Risk $22.18, Reward $66.55)
-🟢 RS: 0.937
-
-Key Reasons:
-  • Strong Stage 2: 18.8% above 50 SMA
-  • SMAs rising strongly (50:0.164, 200:0.130)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-0.6% QoQ)
-  • ✓ Volume heavier on up days (1.5M vs 1.0M, ratio 1.57)
-  • ✓ Strong RS: 0.937 (outperforming SPY)
-  • 🟢 Good R/R: 3.0:1 ($66.55 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - ATI
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-0.6% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #31: IDXX | Score: 90.2/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $680.58
-🟢 Risk/Reward: 5.0:1 (Risk $43.85, Reward $217.33)
-🟡 RS: 0.066
-
-Key Reasons:
-  • Good Stage 2: 8.9% above 50 SMA
-  • SMAs rising strongly (50:0.609, 200:0.064)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-0.2% QoQ)
-  • ✓ Volume heavier on up days (0.7M vs 0.3M, ratio 2.33)
-  • Positive RS: 0.066
-  • 🟢 Excellent R/R: 5.0:1 ($217.33 upside, $43.85 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - IDXX
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-0.2% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-⭐ BUY #32: DCTH | Score: 90.0/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $19.28
-🟢 Risk/Reward: 7.0:1 (Risk $0.86, Reward $6.04)
-🟡 RS: 0.316
-
-Key Reasons:
-  • Strong Stage 2: 10.7% above 50 SMA
-  • SMAs rising strongly (50:0.551, 200:0.407)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-10.3% QoQ - strong demand)
-  • ⚠ Volume heavier on down days (ratio 0.85 - distribution)
-  • ✓ Strong RS: 0.316 (outperforming SPY)
-  • 🟢 Outstanding R/R: 7.1:1 ($6.04 upside, $0.86 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - DCTH
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-10.3% QoQ, ratio: 0.00)
+✓ Inventory: DRAWING (-8.9% QoQ, ratio: 0.00)
   → Strong demand signal
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
@@ -1010,384 +657,60 @@ Overall Assessment:
 
 
 ################################################################################
-🟢 BUY #33: GTLB | Score: 89.7/125
+⭐ BUY #21: AMT | Score: 91.1/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $50.21
-🟢 Risk/Reward: 6.2:1 (Risk $2.55, Reward $15.83)
-🟡 RS: 0.450
+Stop Loss: $186.32
+🟢 Risk/Reward: 3.4:1 (Risk $17.97, Reward $61.29)
+Breakout: $193.74
+🟢 RS: 0.617
+🟢 VCP: 3 contractions: 13.2% → 9.5% → 8.0% (quality: 70/100)
 
 Key Reasons:
-  • Good Stage 2: 4.0% above 50 SMA
-  • SMAs rising strongly (50:0.064, 200:0.341)
+  • Good Stage 2: 8.6% above 50 SMA
+  • SMAs rising strongly (50:0.257, 200:0.024)
+  • 🟡 VCP Breakout (3 contractions) (low volume)
   • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (3.8M vs 2.2M, ratio 1.76)
-  • ✓ Strong RS: 0.450 (outperforming SPY)
-  • 🟢 Outstanding R/R: 6.2:1 ($15.83 upside, $2.55 risk)
-  • 🟢 Near 52W high: 9.8% from high
-
-============================================================
-FUNDAMENTAL SNAPSHOT - GTLB
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #34: RAL | Score: 89.7/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $72.50
-🟢 Risk/Reward: 3.0:1 (Risk $8.06, Reward $24.17)
-🟢 RS: 0.807
-
-Key Reasons:
-  • Strong Stage 2: 15.0% above 50 SMA
-  • SMAs rising strongly (50:0.070, 200:0.232)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (2.2% QoQ)
-  • ✓ Volume heavier on up days (2.0M vs 1.0M, ratio 2.07)
-  • ✓ Strong RS: 0.807 (outperforming SPY)
-  • 🟢 Good R/R: 3.0:1 ($24.17 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - RAL
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+2.2% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #35: LIND | Score: 89.6/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $39.15
-🟢 Risk/Reward: 10.0:1 (Risk $1.21, Reward $12.11)
-🟢 RS: 0.642
-
-Key Reasons:
-  • Strong Stage 2: 10.8% above 50 SMA
-  • SMAs rising strongly (50:0.477, 200:0.382)
-  • 🔴 Revenue data unavailable
-  • Volume slightly heavier on up days (ratio 1.27)
-  • ✓ Strong RS: 0.642 (outperforming SPY)
-  • 🟢 Outstanding R/R: 10.0:1 ($12.11 upside, $1.21 risk)
-  • 🟢 At 52W high: 1.0% from high (pivot zone)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - LIND
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #36: AMPH | Score: 89.4/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $28.02
-🟢 Risk/Reward: 4.0:1 (Risk $2.29, Reward $9.09)
-🔴 RS: -0.025
-
-Key Reasons:
-  • Good Stage 2: 7.1% above 50 SMA
-  • SMAs rising strongly (50:0.254, 200:0.097)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-3.3% QoQ)
-  • ✓ Volume heavier on up days (0.6M vs 0.3M, ratio 1.70)
-  • Neutral RS: -0.025
-  • 🟢 Good R/R: 4.0:1 ($9.09 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - AMPH
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-3.3% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #37: EXPO | Score: 89.3/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $90.09
-🟢 Risk/Reward: 9.4:1 (Risk $2.95, Reward $27.91)
-🟡 RS: 0.204
-
-Key Reasons:
-  • Good Stage 2: 8.0% above 50 SMA
-  • SMAs rising strongly (50:0.639, 200:0.167)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (0.6M vs 0.3M, ratio 1.86)
-  • ✓ Strong RS: 0.204 (outperforming SPY)
-  • 🟢 Outstanding R/R: 9.5:1 ($27.91 upside, $2.95 risk)
-  • 🟢 At 52W high: 2.3% from high (pivot zone)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - EXPO
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #38: AZTA | Score: 89.2/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $45.17
-🟢 Risk/Reward: 3.0:1 (Risk $5.02, Reward $15.06)
-🟡 RS: 0.207
-
-Key Reasons:
-  • Strong Stage 2: 14.4% above 50 SMA
-  • SMAs rising strongly (50:0.595, 200:0.351)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-2.5% QoQ)
-  • ✓ Volume heavier on up days (1.0M vs 0.6M, ratio 1.61)
-  • ✓ Strong RS: 0.207 (outperforming SPY)
-  • 🟢 Good R/R: 3.0:1 ($15.06 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - AZTA
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-2.5% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #39: VAC | Score: 89.2/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $116.87
-🟢 Risk/Reward: 5.7:1 (Risk $6.46, Reward $37.00)
-🟢 RS: 0.921
-
-Key Reasons:
-  • Good Stage 2: 7.6% above 50 SMA
-  • SMAs rising strongly (50:0.272, 200:0.310)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (0.9% QoQ)
-  • Volume pattern neutral (ratio 1.05)
-  • ✓ Strong RS: 0.921 (outperforming SPY)
-  • 🟢 Outstanding R/R: 5.7:1 ($37.00 upside, $6.46 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - VAC
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+0.9% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #40: CHT | Score: 89.1/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $50.54
-🟢 Risk/Reward: 10.0:1 (Risk $1.56, Reward $15.63)
-🟡 RS: 0.432
-
-Key Reasons:
-  • Good Stage 2: 4.9% above 50 SMA
-  • SMAs rising strongly (50:0.212, 200:0.109)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (1.1% QoQ)
-  • ✓ Volume heavier on up days (0.3M vs 0.2M, ratio 1.49)
-  • ✓ Strong RS: 0.432 (outperforming SPY)
-  • 🟢 Outstanding R/R: 10.0:1 ($15.63 upside, $1.56 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - CHT
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+1.1% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #41: MLAB | Score: 89.1/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $137.31
-🟢 Risk/Reward: 3.7:1 (Risk $12.24, Reward $44.87)
-🟢 RS: 0.696
-
-Key Reasons:
-  • Good Stage 2: 9.9% above 50 SMA
-  • SMAs rising strongly (50:0.211, 200:0.246)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (-2.5% QoQ)
-  • Volume pattern neutral (ratio 0.95)
-  • ✓ Strong RS: 0.696 (outperforming SPY)
-  • 🟢 Good R/R: 3.7:1 ($44.87 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - MLAB
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight draw (-2.5% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #42: PD | Score: 89.1/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $16.03
-🟢 Risk/Reward: 10.0:1 (Risk $0.50, Reward $4.96)
-🟢 RS: 0.740
-
-Key Reasons:
-  • Weak Stage 2: 1.7% above 50 SMA
-  • SMAs rising strongly (50:0.134, 200:0.416)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (2.9M vs 1.8M, ratio 1.67)
-  • ✓ Strong RS: 0.740 (outperforming SPY)
-  • 🟢 Outstanding R/R: 10.0:1 ($4.96 upside, $0.50 risk)
-  • 🟢 Near 52W high: 8.5% from high
-
-============================================================
-FUNDAMENTAL SNAPSHOT - PD
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #43: TRNS | Score: 89.0/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $98.81
-🟢 Risk/Reward: 4.2:1 (Risk $7.61, Reward $31.93)
-🟡 RS: 0.099
-
-Key Reasons:
-  • Good Stage 2: 8.2% above 50 SMA
-  • SMAs rising strongly (50:0.382, 200:0.169)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (0.6% QoQ)
-  • ✓ Volume heavier on up days (0.1M vs 0.1M, ratio 1.48)
-  • Positive RS: 0.099
-  • 🟢 Excellent R/R: 4.2:1 ($31.93 upside, $7.61 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - TRNS
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+0.6% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #44: FWRG | Score: 88.9/125
-################################################################################
-Phase: 2
-🟡 Entry Quality: Extended
-Stop Loss: $12.83
-🟢 Risk/Reward: 4.2:1 (Risk $0.99, Reward $4.15)
-🟢 RS: 0.653
-
-Key Reasons:
-  • Good Stage 2: 7.2% above 50 SMA
-  • SMAs rising strongly (50:0.526, 200:-0.006)
-  • 🔴 Revenue data unavailable
-  • ✓ Inventory drawing (-6.4% QoQ - strong demand)
-  • ✓ Volume heavier on up days (1.9M vs 0.9M, ratio 2.01)
-  • ✓ Strong RS: 0.653 (outperforming SPY)
-  • 🟢 Excellent R/R: 4.2:1 ($4.15 upside, $0.99 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - FWRG
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-✓ Inventory: DRAWING (-6.4% QoQ, ratio: 0.00)
-  → Strong demand signal
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #45: ABBV | Score: 88.6/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $282.02
-🟢 Risk/Reward: 10.0:1 (Risk $8.72, Reward $87.22)
-Breakout: $288.85
-🟡 RS: 0.004
-🟢 VCP: 3 contractions: 4.6% → 7.2% → 7.1% (quality: 65/100)
-
-Key Reasons:
-  • Weak Stage 2: 0.7% above 50 SMA
-  • SMAs rising strongly (50:0.165, 200:0.130)
-  • 🟡 50 SMA Breakout (low volume)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (3.5% QoQ)
   • Volume pattern neutral (ratio 1.00)
-  • Neutral RS: 0.004
+  • ✓ Strong RS: 0.617 (outperforming SPY)
+  • 🟢 Good R/R: 3.4:1 ($61.29 upside)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - ABBV
+FUNDAMENTAL SNAPSHOT - AMT
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-• Inventory: Slight increase (+3.5% QoQ, ratio: 0.00)
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #22: WEN | Score: 91.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $9.17
+🟢 Risk/Reward: 5.4:1 (Risk $0.54, Reward $2.91)
+🟡 RS: 0.338
+
+Key Reasons:
+  • Strong Stage 2: 16.7% above 50 SMA
+  • SMAs rising strongly (50:0.836, 200:0.155)
+  • 🔴 Revenue data unavailable
+  • ✓ Inventory drawing (-6.7% QoQ - strong demand)
+  • Volume pattern neutral (ratio 0.94)
+  • ✓ Strong RS: 0.338 (outperforming SPY)
+  • 🟢 Outstanding R/R: 5.4:1 ($2.91 upside, $0.54 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - WEN
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+✓ Inventory: DRAWING (-6.7% QoQ, ratio: 0.00)
+  → Strong demand signal
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
@@ -1395,110 +718,22 @@ Overall Assessment:
 
 
 ################################################################################
-🟢 BUY #46: OSPN | Score: 88.6/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $23.64
-🟢 Risk/Reward: 3.0:1 (Risk $2.63, Reward $7.88)
-🟢 RS: 0.586
-
-Key Reasons:
-  • Strong Stage 2: 15.3% above 50 SMA
-  • SMAs rising strongly (50:0.678, 200:0.466)
-  • 🔴 Revenue data unavailable
-  • Inventory neutral (4.1% QoQ)
-  • ✓ Volume heavier on up days (1.1M vs 0.6M, ratio 1.94)
-  • ✓ Strong RS: 0.586 (outperforming SPY)
-  • 🟢 Good R/R: 3.0:1 ($7.88 upside)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - OSPN
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-• Inventory: Slight increase (+4.1% QoQ, ratio: 0.00)
-  Note: Detailed breakdown (raw/WIP/finished) not available via API
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #47: RXO | Score: 88.5/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $28.48
-🟢 Risk/Reward: 7.0:1 (Risk $1.27, Reward $8.93)
-Breakout: $29.17
-🟡 RS: 0.099
-⭐ VCP: 2 contractions: 7.2% → 6.5% (quality: 86/100)
-
-Key Reasons:
-  • Good Stage 2: 3.4% above 50 SMA
-  • SMAs rising strongly (50:0.443, 200:0.307)
-  • 🟡 VCP Breakout (2 contractions) (low volume)
-  • 🔴 Revenue data unavailable
-  • ⚠ Volume heavier on down days (ratio 0.57 - distribution)
-  • Positive RS: 0.099
-  • 🟢 Outstanding R/R: 7.0:1 ($8.93 upside, $1.27 risk)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - RXO
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #48: CON | Score: 88.4/125
-################################################################################
-Phase: 2
-🟢 Entry Quality: Good
-Stop Loss: $41.66
-🟢 Risk/Reward: 3.6:1 (Risk $3.83, Reward $13.65)
-🟡 RS: 0.233
-
-Key Reasons:
-  • Good Stage 2: 8.1% above 50 SMA
-  • SMAs rising strongly (50:0.399, 200:0.325)
-  • 🔴 Revenue data unavailable
-  • ✓ Volume heavier on up days (1.5M vs 0.8M, ratio 1.79)
-  • ✓ Strong RS: 0.233 (outperforming SPY)
-  • 🟢 Good R/R: 3.6:1 ($13.65 upside)
-  • 🟢 At 52W high: 0.6% from high (pivot zone)
-
-============================================================
-FUNDAMENTAL SNAPSHOT - CON
-============================================================
-• Revenue: Data not available
-• EPS: Data not available
-
-Overall Assessment:
-✓ Fundamentals SUPPORT technical breakout
-
-
-################################################################################
-🟢 BUY #49: SBC | Score: 88.4/125
+⭐ BUY #23: SBC | Score: 91.0/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
 Stop Loss: $5.87
-🟢 Risk/Reward: 3.6:1 (Risk $0.53, Reward $1.92)
-🟡 RS: 0.413
+🟢 Risk/Reward: 4.1:1 (Risk $0.46, Reward $1.90)
+🟡 RS: 0.234
 
 Key Reasons:
-  • Good Stage 2: 9.7% above 50 SMA
-  • SMAs rising strongly (50:0.464, 200:0.282)
+  • Good Stage 2: 8.1% above 50 SMA
+  • SMAs rising strongly (50:0.454, 200:0.290)
   • 🔴 Revenue data unavailable
   • Inventory neutral (-1.0% QoQ)
-  • Volume pattern neutral (ratio 0.94)
-  • ✓ Strong RS: 0.413 (outperforming SPY)
-  • 🟢 Good R/R: 3.6:1 ($1.92 upside)
+  • Volume pattern neutral (ratio 1.10)
+  • ✓ Strong RS: 0.234 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.1:1 ($1.90 upside, $0.46 risk)
 
 ============================================================
 FUNDAMENTAL SNAPSHOT - SBC
@@ -1513,29 +748,804 @@ Overall Assessment:
 
 
 ################################################################################
-🟢 BUY #50: UNFI | Score: 88.4/125
+⭐ BUY #24: IDXX | Score: 90.9/125
 ################################################################################
 Phase: 2
 🟢 Entry Quality: Good
-Stop Loss: $52.39
-🟢 Risk/Reward: 6.8:1 (Risk $2.43, Reward $16.45)
-🟢 RS: 0.811
+Stop Loss: $680.58
+🟢 Risk/Reward: 4.3:1 (Risk $51.56, Reward $219.64)
+🟡 RS: 0.068
 
 Key Reasons:
-  • Strong Stage 2: 10.0% above 50 SMA
-  • SMAs rising strongly (50:0.334, 200:0.153)
+  • Good Stage 2: 9.4% above 50 SMA
+  • SMAs rising strongly (50:0.604, 200:0.065)
   • 🔴 Revenue data unavailable
-  • Inventory neutral (-2.4% QoQ)
-  • Volume slightly heavier on up days (ratio 1.12)
-  • ✓ Strong RS: 0.811 (outperforming SPY)
-  • 🟢 Outstanding R/R: 6.8:1 ($16.45 upside, $2.43 risk)
+  • Inventory neutral (-0.2% QoQ)
+  • ✓ Volume heavier on up days (0.6M vs 0.3M, ratio 2.03)
+  • Positive RS: 0.068
+  • 🟢 Excellent R/R: 4.3:1 ($219.64 upside, $51.56 risk)
 
 ============================================================
-FUNDAMENTAL SNAPSHOT - UNFI
+FUNDAMENTAL SNAPSHOT - IDXX
 ============================================================
 • Revenue: Data not available
 • EPS: Data not available
-• Inventory: Slight draw (-2.4% QoQ, ratio: 0.00)
+• Inventory: Slight draw (-0.2% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #25: THC | Score: 90.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $279.63
+🟢 Risk/Reward: 3.0:1 (Risk $31.07, Reward $93.21)
+🟢 RS: 0.686
+
+Key Reasons:
+  • Strong Stage 2: 10.8% above 50 SMA
+  • SMAs rising strongly (50:0.195, 200:0.106)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (0.6% QoQ)
+  • ✓ Volume heavier on up days (1.2M vs 0.2M, ratio 5.42)
+  • ✓ Strong RS: 0.686 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($93.21 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - THC
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+0.6% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #26: QNST | Score: 90.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $19.61
+🟢 Risk/Reward: 4.6:1 (Risk $1.38, Reward $6.30)
+🟢 RS: 0.607
+
+Key Reasons:
+  • Strong Stage 2: 10.3% above 50 SMA
+  • SMAs rising strongly (50:0.647, 200:0.301)
+  • 🔴 Revenue data unavailable
+  • ✓ Volume heavier on up days (1.0M vs 0.7M, ratio 1.37)
+  • ✓ Strong RS: 0.607 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.6:1 ($6.30 upside, $1.38 risk)
+  • 🟢 Near 52W high: 7.3% from high
+
+============================================================
+FUNDAMENTAL SNAPSHOT - QNST
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #27: VRNS | Score: 90.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $48.24
+🟢 Risk/Reward: 10.0:1 (Risk $1.49, Reward $14.92)
+Breakout: $49.26
+🟡 RS: 0.064
+🟢 VCP: 3 contractions: 8.6% → 9.3% → 1.1% (quality: 61/100)
+
+Key Reasons:
+  • Weak Stage 2: 1.0% above 50 SMA
+  • SMAs rising strongly (50:0.073, 200:0.340)
+  • 🟢 VCP Breakout (3 contractions) (volume confirmed)
+  • 🔴 Revenue data unavailable
+  • Volume slightly heavier on up days (ratio 1.16)
+  • Positive RS: 0.064
+  • 🟢 Outstanding R/R: 10.0:1 ($14.92 upside, $1.49 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - VRNS
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #28: GTLB | Score: 90.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $50.20
+🟢 Risk/Reward: 5.7:1 (Risk $2.81, Reward $15.90)
+🟡 RS: 0.306
+
+Key Reasons:
+  • Good Stage 2: 4.5% above 50 SMA
+  • SMAs rising strongly (50:0.056, 200:0.346)
+  • 🔴 Revenue data unavailable
+  • ✓ Volume heavier on up days (3.2M vs 2.2M, ratio 1.49)
+  • ✓ Strong RS: 0.306 (outperforming SPY)
+  • 🟢 Outstanding R/R: 5.7:1 ($15.90 upside, $2.81 risk)
+  • 🟢 Near 52W high: 9.4% from high
+
+============================================================
+FUNDAMENTAL SNAPSHOT - GTLB
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+⭐ BUY #29: PMTS | Score: 90.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $25.87
+🟢 Risk/Reward: 3.8:1 (Risk $2.23, Reward $8.43)
+🟡 RS: 0.236
+
+Key Reasons:
+  • Good Stage 2: 7.5% above 50 SMA
+  • SMAs rising strongly (50:0.159, 200:0.327)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (2.5% QoQ)
+  • ✓ Volume heavier on up days (0.1M vs 0.0M, ratio 2.26)
+  • ✓ Strong RS: 0.236 (outperforming SPY)
+  • 🟢 Good R/R: 3.8:1 ($8.43 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - PMTS
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+2.5% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #30: ALTG | Score: 89.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $6.84
+🟢 Risk/Reward: 3.0:1 (Risk $0.76, Reward $2.28)
+🟢 RS: 0.565
+
+Key Reasons:
+  • Strong Stage 2: 17.2% above 50 SMA
+  • SMAs rising strongly (50:0.293, 200:0.020)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-1.7% QoQ)
+  • ✓ Volume heavier on up days (0.4M vs 0.2M, ratio 1.83)
+  • ✓ Strong RS: 0.565 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($2.28 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ALTG
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-1.7% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #31: EXPO | Score: 89.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $90.09
+🟢 Risk/Reward: 6.6:1 (Risk $4.27, Reward $28.31)
+🟡 RS: 0.176
+
+Key Reasons:
+  • Good Stage 2: 8.9% above 50 SMA
+  • SMAs rising strongly (50:0.631, 200:0.166)
+  • 🔴 Revenue data unavailable
+  • ✓ Volume heavier on up days (0.5M vs 0.3M, ratio 1.72)
+  • ✓ Strong RS: 0.176 (outperforming SPY)
+  • 🟢 Outstanding R/R: 6.6:1 ($28.31 upside, $4.27 risk)
+  • 🟢 At 52W high: 1.0% from high (pivot zone)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - EXPO
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #32: MA | Score: 89.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $642.69
+🟢 Risk/Reward: 4.8:1 (Risk $42.80, Reward $205.65)
+Breakout: $668.31
+🟡 RS: 0.010
+🟢 VCP: 2 contractions: 8.5% → 6.6% (quality: 77/100)
+
+Key Reasons:
+  • Good Stage 2: 5.6% above 50 SMA
+  • SMAs rising strongly (50:0.304, 200:0.134)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
+  • 🔴 Revenue data unavailable
+  • Volume pattern neutral (ratio 1.00)
+  • Neutral RS: 0.010
+  • 🟢 Excellent R/R: 4.8:1 ($205.65 upside, $42.80 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - MA
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #33: RAL | Score: 89.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $72.54
+🟢 Risk/Reward: 3.0:1 (Risk $8.06, Reward $24.18)
+🟢 RS: 0.724
+
+Key Reasons:
+  • Strong Stage 2: 14.8% above 50 SMA
+  • SMAs rising strongly (50:0.077, 200:0.235)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (2.2% QoQ)
+  • ✓ Volume heavier on up days (1.9M vs 1.0M, ratio 1.93)
+  • ✓ Strong RS: 0.724 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($24.18 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RAL
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+2.2% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #34: OPCH | Score: 89.5/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $30.58
+🟢 Risk/Reward: 10.0:1 (Risk $0.95, Reward $9.46)
+Breakout: $31.53
+🟡 RS: 0.029
+
+Key Reasons:
+  • Weak Stage 2: 0.0% above 50 SMA
+  • SMAs rising strongly (50:0.387, 200:-0.026)
+  • 🟡 50 SMA Breakout (low volume)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (2.1% QoQ)
+  • ✓ Volume heavier on up days (2.3M vs 1.8M, ratio 1.30)
+  • Neutral RS: 0.029
+
+============================================================
+FUNDAMENTAL SNAPSHOT - OPCH
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+2.1% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #35: CLMB | Score: 89.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $42.61
+🟢 Risk/Reward: 3.0:1 (Risk $4.73, Reward $14.20)
+🟡 RS: 0.402
+
+Key Reasons:
+  • Strong Stage 2: 15.5% above 50 SMA
+  • SMAs rising strongly (50:0.633, 200:0.358)
+  • 🔴 Revenue data unavailable
+  • ✓ Inventory drawing (-14.7% QoQ - strong demand)
+  • ✓ Volume heavier on up days (0.2M vs 0.1M, ratio 1.37)
+  • ✓ Strong RS: 0.402 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($14.20 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CLMB
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+✓ Inventory: DRAWING (-14.7% QoQ, ratio: 0.00)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #36: VCEL | Score: 89.4/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $58.81
+🟢 Risk/Reward: 4.3:1 (Risk $4.38, Reward $18.96)
+🟡 RS: 0.146
+
+Key Reasons:
+  • Strong Stage 2: 15.6% above 50 SMA
+  • SMAs rising strongly (50:0.861, 200:0.308)
+  • 🔴 Revenue data unavailable
+  • ✓ Inventory drawing (-7.2% QoQ - strong demand)
+  • Volume pattern neutral (ratio 1.02)
+  • ✓ Strong RS: 0.146 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.3:1 ($18.96 upside, $4.38 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - VCEL
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+✓ Inventory: DRAWING (-7.2% QoQ, ratio: 0.00)
+  → Strong demand signal
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #37: AMPH | Score: 89.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $28.11
+🟢 Risk/Reward: 4.2:1 (Risk $2.18, Reward $9.09)
+🔴 RS: -0.028
+
+Key Reasons:
+  • Good Stage 2: 6.7% above 50 SMA
+  • SMAs rising strongly (50:0.244, 200:0.111)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-3.3% QoQ)
+  • ✓ Volume heavier on up days (0.6M vs 0.2M, ratio 2.52)
+  • Neutral RS: -0.028
+  • 🟢 Excellent R/R: 4.2:1 ($9.09 upside, $2.18 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - AMPH
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-3.3% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #38: VSTS | Score: 89.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $15.69
+🟢 Risk/Reward: 4.8:1 (Risk $1.04, Reward $5.02)
+🟢 RS: 0.521
+
+Key Reasons:
+  • Strong Stage 2: 10.3% above 50 SMA
+  • SMAs rising strongly (50:0.344, 200:0.344)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-2.9% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.80 - distribution)
+  • ✓ Strong RS: 0.521 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.8:1 ($5.02 upside, $1.04 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - VSTS
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-2.9% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #39: RXO | Score: 89.0/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $28.50
+🟢 Risk/Reward: 7.3:1 (Risk $1.23, Reward $8.92)
+Breakout: $29.17
+🟡 RS: 0.082
+⭐ VCP: 2 contractions: 7.2% → 6.5% (quality: 86/100)
+
+Key Reasons:
+  • Good Stage 2: 3.2% above 50 SMA
+  • SMAs rising strongly (50:0.396, 200:0.308)
+  • 🟡 VCP Breakout (2 contractions) (low volume)
+  • 🔴 Revenue data unavailable
+  • ⚠ Volume heavier on down days (ratio 0.67 - distribution)
+  • Positive RS: 0.082
+  • 🟢 Outstanding R/R: 7.3:1 ($8.92 upside, $1.23 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - RXO
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #40: CON | Score: 88.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $41.83
+🟢 Risk/Reward: 3.6:1 (Risk $3.78, Reward $13.68)
+🟡 RS: 0.244
+
+Key Reasons:
+  • Good Stage 2: 8.0% above 50 SMA
+  • SMAs rising strongly (50:0.395, 200:0.326)
+  • 🔴 Revenue data unavailable
+  • ✓ Volume heavier on up days (1.3M vs 0.8M, ratio 1.54)
+  • ✓ Strong RS: 0.244 (outperforming SPY)
+  • 🟢 Good R/R: 3.6:1 ($13.68 upside)
+  • 🟢 At 52W high: 0.6% from high (pivot zone)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CON
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #41: DG | Score: 88.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $134.64
+🟢 Risk/Reward: 8.6:1 (Risk $4.87, Reward $41.85)
+🟡 RS: 0.225
+🟢 VCP: 2 contractions: 10.4% → 9.9% (quality: 78/100)
+
+Key Reasons:
+  • Weak Stage 2: 2.9% above 50 SMA
+  • SMAs rising strongly (50:0.236, 200:-0.048)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-1.2% QoQ)
+  • ✓ Volume heavier on up days (3.1M vs 1.6M, ratio 1.93)
+  • ✓ Strong RS: 0.225 (outperforming SPY)
+  • 🟢 Outstanding R/R: 8.6:1 ($41.85 upside, $4.87 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - DG
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-1.2% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #42: GKOS | Score: 88.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $251.30
+🟢 Risk/Reward: 3.0:1 (Risk $27.92, Reward $83.77)
+🟡 RS: 0.285
+
+Key Reasons:
+  • Strong Stage 2: 17.6% above 50 SMA
+  • SMAs rising strongly (50:0.938, 200:0.460)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (2.9% QoQ)
+  • ✓ Volume heavier on up days (0.9M vs 0.5M, ratio 1.97)
+  • ✓ Strong RS: 0.285 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($83.77 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - GKOS
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+2.9% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #43: PD | Score: 88.9/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $16.09
+🟢 Risk/Reward: 7.7:1 (Risk $0.65, Reward $5.02)
+🟢 RS: 0.679
+
+Key Reasons:
+  • Weak Stage 2: 3.0% above 50 SMA
+  • SMAs rising strongly (50:0.132, 200:0.416)
+  • 🔴 Revenue data unavailable
+  • ✓ Volume heavier on up days (2.2M vs 1.6M, ratio 1.36)
+  • ✓ Strong RS: 0.679 (outperforming SPY)
+  • 🟢 Outstanding R/R: 7.7:1 ($5.02 upside, $0.65 risk)
+  • 🟢 Near 52W high: 7.3% from high
+
+============================================================
+FUNDAMENTAL SNAPSHOT - PD
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #44: CPA | Score: 88.8/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $151.08
+🟢 Risk/Reward: 5.2:1 (Risk $9.21, Reward $48.09)
+🟡 RS: 0.424
+
+Key Reasons:
+  • Strong Stage 2: 11.9% above 50 SMA
+  • SMAs rising strongly (50:0.299, 200:0.078)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (2.7% QoQ)
+  • Volume pattern neutral (ratio 1.00)
+  • ✓ Strong RS: 0.424 (outperforming SPY)
+  • 🟢 Outstanding R/R: 5.2:1 ($48.09 upside, $9.21 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - CPA
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+2.7% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #45: OSPN | Score: 88.7/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $23.74
+🟢 Risk/Reward: 3.0:1 (Risk $2.64, Reward $7.91)
+🟢 RS: 0.524
+
+Key Reasons:
+  • Strong Stage 2: 14.9% above 50 SMA
+  • SMAs rising strongly (50:0.683, 200:0.469)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (4.1% QoQ)
+  • ✓ Volume heavier on up days (1.0M vs 0.6M, ratio 1.83)
+  • ✓ Strong RS: 0.524 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($7.91 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - OSPN
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+4.1% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #46: MLAB | Score: 88.6/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $139.41
+🟢 Risk/Reward: 4.0:1 (Risk $11.28, Reward $45.21)
+🟢 RS: 0.590
+
+Key Reasons:
+  • Strong Stage 2: 10.3% above 50 SMA
+  • SMAs rising strongly (50:0.225, 200:0.251)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-2.5% QoQ)
+  • ⚠ Volume heavier on down days (ratio 0.67 - distribution)
+  • ✓ Strong RS: 0.590 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.0:1 ($45.21 upside, $11.28 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - MLAB
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-2.5% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #47: ATI | Score: 88.3/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $201.89
+🟢 Risk/Reward: 3.0:1 (Risk $22.43, Reward $67.30)
+🟢 RS: 0.841
+
+Key Reasons:
+  • Strong Stage 2: 19.7% above 50 SMA
+  • SMAs rising strongly (50:0.179, 200:0.132)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-0.6% QoQ)
+  • ✓ Volume heavier on up days (1.3M vs 1.0M, ratio 1.31)
+  • ✓ Strong RS: 0.841 (outperforming SPY)
+  • 🟢 Good R/R: 3.0:1 ($67.30 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ATI
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-0.6% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #48: ARMK | Score: 88.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $56.91
+🟢 Risk/Reward: 4.6:1 (Risk $4.01, Reward $18.28)
+🟡 RS: 0.135
+
+Key Reasons:
+  • Good Stage 2: 7.8% above 50 SMA
+  • SMAs rising strongly (50:0.155, 200:0.179)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (-4.3% QoQ)
+  • ✓ Volume heavier on up days (2.6M vs 1.5M, ratio 1.73)
+  • ✓ Strong RS: 0.135 (outperforming SPY)
+  • 🟢 Excellent R/R: 4.6:1 ($18.28 upside, $4.01 risk)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - ARMK
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight draw (-4.3% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #49: MTD | Score: 88.2/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $1641.74
+🟢 Risk/Reward: 10.0:1 (Risk $50.78, Reward $507.76)
+Breakout: $1689.85
+🔴 RS: -0.062
+
+Key Reasons:
+  • Weak Stage 2: 0.2% above 50 SMA
+  • SMAs rising strongly (50:0.190, 200:0.123)
+  • 🟡 50 SMA Breakout (low volume)
+  • 🔴 Revenue data unavailable
+  • ⚠ Inventory building (6.8% QoQ)
+  • ✓ Volume heavier on up days (0.2M vs 0.1M, ratio 2.14)
+  • Weak RS: -0.062
+
+============================================================
+FUNDAMENTAL SNAPSHOT - MTD
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Moderate build (+6.8% QoQ, ratio: 0.00)
+  Note: Detailed breakdown (raw/WIP/finished) not available via API
+
+Overall Assessment:
+✓ Fundamentals SUPPORT technical breakout
+
+
+################################################################################
+🟢 BUY #50: FIGS | Score: 88.1/125
+################################################################################
+Phase: 2
+🟢 Entry Quality: Good
+Stop Loss: $21.21
+🟢 Risk/Reward: 3.8:1 (Risk $1.84, Reward $6.91)
+🟡 RS: 0.133
+
+Key Reasons:
+  • Good Stage 2: 7.6% above 50 SMA
+  • SMAs rising strongly (50:0.799, 200:0.286)
+  • 🔴 Revenue data unavailable
+  • Inventory neutral (1.5% QoQ)
+  • Volume pattern neutral (ratio 1.10)
+  • ✓ Strong RS: 0.133 (outperforming SPY)
+  • 🟢 Good R/R: 3.7:1 ($6.91 upside)
+
+============================================================
+FUNDAMENTAL SNAPSHOT - FIGS
+============================================================
+• Revenue: Data not available
+• EPS: Data not available
+• Inventory: Slight increase (+1.5% QoQ, ratio: 0.00)
   Note: Detailed breakdown (raw/WIP/finished) not available via API
 
 Overall Assessment:
@@ -1543,591 +1553,592 @@ Overall Assessment:
 
 
 ================================================================================
-ADDITIONAL BUYS (317 more)
+ADDITIONAL BUYS (332 more)
 ================================================================================
 
-ICUI, MGRC, ITT, MA, ARMK, QLYS, AEYE, ARDT, CACI, HMC
-KIDS, TENB, DG, RVTY, TASK, BHC, DUOL, IBM, TCMD, TBI
-ACHC, CPA, AVPT, TKO, AMRX, BJRI, LILAK, RELY, CNK, DGX
-ETON, HUM, LILA, RCEL, RYTM, THC, GDYN, FWONA, MSI, SARO
-DOC, ECO, TPC, ZETA, FLGT, GM, PGNY, DRI, ELAN, TRGP
-SIBN, CHD, CTKB, DIS, FTV, LMRI, RMD, SAFT, CVLT, AMGN
-BRZE, ALTG, GIB, PAY, SI, SUPN, MBX, HNGE, NRC, AWK
-EE, PG, NXPI, BATRK, BWIN, GEO, TIC, CBOE, ALH, PACS
-EAT, ADT, GSAT, HRI, NUE, ABNB, GKOS, CCI, CALY, COKE
-TDY, PAYO, KD, PFGC, SBUX, IOT, RYAN, TLN, VNT, FTRE
-FOX, MGNI, SG, TOST, VIA, VRSK, AOUT, LNG, SUNB, EXLS
-GEHC, IBTA, LOCO, NSIT, SXC, TGLS, LH, PUBM, HNI, BOX
-FRHC, GIC, BTSG, LLYVA, NDAQ, WAT, OKTA, SONO, SMC, ENOV
-ULCC, FLS, PRVA, PTGX, ZS, ATEX, GRDN, NET, SAIL, SBGI
-A, AII, LIFE, OUT, VTRS, IBN, MCK, URI, FCN, GD
-HEI, SMMT, BCO, CPAY, FENC, LLYVK, HCSG, BILL, CSCO, APPN
-BOOM, CAH, KIM, GRND, SEPN, VRNS, MAX, III, CCK, CSTL
-LBRX, ORKA, ADP, KNTK, SKWD, TRP, DHT, FWONK, MTCH, ECL
-VRDN, NAVN, APG, BMI, BDX, USFD, LYV, MOH, NATL, PANL
-PLUS, MIDD, MANE, BBNX, CSL, MO, AXGN, CDNA, KNSL, MAIN
-DD, NTSK, INSM, PRCT, BMRN, UPBD, WELL, SBRA, BAX, HQY
-EXPD, ICE, SMHI, USPH, VLTO, TFX, VZ, CVCO, DIN, BBIO
-CWST, ELVN, CTAS, TNL, AMZN, MSGK, PRTH, GNE, CPIX, PCTY
-BB, CARS, NSC, WTRG, S, CHYM, BLMN, MEDP, SIRI, ATNI
-CME, XERS, G, OHI, WM, ABT, RBLX, NVRI, TYL, AJG
-FOXA, MMM, OGE, NBIX, OMC, VVV, MRSH, RDN, ATEN, MSCI
-LTC, MSGE, KRYS, JJSF, SPGI, WAY, SIGI, ANF, CCC, ITRI
-WMG, SWBI, SYNA, RSG, PTC, UPS, ASND, PAG, SMA, CMG
-MPLX, GTN, ZBH, CRCT, NDSN, ALL, ARES, PSA, RDY, CURB
-CMCO, KMI, VERX, BRO, D, OOMA, ACEL, OKE, EWTX, LNTH
-TPG, JLL, CARL, WAB, HSIC, CTS, TARS, BOBS, CUZ, IRD
-TGTX, IRON, SKY, SCII, SLAB, RLGT, SPG
+VAC, TRUP, SXC, TKO, ITT, GEN, DOC, FLGT, AZTA, ACHC
+TASK, DCTH, SARO, RYTM, CACI, CBLL, AVPT, AMRX, CVLT, DUOL
+FWRG, LILA, LILAK, RELY, OKTA, RCEL, TENB, CHT, BWIN, IBM
+ATEX, ETON, GM, SI, MSI, ENOV, KIDS, DRI, SIBN, TBI
+TGLS, HURN, GE, TRNS, FRHC, SJM, TRGP, BATRK, ECO, TPC
+PGNY, GIB, BHC, RVTY, SUPN, TYL, AMGN, HNGE, PG, ALH
+QLYS, AWK, COKE, HNI, ELAN, PAY, LMRI, EE, TCMD, EAT
+NRC, NXPI, AEYE, DGX, BJRI, DIS, LIND, ADT, FWONA, GIC
+SAFT, ARDT, SEPN, CALY, LNG, PRCT, AAPL, EXLS, IBEX, TIC
+ABNB, BRZE, MCK, PFGC, GRDN, HUM, NUE, SONO, VNT, VRDN
+APPN, CAH, IOT, KD, LLYVA, NSIT, SMC, GDYN, LYV, ORKA
+TDY, MBX, NDAQ, FLS, TLN, ED, PUBM, ANF, GEHC, MANE
+FWONK, PACS, CBOE, LLYVK, ABBV, GD, HCSG, VTRS, FTRE, PAYO
+BTSG, DHT, GSAT, ZETA, CSCO, CTKB, FOX, LH, OUT, ZS
+AII, VIA, WAT, INSM, USFD, BMRN, LOCO, ICUI, OKE, WRB
+CCI, FENC, IBTA, ADP, NET, SBGI, SLG, WDFC, A, GEO
+PRTH, CPAY, LIFE, NATL, PLUS, BOOM, MAIN, III, GRND, MIDD
+TRP, WELL, HQY, BILL, KNTK, APG, BDX, CTAS, BOX, FCN
+SAIL, SBRA, SUNB, BCO, ECL, SMHI, CDNA, VLTO, SWBI, BAX
+CNK, URI, BMI, PANL, ULCC, SEZL, SG, ICE, PTGX, KNSL
+AIZ, CHDN, CWST, SMMT, CSTL, IBN, NAVN, SKWD, AMZN, MTCH
+CVCO, GPN, MO, CSL, RMD, HEI, DIN, LTC, PYPL, AXGN
+NVRI, UPBD, USPH, ATNI, MGRC, XERS, MEDP, NTSK, BB, CARS
+BBIO, MOH, PRVA, FTV, BBNX, SIGI, CME, KHC, MSGK, OHI
+OMC, TOST, VVV, VZ, DD, G, TNL, ELVN, RBLX, MAX
+PCTY, CPIX, RDN, SIRI, CMCO, EXPD, CHD, AJG, MRSH, RYAN
+CRCT, TVTX, WMG, ATEN, WM, WTRG, S, CMG, SPGI, WAY
+NBIX, MPLX, TFX, CHYM, MMM, MSCI, UPS, JJSF, CCK, ALL
+ABT, ASND, PAG, PTC, SBUX, LBRX, MGNI, ITRI, SVV, RSG
+HRI, JLL, CCC, FOXA, PAA, CURB, GNE, KMI, BRO, KRYS
+KIM, ZBH, D, SMA, PSA, GTN, ARES, EWTX, VERX, NSC
+OOMA, CUZ, ACEL, RLGT, LNTH, FSK, LSCC, HSIC, TARS, IRD
+OGE, TPG, TGTX, BOBS, SKY, COMP, IRON, MSGE, CGON, SPG
+CARL, SYNA
 
 
 ================================================================================
-🔴 TOP SELL SIGNALS (Score >= 60) - 620 Total
+🔴 TOP SELL SIGNALS (Score >= 60) - 601 Total
 ================================================================================
 
 
 ################################################################################
-🚨 SELL #1: CGEM | Score: 100/110
+🚨 SELL #1: ALKT | Score: 100/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $11.44
-🔴 RS: -2.605
+Breakdown: $13.32
+🟡 RS: -0.367
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 35.1%
-  • 50 SMA declining (slope: -0.9798)
-  • High volume breakdown: 1.8x
-  • Sharp RS decline: -2.61
-FUNDAMENTAL SNAPSHOT - CGEM
-No data available
-
-################################################################################
-🚨 SELL #2: GRBK | Score: 100/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $58.57
-🔴 RS: -1.279
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 17.1%
-  • 50 SMA declining (slope: -0.4325)
-  • High volume breakdown: 1.6x
-  • RS declining: -1.28
-FUNDAMENTAL SNAPSHOT - GRBK
-No data available
-
-################################################################################
-🚨 SELL #3: KBH | Score: 100/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $45.85
-🔴 RS: -1.594
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 13.7%
-  • 50 SMA declining (slope: -0.1012)
-  • High volume breakdown: 2.5x
-  • RS declining: -1.59
-FUNDAMENTAL SNAPSHOT - KBH
-No data available
-
-################################################################################
-🚨 SELL #4: VNOM | Score: 100/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $41.88
-🔴 RS: -0.824
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 6.6%
-  • 50 SMA declining (slope: -0.0060)
-  • High volume breakdown: 1.7x
-  • Weak RS rollover: -0.82
-FUNDAMENTAL SNAPSHOT - VNOM
-No data available
-
-################################################################################
-🚨 SELL #5: OTF | Score: 95/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $9.11
-🟡 RS: -0.228
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Below 50 SMA by 4.9%
-  • 50 SMA declining (slope: -0.2312)
+  • Broke below 50 SMA by 7.7%
+  • 50 SMA declining (slope: -0.3292)
   • High volume breakdown: 1.5x
-  • Weak RS rollover: -0.23
-FUNDAMENTAL SNAPSHOT - OTF
-No data available
-
-################################################################################
-🚨 SELL #6: HUBG | Score: 92/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $23.59
-🔴 RS: -1.010
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 23.0%
-  • 50 SMA declining (slope: -0.6665)
-  • High volume breakdown: 4.6x
-  • RS declining: -1.01
-FUNDAMENTAL SNAPSHOT - HUBG
-No data available
-
-################################################################################
-🚨 SELL #7: AEBI | Score: 90/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $10.15
-🟡 RS: -0.373
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 9.3%
-  • 50 SMA declining (slope: -0.3795)
-  • High volume breakdown: 1.7x
   • Weak RS rollover: -0.37
-FUNDAMENTAL SNAPSHOT - AEBI
+FUNDAMENTAL SNAPSHOT - ALKT
 No data available
 
 ################################################################################
-🚨 SELL #8: CCB | Score: 90/110
+🚨 SELL #2: GSHD | Score: 82/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $40.07
-🟡 RS: -0.194
+Breakdown: $45.97
+🔴 RS: -1.536
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 9.6%
-  • 50 SMA declining (slope: -0.2710)
-  • High volume breakdown: 1.5x
-  • Weak RS rollover: -0.19
-FUNDAMENTAL SNAPSHOT - CCB
+  • Broke below 50 SMA by 16.9%
+  • 50 SMA declining (slope: -0.1102)
+  • Moderate volume: 1.1x
+  • RS declining: -1.54
+FUNDAMENTAL SNAPSHOT - GSHD
 No data available
 
 ################################################################################
-🚨 SELL #9: INVX | Score: 90/110
+🚨 SELL #3: BHF | Score: 80/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $24.98
-🔴 RS: -0.944
+Breakdown: $39.95
+🔴 RS: -3.079
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 13.9%
-  • 50 SMA declining (slope: -0.4009)
-  • High volume breakdown: 2.1x
-  • Weak RS rollover: -0.94
-FUNDAMENTAL SNAPSHOT - INVX
-No data available
-
-################################################################################
-🚨 SELL #10: PSIX | Score: 90/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $39.21
-🟡 RS: -0.097
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Just below 50 SMA (0.3%)
-  • 50 SMA declining (slope: -0.5553)
-  • High volume breakdown: 1.8x
-  • Weak RS rollover: -0.10
-FUNDAMENTAL SNAPSHOT - PSIX
-No data available
-
-################################################################################
-🚨 SELL #11: RGNX | Score: 90/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $7.35
-🔴 RS: -0.803
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 10.7%
-  • 50 SMA declining (slope: -0.1007)
-  • Elevated volume: 1.4x
-  • Weak RS rollover: -0.80
-FUNDAMENTAL SNAPSHOT - RGNX
-No data available
-
-################################################################################
-🚨 SELL #12: ABX | Score: 85/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $7.22
-🟢 RS: 0.362
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 16.2%
-  • 50 SMA declining (slope: -0.4366)
-  • High volume breakdown: 2.1x
-  • RS still positive: 0.36
-FUNDAMENTAL SNAPSHOT - ABX
-No data available
-
-################################################################################
-🚨 SELL #13: BHF | Score: 85/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $40.33
-🔴 RS: -3.662
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 30.3%
-  • 50 SMA declining (slope: -0.7626)
-  • Moderate volume: 1.3x
-  • Sharp RS decline: -3.66
+  • Broke below 50 SMA by 28.8%
+  • 50 SMA declining (slope: -0.8080)
+  • Low volume breakdown: 0.6x
+  • Sharp RS decline: -3.08
 FUNDAMENTAL SNAPSHOT - BHF
 No data available
 
 ################################################################################
-🚨 SELL #14: JOUT | Score: 85/110
+🚨 SELL #4: BKV | Score: 80/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $42.19
-🔴 RS: -5.700
+Breakdown: $17.11
+🔴 RS: -2.082
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 39.7%
-  • 50 SMA declining (slope: -0.3558)
-  • Moderate volume: 1.2x
-  • Sharp RS decline: -5.70
-FUNDAMENTAL SNAPSHOT - JOUT
-No data available
-
-################################################################################
-🚨 SELL #15: LAKE | Score: 85/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $8.72
-🔴 RS: -2.954
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 17.4%
-  • 50 SMA declining (slope: -0.4547)
-  • Moderate volume: 1.2x
-  • Sharp RS decline: -2.95
-FUNDAMENTAL SNAPSHOT - LAKE
-No data available
-
-################################################################################
-🚨 SELL #16: LWAY | Score: 85/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $20.77
-🟢 RS: 0.158
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 5.7%
-  • 50 SMA declining (slope: -0.2002)
-  • High volume breakdown: 1.7x
-  • RS still positive: 0.16
-FUNDAMENTAL SNAPSHOT - LWAY
-No data available
-
-################################################################################
-🚨 SELL #17: MRP | Score: 85/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $24.65
-🔴 RS: -0.864
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Below 50 SMA by 4.0%
-  • 50 SMA declining (slope: -0.0480)
-  • Elevated volume: 1.4x
-  • Weak RS rollover: -0.86
-FUNDAMENTAL SNAPSHOT - MRP
-No data available
-
-################################################################################
-🚨 SELL #18: NPCE | Score: 85/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $10.56
-🟢 RS: 0.231
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 14.3%
-  • 50 SMA declining (slope: -0.7776)
-  • High volume breakdown: 2.5x
-  • RS still positive: 0.23
-FUNDAMENTAL SNAPSHOT - NPCE
-No data available
-
-################################################################################
-🚨 SELL #19: KURA | Score: 82/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $8.21
-🔴 RS: -1.388
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 15.7%
-  • 50 SMA declining (slope: -0.7610)
-  • Moderate volume: 1.2x
-  • RS declining: -1.39
-FUNDAMENTAL SNAPSHOT - KURA
-No data available
-
-################################################################################
-🚨 SELL #20: LZB | Score: 82/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $28.70
-🔴 RS: -1.938
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 21.7%
-  • 50 SMA declining (slope: -0.2486)
-  • Moderate volume: 1.1x
-  • RS declining: -1.94
-FUNDAMENTAL SNAPSHOT - LZB
-No data available
-
-################################################################################
-🚨 SELL #21: PZZA | Score: 82/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $18.58
-🔴 RS: -1.260
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 12.1%
-  • 50 SMA declining (slope: -0.2413)
-  • Moderate volume: 1.1x
-  • RS declining: -1.26
-FUNDAMENTAL SNAPSHOT - PZZA
-No data available
-
-################################################################################
-🚨 SELL #22: AB | Score: 80/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $32.32
-🟢 RS: 0.185
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Below 50 SMA by 2.2%
-  • 50 SMA declining (slope: -0.2518)
-  • High volume breakdown: 1.9x
-  • RS still positive: 0.18
-FUNDAMENTAL SNAPSHOT - AB
-No data available
-
-################################################################################
-🚨 SELL #23: AGO | Score: 80/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $70.27
-🔴 RS: -0.705
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 6.7%
-  • 50 SMA declining (slope: -0.0453)
-  • Moderate volume: 1.1x
-  • Weak RS rollover: -0.70
-FUNDAMENTAL SNAPSHOT - AGO
-No data available
-
-################################################################################
-🚨 SELL #24: APLD | Score: 80/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $15.23
-🔴 RS: -2.127
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 24.0%
-  • 50 SMA declining (slope: -1.4633)
-  • Low volume breakdown: 0.8x
-  • Sharp RS decline: -2.13
-FUNDAMENTAL SNAPSHOT - APLD
-No data available
-
-################################################################################
-🚨 SELL #25: BKV | Score: 80/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $17.35
-🔴 RS: -3.187
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 36.3%
-  • 50 SMA declining (slope: -0.9905)
-  • Low volume breakdown: 0.5x
-  • Sharp RS decline: -3.19
+  • Broke below 50 SMA by 35.5%
+  • 50 SMA declining (slope: -1.0560)
+  • Low volume breakdown: 0.1x
+  • Sharp RS decline: -2.08
 FUNDAMENTAL SNAPSHOT - BKV
 No data available
 
 ################################################################################
-🚨 SELL #26: COGT | Score: 80/110
+🚨 SELL #5: CGEM | Score: 80/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $30.49
-🔴 RS: -2.705
+Breakdown: $11.32
+🔴 RS: -2.706
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 12.5%
-  • 50 SMA declining (slope: -0.0779)
-  • Low volume breakdown: 0.3x
+  • Broke below 50 SMA by 33.0%
+  • 50 SMA declining (slope: -0.9700)
+  • Low volume breakdown: 0.6x
   • Sharp RS decline: -2.71
+FUNDAMENTAL SNAPSHOT - CGEM
+No data available
+
+################################################################################
+🚨 SELL #6: COGT | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $30.46
+🔴 RS: -2.099
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 12.2%
+  • 50 SMA declining (slope: -0.1165)
+  • Low volume breakdown: 0.1x
+  • Sharp RS decline: -2.10
 FUNDAMENTAL SNAPSHOT - COGT
 No data available
 
 ################################################################################
-🚨 SELL #27: DAKT | Score: 80/110
+🚨 SELL #7: DFH | Score: 80/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $18.08
-🔴 RS: -2.134
+Breakdown: $9.78
+🔴 RS: -4.367
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 20.5%
-  • 50 SMA declining (slope: -0.1618)
-  • Low volume breakdown: 0.7x
-  • Sharp RS decline: -2.13
-FUNDAMENTAL SNAPSHOT - DAKT
-No data available
-
-################################################################################
-🚨 SELL #28: DFH | Score: 80/110
-################################################################################
-Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $9.80
-🔴 RS: -4.436
-
-Sell Reasons:
-  • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 34.9%
-  • 50 SMA declining (slope: -0.3650)
-  • Low volume breakdown: 1.1x
-  • Sharp RS decline: -4.44
+  • Broke below 50 SMA by 34.3%
+  • 50 SMA declining (slope: -0.3952)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -4.37
 FUNDAMENTAL SNAPSHOT - DFH
 No data available
 
 ################################################################################
-🚨 SELL #29: FND | Score: 80/110
+🚨 SELL #8: HOV | Score: 80/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $47.63
-🔴 RS: -0.937
+Breakdown: $84.51
+🔴 RS: -2.193
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 8.9%
-  • 50 SMA declining (slope: -0.0049)
-  • Moderate volume: 1.1x
-  • Weak RS rollover: -0.94
-FUNDAMENTAL SNAPSHOT - FND
+  • Broke below 50 SMA by 38.4%
+  • 50 SMA declining (slope: -1.0827)
+  • Low volume breakdown: 0.4x
+  • Sharp RS decline: -2.19
+FUNDAMENTAL SNAPSHOT - HOV
 No data available
 
 ################################################################################
-🚨 SELL #30: FUN | Score: 80/110
+🚨 SELL #9: IMNM | Score: 80/110
 ################################################################################
 Phase: 4 | 🚨 Severity: CRITICAL
-Breakdown: $9.70
-🔴 RS: -2.307
+Breakdown: $17.49
+🔴 RS: -2.974
 
 Sell Reasons:
   • In Phase 4 (Downtrend)
-  • Broke below 50 SMA by 7.3%
-  • 50 SMA declining (slope: -0.2668)
+  • Broke below 50 SMA by 19.8%
+  • 50 SMA declining (slope: -0.5134)
+  • Low volume breakdown: 0.2x
+  • Sharp RS decline: -2.97
+FUNDAMENTAL SNAPSHOT - IMNM
+No data available
+
+################################################################################
+🚨 SELL #10: JOUT | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $41.86
+🔴 RS: -5.585
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 38.0%
+  • 50 SMA declining (slope: -0.4239)
+  • Low volume breakdown: 0.4x
+  • Sharp RS decline: -5.59
+FUNDAMENTAL SNAPSHOT - JOUT
+No data available
+
+################################################################################
+🚨 SELL #11: LAKE | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $8.68
+🔴 RS: -2.527
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 15.8%
+  • 50 SMA declining (slope: -0.4895)
+  • Low volume breakdown: 0.8x
+  • Sharp RS decline: -2.53
+FUNDAMENTAL SNAPSHOT - LAKE
+No data available
+
+################################################################################
+🚨 SELL #12: LEN | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $79.89
+🔴 RS: -2.160
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 20.9%
+  • 50 SMA declining (slope: -0.1434)
+  • Low volume breakdown: 0.4x
+  • Sharp RS decline: -2.16
+FUNDAMENTAL SNAPSHOT - LEN
+No data available
+
+################################################################################
+🚨 SELL #13: LZB | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $28.56
+🔴 RS: -2.112
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.8%
+  • 50 SMA declining (slope: -0.2767)
+  • Low volume breakdown: 0.3x
+  • Sharp RS decline: -2.11
+FUNDAMENTAL SNAPSHOT - LZB
+No data available
+
+################################################################################
+🚨 SELL #14: MBC | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $6.41
+🔴 RS: -2.215
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 19.3%
+  • 50 SMA declining (slope: -0.3411)
+  • Low volume breakdown: 0.3x
+  • Sharp RS decline: -2.22
+FUNDAMENTAL SNAPSHOT - MBC
+No data available
+
+################################################################################
+🚨 SELL #15: PLAB | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $25.38
+🔴 RS: -2.165
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 25.1%
+  • 50 SMA declining (slope: -0.6462)
+  • Low volume breakdown: 0.2x
+  • Sharp RS decline: -2.16
+FUNDAMENTAL SNAPSHOT - PLAB
+No data available
+
+################################################################################
+🚨 SELL #16: PWP | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $12.00
+🔴 RS: -3.318
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 32.8%
+  • 50 SMA declining (slope: -0.7191)
+  • Low volume breakdown: 0.2x
+  • Sharp RS decline: -3.32
+FUNDAMENTAL SNAPSHOT - PWP
+No data available
+
+################################################################################
+🚨 SELL #17: RH | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $108.14
+🔴 RS: -4.595
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 47.4%
+  • 50 SMA declining (slope: -0.7717)
+  • Low volume breakdown: 0.4x
+  • Sharp RS decline: -4.59
+FUNDAMENTAL SNAPSHOT - RH
+No data available
+
+################################################################################
+🚨 SELL #18: SNDX | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $10.43
+🔴 RS: -2.090
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 23.2%
+  • 50 SMA declining (slope: -1.4312)
+  • Low volume breakdown: 0.2x
+  • Sharp RS decline: -2.09
+FUNDAMENTAL SNAPSHOT - SNDX
+No data available
+
+################################################################################
+🚨 SELL #19: WRBY | Score: 80/110
+################################################################################
+Phase: 4 | 🚨 Severity: CRITICAL
+Breakdown: $23.89
+🔴 RS: -2.252
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 19.5%
+  • 50 SMA declining (slope: -0.3309)
+  • Low volume breakdown: 0.5x
+  • Sharp RS decline: -2.25
+FUNDAMENTAL SNAPSHOT - WRBY
+No data available
+
+################################################################################
+🔴 SELL #20: AAP | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $43.47
+🔴 RS: -1.735
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 16.4%
+  • 50 SMA declining (slope: -0.0402)
   • Low volume breakdown: 0.6x
-  • Sharp RS decline: -2.31
-FUNDAMENTAL SNAPSHOT - FUN
+  • RS declining: -1.73
+FUNDAMENTAL SNAPSHOT - AAP
+No data available
+
+################################################################################
+🔴 SELL #21: ACI | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $12.49
+🔴 RS: -1.545
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 11.1%
+  • 50 SMA declining (slope: -0.0245)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.54
+FUNDAMENTAL SNAPSHOT - ACI
+No data available
+
+################################################################################
+🔴 SELL #22: AGIO | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $32.09
+🔴 RS: -1.099
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.7%
+  • 50 SMA declining (slope: -0.0535)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.10
+FUNDAMENTAL SNAPSHOT - AGIO
+No data available
+
+################################################################################
+🔴 SELL #23: APAM | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $34.43
+🔴 RS: -1.221
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 7.8%
+  • 50 SMA declining (slope: -0.0757)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.22
+FUNDAMENTAL SNAPSHOT - APAM
+No data available
+
+################################################################################
+🔴 SELL #24: APLD | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $15.06
+🔴 RS: -1.442
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.9%
+  • 50 SMA declining (slope: -1.4735)
+  • Low volume breakdown: 0.5x
+  • RS declining: -1.44
+FUNDAMENTAL SNAPSHOT - APLD
+No data available
+
+################################################################################
+🔴 SELL #25: AVBP | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $13.34
+🔴 RS: -1.170
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 21.7%
+  • 50 SMA declining (slope: -1.7724)
+  • Low volume breakdown: 1.0x
+  • RS declining: -1.17
+FUNDAMENTAL SNAPSHOT - AVBP
+No data available
+
+################################################################################
+🔴 SELL #26: BCC | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $67.14
+🔴 RS: -1.454
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 17.2%
+  • 50 SMA declining (slope: -0.4359)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.45
+FUNDAMENTAL SNAPSHOT - BCC
+No data available
+
+################################################################################
+🔴 SELL #27: BLBD | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $51.44
+🔴 RS: -1.228
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 26.3%
+  • 50 SMA declining (slope: -0.5783)
+  • Low volume breakdown: 0.1x
+  • RS declining: -1.23
+FUNDAMENTAL SNAPSHOT - BLBD
+No data available
+
+################################################################################
+🔴 SELL #28: CBT | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $70.80
+🔴 RS: -1.356
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 10.7%
+  • 50 SMA declining (slope: -0.2398)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.36
+FUNDAMENTAL SNAPSHOT - CBT
+No data available
+
+################################################################################
+🔴 SELL #29: CCS | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $51.14
+🔴 RS: -1.616
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 15.4%
+  • 50 SMA declining (slope: -0.4448)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.62
+FUNDAMENTAL SNAPSHOT - CCS
+No data available
+
+################################################################################
+🔴 SELL #30: CELC | Score: 77/110
+################################################################################
+Phase: 4 | 🔴 Severity: HIGH
+Breakdown: $65.11
+🔴 RS: -1.694
+
+Sell Reasons:
+  • In Phase 4 (Downtrend)
+  • Broke below 50 SMA by 6.5%
+  • 50 SMA declining (slope: -0.2397)
+  • Low volume breakdown: 0.3x
+  • RS declining: -1.69
+FUNDAMENTAL SNAPSHOT - CELC
 No data available
 
 ================================================================================
-ADDITIONAL SELLS (590 more)
+ADDITIONAL SELLS (571 more)
 ================================================================================
 
-GAP, HOV, HTO, IE, IMNM, LNN, MBC, MCY, MTH, PLAB
-PWP, RH, SNDX, SON, WRBY, AAP, ACI, APAM, AVBP, BCC
-BLBD, CBT, CCS, CELC, CENX, CRK, CX, CYTK, FBK, FFBC
-FNRN, FRME, GBX, GSHD, HL, HLNE, HTH, HUBS, HUN, IMMX
-LEN, LGIH, MAMA, MC, MHO, NNE, OIS, OLN, PATH, PGC
-RCUS, RNST, ROCK, SFNC, SPB, STEP, SYM, THO, UFPI, USLM
-WFG, WSBC, ABCB, ADBE, AGCO, AGIO, AGMB, ALKT, AX, BA
-BAFN, BANC, BBSI, BCBP, BCML, BCRX, BELFB, BKE, BL, BOH
-BOKF, BURL, BUSE, BV, C, CASH, CBAN, CC, CDE, CDNS
-CF, CFFN, CFG, CG, CION, CLFD, CMP, CNM, CNS, COLB
-CORZ, CTRN, CVS, DDS, DECK, EFSC, EIKN, EMN, EQT, FAF
-FANG, FG, FHN, FIBK, FICO, FITB, FLG, FNB, FSBC, FSUN
-FUL, GBCI, GEL, GIS, GL, GLUE, HAL, HFWA, HOPE, HOS
-HRL, IDYA, IESC, IIIN, IMO, INBX, INDB, INTT, IP, KEY
-KLAC, LKFN, LVS, MBIN, MEC, MKSI, MPB, MTB, MTX, MUSA
-NBHC, NBTX, NFG, NKE, NNI, NRIM, OCFC, OCUL, OLED, OMCL
-ONB, ONTO, OXM, PCYO, PENG, PFS, PJT, PLXS, PNFP, PNC
-PRK, QUBT, RAPP, RBB, RF, RNA, ROST, SBCF, SGI, SHOO
-SPFI, SSRM, SYBT, SYF, TFC, TFSL, TOWN, TRIP, TSM, UHAL
-UMAC, UMBF, UNF, UNM, USB, USCB, UVSP, VECO, VG, VLY
-WAL, WGO, WLFC, WLK, XRAY, ZION, ZUMZ, CRVS, CTNM, VSAT
-ACLS, AEM, ALAB, ALNY, ARCB, ARE, ARLP, ASIX, ASTS, AURA
-AXP, AZZ, BAC, BWA, CAL, CALM, CE, CGNX, CLDX, COCO
-CTO, DEA, DLX, ELA, ESI, FRPH, GFS, HMY, HNRG, HTLD
-IONS, IPGP, IPX, KB, KEX, KNX, LAD, LBRT, LE, LIF
-MDB, MFG, MLI, MLYS, MRVL, MTG, NMFC, NMIH, NMRK, NPO
-ODC, OKLO, ORIC, PDFS, Q, RES, RIO, RSI, RUSHA, SAIA
-SAN, SATA, SF, STLD, STNE, STRL, TBBK, TDAY, THRM, TRC
-TSLX, TT, TTMI, VEL, VLGEA, VMI, VRT, WERN, WFC, ZM
-AAOI, CLMT, CTGO, DHI, FIG, FIVE, GEF, GIII, GLSI, HGV
-HIMS, HLMN, HWC, IBP, KRUS, LAZ, MPAA, OLMA, PRKS, SMG
-TBN, VRTS, WSO, YETI, AAL, ADM, AESI, AGCC, AIT, ALB
-ALG, ALGN, ALNT, AMAT, ANDE, APO, ASTE, ASTH, AXSM, BBVA
-BBT, BCAX, BFAM, BFH, BFS, BPOP, BROS, BRSL, BSAC, BVN
-CIEN, CLB, CLPT, CLS, CM, CMC, CNL, COF, COIN, CRC
-CRCL, CRGY, CRUS, CTVA, CV, CYD, DASH, DB, DBD, DDOG
-DKNG, DKS, DOCN, DTK, DVA, DY, EBF, ECVT, ENS, ETD
-EVCM, EXE, EXP, EXPE, FBP, FC, FCX, FHB, FIS, FORM
-FPI, FRNM, FRST, GBFH, GCO, GDOT, GGG, GIL, GLXY, GNL
-GNTX, GOLD, GOOG, GOOGL, GRC, GWRS, HE, HLIO, HLI, HP
-HSBC, IMKTA, ING, INTC, JANX, JBHT, JBSS, JEF, KGC, KLIC
-KOP, KTOS, KWY, LAND, LCUT, LEA, LINE, LKQ, LMAT, LPLA
-LRCX, LYTS, MGA, MGY, MMI, MOV, MPLT, MRTN, MS, NG
-NGVT, NOV, NREF, NVST, ODFL, OFIX, OII, OMDA, OMF, OPFI
-ORA, OSIS, OXY, PAAS, PEGA, PESI, POST, PPL, PTCT, PUK
-QUAD, REAX, REX, ROAD, ROG, ROK, RVLV, RYAM, SAH, SCCO
-SCHL, SD, SFM, SLF, SLGN, SLM, SNA, SNDK, SNEX, SOFI
-SXI, TAP, TFIN, TPL, TRAK, UEC, UMC, UPWK, VET, VKTX
-VMET, VTS, WAFD, WES, WMS, WSBF, XPEL, XYL, YELP, Z
-ZG, ZVRA, SRRK, AA, AGNC, AIP, ALGT, ALK, AMSF, ATO
-AVA, AVT, AXTI, BCH, BCS, BCSF, BKNG, BKSY, BX, CASK
-CAT, CEVA, CHSCL, CHSCM, CIM, CLH, CMI, CNX, CORT, CPS
-DAN, DCO, DEC, DGII, DIOD, DOV, DVN, DX, EMBJ, ESE
-FCFS, FTI, GAIN, GLP, GLPI, GS, GSBD, HIG, HY, IDCC
-INOD, INVA, KE, KEP, L, LEO, LITE, LOPE, MCRI, MNRO
-MNTN, MTRN, MTRX, MUX, MWA, MXL, NAVI, NPKI, NRDS, NRIX
-NSSC, NVDA, NXT, PHI, PKE, PRAA, PRDO, PSMT, PUMP, QCOM
-RBA, RITM, RYN, SCSC, SKM, SMTC, SQM, SSYS, STRA, SYK
-TG, TPB, TSSI, UCTT, UMH, UVV, VOYG, WBTN, WY, WYNN
+CENX, CFFN, CRK, CYTK, DAKT, DSP, FFBC, FND, FRME, GBX
+GRBK, HL, HTH, HUBS, HUN, IMMX, KBH, KURA, LGIH, MC
+MHO, MPB, MTH, NX, OLN, PATH, PGC, PZZA, RCUS, RNST
+ROCK, SFNC, SGI, SHOO, SPB, THO, UFPI, USLM, VSAT, WFG
+WSBC, ABCB, ACLS, ADBE, AGCC, AGO, AX, BAFN, BANC, BBSI
+BCBP, BCML, BCRX, BELFB, BIOA, BKE, BL, BMRC, BOH, BOKF
+BPOP, BURL, BUSE, BV, CASH, CBAN, CC, CDE, CDNS, CF
+CFG, CION, CLFD, CMP, CNM, CNS, COLB, CORZ, CTRN, CVS
+CX, DDS, DECK, DLX, EFSC, EMN, FBK, FG, FHN, FIBK
+FICO, FITB, FLG, FNB, FORM, FRST, FSBC, FSUN, FUL, GAP
+GBCI, GIS, GL, GLUE, HFWA, HLNE, HOPE, HOS, HRL, HTO
+IDYA, IESC, IIIN, IMO, INBX, INDB, INTT, IP, IPX, KEY
+KLAC, LCUT, LKFN, LNN, LPLA, MAMA, MBIN, MEC, MKSI, MRP
+MTB, MTX, MUSA, MUFG, NBHC, NFG, NKE, NNE, NNI, NRIM
+OCUL, OCFC, ODC, OIS, OLED, OMCL, ONB, ONTO, ORIC, OZK
+PCYO, PENG, PFS, PJT, PLXS, PNC, PNFP, PRI, PRK, Q
+RAPP, RBB, RF, RGNX, RNA, ROST, RVLV, SBCF, SD, SLM
+SMBK, SON, SPFI, SSRM, SYBT, SYF, SYM, TFC, TFSL, TOWN
+TRIP, UMBF, UNF, USB, USCB, UVSP, VECO, VG, VLGEA, VLY
+WAL, WLK, XRAY, ZION, ZUMZ, ZVRA, CRVS, OLMA, RUSHA, STEP
+AAL, AGCO, ALAB, ALNY, ARCB, ARE, ASTS, AXP, AZZ, BA
+BAC, BBVA, BCS, BWA, C, CAL, CALM, CE, CG, CGNX
+CIEN, CM, DEA, ELA, EQT, ESI, FAF, FANG, FRPH, FUN
+GFS, GIL, HAL, HMY, HTLD, IPGP, KB, KNX, LE, LVS
+MDB, MFG, MGA, MLI, MRVL, MTG, MXL, NBTX, NPO, OKLO
+OTF, OXM, PDFS, PESI, RIO, SAN, SF, STLD, STNE, STRL
+STT, TBBK, TDAY, THRM, TRC, TSM, TT, TTMI, UHAL, UNM
+VEL, VNOM, WERN, WGO, WLFC, ZM, AAOI, BCAX, CNL, CTNM
+DHI, FIG, FIVE, GEF, GIII, GLSI, HGV, HLMN, HUBG, HWC
+IBP, IONS, LAZ, MPAA, PRKS, REAX, SCHL, SMG, TBN, UPWK
+VRTS, WSO, YETI, ZG, ABX, ADM, AEBI, AEM, AIT, ALB
+ALGN, AMAT, ANDE, ASIX, ASTE, ASTH, AVT, AXSM, BBT, BCH
+BFAM, BFH, BFS, BKNG, BKSY, BROS, BSAC, BVN, CCB, CEVA
+CIM, CLB, CLDX, CLH, CLMT, CLPT, CLS, CMC, COCO, COF
+COIN, CRC, CRCL, CRGY, CRUS, CTGO, CTO, CTVA, CV, DB
+DBD, DDOG, DIOD, DKS, DOCN, DTK, DY, EBF, ECVT, EIKN
+ENS, ETD, EVCM, EXE, EXPE, FBP, FC, FCX, FHB, FIS
+FRNM, GBFH, GCO, GDOT, GENB, GGG, GLPI, GLXY, GNL, GWRS
+HE, HIMS, HLIO, HLI, HP, HSBC, IE, IMKTA, ING, INVX
+JANX, JBHT, JBSS, JEF, KEP, KEX, KGC, KLIC, KOP, KRUS
+KTOS, KWY, LAD, LAND, LINE, LITE, LMAT, LOPE, LRCX, LWAY
+LYTS, MCY, MLYS, MMI, MOV, MPLT, MRTN, NGVT, NMFC, NMRK
+NN, NRDS, NREF, NVST, ODFL, OFIX, OII, OMDA, OMF, OPFI
+OSIS, OXY, PAAS, PEGA, POST, PRAA, PTCT, PUK, QUAD, QUBT
+REX, RES, ROAD, ROG, RSI, RYAM, SAH, SAIA, SATA, SCCO
+SFM, SLF, SMTC, SNA, SNDK, SNEX, SOFI, STRA, SXI, TAP
+TFIN, TRAK, TSLX, TTI, UEC, UMAC, UMC, VERA, VET, VMET
+VMI, VRT, VTS, WAFD, WFC, WMS, WSBF, XPEL, YELP, Z
+CAVA, EXP, GLIBK, SRRK, VKTX, AA, ACAD, AEIS, AESI, AIP
+ALNT, AMSF, ARLP, AURA, AVA, AXTI, BHE, BOOT, BSM, CASK
+CHSCL, CHSCM, CLSK, COO, CPS, DEC, DGII, DKNG, DOV, DVA
+DVN, EMBJ, ESE, FCFS, GOOG, GS, GSBD, HIG, HNRG, HY
+IDCC, INOD, INTC, INVA, KE, L, LEA, LEO, LIF, MCRI
+MGY, MNRO, MNTN, MRAM, MS, MTRN, MTRX, MUX, MWA, NAVI
+NMIH, NPCE, NRIX, NSSC, NVDA, NXT, PAHC, PHAT, PHI, PKE
+PL, PPL, PRDO, PSIX, PSMT, QCOM, RYN, SCSC, SHOE, SLGN
+SQM, SSYS, SYK, TG, TPL, TSSI, UCTT, UVV, VOYG, VPG
+WY
 
 
 ================================================================================

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "GNRC",
-    "fetch_date": "2026-12-17T02:04:37.107779",
+    "fetch_date": "2026-12-26T01:40:32.556740",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1114353000.0,
+      "2025-12-31 00:00:00": 1091504000.0,
+      "2026-03-31 00:00:00": 1059365000.0,
+      "2026-06-30 00:00:00": 1173510000.0,
+      "2026-09-30 00:00:00": 1294779000.0
+    },
+    "revenue_qoq_change": 10.333870184318839,
+    "revenue_yoy_change": 16.19109922977728,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.12,
+      "2025-12-31 00:00:00": -0.42,
+      "2026-03-31 00:00:00": 1.24,
+      "2026-06-30 00:00:00": 2.4,
+      "2026-09-30 00:00:00": 1.83
+    },
+    "eps_qoq_change": -23.749999999999993,
+    "eps_yoy_change": 63.39285714285713,
+    "gross_margin": 39.86,
+    "margin_change": -4.61,
+    "operating_margin": 12.4,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 1292713000.0
     },
     "inventory_qoq_change": 4.35,
+    "inventory_to_sales_ratio": 0.998,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 109.37206973824318,
     "free_cash_flow_yoy_change": 36.52134263241344,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 10.174632118685892,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:37.150319",
-  "extended_fetched_at": "2026-12-17T02:04:37.150319"
+  "fetched_at": "2026-12-26T01:40:32.601417",
+  "extended_fetched_at": "2026-12-26T01:40:32.601417"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "PCYO",
-    "fetch_date": "2026-12-17T02:12:24.016214",
+    "fetch_date": "2026-12-26T01:48:21.096917",
+    "quarterly_revenue": {
+      "2025-08-31 00:00:00": 11200000.0,
+      "2025-11-30 00:00:00": 9135000.0,
+      "2026-02-28 00:00:00": 5169000.0,
+      "2026-05-31 00:00:00": 8222000.0,
+      "2026-08-31 00:00:00": 13169000.0
+    },
+    "revenue_qoq_change": 60.167842374118216,
+    "revenue_yoy_change": 17.580357142857142,
+    "quarterly_eps": {
+      "2025-08-31 00:00:00": 0.25,
+      "2025-11-30 00:00:00": 0.19,
+      "2026-02-28 00:00:00": 0.05,
+      "2026-05-31 00:00:00": 0.12,
+      "2026-08-31 00:00:00": 0.23
+    },
+    "eps_qoq_change": 91.66666666666669,
+    "eps_yoy_change": -7.9999999999999964,
+    "gross_margin": 66.79,
+    "margin_change": 14.68,
+    "operating_margin": 50.39,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 7388000.0,
@@ -11,6 +32,7 @@
       "2026-08-31 00:00:00": 1737000.0
     },
     "inventory_qoq_change": -57.95,
+    "inventory_to_sales_ratio": 0.132,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +64,7 @@
     },
     "free_cash_flow_qoq_change": 92.79723729649729,
     "free_cash_flow_yoy_change": -44.583096993760634,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 29.67575366390766,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 21931000.0,
@@ -83,6 +105,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:24.049711",
-  "extended_fetched_at": "2026-12-17T02:12:24.049711"
+  "fetched_at": "2026-12-26T01:48:21.131922",
+  "extended_fetched_at": "2026-12-26T01:48:21.131922"
 }

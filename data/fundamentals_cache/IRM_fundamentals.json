@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "IRM",
-    "fetch_date": "2026-12-17T02:06:51.665315",
+    "fetch_date": "2026-12-26T01:42:43.056263",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1754093000.0,
+      "2025-12-31 00:00:00": 1843167000.0,
+      "2026-03-31 00:00:00": 1936149000.0,
+      "2026-06-30 00:00:00": 2029062000.0,
+      "2026-09-30 00:00:00": 1990617000.0
+    },
+    "revenue_qoq_change": -1.8947178548511578,
+    "revenue_yoy_change": 13.4841197131509,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.28,
+      "2025-12-31 00:00:00": 0.3,
+      "2026-03-31 00:00:00": 0.48,
+      "2026-06-30 00:00:00": 0.34,
+      "2026-09-30 00:00:00": 0.41
+    },
+    "eps_qoq_change": 20.58823529411763,
+    "eps_yoy_change": 46.42857142857141,
+    "gross_margin": 53.45,
+    "margin_change": 0.69,
+    "operating_margin": 21.27,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +55,7 @@
     },
     "free_cash_flow_qoq_change": -299.52963807164787,
     "free_cash_flow_yoy_change": -13.3252112428667,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -15.23341757856986,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 195210000.0,
       "2025-12-31 00:00:00": 158535000.0,
@@ -60,6 +85,8 @@
     "shares_outstanding_latest": 297793337.0,
     "share_dilution_yoy_change": 0.7744503668788134,
     "fundamental_periods": [
+      "2025-03-31",
+      "2025-06-30",
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
@@ -67,6 +94,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:51.694063",
-  "extended_fetched_at": "2026-12-17T02:06:51.694063"
+  "fetched_at": "2026-12-26T01:42:43.086869",
+  "extended_fetched_at": "2026-12-26T01:42:43.086869"
 }

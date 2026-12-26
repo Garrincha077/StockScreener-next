@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "SBCF",
-    "fetch_date": "2026-12-17T02:14:58.432661",
+    "fetch_date": "2026-12-26T01:50:55.788719",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.42,
+      "2025-12-31 00:00:00": 0.31,
+      "2026-03-31 00:00:00": 0.29,
+      "2026-06-30 00:00:00": 0.55,
+      "2026-09-30 00:00:00": 0.55
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": 30.95238095238097,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:58.463289",
-  "extended_fetched_at": "2026-12-17T02:14:58.463289"
+  "fetched_at": "2026-12-26T01:50:55.819968",
+  "extended_fetched_at": "2026-12-26T01:50:55.819968"
 }

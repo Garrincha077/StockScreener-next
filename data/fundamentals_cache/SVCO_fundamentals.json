@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SVCO",
-    "fetch_date": "2026-12-17T02:16:31.565815",
+    "fetch_date": "2026-12-26T01:52:29.597835",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 18672000.0,
+      "2025-12-31 00:00:00": 18252000.0,
+      "2026-03-31 00:00:00": 17755000.0,
+      "2026-06-30 00:00:00": 17806000.0,
+      "2026-09-30 00:00:00": 16294000.0
+    },
+    "revenue_qoq_change": -8.491519712456476,
+    "revenue_yoy_change": -12.735646958011996,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.18,
+      "2025-12-31 00:00:00": -0.24,
+      "2026-03-31 00:00:00": -0.19,
+      "2026-06-30 00:00:00": -0.11,
+      "2026-09-30 00:00:00": -0.14
+    },
+    "eps_qoq_change": -27.27272727272728,
+    "eps_yoy_change": 22.222222222222214,
+    "gross_margin": 83.99,
+    "margin_change": -1.16,
+    "operating_margin": -26.33,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 85.84118926758521,
     "free_cash_flow_yoy_change": 90.44648318042815,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -4.793175401988462,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:31.605708",
-  "extended_fetched_at": "2026-12-17T02:16:31.605708"
+  "fetched_at": "2026-12-26T01:52:29.639604",
+  "extended_fetched_at": "2026-12-26T01:52:29.639604"
 }

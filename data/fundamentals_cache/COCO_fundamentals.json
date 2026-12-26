@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "COCO",
-    "fetch_date": "2026-12-17T01:59:54.709590",
+    "fetch_date": "2026-12-26T01:35:58.510845",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 182313000.0,
+      "2025-12-31 00:00:00": 127787000.0,
+      "2026-03-31 00:00:00": 179765000.0,
+      "2026-06-30 00:00:00": 216153000.0,
+      "2026-09-30 00:00:00": 243825000.0
+    },
+    "revenue_qoq_change": 12.802042997321342,
+    "revenue_yoy_change": 33.7397771963601,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.4,
+      "2025-12-31 00:00:00": 0.09,
+      "2026-03-31 00:00:00": 0.5,
+      "2026-06-30 00:00:00": 0.82,
+      "2026-09-30 00:00:00": 0.58
+    },
+    "eps_qoq_change": -29.268292682926827,
+    "eps_yoy_change": 44.999999999999986,
+    "gross_margin": 38.01,
+    "margin_change": -10.71,
+    "operating_margin": 18.64,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 111296000.0
     },
     "inventory_qoq_change": 34.24,
+    "inventory_to_sales_ratio": 0.456,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -31.63732699497388,
     "free_cash_flow_yoy_change": 54.91780283902822,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 22.648210806931203,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:54.746834",
-  "extended_fetched_at": "2026-12-17T01:59:54.746834"
+  "fetched_at": "2026-12-26T01:35:58.550186",
+  "extended_fetched_at": "2026-12-26T01:35:58.550186"
 }

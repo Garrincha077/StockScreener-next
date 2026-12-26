@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "MRCY",
-    "fetch_date": "2026-12-17T02:09:52.389974",
+    "fetch_date": "2026-12-26T01:45:46.810857",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 225209000.0,
+      "2025-12-31 00:00:00": 232872000.0,
+      "2026-03-31 00:00:00": 235759000.0,
+      "2026-06-30 00:00:00": 289782000.0,
+      "2026-09-30 00:00:00": 253153000.0
+    },
+    "revenue_qoq_change": -12.640191592300418,
+    "revenue_yoy_change": 12.408029874472156,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.21,
+      "2025-12-31 00:00:00": -0.26,
+      "2026-03-31 00:00:00": -0.04,
+      "2026-06-30 00:00:00": 0.01,
+      "2026-09-30 00:00:00": 0.21
+    },
+    "eps_qoq_change": 1999.9999999999995,
+    "eps_yoy_change": 200.0,
+    "gross_margin": 35.23,
+    "margin_change": 4.66,
+    "operating_margin": 8.22,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 398570000.0
     },
     "inventory_qoq_change": 8.61,
+    "inventory_to_sales_ratio": 1.574,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -185.3457027831262,
     "free_cash_flow_yoy_change": -458.3829592304169,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -9.630144616101726,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:52.426564",
-  "extended_fetched_at": "2026-12-17T02:09:52.426564"
+  "fetched_at": "2026-12-26T01:45:46.849051",
+  "extended_fetched_at": "2026-12-26T01:45:46.849051"
 }

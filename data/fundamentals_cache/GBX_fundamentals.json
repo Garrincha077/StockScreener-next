@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "GBX",
-    "fetch_date": "2026-12-17T02:04:06.571834",
+    "fetch_date": "2026-12-26T01:40:02.887067",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 759500000.0,
+      "2025-11-30 00:00:00": 706100000.0,
+      "2026-02-28 00:00:00": 587500000.0,
+      "2026-05-31 00:00:00": 576500000.0,
+      "2026-08-31 00:00:00": 591000000.0
+    },
+    "revenue_qoq_change": 2.515177797051171,
+    "revenue_yoy_change": -22.18564845292956,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 1.17,
+      "2025-11-30 00:00:00": 1.14,
+      "2026-02-28 00:00:00": 0.47,
+      "2026-05-31 00:00:00": 0.6,
+      "2026-08-31 00:00:00": 0.28
+    },
+    "eps_qoq_change": -53.333333333333336,
+    "eps_yoy_change": -76.06837606837607,
+    "gross_margin": 13.5,
+    "margin_change": -0.57,
+    "operating_margin": 4.03,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 688300000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 742100000.0
     },
     "inventory_qoq_change": 19.83,
+    "inventory_to_sales_ratio": 1.256,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 64.87430167597765,
     "free_cash_flow_yoy_change": -476.7790262172285,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -17.02199661590525,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 306100000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:06.610560",
-  "extended_fetched_at": "2026-12-17T02:04:06.610560"
+  "fetched_at": "2026-12-26T01:40:02.927694",
+  "extended_fetched_at": "2026-12-26T01:40:02.927694"
 }

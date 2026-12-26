@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "TSLX",
-    "fetch_date": "2026-12-17T02:17:48.354547",
+    "fetch_date": "2026-12-26T01:53:43.341546",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 109444000.0,
+      "2025-12-31 00:00:00": 108247000.0,
+      "2026-03-31 00:00:00": 93397000.0,
+      "2026-06-30 00:00:00": 97844000.0,
+      "2026-09-30 00:00:00": 98956000.0
+    },
+    "revenue_qoq_change": 1.1365030047831242,
+    "revenue_yoy_change": -9.58298307810387,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.47,
+      "2025-12-31 00:00:00": 0.31,
+      "2026-03-31 00:00:00": -0.27,
+      "2026-06-30 00:00:00": 0.43,
+      "2026-09-30 00:00:00": 0.36
+    },
+    "eps_qoq_change": -16.27906976744186,
+    "eps_yoy_change": -23.404255319148934,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +45,7 @@
     },
     "free_cash_flow_qoq_change": -242.5141552912259,
     "free_cash_flow_yoy_change": -523.1655044462926,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -98.43465782772142,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 63022000.0,
@@ -69,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:48.376898",
-  "extended_fetched_at": "2026-12-17T02:17:48.376898"
+  "fetched_at": "2026-12-26T01:53:43.365323",
+  "extended_fetched_at": "2026-12-26T01:53:43.365323"
 }

@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "CLBK",
-    "fetch_date": "2026-12-17T01:59:26.850118",
+    "fetch_date": "2026-12-26T01:35:30.082541",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.07,
+      "2025-12-31 00:00:00": 0.15,
+      "2026-03-31 00:00:00": 0.13,
+      "2026-06-30 00:00:00": 0.14,
+      "2026-09-30 00:00:00": 0.02
+    },
+    "eps_qoq_change": -85.71428571428571,
+    "eps_yoy_change": -71.42857142857143,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:26.882047",
-  "extended_fetched_at": "2026-12-17T01:59:26.882047"
+  "fetched_at": "2026-12-26T01:35:30.116627",
+  "extended_fetched_at": "2026-12-26T01:35:30.116627"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SYNA",
-    "fetch_date": "2026-12-17T02:16:41.906527",
+    "fetch_date": "2026-12-26T01:52:39.720716",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 292500000.0,
+      "2025-12-31 00:00:00": 302500000.0,
+      "2026-03-31 00:00:00": 294200000.0,
+      "2026-06-30 00:00:00": 308000000.0,
+      "2026-09-30 00:00:00": 294000000.0
+    },
+    "revenue_qoq_change": -4.545454545454546,
+    "revenue_yoy_change": 0.5128205128205128,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.53,
+      "2025-12-31 00:00:00": -0.38,
+      "2026-03-31 00:00:00": -0.21,
+      "2026-06-30 00:00:00": -11.53,
+      "2026-09-30 00:00:00": -0.45
+    },
+    "eps_qoq_change": 96.0971379011275,
+    "eps_yoy_change": 15.094339622641511,
+    "gross_margin": 47.76,
+    "margin_change": 0.42,
+    "operating_margin": -1.56,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 184700000.0
     },
     "inventory_qoq_change": 18.09,
+    "inventory_to_sales_ratio": 0.628,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -178.84267631103074,
     "free_cash_flow_yoy_change": -342.22222222222223,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -14.829931972789115,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:41.948214",
-  "extended_fetched_at": "2026-12-17T02:16:41.948214"
+  "fetched_at": "2026-12-26T01:52:39.764313",
+  "extended_fetched_at": "2026-12-26T01:52:39.764313"
 }

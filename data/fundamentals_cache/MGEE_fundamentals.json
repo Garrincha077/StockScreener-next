@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "MGEE",
-    "fetch_date": "2026-12-17T02:09:21.578763",
+    "fetch_date": "2026-12-26T01:45:15.604524",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 175679000.0,
+      "2025-12-31 00:00:00": 189553000.0,
+      "2026-03-31 00:00:00": 242703000.0,
+      "2026-06-30 00:00:00": 161195000.0,
+      "2026-09-30 00:00:00": 190397000.0
+    },
+    "revenue_qoq_change": 18.115946524395916,
+    "revenue_yoy_change": 8.377779928164436,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.22,
+      "2025-12-31 00:00:00": 0.64,
+      "2026-03-31 00:00:00": 1.32,
+      "2026-06-30 00:00:00": 0.89,
+      "2026-09-30 00:00:00": 1.48
+    },
+    "eps_qoq_change": 66.29213483146067,
+    "eps_yoy_change": 21.311475409836067,
+    "gross_margin": 49.29,
+    "margin_change": 7.14,
+    "operating_margin": 30.51,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 68126000.0,
       "2025-12-31 00:00:00": 64177000.0,
@@ -10,6 +33,7 @@
       "2026-09-30 00:00:00": 68770000.0
     },
     "inventory_qoq_change": 5.84,
+    "inventory_to_sales_ratio": 0.361,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 126.20643270639667,
     "free_cash_flow_yoy_change": 122.24170268286716,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 5.730132302504766,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 10141000.0,
       "2025-12-31 00:00:00": 5666000.0,
@@ -83,6 +107,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:21.610976",
-  "extended_fetched_at": "2026-12-17T02:09:21.610976"
+  "fetched_at": "2026-12-26T01:45:15.638699",
+  "extended_fetched_at": "2026-12-26T01:45:15.638699"
 }

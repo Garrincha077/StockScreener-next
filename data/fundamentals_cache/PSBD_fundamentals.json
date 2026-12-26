@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "PSBD",
-    "fetch_date": "2026-12-17T02:13:20.269306",
+    "fetch_date": "2026-12-26T01:49:16.566682",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 31685269.0,
+      "2025-12-31 00:00:00": 29818294.0,
+      "2026-03-31 00:00:00": 26216714.0,
+      "2026-06-30 00:00:00": 27296277.0,
+      "2026-09-30 00:00:00": 26568855.0
+    },
+    "revenue_qoq_change": -2.6649128743821,
+    "revenue_yoy_change": -16.147611055471867,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.1,
+      "2025-12-31 00:00:00": -0.17,
+      "2026-03-31 00:00:00": -1.19,
+      "2026-06-30 00:00:00": 0.27,
+      "2026-09-30 00:00:00": 0.46
+    },
+    "eps_qoq_change": 70.37037037037037,
+    "eps_yoy_change": 359.99999999999994,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -23,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 169.61407928274883,
     "free_cash_flow_yoy_change": 227.25493134694946,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 215.73945508754514,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 4200782.0,
       "2025-12-31 00:00:00": 3217449.0,
@@ -60,6 +78,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:20.286026",
-  "extended_fetched_at": "2026-12-17T02:13:20.286026"
+  "fetched_at": "2026-12-26T01:49:16.584487",
+  "extended_fetched_at": "2026-12-26T01:49:16.584487"
 }

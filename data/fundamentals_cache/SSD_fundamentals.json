@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SSD",
-    "fetch_date": "2026-12-17T02:16:11.027609",
+    "fetch_date": "2026-12-26T01:52:08.562461",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 623513000.0,
+      "2025-12-31 00:00:00": 539345000.0,
+      "2026-03-31 00:00:00": 587964000.0,
+      "2026-06-30 00:00:00": 671076000.0,
+      "2026-09-30 00:00:00": 638130000.0
+    },
+    "revenue_qoq_change": -4.909429036353558,
+    "revenue_yoy_change": 2.3442975527374728,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.58,
+      "2025-12-31 00:00:00": 1.35,
+      "2026-03-31 00:00:00": 2.13,
+      "2026-06-30 00:00:00": 3.09,
+      "2026-09-30 00:00:00": 2.68
+    },
+    "eps_qoq_change": -13.268608414239472,
+    "eps_yoy_change": 3.8759689922480653,
+    "gross_margin": 45.69,
+    "margin_change": -1.72,
+    "operating_margin": 22.11,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 511886000.0
     },
     "inventory_qoq_change": -0.32,
+    "inventory_to_sales_ratio": 0.802,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -18.322036558018517,
     "free_cash_flow_yoy_change": 20.48536439665472,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 25.285443404948836,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -85,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:11.063894",
-  "extended_fetched_at": "2026-12-17T02:16:11.063894"
+  "fetched_at": "2026-12-26T01:52:08.600640",
+  "extended_fetched_at": "2026-12-26T01:52:08.600640"
 }

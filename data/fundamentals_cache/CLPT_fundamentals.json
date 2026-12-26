@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "CLPT",
-    "fetch_date": "2026-12-17T01:59:32.107614",
+    "fetch_date": "2026-12-26T01:35:35.381204",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 8861000.0,
+      "2025-12-31 00:00:00": 10410000.0,
+      "2026-03-31 00:00:00": 12128000.0,
+      "2026-06-30 00:00:00": 10880000.0,
+      "2026-09-30 00:00:00": 12075000.0
+    },
+    "revenue_qoq_change": 10.98345588235294,
+    "revenue_yoy_change": 36.271301207538656,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.21,
+      "2025-12-31 00:00:00": -0.27,
+      "2026-03-31 00:00:00": -0.32,
+      "2026-06-30 00:00:00": -0.38,
+      "2026-09-30 00:00:00": -0.24
+    },
+    "eps_qoq_change": 36.8421052631579,
+    "eps_yoy_change": -14.285714285714285,
+    "gross_margin": 58.46,
+    "margin_change": -3.21,
+    "operating_margin": -52.44,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 6583000.0,
@@ -11,6 +34,7 @@
       "2026-09-30 00:00:00": 9772000.0
     },
     "inventory_qoq_change": 10.88,
+    "inventory_to_sales_ratio": 0.809,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +69,7 @@
     },
     "free_cash_flow_qoq_change": 27.389680453728037,
     "free_cash_flow_yoy_change": -58.10240963855422,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -43.46997929606625,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 38221000.0,
@@ -87,6 +111,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:32.143790",
-  "extended_fetched_at": "2026-12-17T01:59:32.143790"
+  "fetched_at": "2026-12-26T01:35:35.421150",
+  "extended_fetched_at": "2026-12-26T01:35:35.421150"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "REZI",
-    "fetch_date": "2026-12-17T02:14:05.230564",
+    "fetch_date": "2026-12-26T01:50:01.691681",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 703000000.0,
+      "2025-12-31 00:00:00": 5364000000.0,
+      "2026-03-31 00:00:00": 1912000000.0,
+      "2026-06-30 00:00:00": 1981000000.0,
+      "2026-09-30 00:00:00": 727000000.0
+    },
+    "revenue_qoq_change": -63.30136294800606,
+    "revenue_yoy_change": 3.4139402560455197,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.85,
+      "2025-12-31 00:00:00": 0.73,
+      "2026-03-31 00:00:00": 0.17,
+      "2026-06-30 00:00:00": 0.51,
+      "2026-09-30 00:00:00": 0.08
+    },
+    "eps_qoq_change": -84.31372549019608,
+    "eps_yoy_change": -90.58823529411765,
+    "gross_margin": 40.44,
+    "margin_change": 10.4,
+    "operating_margin": 12.65,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 393000000.0
     },
     "inventory_qoq_change": -71.77,
+    "inventory_to_sales_ratio": 0.541,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -96.63865546218487,
     "free_cash_flow_yoy_change": 100.25591810620602,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 0.5502063273727648,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:05.270379",
-  "extended_fetched_at": "2026-12-17T02:14:05.270379"
+  "fetched_at": "2026-12-26T01:50:01.733262",
+  "extended_fetched_at": "2026-12-26T01:50:01.733262"
 }

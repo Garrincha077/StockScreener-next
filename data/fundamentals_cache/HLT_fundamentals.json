@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HLT",
-    "fetch_date": "2026-12-17T02:05:26.826660",
+    "fetch_date": "2026-12-26T01:41:20.512717",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3120000000.0,
+      "2025-12-31 00:00:00": 3087000000.0,
+      "2026-03-31 00:00:00": 2937000000.0,
+      "2026-06-30 00:00:00": 3341000000.0,
+      "2026-09-30 00:00:00": 3325000000.0
+    },
+    "revenue_qoq_change": -0.47889853337324156,
+    "revenue_yoy_change": 6.570512820512821,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.78,
+      "2025-12-31 00:00:00": 1.27,
+      "2026-03-31 00:00:00": 1.66,
+      "2026-06-30 00:00:00": 2.1,
+      "2026-09-30 00:00:00": 2.37
+    },
+    "eps_qoq_change": 12.85714285714286,
+    "eps_yoy_change": 33.14606741573034,
+    "gross_margin": 33.17,
+    "margin_change": 1.24,
+    "operating_margin": 27.34,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 53.103448275862064,
     "free_cash_flow_yoy_change": -13.054830287206268,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 20.030075187969924,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:26.865337",
-  "extended_fetched_at": "2026-12-17T02:05:26.865337"
+  "fetched_at": "2026-12-26T01:41:20.552862",
+  "extended_fetched_at": "2026-12-26T01:41:20.552862"
 }

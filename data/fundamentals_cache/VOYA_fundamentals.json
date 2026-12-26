@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "VOYA",
-    "fetch_date": "2026-12-17T02:18:59.236711",
+    "fetch_date": "2026-12-26T01:54:54.306460",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 2128000000.0,
+      "2025-12-31 00:00:00": 2111000000.0,
+      "2026-03-31 00:00:00": 2031000000.0,
+      "2026-06-30 00:00:00": 1896000000.0,
+      "2026-09-30 00:00:00": 2025000000.0
+    },
+    "revenue_qoq_change": 6.80379746835443,
+    "revenue_yoy_change": -4.840225563909774,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.8,
+      "2025-12-31 00:00:00": 1.41,
+      "2026-03-31 00:00:00": 1.75,
+      "2026-06-30 00:00:00": 0.97,
+      "2026-09-30 00:00:00": 2.09
+    },
+    "eps_qoq_change": 115.46391752577318,
+    "eps_yoy_change": 16.1111111111111,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -23,7 +41,7 @@
     },
     "free_cash_flow_qoq_change": 28.031809145129227,
     "free_cash_flow_yoy_change": 283.33333333333337,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 31.80246913580247,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -68,6 +86,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:59.260611",
-  "extended_fetched_at": "2026-12-17T02:18:59.260611"
+  "fetched_at": "2026-12-26T01:54:54.332195",
+  "extended_fetched_at": "2026-12-26T01:54:54.332195"
 }

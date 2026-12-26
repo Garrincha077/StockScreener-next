@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "AMG",
-    "fetch_date": "2026-12-17T01:55:52.730568",
+    "fetch_date": "2026-12-26T01:31:55.316914",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 528000000.0,
+      "2025-12-31 00:00:00": 556600000.0,
+      "2026-03-31 00:00:00": 544900000.0,
+      "2026-06-30 00:00:00": 640700000.0,
+      "2026-09-30 00:00:00": 595200000.0
+    },
+    "revenue_qoq_change": -7.101607616669268,
+    "revenue_yoy_change": 12.727272727272727,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 6.87,
+      "2025-12-31 00:00:00": 11.21,
+      "2026-03-31 00:00:00": 3.84,
+      "2026-06-30 00:00:00": 6.95,
+      "2026-09-30 00:00:00": 6.64
+    },
+    "eps_qoq_change": -4.460431654676266,
+    "eps_yoy_change": -3.3478893740902538,
+    "gross_margin": 54.69,
+    "margin_change": 4.02,
+    "operating_margin": 32.9,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 50.66945606694561,
     "free_cash_flow_yoy_change": 30.518303733236678,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 60.50067204301075,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:52.768850",
-  "extended_fetched_at": "2026-12-17T01:55:52.768850"
+  "fetched_at": "2026-12-26T01:31:55.357149",
+  "extended_fetched_at": "2026-12-26T01:31:55.357149"
 }

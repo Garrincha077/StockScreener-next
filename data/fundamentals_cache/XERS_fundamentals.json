@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "XERS",
-    "fetch_date": "2026-12-17T02:20:05.625338",
+    "fetch_date": "2026-12-26T01:56:01.758445",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 74380000.0,
+      "2025-12-31 00:00:00": 85807000.0,
+      "2026-03-31 00:00:00": 83127000.0,
+      "2026-06-30 00:00:00": 92100000.0,
+      "2026-09-30 00:00:00": 107225000.0
+    },
+    "revenue_qoq_change": 16.422366992399564,
+    "revenue_yoy_change": 44.15837590750202,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.0,
+      "2025-12-31 00:00:00": 0.06,
+      "2026-03-31 00:00:00": 0.01,
+      "2026-06-30 00:00:00": -0.18,
+      "2026-09-30 00:00:00": 0.06
+    },
+    "eps_qoq_change": 133.33333333333331,
+    "eps_yoy_change": null,
+    "gross_margin": 88.41,
+    "margin_change": 1.99,
+    "operating_margin": 15.78,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 76925000.0
     },
     "inventory_qoq_change": -4.95,
+    "inventory_to_sales_ratio": 0.717,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 338.4281102557735,
     "free_cash_flow_yoy_change": 92.3152333750885,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 32.931685707624155,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:20:05.663915",
-  "extended_fetched_at": "2026-12-17T02:20:05.663915"
+  "fetched_at": "2026-12-26T01:56:01.799071",
+  "extended_fetched_at": "2026-12-26T01:56:01.799071"
 }

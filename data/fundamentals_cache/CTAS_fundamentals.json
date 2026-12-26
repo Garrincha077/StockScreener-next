@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "CTAS",
-    "fetch_date": "2026-12-17T02:00:34.666541",
+    "fetch_date": "2026-12-26T01:36:36.035983",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": 2667652000.0,
+      "2025-08-31 00:00:00": 2718122000.0,
+      "2025-11-30 00:00:00": 2799992000.0,
+      "2026-02-28 00:00:00": 2841444000.0,
+      "2026-05-31 00:00:00": 2905203000.0,
+      "2026-08-31 00:00:00": NaN
+    },
+    "revenue_qoq_change": null,
+    "revenue_yoy_change": null,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": 1.09,
+      "2025-08-31 00:00:00": 1.2,
+      "2025-11-30 00:00:00": 1.21,
+      "2026-02-28 00:00:00": 1.24,
+      "2026-05-31 00:00:00": 1.26,
+      "2026-08-31 00:00:00": NaN
+    },
+    "eps_qoq_change": null,
+    "eps_yoy_change": null,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 1622060000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 1743281000.0
     },
     "inventory_qoq_change": 1.2,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -24.189455004517978,
     "free_cash_flow_yoy_change": 48.72425797698737,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.998847584833143,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 138143000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:34.705912",
-  "extended_fetched_at": "2026-12-17T02:00:34.705912"
+  "fetched_at": "2026-12-26T01:36:36.077040",
+  "extended_fetched_at": "2026-12-26T01:36:36.077040"
 }

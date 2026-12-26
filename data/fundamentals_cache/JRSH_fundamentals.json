@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "JRSH",
-    "fetch_date": "2026-12-17T02:07:12.559040",
+    "fetch_date": "2026-12-26T01:43:04.276958",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 41968534.0,
+      "2025-12-31 00:00:00": 41769186.0,
+      "2026-03-31 00:00:00": 42896842.0,
+      "2026-06-30 00:00:00": 50229508.0,
+      "2026-09-30 00:00:00": 50286467.0
+    },
+    "revenue_qoq_change": 0.1133974873892852,
+    "revenue_yoy_change": 19.819450924828587,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.04,
+      "2025-12-31 00:00:00": 0.09,
+      "2026-03-31 00:00:00": 0.12,
+      "2026-06-30 00:00:00": 0.13,
+      "2026-09-30 00:00:00": 0.16
+    },
+    "eps_qoq_change": 23.076923076923077,
+    "eps_yoy_change": 300.0,
+    "gross_margin": 18.19,
+    "margin_change": 1.74,
+    "operating_margin": 6.1,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 23310601.0
     },
     "inventory_qoq_change": -12.35,
+    "inventory_to_sales_ratio": 0.464,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 86.37824292578341,
     "free_cash_flow_yoy_change": -31.78100946787129,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 8.705731901984683,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:12.596441",
-  "extended_fetched_at": "2026-12-17T02:07:12.596441"
+  "fetched_at": "2026-12-26T01:43:04.316496",
+  "extended_fetched_at": "2026-12-26T01:43:04.316496"
 }

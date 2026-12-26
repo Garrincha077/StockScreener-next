@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "ANIP",
-    "fetch_date": "2026-12-17T01:56:09.514269",
+    "fetch_date": "2026-12-26T01:32:11.077172",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 227813000.0,
+      "2025-12-31 00:00:00": 247060000.0,
+      "2026-03-31 00:00:00": 237462000.0,
+      "2026-06-30 00:00:00": 266044000.0,
+      "2026-09-30 00:00:00": 290777000.0
+    },
+    "revenue_qoq_change": 9.29658252018463,
+    "revenue_yoy_change": 27.638457857980008,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.13,
+      "2025-12-31 00:00:00": 1.18,
+      "2026-03-31 00:00:00": 1.28,
+      "2026-06-30 00:00:00": 1.05,
+      "2026-09-30 00:00:00": 1.51
+    },
+    "eps_qoq_change": 43.8095238095238,
+    "eps_yoy_change": 33.62831858407081,
+    "gross_margin": 61.64,
+    "margin_change": -0.71,
+    "operating_margin": 17.83,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 136411000.0
     },
     "inventory_qoq_change": -4.71,
+    "inventory_to_sales_ratio": 0.469,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 31.09017998694395,
     "free_cash_flow_yoy_change": 85.48506281009183,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 24.171100190180102,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:09.558625",
-  "extended_fetched_at": "2026-12-17T01:56:09.558625"
+  "fetched_at": "2026-12-26T01:32:11.122390",
+  "extended_fetched_at": "2026-12-26T01:32:11.122390"
 }

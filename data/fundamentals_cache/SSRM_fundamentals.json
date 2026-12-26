@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SSRM",
-    "fetch_date": "2026-12-17T02:16:12.660611",
+    "fetch_date": "2026-12-26T01:52:10.084139",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 385839000.0,
+      "2025-12-31 00:00:00": 521725000.0,
+      "2026-03-31 00:00:00": 581778000.0,
+      "2026-06-30 00:00:00": 443798000.0,
+      "2026-09-30 00:00:00": 447655000.0
+    },
+    "revenue_qoq_change": 0.8690890900815237,
+    "revenue_yoy_change": 16.02119018554371,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.31,
+      "2025-12-31 00:00:00": 0.85,
+      "2026-03-31 00:00:00": -0.52,
+      "2026-06-30 00:00:00": 0.47,
+      "2026-09-30 00:00:00": 0.39
+    },
+    "eps_qoq_change": -17.021276595744673,
+    "eps_yoy_change": 25.80645161290323,
+    "gross_margin": 50.65,
+    "margin_change": -3.22,
+    "operating_margin": 27.57,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 574522000.0
     },
     "inventory_qoq_change": 12.54,
+    "inventory_to_sales_ratio": 1.283,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -111.97762955967418,
     "free_cash_flow_yoy_change": -152.3171124718015,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -1.8132267035998704,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:12.705329",
-  "extended_fetched_at": "2026-12-17T02:16:12.705329"
+  "fetched_at": "2026-12-26T01:52:10.130839",
+  "extended_fetched_at": "2026-12-26T01:52:10.130839"
 }

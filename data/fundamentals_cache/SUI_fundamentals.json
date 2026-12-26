@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SUI",
-    "fetch_date": "2026-12-17T02:16:27.629332",
+    "fetch_date": "2026-12-26T01:52:25.732582",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 555900000.0,
+      "2025-12-31 00:00:00": 860100000.0,
+      "2026-03-31 00:00:00": 507900000.0,
+      "2026-06-30 00:00:00": 484600000.0,
+      "2026-09-30 00:00:00": 558200000.0
+    },
+    "revenue_qoq_change": 15.187783739166322,
+    "revenue_yoy_change": 0.4137434790429933,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.07,
+      "2025-12-31 00:00:00": 0.99,
+      "2026-03-31 00:00:00": -0.07,
+      "2026-06-30 00:00:00": -8.08,
+      "2026-09-30 00:00:00": 1.0
+    },
+    "eps_qoq_change": 112.37623762376239,
+    "eps_yoy_change": 1328.5714285714282,
+    "gross_margin": 58.47,
+    "margin_change": 1.81,
+    "operating_margin": 27.19,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 72200000.0
     },
     "inventory_qoq_change": -4.62,
+    "inventory_to_sales_ratio": 0.129,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -41.63219255359157,
     "free_cash_flow_yoy_change": -21.53690596562184,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 27.80365460408456,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -82,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:27.665530",
-  "extended_fetched_at": "2026-12-17T02:16:27.665530"
+  "fetched_at": "2026-12-26T01:52:25.770752",
+  "extended_fetched_at": "2026-12-26T01:52:25.770752"
 }

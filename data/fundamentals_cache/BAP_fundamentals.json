@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "BAP",
-    "fetch_date": "2026-12-17T01:57:10.445010",
+    "fetch_date": "2026-12-26T01:33:11.226133",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 21.879826,
+      "2025-12-31 00:00:00": 19.900174,
+      "2026-03-31 00:00:00": 25.968882,
+      "2026-06-30 00:00:00": 24.931422,
+      "2026-09-30 00:00:00": 24.277984
+    },
+    "eps_qoq_change": -2.6209415572044037,
+    "eps_yoy_change": 10.96058990597091,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,6 +59,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:10.470938",
-  "extended_fetched_at": "2026-12-17T01:57:10.470938"
+  "fetched_at": "2026-12-26T01:33:11.253827",
+  "extended_fetched_at": "2026-12-26T01:33:11.253827"
 }

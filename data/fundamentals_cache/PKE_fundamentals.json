@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "PKE",
-    "fetch_date": "2026-12-17T02:12:48.306695",
+    "fetch_date": "2026-12-26T01:48:45.025119",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 16381000.0,
+      "2025-11-30 00:00:00": 17333000.0,
+      "2026-02-28 00:00:00": 24187000.0,
+      "2026-05-31 00:00:00": 18312000.0,
+      "2026-08-31 00:00:00": 20791000.0
+    },
+    "revenue_qoq_change": 13.537570991699432,
+    "revenue_yoy_change": 26.921433367926255,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 0.12,
+      "2025-11-30 00:00:00": 0.15,
+      "2026-02-28 00:00:00": 0.19,
+      "2026-05-31 00:00:00": 0.17,
+      "2026-08-31 00:00:00": 0.21
+    },
+    "eps_qoq_change": 23.52941176470587,
+    "eps_yoy_change": 75.0,
+    "gross_margin": 34.32,
+    "margin_change": -0.5,
+    "operating_margin": 22.76,
     "quarterly_inventory": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 8101000.0,
@@ -11,6 +34,7 @@
       "2026-08-31 00:00:00": 8963000.0
     },
     "inventory_qoq_change": 14.9,
+    "inventory_to_sales_ratio": 0.431,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": -169.27502876869966,
     "free_cash_flow_yoy_change": 21.478260869565215,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -8.68645086816411,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 61553000.0,
@@ -83,6 +107,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:48.339138",
-  "extended_fetched_at": "2026-12-17T02:12:48.339138"
+  "fetched_at": "2026-12-26T01:48:45.059406",
+  "extended_fetched_at": "2026-12-26T01:48:45.059406"
 }

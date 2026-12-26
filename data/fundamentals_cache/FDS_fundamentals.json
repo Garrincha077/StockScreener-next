@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "FDS",
-    "fetch_date": "2026-12-17T02:03:07.902859",
+    "fetch_date": "2026-12-26T01:39:05.834250",
+    "quarterly_revenue": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 596901000.0,
+      "2025-11-30 00:00:00": 607621000.0,
+      "2026-02-28 00:00:00": 611019000.0,
+      "2026-05-31 00:00:00": 622918000.0,
+      "2026-08-31 00:00:00": 634698000.0
+    },
+    "revenue_qoq_change": 1.8910996310910908,
+    "revenue_yoy_change": 6.3322058431800246,
+    "quarterly_eps": {
+      "2025-05-31 00:00:00": NaN,
+      "2025-08-31 00:00:00": 4.03,
+      "2025-11-30 00:00:00": 4.06,
+      "2026-02-28 00:00:00": 3.59,
+      "2026-05-31 00:00:00": 3.5,
+      "2026-08-31 00:00:00": 3.41
+    },
+    "eps_qoq_change": -2.571428571428567,
+    "eps_yoy_change": -15.384615384615385,
+    "gross_margin": 48.59,
+    "margin_change": -1.29,
+    "operating_margin": 24.68,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -30,7 +53,7 @@
     },
     "free_cash_flow_qoq_change": -30.206459485524217,
     "free_cash_flow_yoy_change": -0.4642572445462405,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 27.935648135018543,
     "quarterly_cash": {
       "2025-05-31 00:00:00": NaN,
       "2025-08-31 00:00:00": 355096000.0,
@@ -71,6 +94,6 @@
       "2026-08-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:07.934665",
-  "extended_fetched_at": "2026-12-17T02:03:07.934665"
+  "fetched_at": "2026-12-26T01:39:05.868166",
+  "extended_fetched_at": "2026-12-26T01:39:05.868166"
 }

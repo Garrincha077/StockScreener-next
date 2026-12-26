@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "BSY",
-    "fetch_date": "2026-12-17T01:58:15.500585",
+    "fetch_date": "2026-12-26T01:34:16.611806",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 375549000.0,
+      "2025-12-31 00:00:00": 391582000.0,
+      "2026-03-31 00:00:00": 424181000.0,
+      "2026-06-30 00:00:00": 410727000.0,
+      "2026-09-30 00:00:00": 421507000.0
+    },
+    "revenue_qoq_change": 2.6246144032410825,
+    "revenue_yoy_change": 12.237550892160543,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.18,
+      "2025-12-31 00:00:00": 0.18,
+      "2026-03-31 00:00:00": 0.3,
+      "2026-06-30 00:00:00": 0.25,
+      "2026-09-30 00:00:00": 0.29
+    },
+    "eps_qoq_change": 15.999999999999993,
+    "eps_yoy_change": 61.11111111111111,
+    "gross_margin": 82.93,
+    "margin_change": 0.94,
+    "operating_margin": 29.09,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": 59.00184958776137,
     "free_cash_flow_yoy_change": -8.344251185904676,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 24.066029745650724,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:15.544292",
-  "extended_fetched_at": "2026-12-17T01:58:15.544292"
+  "fetched_at": "2026-12-26T01:34:16.657067",
+  "extended_fetched_at": "2026-12-26T01:34:16.657067"
 }

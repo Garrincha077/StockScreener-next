@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "PTGX",
-    "fetch_date": "2026-12-17T02:13:27.655394",
+    "fetch_date": "2026-12-26T01:49:23.923177",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 4712000.0,
+      "2025-12-31 00:00:00": 7437000.0,
+      "2026-03-31 00:00:00": 56368000.0,
+      "2026-06-30 00:00:00": 213475000.0,
+      "2026-09-30 00:00:00": 274410000.0
+    },
+    "revenue_qoq_change": 28.544326033493384,
+    "revenue_yoy_change": 5723.641765704584,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.62,
+      "2025-12-31 00:00:00": -0.69,
+      "2026-03-31 00:00:00": 0.05,
+      "2026-06-30 00:00:00": 2.29,
+      "2026-09-30 00:00:00": 3.07
+    },
+    "eps_qoq_change": 34.06113537117903,
+    "eps_yoy_change": 595.1612903225806,
+    "gross_margin": 99.6,
+    "margin_change": NaN,
+    "operating_margin": 79.56,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": -110.71709215840353,
     "free_cash_flow_yoy_change": -1058.4197530864196,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -8.548522284173316,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +102,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:13:27.687494",
-  "extended_fetched_at": "2026-12-17T02:13:27.687494"
+  "fetched_at": "2026-12-26T01:49:23.956478",
+  "extended_fetched_at": "2026-12-26T01:49:23.956478"
 }

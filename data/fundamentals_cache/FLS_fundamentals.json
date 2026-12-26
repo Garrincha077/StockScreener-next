@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FLS",
-    "fetch_date": "2026-12-17T02:03:31.049868",
+    "fetch_date": "2026-12-26T01:39:27.516969",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1174434000.0,
+      "2025-12-31 00:00:00": 1222191000.0,
+      "2026-03-31 00:00:00": 1068269000.0,
+      "2026-06-30 00:00:00": 1169175000.0,
+      "2026-09-30 00:00:00": 1237773000.0
+    },
+    "revenue_qoq_change": 5.867214061196998,
+    "revenue_yoy_change": 5.3931510838412375,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.67,
+      "2025-12-31 00:00:00": -0.23,
+      "2026-03-31 00:00:00": 0.64,
+      "2026-06-30 00:00:00": 0.77,
+      "2026-09-30 00:00:00": 0.81
+    },
+    "eps_qoq_change": 5.194805194805199,
+    "eps_yoy_change": -51.49700598802395,
+    "gross_margin": 33.48,
+    "margin_change": 0.57,
+    "operating_margin": 10.7,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 844122000.0
     },
     "inventory_qoq_change": 1.39,
+    "inventory_to_sales_ratio": 0.682,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +69,7 @@
     },
     "free_cash_flow_qoq_change": 12.932400434403318,
     "free_cash_flow_yoy_change": -67.01797988831463,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 10.249536869846086,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +114,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:31.089231",
-  "extended_fetched_at": "2026-12-17T02:03:31.089231"
+  "fetched_at": "2026-12-26T01:39:27.558494",
+  "extended_fetched_at": "2026-12-26T01:39:27.558494"
 }

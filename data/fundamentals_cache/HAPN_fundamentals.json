@@ -1,7 +1,25 @@
 {
   "data": {
     "ticker": "HAPN",
-    "fetch_date": "2026-12-17T02:05:04.998179",
+    "fetch_date": "2026-12-26T01:40:59.949071",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 266231000.0,
+      "2025-12-31 00:00:00": 266471000.0,
+      "2026-03-31 00:00:00": 252251000.0,
+      "2026-06-30 00:00:00": 262855000.0,
+      "2026-09-30 00:00:00": 263160000.0
+    },
+    "revenue_qoq_change": 0.11603355462136919,
+    "revenue_yoy_change": -1.1535095462211387,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.37,
+      "2025-12-31 00:00:00": 0.35,
+      "2026-03-31 00:00:00": 0.44,
+      "2026-06-30 00:00:00": 0.5,
+      "2026-09-30 00:00:00": 0.5
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": 35.13513513513514,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +54,7 @@
     },
     "free_cash_flow_qoq_change": -18.1174555676309,
     "free_cash_flow_yoy_change": 10.369576144253914,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -269.6903024775802,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-09-30 00:00:00": 827387000.0,
@@ -78,6 +96,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:05.027924",
-  "extended_fetched_at": "2026-12-17T02:05:05.027924"
+  "fetched_at": "2026-12-26T01:40:59.979924",
+  "extended_fetched_at": "2026-12-26T01:40:59.979924"
 }

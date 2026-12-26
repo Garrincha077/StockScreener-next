@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SCCO",
-    "fetch_date": "2026-12-17T02:15:02.710831",
+    "fetch_date": "2026-12-26T01:50:59.461226",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 3377300000.0,
+      "2025-12-31 00:00:00": 3869800000.0,
+      "2026-03-31 00:00:00": 4251400000.0,
+      "2026-06-30 00:00:00": 4289000000.0,
+      "2026-09-30 00:00:00": 4696600000.0
+    },
+    "revenue_qoq_change": 9.503380741431569,
+    "revenue_yoy_change": 39.06374914872827,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.306155,
+      "2025-12-31 00:00:00": 1.497502,
+      "2026-03-31 00:00:00": 1.858746,
+      "2026-06-30 00:00:00": 1.965333,
+      "2026-09-30 00:00:00": 2.127449
+    },
+    "eps_qoq_change": 8.248780232154038,
+    "eps_yoy_change": 62.87875481853226,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1005200000.0,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": NaN
     },
     "inventory_qoq_change": null,
+    "inventory_to_sales_ratio": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -40,7 +64,7 @@
     },
     "free_cash_flow_qoq_change": 24.99600830273032,
     "free_cash_flow_yoy_change": 111.26703548778842,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 33.33688199974449,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 4010300000.0,
@@ -85,6 +109,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:02.743845",
-  "extended_fetched_at": "2026-12-17T02:15:02.743845"
+  "fetched_at": "2026-12-26T01:50:59.496199",
+  "extended_fetched_at": "2026-12-26T01:50:59.496199"
 }

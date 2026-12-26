@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "FNV",
-    "fetch_date": "2026-12-17T02:03:36.671977",
+    "fetch_date": "2026-12-26T01:39:32.946541",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 487700000.0,
+      "2025-12-31 00:00:00": 597300000.0,
+      "2026-03-31 00:00:00": 650700000.0,
+      "2026-06-30 00:00:00": 580900000.0,
+      "2026-09-30 00:00:00": 549300000.0
+    },
+    "revenue_qoq_change": -5.439834739197797,
+    "revenue_yoy_change": 12.630715603854828,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.49004,
+      "2025-12-31 00:00:00": 1.90008,
+      "2026-03-31 00:00:00": 2.43,
+      "2026-06-30 00:00:00": 1.83006,
+      "2026-09-30 00:00:00": 2.05002
+    },
+    "eps_qoq_change": 12.01927805645716,
+    "eps_yoy_change": 37.58154143512925,
+    "gross_margin": 77.84,
+    "margin_change": 0.21,
+    "operating_margin": 75.61,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 112700000.0
     },
     "inventory_qoq_change": 0.09,
+    "inventory_to_sales_ratio": 0.205,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -23.28125,
     "free_cash_flow_yoy_change": 429.8561151079137,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 53.63189513926816,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -79,6 +105,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:36.709712",
-  "extended_fetched_at": "2026-12-17T02:03:36.709712"
+  "fetched_at": "2026-12-26T01:39:32.986603",
+  "extended_fetched_at": "2026-12-26T01:39:32.986603"
 }

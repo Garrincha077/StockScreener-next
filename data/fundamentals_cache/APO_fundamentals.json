@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "APO",
-    "fetch_date": "2026-12-17T01:56:19.771285",
+    "fetch_date": "2026-12-26T01:32:21.330026",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 9823000000.0,
+      "2025-12-31 00:00:00": 9864000000.0,
+      "2026-03-31 00:00:00": 5059000000.0,
+      "2026-06-30 00:00:00": 11153000000.0,
+      "2026-09-30 00:00:00": 4739000000.0
+    },
+    "revenue_qoq_change": -57.50919035237156,
+    "revenue_yoy_change": -51.75608266313753,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.78,
+      "2025-12-31 00:00:00": 1.07,
+      "2026-03-31 00:00:00": -3.27,
+      "2026-06-30 00:00:00": 2.15,
+      "2026-09-30 00:00:00": -1.78
+    },
+    "eps_qoq_change": -182.7906976744186,
+    "eps_yoy_change": -164.02877697841726,
+    "gross_margin": 90.19,
+    "margin_change": -5.91,
+    "operating_margin": -19.2,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -27,7 +52,7 @@
     },
     "free_cash_flow_qoq_change": -95.27941686914266,
     "free_cash_flow_yoy_change": -55.115511551155116,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 2.869803756066681,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -72,6 +97,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:19.807704",
-  "extended_fetched_at": "2026-12-17T01:56:19.807704"
+  "fetched_at": "2026-12-26T01:32:21.369548",
+  "extended_fetched_at": "2026-12-26T01:32:21.369548"
 }

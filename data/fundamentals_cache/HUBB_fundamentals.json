@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "HUBB",
-    "fetch_date": "2026-12-17T02:05:54.234844",
+    "fetch_date": "2026-12-26T01:41:47.547050",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1502400000.0,
+      "2025-12-31 00:00:00": 1492700000.0,
+      "2026-03-31 00:00:00": 1516700000.0,
+      "2026-06-30 00:00:00": 1711800000.0,
+      "2026-09-30 00:00:00": 1872500000.0
+    },
+    "revenue_qoq_change": 9.387778946138567,
+    "revenue_yoy_change": 24.633919062832803,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 4.77,
+      "2025-12-31 00:00:00": 4.19,
+      "2026-03-31 00:00:00": 3.41,
+      "2026-06-30 00:00:00": 4.52,
+      "2026-09-30 00:00:00": 4.94
+    },
+    "eps_qoq_change": 9.292035398230107,
+    "eps_yoy_change": 3.563941299790374,
+    "gross_margin": 36.75,
+    "margin_change": 0.94,
+    "operating_margin": 21.83,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 1327200000.0
     },
     "inventory_qoq_change": 4.71,
+    "inventory_to_sales_ratio": 0.709,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": 31.76691729323308,
     "free_cash_flow_yoy_change": 10.480693459416864,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 14.97463284379172,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:54.275975",
-  "extended_fetched_at": "2026-12-17T02:05:54.275975"
+  "fetched_at": "2026-12-26T01:41:47.589743",
+  "extended_fetched_at": "2026-12-26T01:41:47.589743"
 }

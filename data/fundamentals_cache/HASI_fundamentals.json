@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HASI",
-    "fetch_date": "2026-12-17T02:05:06.555155",
+    "fetch_date": "2026-12-26T01:41:01.385337",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 103064000.0,
+      "2025-12-31 00:00:00": 114812000.0,
+      "2026-03-31 00:00:00": 124226000.0,
+      "2026-06-30 00:00:00": 120790000.0,
+      "2026-09-30 00:00:00": 114462000.0
+    },
+    "revenue_qoq_change": -5.2388442751883435,
+    "revenue_yoy_change": 11.05914771404176,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.61,
+      "2025-12-31 00:00:00": -0.43,
+      "2026-03-31 00:00:00": -0.57,
+      "2026-06-30 00:00:00": 0.92,
+      "2026-09-30 00:00:00": 1.04
+    },
+    "eps_qoq_change": 13.043478260869565,
+    "eps_yoy_change": 70.49180327868854,
+    "gross_margin": 15.79,
+    "margin_change": -11.79,
+    "operating_margin": -20.36,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 69820000.0
     },
     "inventory_qoq_change": -6.77,
+    "inventory_to_sales_ratio": 0.61,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -37,7 +63,7 @@
     },
     "free_cash_flow_qoq_change": -17.42420902584902,
     "free_cash_flow_yoy_change": 146.132374431473,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 49.092275165557126,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -82,6 +108,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:06.591439",
-  "extended_fetched_at": "2026-12-17T02:05:06.591439"
+  "fetched_at": "2026-12-26T01:41:01.423356",
+  "extended_fetched_at": "2026-12-26T01:41:01.423356"
 }

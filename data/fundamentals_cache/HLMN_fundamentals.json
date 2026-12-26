@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HLMN",
-    "fetch_date": "2026-12-17T02:05:25.126012",
+    "fetch_date": "2026-12-26T01:41:19.095657",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 424939000.0,
+      "2025-12-31 00:00:00": 365139000.0,
+      "2026-03-31 00:00:00": 370073000.0,
+      "2026-06-30 00:00:00": 442251000.0,
+      "2026-09-30 00:00:00": 457488000.0
+    },
+    "revenue_qoq_change": 3.445328557764708,
+    "revenue_yoy_change": 7.659687625753343,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.12,
+      "2025-12-31 00:00:00": 0.01,
+      "2026-03-31 00:00:00": -0.02,
+      "2026-06-30 00:00:00": 0.11,
+      "2026-09-30 00:00:00": 0.03
+    },
+    "eps_qoq_change": -72.72727272727273,
+    "eps_yoy_change": -75.0,
+    "gross_margin": 50.77,
+    "margin_change": 3.72,
+    "operating_margin": 8.28,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 460089000.0,
       "2025-12-31 00:00:00": 485938000.0,
@@ -10,6 +35,7 @@
       "2026-09-30 00:00:00": 479310000.0
     },
     "inventory_qoq_change": 5.32,
+    "inventory_to_sales_ratio": 1.048,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -27.240230146975048,
     "free_cash_flow_yoy_change": 463.5852178709322,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 11.167287447976777,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 37731000.0,
       "2025-12-31 00:00:00": 27276000.0,
@@ -83,6 +109,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:25.160816",
-  "extended_fetched_at": "2026-12-17T02:05:25.160816"
+  "fetched_at": "2026-12-26T01:41:19.132421",
+  "extended_fetched_at": "2026-12-26T01:41:19.132421"
 }

@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "FIBK",
-    "fetch_date": "2026-12-17T02:03:19.376613",
+    "fetch_date": "2026-12-26T01:39:16.205385",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.69,
+      "2025-12-31 00:00:00": 1.08,
+      "2026-03-31 00:00:00": 0.61,
+      "2026-06-30 00:00:00": 0.87,
+      "2026-09-30 00:00:00": 0.65
+    },
+    "eps_qoq_change": -25.287356321839077,
+    "eps_yoy_change": -5.797101449275352,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:19.409866",
-  "extended_fetched_at": "2026-12-17T02:03:19.409866"
+  "fetched_at": "2026-12-26T01:39:16.240479",
+  "extended_fetched_at": "2026-12-26T01:39:16.240479"
 }

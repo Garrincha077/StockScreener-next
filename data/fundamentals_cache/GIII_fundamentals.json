@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "GIII",
-    "fetch_date": "2026-12-17T02:04:23.817801",
+    "fetch_date": "2026-12-26T01:40:19.956023",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 988649000.0,
+      "2026-01-31 00:00:00": 771488000.0,
+      "2026-04-30 00:00:00": 535962000.0,
+      "2026-07-31 00:00:00": 554093000.0,
+      "2026-10-31 00:00:00": 932585000.0
+    },
+    "revenue_qoq_change": 68.30838866399684,
+    "revenue_yoy_change": -5.670768897758456,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 1.84,
+      "2026-01-31 00:00:00": -0.76,
+      "2026-04-30 00:00:00": 1.5,
+      "2026-07-31 00:00:00": 0.46,
+      "2026-10-31 00:00:00": 0.92
+    },
+    "eps_qoq_change": 100.0,
+    "eps_yoy_change": -50.0,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 639756000.0,
@@ -11,6 +36,7 @@
       "2026-07-31 00:00:00": 555024000.0
     },
     "inventory_qoq_change": 32.83,
+    "inventory_to_sales_ratio": 0.595,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 1745.7030500671397,
     "free_cash_flow_yoy_change": 165.05545771928197,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 18.398430169904085,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 301778000.0,
@@ -80,9 +106,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:23.857576",
-  "extended_fetched_at": "2026-12-17T02:04:23.857576"
+  "fetched_at": "2026-12-26T01:40:19.998415",
+  "extended_fetched_at": "2026-12-26T01:40:19.998415"
 }

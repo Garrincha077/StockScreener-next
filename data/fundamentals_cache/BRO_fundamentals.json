@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "BRO",
-    "fetch_date": "2026-12-17T01:58:10.059626",
+    "fetch_date": "2026-12-26T01:34:10.997060",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1606000000.0,
+      "2025-12-31 00:00:00": 1607000000.0,
+      "2026-03-31 00:00:00": 1901000000.0,
+      "2026-06-30 00:00:00": 1676000000.0,
+      "2026-09-30 00:00:00": 1725000000.0
+    },
+    "revenue_qoq_change": 2.9236276849642007,
+    "revenue_yoy_change": 7.409713574097136,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.68,
+      "2025-12-31 00:00:00": 0.59,
+      "2026-03-31 00:00:00": 1.06,
+      "2026-06-30 00:00:00": 0.84,
+      "2026-09-30 00:00:00": 0.67
+    },
+    "eps_qoq_change": -20.23809523809523,
+    "eps_yoy_change": -1.4705882352941189,
+    "gross_margin": 48.87,
+    "margin_change": 0.18,
+    "operating_margin": 23.65,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 49.848024316109424,
     "free_cash_flow_yoy_change": 9.070796460176991,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 28.579710144927535,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:58:10.100977",
-  "extended_fetched_at": "2026-12-17T01:58:10.100977"
+  "fetched_at": "2026-12-26T01:34:11.040887",
+  "extended_fetched_at": "2026-12-26T01:34:11.040887"
 }

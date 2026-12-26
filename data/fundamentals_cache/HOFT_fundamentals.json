@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HOFT",
-    "fetch_date": "2026-12-17T01:54:27.549288",
+    "fetch_date": "2026-12-26T01:41:25.890759",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 70730000.0,
+      "2026-01-31 00:00:00": 66982000.0,
+      "2026-04-30 00:00:00": 69452000.0,
+      "2026-07-31 00:00:00": 63250000.0,
+      "2026-10-31 00:00:00": 65239000.0
+    },
+    "revenue_qoq_change": 3.144664031620553,
+    "revenue_yoy_change": -7.763325321645695,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": -1.99,
+      "2026-01-31 00:00:00": 0.05,
+      "2026-04-30 00:00:00": 0.1,
+      "2026-07-31 00:00:00": 0.15,
+      "2026-10-31 00:00:00": 0.1
+    },
+    "eps_qoq_change": -33.33333333333333,
+    "eps_yoy_change": 105.0251256281407,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": 64316000.0,
       "2025-07-31 00:00:00": NaN,
@@ -11,6 +36,7 @@
       "2026-07-31 00:00:00": 43414000.0
     },
     "inventory_qoq_change": -3.59,
+    "inventory_to_sales_ratio": 0.665,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -36.19163215764672,
     "free_cash_flow_yoy_change": 933.179190751445,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.698861110685327,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 821000.0,
@@ -80,9 +106,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T01:54:27.549757",
-  "extended_fetched_at": "2026-12-17T02:05:32.121740"
+  "fetched_at": "2026-12-26T01:41:25.932155",
+  "extended_fetched_at": "2026-12-26T01:41:25.932155"
 }

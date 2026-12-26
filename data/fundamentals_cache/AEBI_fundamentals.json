@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "AEBI",
-    "fetch_date": "2026-12-17T01:55:11.812146",
+    "fetch_date": "2026-12-26T01:31:14.229731",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 471325000.0,
+      "2025-12-31 00:00:00": 528371000.0,
+      "2026-03-31 00:00:00": 455545000.0,
+      "2026-06-30 00:00:00": 496408000.0,
+      "2026-09-30 00:00:00": 493107000.0
+    },
+    "revenue_qoq_change": -0.664977196177338,
+    "revenue_yoy_change": 4.621439558690924,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.02,
+      "2025-12-31 00:00:00": 0.15,
+      "2026-03-31 00:00:00": 0.01,
+      "2026-06-30 00:00:00": 0.14,
+      "2026-09-30 00:00:00": 0.14
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": 600.0,
+    "gross_margin": 19.18,
+    "margin_change": -0.42,
+    "operating_margin": 4.83,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 394258000.0
     },
     "inventory_qoq_change": 3.71,
+    "inventory_to_sales_ratio": 0.8,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 21.398066981344122,
     "free_cash_flow_yoy_change": 163.00011664528168,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 1.0952998030853345,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:11.849975",
-  "extended_fetched_at": "2026-12-17T01:55:11.849975"
+  "fetched_at": "2026-12-26T01:31:14.269186",
+  "extended_fetched_at": "2026-12-26T01:31:14.269186"
 }

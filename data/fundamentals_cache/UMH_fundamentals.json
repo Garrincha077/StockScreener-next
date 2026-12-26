@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "UMH",
-    "fetch_date": "2026-12-17T02:18:17.628262",
+    "fetch_date": "2026-12-26T01:54:13.875139",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 66918000.0,
+      "2025-12-31 00:00:00": 66968000.0,
+      "2026-03-31 00:00:00": 65838000.0,
+      "2026-06-30 00:00:00": 71640000.0,
+      "2026-09-30 00:00:00": 74135000.0
+    },
+    "revenue_qoq_change": 3.482691233947515,
+    "revenue_yoy_change": 10.784841148868765,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.05,
+      "2025-12-31 00:00:00": -0.01,
+      "2026-03-31 00:00:00": 0.03,
+      "2026-06-30 00:00:00": 0.05,
+      "2026-09-30 00:00:00": -0.02
+    },
+    "eps_qoq_change": -140.0,
+    "eps_yoy_change": -140.0,
+    "gross_margin": 53.76,
+    "margin_change": -1.49,
+    "operating_margin": 18.37,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 47050000.0
     },
     "inventory_qoq_change": 12.9,
+    "inventory_to_sales_ratio": 0.635,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -35,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": -33.64531224786187,
     "free_cash_flow_yoy_change": -29.853292391675197,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 22.1865515613408,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -80,6 +102,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:17.662414",
-  "extended_fetched_at": "2026-12-17T02:18:17.662414"
+  "fetched_at": "2026-12-26T01:54:13.910853",
+  "extended_fetched_at": "2026-12-26T01:54:13.910853"
 }

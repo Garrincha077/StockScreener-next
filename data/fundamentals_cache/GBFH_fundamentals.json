@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "GBFH",
-    "fetch_date": "2026-12-17T02:04:05.870300",
+    "fetch_date": "2026-12-26T01:40:02.161603",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.3,
+      "2025-12-31 00:00:00": 0.51,
+      "2026-03-31 00:00:00": 0.09,
+      "2026-06-30 00:00:00": 0.38,
+      "2026-09-30 00:00:00": 0.27
+    },
+    "eps_qoq_change": -28.947368421052627,
+    "eps_yoy_change": -9.999999999999991,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:04:05.898711",
-  "extended_fetched_at": "2026-12-17T02:04:05.898711"
+  "fetched_at": "2026-12-26T01:40:02.191159",
+  "extended_fetched_at": "2026-12-26T01:40:02.191159"
 }

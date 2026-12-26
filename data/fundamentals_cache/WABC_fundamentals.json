@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "WABC",
-    "fetch_date": "2026-12-17T02:19:21.104185",
+    "fetch_date": "2026-12-26T01:55:16.637143",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.12,
+      "2025-12-31 00:00:00": 1.12,
+      "2026-03-31 00:00:00": 1.13,
+      "2026-06-30 00:00:00": 1.17,
+      "2026-09-30 00:00:00": 1.22
+    },
+    "eps_qoq_change": 4.273504273504278,
+    "eps_yoy_change": 8.928571428571416,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:21.132902",
-  "extended_fetched_at": "2026-12-17T02:19:21.132902"
+  "fetched_at": "2026-12-26T01:55:16.666658",
+  "extended_fetched_at": "2026-12-26T01:55:16.666658"
 }

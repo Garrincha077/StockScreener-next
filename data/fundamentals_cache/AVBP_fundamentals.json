@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "AVBP",
-    "fetch_date": "2026-12-17T01:56:47.875070",
+    "fetch_date": "2026-12-26T01:32:49.782998",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.83,
+      "2025-12-31 00:00:00": -0.78,
+      "2026-03-31 00:00:00": -0.96,
+      "2026-06-30 00:00:00": -1.05,
+      "2026-09-30 00:00:00": -0.81
+    },
+    "eps_qoq_change": 22.857142857142858,
+    "eps_yoy_change": 2.4096385542168566,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -72,6 +81,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:56:47.902026",
-  "extended_fetched_at": "2026-12-17T01:56:47.902026"
+  "fetched_at": "2026-12-26T01:32:49.811077",
+  "extended_fetched_at": "2026-12-26T01:32:49.811077"
 }

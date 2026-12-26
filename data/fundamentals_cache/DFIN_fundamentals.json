@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "DFIN",
-    "fetch_date": "2026-12-17T02:01:16.174704",
+    "fetch_date": "2026-12-26T01:37:16.025429",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 175300000.0,
+      "2025-12-31 00:00:00": 172500000.0,
+      "2026-03-31 00:00:00": 205500000.0,
+      "2026-06-30 00:00:00": 224200000.0,
+      "2026-09-30 00:00:00": 185000000.0
+    },
+    "revenue_qoq_change": -17.484388938447815,
+    "revenue_yoy_change": 5.533371363377068,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.49,
+      "2025-12-31 00:00:00": 0.23,
+      "2026-03-31 00:00:00": 1.27,
+      "2026-06-30 00:00:00": 1.44,
+      "2026-09-30 00:00:00": 0.85
+    },
+    "eps_qoq_change": -40.97222222222222,
+    "eps_yoy_change": 157.04697986577182,
+    "gross_margin": 64.76,
+    "margin_change": -1.26,
+    "operating_margin": 17.73,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": 40.19607843137255,
     "free_cash_flow_yoy_change": 44.932432432432435,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 46.37837837837838,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:01:16.214969",
-  "extended_fetched_at": "2026-12-17T02:01:16.214969"
+  "fetched_at": "2026-12-26T01:37:16.068751",
+  "extended_fetched_at": "2026-12-26T01:37:16.068751"
 }

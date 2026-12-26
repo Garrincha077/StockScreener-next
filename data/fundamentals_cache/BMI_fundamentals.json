@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "BMI",
-    "fetch_date": "2026-12-17T01:57:56.902797",
+    "fetch_date": "2026-12-26T01:33:56.732164",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 235651000.0,
+      "2025-12-31 00:00:00": 220706000.0,
+      "2026-03-31 00:00:00": 202277000.0,
+      "2026-06-30 00:00:00": 222321000.0,
+      "2026-09-30 00:00:00": 235938000.0
+    },
+    "revenue_qoq_change": 6.124927469739701,
+    "revenue_yoy_change": 0.12179027460099894,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.19,
+      "2025-12-31 00:00:00": 1.14,
+      "2026-03-31 00:00:00": 0.93,
+      "2026-06-30 00:00:00": 1.02,
+      "2026-09-30 00:00:00": 1.24
+    },
+    "eps_qoq_change": 21.56862745098039,
+    "eps_yoy_change": 4.201680672268911,
+    "gross_margin": 41.9,
+    "margin_change": 1.07,
+    "operating_margin": 20.23,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 166427000.0
     },
     "inventory_qoq_change": -6.55,
+    "inventory_to_sales_ratio": 0.705,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 84.17154352596927,
     "free_cash_flow_yoy_change": -16.41871563440191,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 17.073129381447668,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -79,6 +101,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:56.933399",
-  "extended_fetched_at": "2026-12-17T01:57:56.933399"
+  "fetched_at": "2026-12-26T01:33:56.764892",
+  "extended_fetched_at": "2026-12-26T01:33:56.764892"
 }

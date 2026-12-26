@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "FBP",
-    "fetch_date": "2026-12-17T02:03:03.210563",
+    "fetch_date": "2026-12-26T01:39:00.264257",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.63,
+      "2025-12-31 00:00:00": 0.56,
+      "2026-03-31 00:00:00": 0.57,
+      "2026-06-30 00:00:00": 0.62,
+      "2026-09-30 00:00:00": 0.63
+    },
+    "eps_qoq_change": 1.6129032258064528,
+    "eps_yoy_change": 0.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:03:03.241242",
-  "extended_fetched_at": "2026-12-17T02:03:03.241242"
+  "fetched_at": "2026-12-26T01:39:00.296321",
+  "extended_fetched_at": "2026-12-26T01:39:00.296321"
 }

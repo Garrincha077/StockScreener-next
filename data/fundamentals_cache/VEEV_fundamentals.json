@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "VEEV",
-    "fetch_date": "2026-12-17T02:18:40.575600",
+    "fetch_date": "2026-12-26T01:54:36.263676",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 811236000.0,
+      "2026-01-31 00:00:00": 835951000.0,
+      "2026-04-30 00:00:00": 882948000.0,
+      "2026-07-31 00:00:00": 927963000.0,
+      "2026-10-31 00:00:00": 953436000.0
+    },
+    "revenue_qoq_change": 2.745044791656564,
+    "revenue_yoy_change": 17.528807893140836,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 1.4,
+      "2026-01-31 00:00:00": 1.45,
+      "2026-04-30 00:00:00": 1.57,
+      "2026-07-31 00:00:00": 1.66,
+      "2026-10-31 00:00:00": 1.82
+    },
+    "eps_qoq_change": 9.63855421686748,
+    "eps_yoy_change": 30.00000000000001,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -25,7 +48,7 @@
     },
     "free_cash_flow_qoq_change": -78.82125708445271,
     "free_cash_flow_yoy_change": 0.11575578883795448,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 25.03670933340046,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 6403713000.0,
@@ -63,9 +86,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:40.608958",
-  "extended_fetched_at": "2026-12-17T02:18:40.608958"
+  "fetched_at": "2026-12-26T01:54:36.298864",
+  "extended_fetched_at": "2026-12-26T01:54:36.298864"
 }

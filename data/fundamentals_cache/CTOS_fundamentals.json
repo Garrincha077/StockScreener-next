@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "CTOS",
-    "fetch_date": "2026-12-17T02:00:38.675351",
+    "fetch_date": "2026-12-26T01:36:39.802037",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 482058000.0,
+      "2025-12-31 00:00:00": 528184000.0,
+      "2026-03-31 00:00:00": 461622000.0,
+      "2026-06-30 00:00:00": 563446000.0,
+      "2026-09-30 00:00:00": 495224000.0
+    },
+    "revenue_qoq_change": -12.1079926026629,
+    "revenue_yoy_change": 2.731206618290745,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.03,
+      "2025-12-31 00:00:00": 0.09,
+      "2026-03-31 00:00:00": -0.02,
+      "2026-06-30 00:00:00": 0.05,
+      "2026-09-30 00:00:00": 0.01
+    },
+    "eps_qoq_change": -80.0,
+    "eps_yoy_change": 133.33333333333334,
+    "gross_margin": 22.87,
+    "margin_change": 0.87,
+    "operating_margin": 9.4,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1015714000.0
     },
     "inventory_qoq_change": -2.54,
+    "inventory_to_sales_ratio": 2.051,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 104.92973144890374,
     "free_cash_flow_yoy_change": 105.88053968178693,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 0.5007834838376168,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:38.716282",
-  "extended_fetched_at": "2026-12-17T02:00:38.716282"
+  "fetched_at": "2026-12-26T01:36:39.845038",
+  "extended_fetched_at": "2026-12-26T01:36:39.845038"
 }

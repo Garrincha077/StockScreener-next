@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "BBNX",
-    "fetch_date": "2026-12-17T01:57:15.308803",
+    "fetch_date": "2026-12-26T01:33:16.456988",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 27253000.0,
+      "2025-12-31 00:00:00": 32121000.0,
+      "2026-03-31 00:00:00": 27626000.0,
+      "2026-06-30 00:00:00": 32013000.0,
+      "2026-09-30 00:00:00": 35505000.0
+    },
+    "revenue_qoq_change": 10.908068597132415,
+    "revenue_yoy_change": 30.279235313543463,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.33,
+      "2025-12-31 00:00:00": -0.3,
+      "2026-03-31 00:00:00": -0.49,
+      "2026-06-30 00:00:00": -0.53,
+      "2026-09-30 00:00:00": -0.52
+    },
+    "eps_qoq_change": 1.8867924528301903,
+    "eps_yoy_change": -57.57575757575757,
+    "gross_margin": 57.26,
+    "margin_change": -1.78,
+    "operating_margin": -74.94,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 22971000.0
     },
     "inventory_qoq_change": -3.96,
+    "inventory_to_sales_ratio": 0.647,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": 7.017431837047443,
     "free_cash_flow_yoy_change": -45.459994006592744,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -41.01394169835235,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:15.347664",
-  "extended_fetched_at": "2026-12-17T01:57:15.347664"
+  "fetched_at": "2026-12-26T01:33:16.498009",
+  "extended_fetched_at": "2026-12-26T01:33:16.498009"
 }

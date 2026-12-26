@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "ITRI",
-    "fetch_date": "2026-12-17T02:06:55.645412",
+    "fetch_date": "2026-12-26T01:42:46.955004",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 581625000.0,
+      "2025-12-31 00:00:00": 571657000.0,
+      "2026-03-31 00:00:00": 586982000.0,
+      "2026-06-30 00:00:00": 562902000.0,
+      "2026-09-30 00:00:00": 599333000.0
+    },
+    "revenue_qoq_change": 6.4719969017697565,
+    "revenue_yoy_change": 3.044573393509564,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.41,
+      "2025-12-31 00:00:00": 2.21,
+      "2026-03-31 00:00:00": 1.18,
+      "2026-06-30 00:00:00": 1.19,
+      "2026-09-30 00:00:00": 1.61
+    },
+    "eps_qoq_change": 35.29411764705884,
+    "eps_yoy_change": 14.184397163120579,
+    "gross_margin": 40.86,
+    "margin_change": NaN,
+    "operating_margin": 15.92,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 283297000.0,
@@ -11,6 +34,7 @@
       "2026-09-30 00:00:00": 280972000.0
     },
     "inventory_qoq_change": 17.12,
+    "inventory_to_sales_ratio": 0.469,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 20.982855116873907,
     "free_cash_flow_yoy_change": 5.3789650152203645,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.941888732974824,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1224257000.0,
@@ -80,9 +104,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
+      "2026-06-30",
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:55.684017",
-  "extended_fetched_at": "2026-12-17T02:06:55.684017"
+  "fetched_at": "2026-12-26T01:42:46.995390",
+  "extended_fetched_at": "2026-12-26T01:42:46.995390"
 }

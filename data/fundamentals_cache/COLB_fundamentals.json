@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "COLB",
-    "fetch_date": "2026-12-17T01:59:58.675200",
+    "fetch_date": "2026-12-26T01:36:02.401869",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.4,
+      "2025-12-31 00:00:00": 0.72,
+      "2026-03-31 00:00:00": 0.66,
+      "2026-06-30 00:00:00": 0.73,
+      "2026-09-30 00:00:00": 0.78
+    },
+    "eps_qoq_change": 6.849315068493158,
+    "eps_yoy_change": 95.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -78,6 +89,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:58.707959",
-  "extended_fetched_at": "2026-12-17T01:59:58.707959"
+  "fetched_at": "2026-12-26T01:36:02.436286",
+  "extended_fetched_at": "2026-12-26T01:36:02.436286"
 }

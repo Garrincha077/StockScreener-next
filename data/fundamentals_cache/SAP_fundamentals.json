@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "SAP",
-    "fetch_date": "2026-12-17T02:14:54.041659",
+    "fetch_date": "2026-12-26T01:50:51.226586",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 9076000000.0,
+      "2025-12-31 00:00:00": 9684000000.0,
+      "2026-03-31 00:00:00": 9555000000.0,
+      "2026-06-30 00:00:00": 9878000000.0,
+      "2026-09-30 00:00:00": 10270000000.0
+    },
+    "revenue_qoq_change": 3.9684146588378217,
+    "revenue_yoy_change": 13.155575143234904,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.71,
+      "2025-12-31 00:00:00": 1.57,
+      "2026-03-31 00:00:00": 1.65,
+      "2026-06-30 00:00:00": 1.88,
+      "2026-09-30 00:00:00": 1.94
+    },
+    "eps_qoq_change": 3.1914893617021307,
+    "eps_yoy_change": 13.450292397660817,
+    "gross_margin": 73.13,
+    "margin_change": -0.05,
+    "operating_margin": 28.5,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": -42.29756418696511,
     "free_cash_flow_yoy_change": 34.74250576479631,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 17.06913339824732,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 9934000000.0,
@@ -78,6 +99,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:54.080842",
-  "extended_fetched_at": "2026-12-17T02:14:54.080842"
+  "fetched_at": "2026-12-26T01:50:51.267187",
+  "extended_fetched_at": "2026-12-26T01:50:51.267187"
 }

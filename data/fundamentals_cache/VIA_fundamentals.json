@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "VIA",
-    "fetch_date": "2026-12-17T02:18:46.437059",
+    "fetch_date": "2026-12-26T01:54:41.325414",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 109653000.0,
+      "2025-12-31 00:00:00": 118909000.0,
+      "2026-03-31 00:00:00": 127434000.0,
+      "2026-06-30 00:00:00": 135707000.0,
+      "2026-09-30 00:00:00": 143528000.0
+    },
+    "revenue_qoq_change": 5.763151495501337,
+    "revenue_yoy_change": 30.892907626786315,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -1.49,
+      "2025-12-31 00:00:00": 1.51,
+      "2026-03-31 00:00:00": -0.25,
+      "2026-06-30 00:00:00": -0.24,
+      "2026-09-30 00:00:00": -0.23
+    },
+    "eps_qoq_change": 4.166666666666659,
+    "eps_yoy_change": 84.56375838926175,
+    "gross_margin": 40.0,
+    "margin_change": -0.98,
+    "operating_margin": -14.79,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -32.49291133420186,
     "free_cash_flow_yoy_change": -73.09771726071286,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -12.045733236720361,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 378158000.0,
@@ -78,6 +103,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:46.476458",
-  "extended_fetched_at": "2026-12-17T02:18:46.476458"
+  "fetched_at": "2026-12-26T01:54:41.366571",
+  "extended_fetched_at": "2026-12-26T01:54:41.366571"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "MDLZ",
-    "fetch_date": "2026-12-17T02:09:12.295803",
+    "fetch_date": "2026-12-26T01:45:06.278490",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 9744000000.0,
+      "2025-12-31 00:00:00": 10496000000.0,
+      "2026-03-31 00:00:00": 10080000000.0,
+      "2026-06-30 00:00:00": 9355000000.0,
+      "2026-09-30 00:00:00": 9967000000.0
+    },
+    "revenue_qoq_change": 6.541956173169428,
+    "revenue_yoy_change": 2.2885878489326763,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.569999,
+      "2025-12-31 00:00:00": 0.51002,
+      "2026-03-31 00:00:00": 0.440016,
+      "2026-06-30 00:00:00": 1.200048,
+      "2026-09-30 00:00:00": 1.019999
+    },
+    "eps_qoq_change": -15.003483194005565,
+    "eps_yoy_change": 78.94750692545075,
+    "gross_margin": 39.37,
+    "margin_change": NaN,
+    "operating_margin": 18.92,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 4951000000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 4441000000.0
     },
     "inventory_qoq_change": 8.87,
+    "inventory_to_sales_ratio": 0.446,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 539.3548387096774,
     "free_cash_flow_yoy_change": 32933.33333333333,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.94281127721481,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1504000000.0,
@@ -84,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:09:12.338985",
-  "extended_fetched_at": "2026-12-17T02:09:12.338985"
+  "fetched_at": "2026-12-26T01:45:06.324209",
+  "extended_fetched_at": "2026-12-26T01:45:06.324209"
 }

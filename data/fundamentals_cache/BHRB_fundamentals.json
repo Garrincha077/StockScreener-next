@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "BHRB",
-    "fetch_date": "2026-12-17T01:57:42.404751",
+    "fetch_date": "2026-12-26T01:33:42.106493",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 1.97,
+      "2025-12-31 00:00:00": 1.98,
+      "2026-03-31 00:00:00": 1.79,
+      "2026-06-30 00:00:00": 0.5,
+      "2026-09-30 00:00:00": 1.78
+    },
+    "eps_qoq_change": 256.0,
+    "eps_yoy_change": -9.644670050761418,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +90,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:42.435970",
-  "extended_fetched_at": "2026-12-17T01:57:42.435970"
+  "fetched_at": "2026-12-26T01:33:42.138637",
+  "extended_fetched_at": "2026-12-26T01:33:42.138637"
 }

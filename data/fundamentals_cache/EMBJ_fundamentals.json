@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "EMBJ",
-    "fetch_date": "2026-12-17T02:02:18.054641",
+    "fetch_date": "2026-12-26T01:38:16.155969",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2003500000.0,
+      "2025-12-31 00:00:00": 2651800000.0,
+      "2026-03-31 00:00:00": 1446700000.0,
+      "2026-06-30 00:00:00": 2235300000.0,
+      "2026-09-30 00:00:00": 2347200000.0
+    },
+    "revenue_qoq_change": 5.006039457790901,
+    "revenue_yoy_change": 17.154978787122534,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.1589,
+      "2025-12-31 00:00:00": 0.1137,
+      "2026-03-31 00:00:00": 0.0464,
+      "2026-06-30 00:00:00": 0.297,
+      "2026-09-30 00:00:00": 0.0995
+    },
+    "eps_qoq_change": -66.49831649831648,
+    "eps_yoy_change": -37.38200125865324,
+    "gross_margin": 19.15,
+    "margin_change": -0.74,
+    "operating_margin": 10.5,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 3552000000.0,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 3790800000.0
     },
     "inventory_qoq_change": 2.39,
+    "inventory_to_sales_ratio": 1.615,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -32.92500746937556,
     "free_cash_flow_yoy_change": 218.59482303222399,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 9.564587593728698,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 1257600000.0,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:02:18.098376",
-  "extended_fetched_at": "2026-12-17T02:02:18.098376"
+  "fetched_at": "2026-12-26T01:38:16.200918",
+  "extended_fetched_at": "2026-12-26T01:38:16.200918"
 }

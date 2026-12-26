@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "BCS",
-    "fetch_date": "2026-12-17T01:57:28.527374",
+    "fetch_date": "2026-12-26T01:33:29.847830",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.394452,
+      "2025-12-31 00:00:00": 0.343776,
+      "2026-03-31 00:00:00": 0.56298,
+      "2026-06-30 00:00:00": 0.626064,
+      "2026-09-30 00:00:00": 0.467612
+    },
+    "eps_qoq_change": -25.309233560786108,
+    "eps_yoy_change": 18.547250362528267,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,6 +57,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:28.548000",
-  "extended_fetched_at": "2026-12-17T01:57:28.548000"
+  "fetched_at": "2026-12-26T01:33:29.869729",
+  "extended_fetched_at": "2026-12-26T01:33:29.869729"
 }

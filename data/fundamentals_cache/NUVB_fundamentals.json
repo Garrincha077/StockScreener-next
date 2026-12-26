@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "NUVB",
-    "fetch_date": "2026-12-17T01:54:31.294373",
+    "fetch_date": "2026-12-26T01:47:03.895065",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 13120000.0,
+      "2025-12-31 00:00:00": 41865000.0,
+      "2026-03-31 00:00:00": 83228000.0,
+      "2026-06-30 00:00:00": 31687000.0,
+      "2026-09-30 00:00:00": 44951000.0
+    },
+    "revenue_qoq_change": 41.85943762426231,
+    "revenue_yoy_change": 242.6143292682927,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.16,
+      "2025-12-31 00:00:00": -0.11,
+      "2026-03-31 00:00:00": 0.01,
+      "2026-06-30 00:00:00": -0.18,
+      "2026-09-30 00:00:00": -0.12
+    },
+    "eps_qoq_change": 33.33333333333333,
+    "eps_yoy_change": 25.000000000000007,
+    "gross_margin": 73.46,
+    "margin_change": 3.35,
+    "operating_margin": -93.9,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 15337000.0
     },
     "inventory_qoq_change": -22.93,
+    "inventory_to_sales_ratio": 0.341,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -43,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": 7.111954283599011,
     "free_cash_flow_yoy_change": 34.07497413835569,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -89.31725656826322,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -88,6 +112,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:54:31.300547",
-  "extended_fetched_at": "2026-12-17T02:11:07.818626"
+  "fetched_at": "2026-12-26T01:47:03.935881",
+  "extended_fetched_at": "2026-12-26T01:47:03.935881"
 }

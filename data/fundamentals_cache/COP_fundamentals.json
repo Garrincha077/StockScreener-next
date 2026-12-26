@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "COP",
-    "fetch_date": "2026-12-17T02:00:03.742542",
+    "fetch_date": "2026-12-26T01:36:06.952504",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 15031000000.0,
+      "2025-12-31 00:00:00": 13392000000.0,
+      "2026-03-31 00:00:00": 15761000000.0,
+      "2026-06-30 00:00:00": 19161000000.0,
+      "2026-09-30 00:00:00": 19435000000.0
+    },
+    "revenue_qoq_change": 1.4299879964511246,
+    "revenue_yoy_change": 29.29944780786375,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 1.38,
+      "2025-12-31 00:00:00": 1.17,
+      "2026-03-31 00:00:00": 1.78,
+      "2026-06-30 00:00:00": 3.23,
+      "2026-09-30 00:00:00": 3.34
+    },
+    "eps_qoq_change": 3.405572755417953,
+    "eps_yoy_change": 142.02898550724638,
+    "gross_margin": 33.79,
+    "margin_change": -2.93,
+    "operating_margin": 29.02,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1977000000.0
     },
     "inventory_qoq_change": 5.22,
+    "inventory_to_sales_ratio": 0.102,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -7.891156462585033,
     "free_cash_flow_yoy_change": 34.8605577689243,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 20.900437355286854,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:00:03.782395",
-  "extended_fetched_at": "2026-12-17T02:00:03.782395"
+  "fetched_at": "2026-12-26T01:36:06.994997",
+  "extended_fetched_at": "2026-12-26T01:36:06.994997"
 }

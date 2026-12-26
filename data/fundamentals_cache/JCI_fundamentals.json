@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "JCI",
-    "fetch_date": "2026-12-17T02:07:05.074560",
+    "fetch_date": "2026-12-26T01:42:56.103155",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 6442000000.0,
+      "2025-12-31 00:00:00": 5797000000.0,
+      "2026-03-31 00:00:00": 6142000000.0,
+      "2026-06-30 00:00:00": 6614000000.0,
+      "2026-09-30 00:00:00": 7113000000.0
+    },
+    "revenue_qoq_change": 7.5446023586332025,
+    "revenue_yoy_change": 10.416019869605712,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2.67,
+      "2025-12-31 00:00:00": 0.85,
+      "2026-03-31 00:00:00": 1.0,
+      "2026-06-30 00:00:00": 1.23,
+      "2026-09-30 00:00:00": 1.6
+    },
+    "eps_qoq_change": 30.081300813008138,
+    "eps_yoy_change": -40.074906367041194,
+    "gross_margin": 38.03,
+    "margin_change": 0.62,
+    "operating_margin": 17.21,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 1999000000.0
     },
     "inventory_qoq_change": 2.25,
+    "inventory_to_sales_ratio": 0.281,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -9.715242881072026,
     "free_cash_flow_yoy_change": 288.46153846153845,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 15.155349360326165,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:07:05.116422",
-  "extended_fetched_at": "2026-12-17T02:07:05.116422"
+  "fetched_at": "2026-12-26T01:42:56.146801",
+  "extended_fetched_at": "2026-12-26T01:42:56.146801"
 }

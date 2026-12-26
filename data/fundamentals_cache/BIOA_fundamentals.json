@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "BIOA",
-    "fetch_date": "2026-12-17T01:57:45.522666",
+    "fetch_date": "2026-12-26T01:33:45.296426",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2054000.0,
+      "2025-12-31 00:00:00": 3078000.0,
+      "2026-03-31 00:00:00": 2772000.0,
+      "2026-06-30 00:00:00": 2451000.0,
+      "2026-09-30 00:00:00": 298000.0
+    },
+    "revenue_qoq_change": -87.84169726642187,
+    "revenue_yoy_change": -85.49172346640701,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.56,
+      "2025-12-31 00:00:00": -0.72,
+      "2026-03-31 00:00:00": -0.52,
+      "2026-06-30 00:00:00": -0.58,
+      "2026-09-30 00:00:00": -0.73
+    },
+    "eps_qoq_change": -25.86206896551725,
+    "eps_yoy_change": -30.357142857142843,
+    "operating_margin": -12554.03,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +59,7 @@
     },
     "free_cash_flow_qoq_change": -58.14274045333878,
     "free_cash_flow_yoy_change": -92.81090501680568,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -10394.96644295302,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +104,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:57:45.558798",
-  "extended_fetched_at": "2026-12-17T01:57:45.558798"
+  "fetched_at": "2026-12-26T01:33:45.334471",
+  "extended_fetched_at": "2026-12-26T01:33:45.334471"
 }

@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "PGNY",
-    "fetch_date": "2026-12-17T02:12:40.038726",
+    "fetch_date": "2026-12-26T01:48:36.998319",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 313346000.0,
+      "2025-12-31 00:00:00": 318403000.0,
+      "2026-03-31 00:00:00": 328504000.0,
+      "2026-06-30 00:00:00": 350511000.0,
+      "2026-09-30 00:00:00": 341254000.0
+    },
+    "revenue_qoq_change": -2.641001280986902,
+    "revenue_yoy_change": 8.90644846272172,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.15,
+      "2025-12-31 00:00:00": 0.14,
+      "2026-03-31 00:00:00": 0.29,
+      "2026-06-30 00:00:00": 0.34,
+      "2026-09-30 00:00:00": 0.32
+    },
+    "eps_qoq_change": -5.8823529411764754,
+    "eps_yoy_change": 113.33333333333336,
+    "gross_margin": 24.54,
+    "margin_change": -0.94,
+    "operating_margin": 10.31,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +57,7 @@
     },
     "free_cash_flow_qoq_change": 6.863321721033344,
     "free_cash_flow_yoy_change": 2.724683062604649,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.84306118023525,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +102,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:12:40.070930",
-  "extended_fetched_at": "2026-12-17T02:12:40.070930"
+  "fetched_at": "2026-12-26T01:48:37.032142",
+  "extended_fetched_at": "2026-12-26T01:48:37.032142"
 }

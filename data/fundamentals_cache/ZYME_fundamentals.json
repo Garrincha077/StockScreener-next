@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "ZYME",
-    "fetch_date": "2026-12-17T02:20:27.509998",
+    "fetch_date": "2026-12-26T01:56:24.160313",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 27614000.0,
+      "2025-12-31 00:00:00": 2515000.0,
+      "2026-03-31 00:00:00": 2408000.0,
+      "2026-06-30 00:00:00": 4590000.0,
+      "2026-09-30 00:00:00": 256460000.0
+    },
+    "revenue_qoq_change": 5487.363834422657,
+    "revenue_yoy_change": 828.7318027087709,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.26,
+      "2025-12-31 00:00:00": -0.55,
+      "2026-03-31 00:00:00": -0.59,
+      "2026-06-30 00:00:00": -0.62,
+      "2026-09-30 00:00:00": 2.28
+    },
+    "eps_qoq_change": 467.741935483871,
+    "eps_yoy_change": 976.9230769230768,
+    "operating_margin": 69.26,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -33,7 +56,7 @@
     },
     "free_cash_flow_qoq_change": 24.52735695505196,
     "free_cash_flow_yoy_change": 24.228521148890707,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -9.401856039928253,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -78,6 +101,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:20:27.549329",
-  "extended_fetched_at": "2026-12-17T02:20:27.549329"
+  "fetched_at": "2026-12-26T01:56:24.201318",
+  "extended_fetched_at": "2026-12-26T01:56:24.201318"
 }

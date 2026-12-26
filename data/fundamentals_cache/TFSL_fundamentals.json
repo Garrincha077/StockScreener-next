@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "TFSL",
-    "fetch_date": "2026-12-17T02:17:02.364155",
+    "fetch_date": "2026-12-26T01:52:58.819987",
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.09,
+      "2025-12-31 00:00:00": 0.08,
+      "2026-03-31 00:00:00": 0.08,
+      "2026-06-30 00:00:00": 0.11,
+      "2026-09-30 00:00:00": 0.09
+    },
+    "eps_qoq_change": -18.181818181818183,
+    "eps_yoy_change": 0.0,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -68,9 +78,10 @@
       "2025-09-30",
       "2025-12-31",
       "2026-03-31",
-      "2026-06-30"
+      "2026-06-30",
+      "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:17:02.389890",
-  "extended_fetched_at": "2026-12-17T02:17:02.389890"
+  "fetched_at": "2026-12-26T01:52:58.846869",
+  "extended_fetched_at": "2026-12-26T01:52:58.846869"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "URBN",
-    "fetch_date": "2026-12-17T02:18:24.565524",
+    "fetch_date": "2026-12-26T01:54:20.803707",
+    "quarterly_revenue": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 1529350000.0,
+      "2026-01-31 00:00:00": 1801770000.0,
+      "2026-04-30 00:00:00": 1481345000.0,
+      "2026-07-31 00:00:00": 1661915000.0,
+      "2026-10-31 00:00:00": 1665083000.0
+    },
+    "revenue_qoq_change": 0.1906234675058592,
+    "revenue_yoy_change": 8.875208421878575,
+    "quarterly_eps": {
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 1.28,
+      "2026-01-31 00:00:00": 1.05,
+      "2026-04-30 00:00:00": 1.3,
+      "2026-07-31 00:00:00": 2.78,
+      "2026-10-31 00:00:00": 1.54
+    },
+    "eps_qoq_change": -44.60431654676258,
+    "eps_yoy_change": 20.3125,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-07-31 00:00:00": 696199000.0,
       "2025-10-31 00:00:00": 839793000.0,
@@ -10,6 +33,7 @@
       "2026-07-31 00:00:00": 778539000.0
     },
     "inventory_qoq_change": 7.11,
+    "inventory_to_sales_ratio": 0.468,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +65,7 @@
     },
     "free_cash_flow_qoq_change": 269.5803330333033,
     "free_cash_flow_yoy_change": 92.46598520013025,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 18.103962385058285,
     "quarterly_cash": {
       "2025-07-31 00:00:00": 622835000.0,
       "2025-10-31 00:00:00": 611733000.0,
@@ -76,9 +100,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:18:24.593197",
-  "extended_fetched_at": "2026-12-17T02:18:24.593197"
+  "fetched_at": "2026-12-26T01:54:20.833814",
+  "extended_fetched_at": "2026-12-26T01:54:20.833814"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "LLY",
-    "fetch_date": "2026-12-17T02:08:21.341206",
+    "fetch_date": "2026-12-26T01:44:13.958046",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 17601000000.0,
+      "2025-12-31 00:00:00": 19292000000.0,
+      "2026-03-31 00:00:00": 19799000000.0,
+      "2026-06-30 00:00:00": 22974000000.0,
+      "2026-09-30 00:00:00": 24397000000.0
+    },
+    "revenue_qoq_change": 6.193958387742666,
+    "revenue_yoy_change": 38.61144253167434,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 6.21,
+      "2025-12-31 00:00:00": 7.39,
+      "2026-03-31 00:00:00": 8.26,
+      "2026-06-30 00:00:00": 7.94,
+      "2026-09-30 00:00:00": 7.22
+    },
+    "eps_qoq_change": -9.06801007556676,
+    "eps_yoy_change": 16.264090177133653,
+    "gross_margin": 83.88,
+    "margin_change": -1.9,
+    "operating_margin": 53.66,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +37,7 @@
       "2026-09-30 00:00:00": 18194000000.0
     },
     "inventory_qoq_change": 8.34,
+    "inventory_to_sales_ratio": 0.746,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +72,7 @@
     },
     "free_cash_flow_qoq_change": -7.106145251396648,
     "free_cash_flow_yoy_change": -31.038487060384874,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 17.038980202483913,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +117,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:08:21.382344",
-  "extended_fetched_at": "2026-12-17T02:08:21.382344"
+  "fetched_at": "2026-12-26T01:44:14.001339",
+  "extended_fetched_at": "2026-12-26T01:44:14.001339"
 }

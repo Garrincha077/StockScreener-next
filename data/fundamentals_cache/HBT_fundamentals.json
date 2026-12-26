@@ -1,7 +1,17 @@
 {
   "data": {
     "ticker": "HBT",
-    "fetch_date": "2026-12-17T02:05:07.940135",
+    "fetch_date": "2026-12-26T01:41:02.902390",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.63,
+      "2025-12-31 00:00:00": 0.6,
+      "2026-03-31 00:00:00": 0.34,
+      "2026-06-30 00:00:00": 0.76,
+      "2026-09-30 00:00:00": 0.86
+    },
+    "eps_qoq_change": 13.157894736842103,
+    "eps_yoy_change": 36.507936507936506,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -81,6 +91,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:07.970705",
-  "extended_fetched_at": "2026-12-17T02:05:07.970705"
+  "fetched_at": "2026-12-26T01:41:02.934399",
+  "extended_fetched_at": "2026-12-26T01:41:02.934399"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "OCC",
-    "fetch_date": "2026-12-17T02:11:22.306911",
+    "fetch_date": "2026-12-26T01:47:19.214859",
+    "quarterly_revenue": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 19828929.0,
+      "2026-01-31 00:00:00": 16430955.0,
+      "2026-04-30 00:00:00": 22213646.0,
+      "2026-07-31 00:00:00": 24297022.0,
+      "2026-10-31 00:00:00": 27135543.0
+    },
+    "revenue_qoq_change": 11.682588096598835,
+    "revenue_yoy_change": 36.84825337767864,
+    "quarterly_eps": {
+      "2025-04-30 00:00:00": NaN,
+      "2025-07-31 00:00:00": NaN,
+      "2025-10-31 00:00:00": 0.01,
+      "2026-01-31 00:00:00": -0.05,
+      "2026-04-30 00:00:00": 0.12,
+      "2026-07-31 00:00:00": 0.21,
+      "2026-10-31 00:00:00": 0.35
+    },
+    "eps_qoq_change": 66.66666666666666,
+    "eps_yoy_change": 3399.999999999999,
+    "gross_margin": NaN,
+    "margin_change": NaN,
+    "operating_margin": NaN,
     "quarterly_inventory": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 18697434.0,
@@ -11,6 +36,7 @@
       "2026-07-31 00:00:00": 22938467.0
     },
     "inventory_qoq_change": 7.84,
+    "inventory_to_sales_ratio": 0.845,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 149.6879967905384,
     "free_cash_flow_yoy_change": 156.41888498242088,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 4.760527548684027,
     "quarterly_cash": {
       "2025-04-30 00:00:00": NaN,
       "2025-07-31 00:00:00": 421414.0,
@@ -80,9 +106,10 @@
       "2025-10-31",
       "2026-01-31",
       "2026-04-30",
-      "2026-07-31"
+      "2026-07-31",
+      "2026-10-31"
     ]
   },
-  "fetched_at": "2026-12-17T02:11:22.343899",
-  "extended_fetched_at": "2026-12-17T02:11:22.343899"
+  "fetched_at": "2026-12-26T01:47:19.253599",
+  "extended_fetched_at": "2026-12-26T01:47:19.253599"
 }

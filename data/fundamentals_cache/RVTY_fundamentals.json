@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "RVTY",
-    "fetch_date": "2026-12-17T02:14:40.088866",
+    "fetch_date": "2026-12-26T01:50:37.337428",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 698949000.0,
+      "2025-12-31 00:00:00": 772056000.0,
+      "2026-03-31 00:00:00": 711118000.0,
+      "2026-06-30 00:00:00": 729688000.0,
+      "2026-09-30 00:00:00": 728899000.0
+    },
+    "revenue_qoq_change": -0.10812840556511825,
+    "revenue_yoy_change": 4.285005057593615,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.4,
+      "2025-12-31 00:00:00": 0.87,
+      "2026-03-31 00:00:00": 0.36,
+      "2026-06-30 00:00:00": 0.47,
+      "2026-09-30 00:00:00": 0.56
+    },
+    "eps_qoq_change": 19.148936170212785,
+    "eps_yoy_change": 40.00000000000001,
+    "gross_margin": 57.43,
+    "margin_change": 0.3,
+    "operating_margin": 13.05,
     "quarterly_inventory": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 379917000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 388850000.0
     },
     "inventory_qoq_change": 2.73,
+    "inventory_to_sales_ratio": 0.533,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -45,7 +71,7 @@
     },
     "free_cash_flow_qoq_change": -15.763808260076297,
     "free_cash_flow_yoy_change": 26.966058050483753,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 20.902484431999497,
     "quarterly_cash": {
       "2025-06-30 00:00:00": NaN,
       "2025-09-30 00:00:00": 931386000.0,
@@ -87,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:14:40.127363",
-  "extended_fetched_at": "2026-12-17T02:14:40.127363"
+  "fetched_at": "2026-12-26T01:50:37.378260",
+  "extended_fetched_at": "2026-12-26T01:50:37.378260"
 }

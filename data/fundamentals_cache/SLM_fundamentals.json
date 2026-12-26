@@ -1,7 +1,16 @@
 {
   "data": {
     "ticker": "SLM",
-    "fetch_date": "2026-12-17T02:15:39.732628",
+    "fetch_date": "2026-12-26T01:51:36.334540",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 0.63,
+      "2025-12-31 00:00:00": 1.12,
+      "2026-03-31 00:00:00": 1.54,
+      "2026-06-30 00:00:00": 0.29,
+      "2026-09-30 00:00:00": -0.19
+    },
+    "eps_qoq_change": -165.51724137931035,
+    "eps_yoy_change": -130.15873015873015,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -70,6 +79,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:39.824598",
-  "extended_fetched_at": "2026-12-17T02:15:39.824598"
+  "fetched_at": "2026-12-26T01:51:36.366311",
+  "extended_fetched_at": "2026-12-26T01:51:36.366311"
 }

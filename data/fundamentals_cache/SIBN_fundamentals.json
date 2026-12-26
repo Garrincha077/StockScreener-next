@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "SIBN",
-    "fetch_date": "2026-12-17T02:15:27.120925",
+    "fetch_date": "2026-12-26T01:51:23.007797",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 48656000.0,
+      "2025-12-31 00:00:00": 56349000.0,
+      "2026-03-31 00:00:00": 52588000.0,
+      "2026-06-30 00:00:00": 56010000.0,
+      "2026-09-30 00:00:00": 55704000.0
+    },
+    "revenue_qoq_change": -0.5463310123192286,
+    "revenue_yoy_change": 14.48536665570536,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.11,
+      "2025-12-31 00:00:00": -0.04,
+      "2026-03-31 00:00:00": -0.1,
+      "2026-06-30 00:00:00": -0.09,
+      "2026-09-30 00:00:00": -0.08
+    },
+    "eps_qoq_change": 11.111111111111107,
+    "eps_yoy_change": 27.27272727272727,
+    "gross_margin": 79.29,
+    "margin_change": -0.25,
+    "operating_margin": -7.81,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +33,7 @@
       "2026-09-30 00:00:00": 42354000.0
     },
     "inventory_qoq_change": 10.33,
+    "inventory_to_sales_ratio": 0.76,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": 44.40104166666667,
     "free_cash_flow_yoy_change": 31.129032258064516,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -0.7665517736607783,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +113,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:27.152306",
-  "extended_fetched_at": "2026-12-17T02:15:27.152306"
+  "fetched_at": "2026-12-26T01:51:23.040970",
+  "extended_fetched_at": "2026-12-26T01:51:23.040970"
 }

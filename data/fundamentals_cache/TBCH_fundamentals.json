@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "TBCH",
-    "fetch_date": "2026-12-17T02:16:48.004799",
+    "fetch_date": "2026-12-26T01:52:45.794821",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 80457000.0,
+      "2025-12-31 00:00:00": 118779000.0,
+      "2026-03-31 00:00:00": 42172000.0,
+      "2026-06-30 00:00:00": 56365000.0,
+      "2026-09-30 00:00:00": 84703000.0
+    },
+    "revenue_qoq_change": 50.27588042224785,
+    "revenue_yoy_change": 5.277353120300285,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.08,
+      "2025-12-31 00:00:00": 0.87,
+      "2026-03-31 00:00:00": -0.78,
+      "2026-06-30 00:00:00": -0.38,
+      "2026-09-30 00:00:00": 0.24
+    },
+    "eps_qoq_change": 163.1578947368421,
+    "eps_yoy_change": 199.99999999999994,
+    "gross_margin": 34.94,
+    "margin_change": -3.85,
+    "operating_margin": 5.56,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 94964000.0,
       "2025-12-31 00:00:00": 69222000.0,
@@ -10,6 +35,7 @@
       "2026-09-30 00:00:00": 79782000.0
     },
     "inventory_qoq_change": 41.1,
+    "inventory_to_sales_ratio": 0.942,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -41,7 +67,7 @@
     },
     "free_cash_flow_qoq_change": -223.80067567567568,
     "free_cash_flow_yoy_change": 53.77483443708609,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -8.652586094943508,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 12257000.0,
       "2025-12-31 00:00:00": 16963000.0,
@@ -80,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:16:48.038492",
-  "extended_fetched_at": "2026-12-17T02:16:48.038492"
+  "fetched_at": "2026-12-26T01:52:45.830456",
+  "extended_fetched_at": "2026-12-26T01:52:45.830456"
 }

@@ -1,7 +1,18 @@
 {
   "data": {
     "ticker": "IBN",
-    "fetch_date": "2026-12-17T02:06:07.938747",
+    "fetch_date": "2026-12-26T01:42:01.651910",
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 36.84,
+      "2025-12-31 00:00:00": 34.58,
+      "2026-03-31 00:00:00": 40.72,
+      "2026-06-30 00:00:00": 42.58,
+      "2026-09-30 00:00:00": 44.98
+    },
+    "eps_qoq_change": 5.63644903710662,
+    "eps_yoy_change": 22.095548317046667,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -49,6 +60,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:06:07.961784",
-  "extended_fetched_at": "2026-12-17T02:06:07.961784"
+  "fetched_at": "2026-12-26T01:42:01.675487",
+  "extended_fetched_at": "2026-12-26T01:42:01.675487"
 }

@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "SIRI",
-    "fetch_date": "2026-12-17T02:15:29.443777",
+    "fetch_date": "2026-12-26T01:51:25.164780",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 2159000000.0,
+      "2025-12-31 00:00:00": 2193000000.0,
+      "2026-03-31 00:00:00": 2091000000.0,
+      "2026-06-30 00:00:00": 2160000000.0,
+      "2026-09-30 00:00:00": 2153000000.0
+    },
+    "revenue_qoq_change": -0.32407407407407407,
+    "revenue_yoy_change": -0.2779064381658175,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.84,
+      "2025-12-31 00:00:00": 0.24,
+      "2026-03-31 00:00:00": 0.72,
+      "2026-06-30 00:00:00": 0.7,
+      "2026-09-30 00:00:00": 0.78
+    },
+    "eps_qoq_change": 11.42857142857144,
+    "eps_yoy_change": -7.142857142857137,
+    "gross_margin": 47.33,
+    "margin_change": -0.03,
+    "operating_margin": 22.71,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -36,7 +61,7 @@
     },
     "free_cash_flow_qoq_change": -50.8445945945946,
     "free_cash_flow_yoy_change": 14.117647058823529,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.516024152345565,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -81,6 +106,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:29.481812",
-  "extended_fetched_at": "2026-12-17T02:15:29.481812"
+  "fetched_at": "2026-12-26T01:51:25.204886",
+  "extended_fetched_at": "2026-12-26T01:51:25.204886"
 }

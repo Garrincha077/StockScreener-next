@@ -1,7 +1,32 @@
 {
   "data": {
     "ticker": "HL",
-    "fetch_date": "2026-12-17T02:05:21.980037",
+    "fetch_date": "2026-12-26T01:41:16.110281",
+    "quarterly_revenue": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 315998000.0,
+      "2025-12-31 00:00:00": 682695000.0,
+      "2026-03-31 00:00:00": 411433000.0,
+      "2026-06-30 00:00:00": 333851000.0,
+      "2026-09-30 00:00:00": 394820000.0
+    },
+    "revenue_qoq_change": 18.262338588172568,
+    "revenue_yoy_change": 24.943828758409865,
+    "quarterly_eps": {
+      "2025-03-31 00:00:00": NaN,
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.15,
+      "2025-12-31 00:00:00": 0.2,
+      "2026-03-31 00:00:00": -0.03,
+      "2026-06-30 00:00:00": 0.17,
+      "2026-09-30 00:00:00": 0.22
+    },
+    "eps_qoq_change": 29.411764705882344,
+    "eps_yoy_change": 46.66666666666667,
+    "gross_margin": 50.67,
+    "margin_change": NaN,
+    "operating_margin": 40.82,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 130847000.0,
@@ -11,6 +36,7 @@
       "2026-09-30 00:00:00": 85153000.0
     },
     "inventory_qoq_change": 6.0,
+    "inventory_to_sales_ratio": 0.216,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -42,7 +68,7 @@
     },
     "free_cash_flow_qoq_change": -2.415779998838567,
     "free_cash_flow_yoy_change": 26.96188717259906,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 38.30530368269084,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": 296565000.0,
@@ -84,6 +110,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:05:22.021658",
-  "extended_fetched_at": "2026-12-17T02:05:22.021658"
+  "fetched_at": "2026-12-26T01:41:16.153613",
+  "extended_fetched_at": "2026-12-26T01:41:16.153613"
 }

@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "WERN",
-    "fetch_date": "2026-12-17T02:19:33.228989",
+    "fetch_date": "2026-12-26T01:55:28.252663",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 771499000.0,
+      "2025-12-31 00:00:00": 737635000.0,
+      "2026-03-31 00:00:00": 808610000.0,
+      "2026-06-30 00:00:00": 933927000.0,
+      "2026-09-30 00:00:00": 950508000.0
+    },
+    "revenue_qoq_change": 1.7754064289821367,
+    "revenue_yoy_change": 23.20275204504478,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": -0.34,
+      "2025-12-31 00:00:00": -0.46,
+      "2026-03-31 00:00:00": -0.07,
+      "2026-06-30 00:00:00": 0.11,
+      "2026-09-30 00:00:00": 0.11
+    },
+    "eps_qoq_change": 0.0,
+    "eps_yoy_change": 132.35294117647058,
+    "gross_margin": 8.91,
+    "margin_change": -1.55,
+    "operating_margin": 1.79,
     "quarterly_inventory": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -12,6 +35,7 @@
       "2026-09-30 00:00:00": 14622000.0
     },
     "inventory_qoq_change": 3.15,
+    "inventory_to_sales_ratio": 0.015,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,7 +70,7 @@
     },
     "free_cash_flow_qoq_change": -215.32830725981634,
     "free_cash_flow_yoy_change": -638.4921098772647,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": -6.646761521207607,
     "quarterly_cash": {
       "2025-03-31 00:00:00": NaN,
       "2025-06-30 00:00:00": NaN,
@@ -91,6 +115,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:19:33.269957",
-  "extended_fetched_at": "2026-12-17T02:19:33.269957"
+  "fetched_at": "2026-12-26T01:55:28.295769",
+  "extended_fetched_at": "2026-12-26T01:55:28.295769"
 }

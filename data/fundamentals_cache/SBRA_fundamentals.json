@@ -1,7 +1,30 @@
 {
   "data": {
     "ticker": "SBRA",
-    "fetch_date": "2026-12-17T02:15:00.983221",
+    "fetch_date": "2026-12-26T01:50:57.902175",
+    "quarterly_revenue": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 190037000.0,
+      "2025-12-31 00:00:00": 211902000.0,
+      "2026-03-31 00:00:00": 221753000.0,
+      "2026-06-30 00:00:00": 235866000.0,
+      "2026-09-30 00:00:00": 249565000.0
+    },
+    "revenue_qoq_change": 5.807958756242951,
+    "revenue_yoy_change": 31.324426295931847,
+    "quarterly_eps": {
+      "2025-06-30 00:00:00": NaN,
+      "2025-09-30 00:00:00": 0.09,
+      "2025-12-31 00:00:00": 0.11,
+      "2026-03-31 00:00:00": 0.16,
+      "2026-06-30 00:00:00": -0.1,
+      "2026-09-30 00:00:00": 0.11
+    },
+    "eps_qoq_change": 210.0,
+    "eps_yoy_change": 22.222222222222225,
+    "gross_margin": 58.74,
+    "margin_change": -2.14,
+    "operating_margin": 25.59,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -25,7 +48,7 @@
     },
     "free_cash_flow_qoq_change": 50.27965509205313,
     "free_cash_flow_yoy_change": 29.016445920531392,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 51.67791958006932,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 200602000.0,
       "2025-12-31 00:00:00": 71537000.0,
@@ -64,6 +87,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T02:15:01.015427",
-  "extended_fetched_at": "2026-12-17T02:15:01.015427"
+  "fetched_at": "2026-12-26T01:50:57.935955",
+  "extended_fetched_at": "2026-12-26T01:50:57.935955"
 }

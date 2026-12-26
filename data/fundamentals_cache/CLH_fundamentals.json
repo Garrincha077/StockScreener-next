@@ -1,7 +1,28 @@
 {
   "data": {
     "ticker": "CLH",
-    "fetch_date": "2026-12-17T01:59:29.906144",
+    "fetch_date": "2026-12-26T01:35:33.035721",
+    "quarterly_revenue": {
+      "2025-09-30 00:00:00": 1549337000.0,
+      "2025-12-31 00:00:00": 1499696000.0,
+      "2026-03-31 00:00:00": 1459537000.0,
+      "2026-06-30 00:00:00": 1735005000.0,
+      "2026-09-30 00:00:00": 1869449000.0
+    },
+    "revenue_qoq_change": 7.748911386422518,
+    "revenue_yoy_change": 20.661224769046374,
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": 2.21,
+      "2025-12-31 00:00:00": 1.62,
+      "2026-03-31 00:00:00": 1.19,
+      "2026-06-30 00:00:00": 3.22,
+      "2026-09-30 00:00:00": 3.93
+    },
+    "eps_qoq_change": 22.049689440993784,
+    "eps_yoy_change": 77.82805429864254,
+    "gross_margin": 35.38,
+    "margin_change": 0.29,
+    "operating_margin": 17.02,
     "quarterly_inventory": {
       "2025-09-30 00:00:00": 377308000.0,
       "2025-12-31 00:00:00": 372088000.0,
@@ -10,6 +31,7 @@
       "2026-09-30 00:00:00": 407922000.0
     },
     "inventory_qoq_change": 6.53,
+    "inventory_to_sales_ratio": 0.218,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -44,7 +66,7 @@
     },
     "free_cash_flow_qoq_change": 118.02764155149355,
     "free_cash_flow_yoy_change": 18.244024159658785,
-    "free_cash_flow_margin": null,
+    "free_cash_flow_margin": 13.07968283702845,
     "quarterly_cash": {
       "2025-09-30 00:00:00": 850373000.0,
       "2025-12-31 00:00:00": 953678000.0,
@@ -83,6 +105,6 @@
       "2026-09-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:59:29.938381",
-  "extended_fetched_at": "2026-12-17T01:59:29.938381"
+  "fetched_at": "2026-12-26T01:35:33.069998",
+  "extended_fetched_at": "2026-12-26T01:35:33.069998"
 }
