@@ -1,7 +1,12 @@
 {
   "data": {
     "ticker": "AGMB",
-    "fetch_date": "2026-12-17T01:55:21.152795",
+    "fetch_date": "2026-12-29T03:55:30.730198",
+    "quarterly_eps": {
+      "2025-09-30 00:00:00": -0.518543,
+      "2025-12-31 00:00:00": -0.466064
+    },
+    "eps_qoq_change": 10.120472169135443,
     "inventory_breakdown_available": false,
     "extended_fundamentals_model": "upstream-yfinance-additive-v1",
     "fundamental_data_source": "yfinance",
@@ -46,6 +51,6 @@
       "2026-06-30"
     ]
   },
-  "fetched_at": "2026-12-17T01:55:21.178292",
-  "extended_fetched_at": "2026-12-17T01:55:21.178292"
+  "fetched_at": "2026-12-29T03:55:30.757863",
+  "extended_fetched_at": "2026-12-29T03:55:30.757863"
 }
