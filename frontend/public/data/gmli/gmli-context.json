@@ -14,10 +14,10 @@
       "stale": 3,
       "unknown": 0
     },
-    "generated_at": "2026-12-30T14:43:20.526Z",
+    "generated_at": "2026-12-31T14:54:48.162Z",
     "items": [
       {
-        "age_days": 30,
+        "age_days": 31,
         "available_date": "2026-11-30",
         "decision_critical": true,
         "evidence_tier": "CORE",
@@ -30,7 +30,7 @@
       },
       {
         "active": false,
-        "age_days": 305,
+        "age_days": 306,
         "available_date": "2026-02-28",
         "decision_critical": false,
         "evidence_tier": "CORE_HISTORICAL_REFERENCE",
@@ -41,7 +41,7 @@
       },
       {
         "active": false,
-        "age_days": 183,
+        "age_days": 184,
         "available_date": "2026-06-30",
         "decision_critical": false,
         "evidence_tier": "RESEARCH_HISTORICAL",
@@ -51,7 +51,7 @@
         "promotion_gate": "BLOCKED_MISSING_FROZEN_INPUT_BYTES"
       },
       {
-        "age_days": 30,
+        "age_days": 31,
         "available_date": "2026-11",
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -59,7 +59,7 @@
         "label": "Money nowcast — US"
       },
       {
-        "age_days": 30,
+        "age_days": 31,
         "available_date": "2026-11",
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -67,7 +67,7 @@
         "label": "Money nowcast — Euro area"
       },
       {
-        "age_days": 30,
+        "age_days": 31,
         "available_date": "2026-11",
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -75,7 +75,7 @@
         "label": "Money nowcast — Japan"
       },
       {
-        "age_days": 30,
+        "age_days": 31,
         "available_date": "2026-11",
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -83,9 +83,9 @@
         "label": "Money nowcast — China"
       },
       {
-        "age_days": 30,
+        "age_days": 0,
         "automation_status": "ACTIVE_GUARDED_REFRESH",
-        "available_date": "2026-11-30",
+        "available_date": "2026-12-31",
         "decision_critical": true,
         "evidence_tier": "OVERLAY",
         "freshness": "FRESH",
@@ -98,7 +98,7 @@
         "refreshable": true
       },
       {
-        "age_days": 152,
+        "age_days": 153,
         "automation_status": "BLOCKED_MISSING_FROZEN_CONSTRUCTION_PROVENANCE",
         "available_date": "2026-07-31",
         "evidence_tier": "OVERLAY",
@@ -112,9 +112,9 @@
         "refreshable": false
       },
       {
-        "age_days": 30,
+        "age_days": 0,
         "automation_status": "ACTIVE_GUARDED_REFRESH",
-        "available_date": "2026-11-30",
+        "available_date": "2026-12-31",
         "evidence_tier": "OVERLAY",
         "freshness": "FRESH",
         "key": "fiscal",
@@ -126,7 +126,7 @@
         "refreshable": true
       },
       {
-        "age_days": 30,
+        "age_days": 31,
         "assets": [
           "SPY",
           "QQQ",
@@ -141,8 +141,8 @@
         "label": "Core asset completed-month structure"
       },
       {
-        "age_days": 9,
-        "available_date": "2026-12-21",
+        "age_days": 3,
+        "available_date": "2026-12-28",
         "decision_critical": false,
         "evidence_tier": "RESEARCH",
         "freshness": "FRESH",
@@ -152,7 +152,7 @@
       }
     ],
     "oldest_decision_critical_input": {
-      "age_days": 30,
+      "age_days": 31,
       "available_date": "2026-11-30",
       "freshness": "FRESH",
       "key": "money_core",
@@ -180,7 +180,7 @@
     },
     "status": "HEALTHY"
   },
-  "generatedAt": "2026-12-30T14:43:20.526Z",
+  "generatedAt": "2026-12-31T14:54:48.162Z",
   "history": {
     "fiscal": [
       {
@@ -1033,349 +1033,349 @@
       },
       {
         "available_date": "2026-10-31",
-        "deficit_pct_gdp": 6.0277,
-        "fiscal_impulse_pp": 0.3328,
+        "deficit_pct_gdp": 6.0256,
+        "fiscal_impulse_pp": 0.3306,
         "observation_month": "2026-09",
         "regime": "NEUTRAL",
-        "score": 48.7649
+        "score": 48.756
       },
       {
         "available_date": "2026-11-30",
-        "deficit_pct_gdp": 6.3898,
-        "fiscal_impulse_pp": 0.6086,
+        "deficit_pct_gdp": 6.3876,
+        "fiscal_impulse_pp": 0.6064,
         "observation_month": "2026-10",
         "regime": "NEUTRAL",
-        "score": 50.0561
+        "score": 50.0467
+      },
+      {
+        "available_date": "2026-12-31",
+        "deficit_pct_gdp": 6.4157,
+        "fiscal_impulse_pp": 1.2551,
+        "observation_month": "2026-11",
+        "regime": "NEUTRAL",
+        "score": 51.2698
       }
     ],
     "funding": [
       {
-        "available_date": "2016-12-31",
-        "observation_month": "2016-11",
-        "observed_conditions_score": 55.6792,
-        "regime": "NEUTRAL",
-        "score": 55.6792,
-        "structural_support_score": 56.3525
-      },
-      {
         "available_date": "2017-01-31",
         "observation_month": "2016-12",
-        "observed_conditions_score": 56.5637,
+        "observed_conditions_score": 56.5886,
         "regime": "NEUTRAL",
-        "score": 53.1546,
-        "structural_support_score": 53.1546
+        "score": 53.1609,
+        "structural_support_score": 53.1609
       },
       {
         "available_date": "2017-02-28",
         "observation_month": "2017-01",
-        "observed_conditions_score": 56.589,
+        "observed_conditions_score": 56.591,
         "regime": "NEUTRAL",
-        "score": 54.2008,
-        "structural_support_score": 54.2008
+        "score": 54.2014,
+        "structural_support_score": 54.2014
       },
       {
         "available_date": "2017-03-31",
         "observation_month": "2017-02",
-        "observed_conditions_score": 56.8354,
+        "observed_conditions_score": 56.8266,
         "regime": "NEUTRAL",
-        "score": 54.4296,
-        "structural_support_score": 54.4296
+        "score": 54.4274,
+        "structural_support_score": 54.4274
       },
       {
         "available_date": "2017-04-30",
         "observation_month": "2017-03",
-        "observed_conditions_score": 57.189,
+        "observed_conditions_score": 57.1767,
         "regime": "NEUTRAL",
-        "score": 54.2206,
-        "structural_support_score": 54.2206
+        "score": 54.2175,
+        "structural_support_score": 54.2175
       },
       {
         "available_date": "2017-05-31",
         "observation_month": "2017-04",
-        "observed_conditions_score": 57.4755,
+        "observed_conditions_score": 57.4317,
         "regime": "NEUTRAL",
-        "score": 55.9934,
-        "structural_support_score": 55.9934
+        "score": 55.9825,
+        "structural_support_score": 55.9825
       },
       {
         "available_date": "2017-06-30",
         "observation_month": "2017-05",
-        "observed_conditions_score": 58.0601,
+        "observed_conditions_score": 57.9888,
         "regime": "NEUTRAL",
-        "score": 55.7984,
-        "structural_support_score": 55.7984
+        "score": 55.7806,
+        "structural_support_score": 55.7806
       },
       {
         "available_date": "2017-07-31",
         "observation_month": "2017-06",
-        "observed_conditions_score": 58.7067,
+        "observed_conditions_score": 58.6031,
         "regime": "NEUTRAL",
-        "score": 56.8047,
-        "structural_support_score": 56.8047
+        "score": 56.7788,
+        "structural_support_score": 56.7788
       },
       {
         "available_date": "2017-08-31",
         "observation_month": "2017-07",
-        "observed_conditions_score": 59.3537,
+        "observed_conditions_score": 59.2573,
         "regime": "NEUTRAL",
-        "score": 55.8287,
-        "structural_support_score": 55.8287
+        "score": 55.8046,
+        "structural_support_score": 55.8046
       },
       {
         "available_date": "2017-09-30",
         "observation_month": "2017-08",
-        "observed_conditions_score": 58.8206,
+        "observed_conditions_score": 58.704,
         "regime": "NEUTRAL",
-        "score": 56.7756,
-        "structural_support_score": 56.7756
+        "score": 56.7465,
+        "structural_support_score": 56.7465
       },
       {
         "available_date": "2017-10-31",
         "observation_month": "2017-09",
-        "observed_conditions_score": 58.1136,
+        "observed_conditions_score": 57.9895,
         "regime": "NEUTRAL",
-        "score": 56.9272,
-        "structural_support_score": 56.9272
+        "score": 56.8962,
+        "structural_support_score": 56.8962
       },
       {
         "available_date": "2017-11-30",
         "observation_month": "2017-10",
-        "observed_conditions_score": 58.7135,
+        "observed_conditions_score": 58.5772,
         "regime": "NEUTRAL",
-        "score": 55.3527,
-        "structural_support_score": 55.3527
+        "score": 55.3186,
+        "structural_support_score": 55.3186
       },
       {
         "available_date": "2017-12-31",
         "observation_month": "2017-11",
-        "observed_conditions_score": 59.2118,
+        "observed_conditions_score": 59.0348,
         "regime": "NEUTRAL",
-        "score": 55.6007,
-        "structural_support_score": 55.6007
+        "score": 55.5564,
+        "structural_support_score": 55.5564
       },
       {
         "available_date": "2018-01-31",
         "observation_month": "2017-12",
-        "observed_conditions_score": 59.0972,
+        "observed_conditions_score": 58.9087,
         "regime": "NEUTRAL",
-        "score": 55.2224,
-        "structural_support_score": 55.2224
+        "score": 55.1753,
+        "structural_support_score": 55.1753
       },
       {
         "available_date": "2018-02-28",
         "observation_month": "2018-01",
-        "observed_conditions_score": 59.248,
+        "observed_conditions_score": 59.0562,
         "regime": "NEUTRAL",
-        "score": 54.1364,
-        "structural_support_score": 54.1364
+        "score": 54.0884,
+        "structural_support_score": 54.0884
       },
       {
         "available_date": "2018-03-31",
         "observation_month": "2018-02",
-        "observed_conditions_score": 58.0257,
+        "observed_conditions_score": 57.8171,
         "regime": "NEUTRAL",
-        "score": 51.1657,
-        "structural_support_score": 51.1657
+        "score": 51.1135,
+        "structural_support_score": 51.1135
       },
       {
         "available_date": "2018-04-30",
         "observation_month": "2018-03",
-        "observed_conditions_score": 56.6053,
+        "observed_conditions_score": 56.4132,
         "regime": "NEUTRAL",
-        "score": 51.1521,
-        "structural_support_score": 51.1521
+        "score": 51.104,
+        "structural_support_score": 51.104
       },
       {
         "available_date": "2018-05-31",
         "observation_month": "2018-04",
-        "observed_conditions_score": 56.3041,
+        "observed_conditions_score": 56.0894,
         "regime": "NEUTRAL",
-        "score": 51.0378,
-        "structural_support_score": 51.0378
+        "score": 50.9841,
+        "structural_support_score": 50.9841
       },
       {
         "available_date": "2018-06-30",
         "observation_month": "2018-05",
-        "observed_conditions_score": 57.1175,
+        "observed_conditions_score": 56.9081,
         "regime": "NEUTRAL",
-        "score": 50.0729,
-        "structural_support_score": 50.0729
+        "score": 50.0205,
+        "structural_support_score": 50.0205
       },
       {
         "available_date": "2018-07-31",
         "observation_month": "2018-06",
-        "observed_conditions_score": 56.6862,
+        "observed_conditions_score": 56.4638,
         "regime": "NEUTRAL",
-        "score": 50.6061,
-        "structural_support_score": 50.6061
+        "score": 50.5505,
+        "structural_support_score": 50.5505
       },
       {
         "available_date": "2018-08-31",
         "observation_month": "2018-07",
-        "observed_conditions_score": 56.7109,
+        "observed_conditions_score": 56.5144,
         "regime": "NEUTRAL",
-        "score": 50.9375,
-        "structural_support_score": 50.9375
+        "score": 50.8884,
+        "structural_support_score": 50.8884
       },
       {
         "available_date": "2018-09-30",
         "observation_month": "2018-08",
-        "observed_conditions_score": 57.577,
+        "observed_conditions_score": 57.3411,
         "regime": "NEUTRAL",
-        "score": 51.1849,
-        "structural_support_score": 51.1849
+        "score": 51.126,
+        "structural_support_score": 51.126
       },
       {
         "available_date": "2018-10-31",
         "observation_month": "2018-09",
-        "observed_conditions_score": 57.7778,
+        "observed_conditions_score": 57.514,
         "regime": "NEUTRAL",
-        "score": 50.2039,
-        "structural_support_score": 50.2039
+        "score": 50.138,
+        "structural_support_score": 50.138
       },
       {
         "available_date": "2018-11-30",
         "observation_month": "2018-10",
-        "observed_conditions_score": 57.1361,
+        "observed_conditions_score": 56.7982,
         "regime": "NEUTRAL",
-        "score": 48.2784,
-        "structural_support_score": 48.2784
+        "score": 48.1939,
+        "structural_support_score": 48.1939
       },
       {
         "available_date": "2018-12-31",
         "observation_month": "2018-11",
-        "observed_conditions_score": 55.8744,
+        "observed_conditions_score": 55.496,
         "regime": "NEUTRAL",
-        "score": 47.0613,
-        "structural_support_score": 47.0613
+        "score": 46.9667,
+        "structural_support_score": 46.9667
       },
       {
         "available_date": "2019-01-31",
         "observation_month": "2018-12",
-        "observed_conditions_score": 53.3472,
+        "observed_conditions_score": 52.9543,
         "regime": "NEUTRAL",
-        "score": 47.3572,
-        "structural_support_score": 47.3572
+        "score": 47.259,
+        "structural_support_score": 47.259
       },
       {
         "available_date": "2019-02-28",
         "observation_month": "2019-01",
-        "observed_conditions_score": 54.4017,
+        "observed_conditions_score": 53.979,
         "regime": "NEUTRAL",
-        "score": 46.8926,
-        "structural_support_score": 46.8926
+        "score": 46.787,
+        "structural_support_score": 46.787
       },
       {
         "available_date": "2019-03-31",
         "observation_month": "2019-02",
-        "observed_conditions_score": 56.9127,
+        "observed_conditions_score": 56.4537,
         "regime": "NEUTRAL",
-        "score": 50.2357,
-        "structural_support_score": 50.2357
+        "score": 50.1209,
+        "structural_support_score": 50.1209
       },
       {
         "available_date": "2019-04-30",
         "observation_month": "2019-03",
-        "observed_conditions_score": 59.2772,
+        "observed_conditions_score": 58.7208,
         "regime": "NEUTRAL",
-        "score": 53.609,
-        "structural_support_score": 53.609
+        "score": 53.4699,
+        "structural_support_score": 53.4699
       },
       {
         "available_date": "2019-05-31",
         "observation_month": "2019-04",
-        "observed_conditions_score": 60.9407,
+        "observed_conditions_score": 60.3187,
         "regime": "NEUTRAL",
-        "score": 52.8572,
-        "structural_support_score": 52.8572
+        "score": 52.7017,
+        "structural_support_score": 52.7017
       },
       {
         "available_date": "2019-06-30",
         "observation_month": "2019-05",
-        "observed_conditions_score": 60.9415,
+        "observed_conditions_score": 60.2072,
         "regime": "NEUTRAL",
-        "score": 54.1575,
-        "structural_support_score": 54.1575
+        "score": 53.9739,
+        "structural_support_score": 53.9739
       },
       {
         "available_date": "2019-07-31",
         "observation_month": "2019-06",
-        "observed_conditions_score": 60.0173,
+        "observed_conditions_score": 59.1685,
         "regime": "NEUTRAL",
-        "score": 56.4413,
-        "structural_support_score": 56.4413
+        "score": 56.2291,
+        "structural_support_score": 56.2291
       },
       {
         "available_date": "2019-08-31",
         "observation_month": "2019-07",
-        "observed_conditions_score": 59.929,
+        "observed_conditions_score": 58.9494,
         "regime": "NEUTRAL",
-        "score": 59.929,
-        "structural_support_score": 60.1986
+        "score": 58.9494,
+        "structural_support_score": 59.9537
       },
       {
         "available_date": "2019-09-30",
         "observation_month": "2019-08",
-        "observed_conditions_score": 56.6845,
+        "observed_conditions_score": 55.5087,
         "regime": "NEUTRAL",
-        "score": 56.6845,
-        "structural_support_score": 61.7034
+        "score": 55.5087,
+        "structural_support_score": 61.4095
       },
       {
         "available_date": "2019-10-31",
         "observation_month": "2019-09",
-        "observed_conditions_score": 55.397,
+        "observed_conditions_score": 54.2659,
         "regime": "NEUTRAL",
-        "score": 55.397,
-        "structural_support_score": 58.5166
+        "score": 54.2659,
+        "structural_support_score": 58.2338
       },
       {
         "available_date": "2019-11-30",
         "observation_month": "2019-10",
-        "observed_conditions_score": 54.6631,
+        "observed_conditions_score": 53.5722,
         "regime": "NEUTRAL",
-        "score": 54.6631,
-        "structural_support_score": 58.7946
+        "score": 53.5722,
+        "structural_support_score": 58.5219
       },
       {
         "available_date": "2019-12-31",
         "observation_month": "2019-11",
-        "observed_conditions_score": 58.265,
+        "observed_conditions_score": 57.0891,
         "regime": "NEUTRAL",
-        "score": 58.265,
-        "structural_support_score": 60.556
+        "score": 57.0891,
+        "structural_support_score": 60.262
       },
       {
         "available_date": "2020-01-31",
         "observation_month": "2019-12",
-        "observed_conditions_score": 54.4515,
+        "observed_conditions_score": 53.3906,
         "regime": "NEUTRAL",
-        "score": 54.4515,
-        "structural_support_score": 66.6283
+        "score": 53.3906,
+        "structural_support_score": 66.3631
       },
       {
         "available_date": "2020-02-29",
         "observation_month": "2020-01",
-        "observed_conditions_score": 58.5034,
+        "observed_conditions_score": 57.1726,
         "regime": "NEUTRAL",
-        "score": 58.5034,
-        "structural_support_score": 65.1157
+        "score": 57.1726,
+        "structural_support_score": 64.783
       },
       {
         "available_date": "2020-03-31",
         "observation_month": "2020-02",
-        "observed_conditions_score": 57.1721,
+        "observed_conditions_score": 56.0142,
         "regime": "NEUTRAL",
-        "score": 57.1721,
-        "structural_support_score": 66.7202
+        "score": 56.0142,
+        "structural_support_score": 66.4307
       },
       {
         "available_date": "2020-04-30",
         "observation_month": "2020-03",
-        "observed_conditions_score": 3.417,
+        "observed_conditions_score": 2.248,
         "regime": "RESTRICTIVE",
-        "score": 3.417,
-        "structural_support_score": 64.3158
+        "score": 2.248,
+        "structural_support_score": 64.0235
       },
       {
         "available_date": "2020-05-31",
@@ -1388,626 +1388,634 @@
       {
         "available_date": "2020-06-30",
         "observation_month": "2020-05",
-        "observed_conditions_score": 23.1143,
+        "observed_conditions_score": 23.6285,
         "regime": "RESTRICTIVE",
-        "score": 23.1143,
-        "structural_support_score": 73.0582
+        "score": 23.6285,
+        "structural_support_score": 73.1868
       },
       {
         "available_date": "2020-07-31",
         "observation_month": "2020-06",
-        "observed_conditions_score": 46.6772,
+        "observed_conditions_score": 47.7455,
         "regime": "NEUTRAL",
-        "score": 46.6772,
-        "structural_support_score": 74.7573
+        "score": 47.7455,
+        "structural_support_score": 75.0244
       },
       {
         "available_date": "2020-08-31",
         "observation_month": "2020-07",
-        "observed_conditions_score": 49.2677,
+        "observed_conditions_score": 51.0239,
         "regime": "NEUTRAL",
-        "score": 49.2677,
-        "structural_support_score": 64.8003
+        "score": 51.0239,
+        "structural_support_score": 65.2393
       },
       {
         "available_date": "2020-09-30",
         "observation_month": "2020-08",
-        "observed_conditions_score": 53.1283,
+        "observed_conditions_score": 54.6336,
         "regime": "NEUTRAL",
-        "score": 53.1283,
-        "structural_support_score": 67.4406
+        "score": 54.6336,
+        "structural_support_score": 67.8169
       },
       {
         "available_date": "2020-10-31",
         "observation_month": "2020-09",
-        "observed_conditions_score": 59.7336,
-        "regime": "NEUTRAL",
-        "score": 59.7336,
-        "structural_support_score": 70.8938
+        "observed_conditions_score": 61.215,
+        "regime": "SUPPORTIVE",
+        "score": 61.215,
+        "structural_support_score": 71.2642
       },
       {
         "available_date": "2020-11-30",
         "observation_month": "2020-10",
-        "observed_conditions_score": 52.5567,
+        "observed_conditions_score": 53.8779,
         "regime": "NEUTRAL",
-        "score": 52.5567,
-        "structural_support_score": 70.6838
+        "score": 53.8779,
+        "structural_support_score": 71.0142
       },
       {
         "available_date": "2020-12-31",
         "observation_month": "2020-11",
-        "observed_conditions_score": 51.6505,
+        "observed_conditions_score": 52.3955,
         "regime": "NEUTRAL",
-        "score": 51.6505,
-        "structural_support_score": 68.5874
+        "score": 52.3955,
+        "structural_support_score": 68.7737
       },
       {
         "available_date": "2021-01-31",
         "observation_month": "2020-12",
-        "observed_conditions_score": 52.9761,
+        "observed_conditions_score": 53.3358,
         "regime": "NEUTRAL",
-        "score": 52.9761,
-        "structural_support_score": 69.507
+        "score": 53.3358,
+        "structural_support_score": 69.5969
       },
       {
         "available_date": "2021-02-28",
         "observation_month": "2021-01",
-        "observed_conditions_score": 54.8546,
+        "observed_conditions_score": 54.8732,
         "regime": "NEUTRAL",
-        "score": 54.8546,
-        "structural_support_score": 68.9258
+        "score": 54.8732,
+        "structural_support_score": 68.9304
       },
       {
         "available_date": "2021-03-31",
         "observation_month": "2021-02",
-        "observed_conditions_score": 58.7598,
+        "observed_conditions_score": 58.8842,
         "regime": "NEUTRAL",
-        "score": 58.7598,
-        "structural_support_score": 67.7769
+        "score": 58.8842,
+        "structural_support_score": 67.808
       },
       {
         "available_date": "2021-04-30",
         "observation_month": "2021-03",
-        "observed_conditions_score": 59.3371,
+        "observed_conditions_score": 59.3044,
         "regime": "NEUTRAL",
-        "score": 59.3371,
-        "structural_support_score": 66.9609
+        "score": 59.3044,
+        "structural_support_score": 66.9527
       },
       {
         "available_date": "2021-05-31",
         "observation_month": "2021-04",
-        "observed_conditions_score": 60.4577,
+        "observed_conditions_score": 60.3703,
         "regime": "SUPPORTIVE",
-        "score": 60.4577,
-        "structural_support_score": 66.3832
+        "score": 60.3703,
+        "structural_support_score": 66.3613
       },
       {
         "available_date": "2021-06-30",
         "observation_month": "2021-05",
-        "observed_conditions_score": 61.0239,
+        "observed_conditions_score": 60.6477,
         "regime": "SUPPORTIVE",
-        "score": 61.0239,
-        "structural_support_score": 65.3628
+        "score": 60.6477,
+        "structural_support_score": 65.2687
       },
       {
         "available_date": "2021-07-31",
         "observation_month": "2021-06",
-        "observed_conditions_score": 63.3075,
+        "observed_conditions_score": 62.8084,
         "regime": "SUPPORTIVE",
-        "score": 61.8621,
-        "structural_support_score": 61.8621
+        "score": 61.7373,
+        "structural_support_score": 61.7373
       },
       {
         "available_date": "2021-08-31",
         "observation_month": "2021-07",
-        "observed_conditions_score": 63.4944,
+        "observed_conditions_score": 62.8663,
         "regime": "SUPPORTIVE",
-        "score": 63.4944,
-        "structural_support_score": 66.175
+        "score": 62.8663,
+        "structural_support_score": 66.018
       },
       {
         "available_date": "2021-09-30",
         "observation_month": "2021-08",
-        "observed_conditions_score": 62.4758,
+        "observed_conditions_score": 61.7472,
         "regime": "SUPPORTIVE",
-        "score": 62.4758,
-        "structural_support_score": 67.7536
+        "score": 61.7472,
+        "structural_support_score": 67.5714
       },
       {
         "available_date": "2021-10-31",
         "observation_month": "2021-09",
-        "observed_conditions_score": 65.3318,
+        "observed_conditions_score": 64.6821,
         "regime": "SUPPORTIVE",
-        "score": 65.3318,
-        "structural_support_score": 66.6592
+        "score": 64.6821,
+        "structural_support_score": 66.4967
       },
       {
         "available_date": "2021-11-30",
         "observation_month": "2021-10",
-        "observed_conditions_score": 62.6418,
+        "observed_conditions_score": 61.7528,
         "regime": "SUPPORTIVE",
-        "score": 61.8808,
-        "structural_support_score": 61.8808
+        "score": 61.6585,
+        "structural_support_score": 61.6585
       },
       {
         "available_date": "2021-12-31",
         "observation_month": "2021-11",
-        "observed_conditions_score": 54.5938,
+        "observed_conditions_score": 53.3679,
         "regime": "NEUTRAL",
-        "score": 54.5938,
-        "structural_support_score": 59.4518
+        "score": 53.3679,
+        "structural_support_score": 59.1453
       },
       {
         "available_date": "2022-01-31",
         "observation_month": "2021-12",
-        "observed_conditions_score": 50.2376,
+        "observed_conditions_score": 48.823,
         "regime": "NEUTRAL",
-        "score": 50.2376,
-        "structural_support_score": 58.2175
+        "score": 48.823,
+        "structural_support_score": 57.8639
       },
       {
         "available_date": "2022-02-28",
         "observation_month": "2022-01",
-        "observed_conditions_score": 52.0696,
+        "observed_conditions_score": 50.5585,
         "regime": "NEUTRAL",
-        "score": 52.0696,
-        "structural_support_score": 52.6126
+        "score": 50.5585,
+        "structural_support_score": 52.2348
       },
       {
         "available_date": "2022-03-31",
         "observation_month": "2022-02",
-        "observed_conditions_score": 44.7119,
+        "observed_conditions_score": 42.8474,
         "regime": "NEUTRAL",
-        "score": 44.7119,
-        "structural_support_score": 48.1515
+        "score": 42.8474,
+        "structural_support_score": 47.6854
       },
       {
         "available_date": "2022-04-30",
         "observation_month": "2022-03",
-        "observed_conditions_score": 29.5914,
+        "observed_conditions_score": 27.6193,
         "regime": "RESTRICTIVE",
-        "score": 29.5914,
-        "structural_support_score": 45.14
+        "score": 27.6193,
+        "structural_support_score": 44.647
       },
       {
         "available_date": "2022-05-31",
         "observation_month": "2022-04",
-        "observed_conditions_score": 29.6107,
+        "observed_conditions_score": 27.8226,
         "regime": "RESTRICTIVE",
-        "score": 29.6107,
-        "structural_support_score": 36.0036
+        "score": 27.8226,
+        "structural_support_score": 35.5566
       },
       {
         "available_date": "2022-06-30",
         "observation_month": "2022-05",
-        "observed_conditions_score": 18.5709,
+        "observed_conditions_score": 17.4042,
         "regime": "RESTRICTIVE",
-        "score": 18.5709,
-        "structural_support_score": 30.6202
+        "score": 17.4042,
+        "structural_support_score": 30.3285
       },
       {
         "available_date": "2022-07-31",
         "observation_month": "2022-06",
-        "observed_conditions_score": 10.5348,
+        "observed_conditions_score": 9.6909,
         "regime": "RESTRICTIVE",
-        "score": 10.5348,
-        "structural_support_score": 24.805
+        "score": 9.6909,
+        "structural_support_score": 24.594
       },
       {
         "available_date": "2022-08-31",
         "observation_month": "2022-07",
-        "observed_conditions_score": 13.805,
+        "observed_conditions_score": 12.8706,
         "regime": "RESTRICTIVE",
-        "score": 13.805,
-        "structural_support_score": 34.2156
+        "score": 12.8706,
+        "structural_support_score": 33.982
       },
       {
         "available_date": "2022-09-30",
         "observation_month": "2022-08",
-        "observed_conditions_score": 23.4708,
+        "observed_conditions_score": 22.2611,
         "regime": "RESTRICTIVE",
-        "score": 23.4708,
-        "structural_support_score": 39.0395
+        "score": 22.2611,
+        "structural_support_score": 38.7371
       },
       {
         "available_date": "2022-10-31",
         "observation_month": "2022-09",
-        "observed_conditions_score": 18.2518,
+        "observed_conditions_score": 16.9942,
         "regime": "RESTRICTIVE",
-        "score": 18.2518,
-        "structural_support_score": 28.4855
+        "score": 16.9942,
+        "structural_support_score": 28.1711
       },
       {
         "available_date": "2022-11-30",
         "observation_month": "2022-10",
-        "observed_conditions_score": 12.4138,
+        "observed_conditions_score": 11.2267,
         "regime": "RESTRICTIVE",
-        "score": 12.4138,
-        "structural_support_score": 22.0887
+        "score": 11.2267,
+        "structural_support_score": 21.7919
       },
       {
         "available_date": "2022-12-31",
         "observation_month": "2022-11",
-        "observed_conditions_score": 21.4189,
+        "observed_conditions_score": 20.1528,
         "regime": "RESTRICTIVE",
-        "score": 21.4189,
-        "structural_support_score": 28.2757
+        "score": 20.1528,
+        "structural_support_score": 27.9591
       },
       {
         "available_date": "2023-01-31",
         "observation_month": "2022-12",
-        "observed_conditions_score": 24.5441,
+        "observed_conditions_score": 23.626,
         "regime": "RESTRICTIVE",
-        "score": 24.5441,
-        "structural_support_score": 34.5005
+        "score": 23.626,
+        "structural_support_score": 34.271
       },
       {
         "available_date": "2023-02-28",
         "observation_month": "2023-01",
-        "observed_conditions_score": 32.5833,
+        "observed_conditions_score": 31.4874,
         "regime": "RESTRICTIVE",
-        "score": 32.5833,
-        "structural_support_score": 37.9314
+        "score": 31.4874,
+        "structural_support_score": 37.6574
       },
       {
         "available_date": "2023-03-31",
         "observation_month": "2023-02",
-        "observed_conditions_score": 34.9543,
+        "observed_conditions_score": 33.8485,
         "regime": "RESTRICTIVE",
-        "score": 34.9543,
-        "structural_support_score": 35.4276
+        "score": 33.8485,
+        "structural_support_score": 35.1511
       },
       {
         "available_date": "2023-04-30",
         "observation_month": "2023-03",
-        "observed_conditions_score": 22.1935,
+        "observed_conditions_score": 21.3528,
         "regime": "RESTRICTIVE",
-        "score": 22.1935,
-        "structural_support_score": 38.1555
+        "score": 21.3528,
+        "structural_support_score": 37.9453
       },
       {
         "available_date": "2023-05-31",
         "observation_month": "2023-04",
-        "observed_conditions_score": 27.0809,
+        "observed_conditions_score": 26.106,
         "regime": "RESTRICTIVE",
-        "score": 27.0809,
-        "structural_support_score": 40.1068
+        "score": 26.106,
+        "structural_support_score": 39.8631
       },
       {
         "available_date": "2023-06-30",
         "observation_month": "2023-05",
-        "observed_conditions_score": 32.0579,
+        "observed_conditions_score": 30.7996,
         "regime": "RESTRICTIVE",
-        "score": 32.0579,
-        "structural_support_score": 42.1753
+        "score": 30.7996,
+        "structural_support_score": 41.8608
       },
       {
         "available_date": "2023-07-31",
         "observation_month": "2023-06",
-        "observed_conditions_score": 32.3778,
+        "observed_conditions_score": 31.1263,
         "regime": "RESTRICTIVE",
-        "score": 32.3778,
-        "structural_support_score": 35.2147
+        "score": 31.1263,
+        "structural_support_score": 34.9018
       },
       {
         "available_date": "2023-08-31",
         "observation_month": "2023-07",
-        "observed_conditions_score": 34.1536,
+        "observed_conditions_score": 33.0288,
         "regime": "RESTRICTIVE",
-        "score": 34.1536,
-        "structural_support_score": 36.9757
+        "score": 33.0288,
+        "structural_support_score": 36.6945
       },
       {
         "available_date": "2023-09-30",
         "observation_month": "2023-08",
-        "observed_conditions_score": 36.4591,
+        "observed_conditions_score": 35.2203,
         "regime": "RESTRICTIVE",
-        "score": 33.7587,
-        "structural_support_score": 33.7587
+        "score": 33.449,
+        "structural_support_score": 33.449
       },
       {
         "available_date": "2023-10-31",
         "observation_month": "2023-09",
-        "observed_conditions_score": 35.4097,
+        "observed_conditions_score": 34.2012,
         "regime": "RESTRICTIVE",
-        "score": 31.5392,
-        "structural_support_score": 31.5392
+        "score": 31.2371,
+        "structural_support_score": 31.2371
       },
       {
         "available_date": "2023-11-30",
         "observation_month": "2023-10",
-        "observed_conditions_score": 32.9845,
+        "observed_conditions_score": 31.9583,
         "regime": "RESTRICTIVE",
-        "score": 26.9404,
-        "structural_support_score": 26.9404
+        "score": 26.6838,
+        "structural_support_score": 26.6838
       },
       {
         "available_date": "2023-12-31",
         "observation_month": "2023-11",
-        "observed_conditions_score": 37.4138,
+        "observed_conditions_score": 36.3559,
         "regime": "RESTRICTIVE",
-        "score": 32.539,
-        "structural_support_score": 32.539
+        "score": 32.2745,
+        "structural_support_score": 32.2745
       },
       {
         "available_date": "2024-01-31",
         "observation_month": "2023-12",
-        "observed_conditions_score": 42.2619,
-        "regime": "NEUTRAL",
-        "score": 40.1977,
-        "structural_support_score": 40.1977
+        "observed_conditions_score": 41.0941,
+        "regime": "RESTRICTIVE",
+        "score": 39.9057,
+        "structural_support_score": 39.9057
       },
       {
         "available_date": "2024-02-29",
         "observation_month": "2024-01",
-        "observed_conditions_score": 47.0833,
+        "observed_conditions_score": 45.8691,
         "regime": "NEUTRAL",
-        "score": 41.4222,
-        "structural_support_score": 41.4222
+        "score": 41.1186,
+        "structural_support_score": 41.1186
       },
       {
         "available_date": "2024-03-31",
         "observation_month": "2024-02",
-        "observed_conditions_score": 48.9754,
+        "observed_conditions_score": 47.8424,
         "regime": "RESTRICTIVE",
-        "score": 38.8677,
-        "structural_support_score": 38.8677
+        "score": 38.5844,
+        "structural_support_score": 38.5844
       },
       {
         "available_date": "2024-04-30",
         "observation_month": "2024-03",
-        "observed_conditions_score": 52.2735,
+        "observed_conditions_score": 51.123,
         "regime": "RESTRICTIVE",
-        "score": 39.4739,
-        "structural_support_score": 39.4739
+        "score": 39.1862,
+        "structural_support_score": 39.1862
       },
       {
         "available_date": "2024-05-31",
         "observation_month": "2024-04",
-        "observed_conditions_score": 51.6697,
+        "observed_conditions_score": 50.3827,
         "regime": "RESTRICTIVE",
-        "score": 33.8294,
-        "structural_support_score": 33.8294
+        "score": 33.5077,
+        "structural_support_score": 33.5077
       },
       {
         "available_date": "2024-06-30",
         "observation_month": "2024-05",
-        "observed_conditions_score": 51.8608,
+        "observed_conditions_score": 50.6046,
         "regime": "RESTRICTIVE",
-        "score": 34.9299,
-        "structural_support_score": 34.9299
+        "score": 34.6159,
+        "structural_support_score": 34.6159
       },
       {
         "available_date": "2024-07-31",
         "observation_month": "2024-06",
-        "observed_conditions_score": 47.9549,
+        "observed_conditions_score": 46.8334,
         "regime": "RESTRICTIVE",
-        "score": 35.7765,
-        "structural_support_score": 35.7765
+        "score": 35.4961,
+        "structural_support_score": 35.4961
       },
       {
         "available_date": "2024-08-31",
         "observation_month": "2024-07",
-        "observed_conditions_score": 44.9993,
+        "observed_conditions_score": 44.2909,
         "regime": "RESTRICTIVE",
-        "score": 37.2345,
-        "structural_support_score": 37.2345
+        "score": 37.0574,
+        "structural_support_score": 37.0574
       },
       {
         "available_date": "2024-09-30",
         "observation_month": "2024-08",
-        "observed_conditions_score": 46.1332,
+        "observed_conditions_score": 45.6071,
         "regime": "NEUTRAL",
-        "score": 40.6251,
-        "structural_support_score": 40.6251
+        "score": 40.4936,
+        "structural_support_score": 40.4936
       },
       {
         "available_date": "2024-10-31",
         "observation_month": "2024-09",
-        "observed_conditions_score": 53.1634,
+        "observed_conditions_score": 52.7177,
         "regime": "NEUTRAL",
-        "score": 43.0955,
-        "structural_support_score": 43.0955
+        "score": 42.9841,
+        "structural_support_score": 42.9841
       },
       {
         "available_date": "2024-11-30",
         "observation_month": "2024-10",
-        "observed_conditions_score": 56.8548,
-        "regime": "NEUTRAL",
-        "score": 40.0109,
-        "structural_support_score": 40.0109
+        "observed_conditions_score": 56.1552,
+        "regime": "RESTRICTIVE",
+        "score": 39.836,
+        "structural_support_score": 39.836
       },
       {
         "available_date": "2024-12-31",
         "observation_month": "2024-11",
-        "observed_conditions_score": 60.5676,
+        "observed_conditions_score": 59.513,
         "regime": "RESTRICTIVE",
-        "score": 37.269,
-        "structural_support_score": 37.269
+        "score": 37.0053,
+        "structural_support_score": 37.0053
       },
       {
         "available_date": "2025-01-31",
         "observation_month": "2024-12",
-        "observed_conditions_score": 59.9276,
+        "observed_conditions_score": 58.8998,
         "regime": "RESTRICTIVE",
-        "score": 37.9138,
-        "structural_support_score": 37.9138
+        "score": 37.6568,
+        "structural_support_score": 37.6568
       },
       {
         "available_date": "2025-02-28",
         "observation_month": "2025-01",
-        "observed_conditions_score": 60.2888,
+        "observed_conditions_score": 59.2611,
         "regime": "RESTRICTIVE",
-        "score": 34.9196,
-        "structural_support_score": 34.9196
+        "score": 34.6627,
+        "structural_support_score": 34.6627
       },
       {
         "available_date": "2025-03-31",
         "observation_month": "2025-02",
-        "observed_conditions_score": 56.3095,
+        "observed_conditions_score": 55.5527,
         "regime": "RESTRICTIVE",
-        "score": 37.5109,
-        "structural_support_score": 37.5109
+        "score": 37.3217,
+        "structural_support_score": 37.3217
       },
       {
         "available_date": "2025-04-30",
         "observation_month": "2025-03",
-        "observed_conditions_score": 51.2128,
+        "observed_conditions_score": 50.6417,
         "regime": "RESTRICTIVE",
-        "score": 39.0253,
-        "structural_support_score": 39.0253
+        "score": 38.8825,
+        "structural_support_score": 38.8825
       },
       {
         "available_date": "2025-05-31",
         "observation_month": "2025-04",
-        "observed_conditions_score": 47.1543,
+        "observed_conditions_score": 46.7959,
         "regime": "RESTRICTIVE",
-        "score": 36.2923,
-        "structural_support_score": 36.2923
+        "score": 36.2026,
+        "structural_support_score": 36.2026
       },
       {
         "available_date": "2025-06-30",
         "observation_month": "2025-05",
-        "observed_conditions_score": 53.5651,
+        "observed_conditions_score": 53.3828,
         "regime": "RESTRICTIVE",
-        "score": 36.5977,
-        "structural_support_score": 36.5977
+        "score": 36.5522,
+        "structural_support_score": 36.5522
       },
       {
         "available_date": "2025-07-31",
         "observation_month": "2025-06",
-        "observed_conditions_score": 58.0573,
+        "observed_conditions_score": 57.7131,
         "regime": "RESTRICTIVE",
-        "score": 38.2292,
-        "structural_support_score": 38.2292
+        "score": 38.1432,
+        "structural_support_score": 38.1432
       },
       {
         "available_date": "2025-08-31",
         "observation_month": "2025-07",
-        "observed_conditions_score": 61.5327,
+        "observed_conditions_score": 61.1652,
         "regime": "NEUTRAL",
-        "score": 41.4133,
-        "structural_support_score": 41.4133
+        "score": 41.3215,
+        "structural_support_score": 41.3215
       },
       {
         "available_date": "2025-09-30",
         "observation_month": "2025-08",
-        "observed_conditions_score": 62.5867,
+        "observed_conditions_score": 62.1741,
         "regime": "NEUTRAL",
-        "score": 41.5008,
-        "structural_support_score": 41.5008
+        "score": 41.3977,
+        "structural_support_score": 41.3977
       },
       {
         "available_date": "2025-10-31",
         "observation_month": "2025-09",
-        "observed_conditions_score": 62.2456,
+        "observed_conditions_score": 61.8578,
         "regime": "RESTRICTIVE",
-        "score": 39.9046,
-        "structural_support_score": 39.9046
+        "score": 39.8076,
+        "structural_support_score": 39.8076
       },
       {
         "available_date": "2025-11-30",
         "observation_month": "2025-10",
-        "observed_conditions_score": 62.767,
+        "observed_conditions_score": 62.3966,
         "regime": "RESTRICTIVE",
-        "score": 39.0537,
-        "structural_support_score": 39.0537
+        "score": 38.9611,
+        "structural_support_score": 38.9611
       },
       {
         "available_date": "2025-12-31",
         "observation_month": "2025-11",
-        "observed_conditions_score": 60.9398,
+        "observed_conditions_score": 60.4405,
         "regime": "RESTRICTIVE",
-        "score": 39.4464,
-        "structural_support_score": 39.4464
+        "score": 39.3216,
+        "structural_support_score": 39.3216
       },
       {
         "available_date": "2026-01-31",
         "observation_month": "2025-12",
-        "observed_conditions_score": 59.544,
+        "observed_conditions_score": 59.1976,
         "regime": "NEUTRAL",
-        "score": 40.4444,
-        "structural_support_score": 40.4444
+        "score": 40.3578,
+        "structural_support_score": 40.3578
       },
       {
         "available_date": "2026-02-28",
         "observation_month": "2026-01",
-        "observed_conditions_score": 61.5863,
+        "observed_conditions_score": 61.3439,
         "regime": "NEUTRAL",
-        "score": 41.3385,
-        "structural_support_score": 41.3385
+        "score": 41.2778,
+        "structural_support_score": 41.2778
       },
       {
         "available_date": "2026-03-31",
         "observation_month": "2026-02",
-        "observed_conditions_score": 57.3095,
+        "observed_conditions_score": 57.155,
         "regime": "NEUTRAL",
-        "score": 41.5723,
-        "structural_support_score": 41.5723
+        "score": 41.5336,
+        "structural_support_score": 41.5336
       },
       {
         "available_date": "2026-04-30",
         "observation_month": "2026-03",
-        "observed_conditions_score": 49.8187,
+        "observed_conditions_score": 49.498,
         "regime": "RESTRICTIVE",
-        "score": 38.4824,
-        "structural_support_score": 38.4824
+        "score": 38.4022,
+        "structural_support_score": 38.4022
       },
       {
         "available_date": "2026-05-31",
         "observation_month": "2026-04",
-        "observed_conditions_score": 51.5211,
+        "observed_conditions_score": 51.146,
         "regime": "RESTRICTIVE",
-        "score": 38.3096,
-        "structural_support_score": 38.3096
+        "score": 38.2158,
+        "structural_support_score": 38.2158
       },
       {
         "available_date": "2026-06-30",
         "observation_month": "2026-05",
-        "observed_conditions_score": 53.9259,
+        "observed_conditions_score": 53.5731,
         "regime": "RESTRICTIVE",
-        "score": 38.1205,
-        "structural_support_score": 38.1205
+        "score": 38.0323,
+        "structural_support_score": 38.0323
       },
       {
         "available_date": "2026-07-31",
         "observation_month": "2026-06",
-        "observed_conditions_score": 57.7459,
+        "observed_conditions_score": 57.4876,
         "regime": "RESTRICTIVE",
-        "score": 37.63,
-        "structural_support_score": 37.63
+        "score": 37.5655,
+        "structural_support_score": 37.5655
       },
       {
         "available_date": "2026-08-31",
         "observation_month": "2026-07",
-        "observed_conditions_score": 59.7658,
+        "observed_conditions_score": 59.3496,
         "regime": "RESTRICTIVE",
-        "score": 38.2721,
-        "structural_support_score": 38.2721
+        "score": 38.1681,
+        "structural_support_score": 38.1681
       },
       {
         "available_date": "2026-09-30",
         "observation_month": "2026-08",
-        "observed_conditions_score": 59.5003,
+        "observed_conditions_score": 58.7037,
         "regime": "RESTRICTIVE",
-        "score": 35.8795,
-        "structural_support_score": 35.8795
+        "score": 35.6803,
+        "structural_support_score": 35.6803
       },
       {
         "available_date": "2026-10-31",
         "observation_month": "2026-09",
-        "observed_conditions_score": 55.2536,
+        "observed_conditions_score": 54.3266,
         "regime": "RESTRICTIVE",
-        "score": 34.179,
-        "structural_support_score": 34.179
+        "score": 33.9473,
+        "structural_support_score": 33.9473
       },
       {
         "available_date": "2026-11-30",
         "observation_month": "2026-10",
-        "observed_conditions_score": 51.2017,
+        "observed_conditions_score": 50.4953,
         "regime": "RESTRICTIVE",
-        "score": 31.7115,
-        "structural_support_score": 31.7115
+        "score": 31.5349,
+        "structural_support_score": 31.5349
+      },
+      {
+        "available_date": "2026-12-31",
+        "observation_month": "2026-11",
+        "observed_conditions_score": 51.0157,
+        "regime": "RESTRICTIVE",
+        "score": 34.4285,
+        "structural_support_score": 34.4285
       }
     ],
     "market": [
@@ -5643,23 +5651,23 @@
   "regime": {
     "fiscal": {
       "automaticGlobalConvictionWeight": 0,
-      "availableDate": "2026-11-30",
-      "deficitPctGdp": 6.3898,
-      "fiscalImpulsePp": 0.6086,
-      "observationMonth": "2026-10",
+      "availableDate": "2026-12-31",
+      "deficitPctGdp": 6.4157,
+      "fiscalImpulsePp": 1.2551,
+      "observationMonth": "2026-11",
       "regime": "NEUTRAL",
       "role": "MIXED",
-      "score": 50.0561,
+      "score": 51.2698,
       "version": "GMLI_FISCAL_V2_DEFICIT_IMPULSE"
     },
     "funding": {
-      "availableDate": "2026-11-30",
-      "observationMonth": "2026-10",
-      "observedConditionsScore": 51.2017,
+      "availableDate": "2026-12-31",
+      "observationMonth": "2026-11",
+      "observedConditionsScore": 51.0157,
       "regime": "RESTRICTIVE",
       "role": "REACTIVE_CONFIRMATION",
-      "score": 31.7115,
-      "structuralSupportScore": 31.7115,
+      "score": 34.4285,
+      "structuralSupportScore": 34.4285,
       "version": "GMLI_FUNDING_V2_EFFECTIVE_CONDITIONS"
     },
     "label": "NEUTRAL",
@@ -5719,10 +5727,10 @@
   "source": {
     "baseUrl": "https://raw.githubusercontent.com/Garrincha077/NUEVO/gh-pages/api",
     "hashes": {
-      "context-history.json": "d00332a30700b7655df905924a0158c48006ae35455425440f12808b32472470",
+      "context-history.json": "285afb42928312df3278b6846af5e6e57b54c066271dfe0be27c0b8663725f80",
       "money-extremes.json": "c0f1df1fcc3e68d9213a3423750613a8612a2383e8f6318c3c53bddb77257e4f",
-      "refresh-status.json": "9dd2952b3e53e23ae7f363f42c9d6365d568fa32090b6153db13b07a3e976229",
-      "report.json": "3820cd4412646f1def1997de24a66a83d3fe7ddc0a1bb4fc19bc8cacf73721ae"
+      "refresh-status.json": "db925ddf739c4efd2d385be00e5197db14e604075bb46b91d9f38d12a57b5178",
+      "report.json": "40e0908f03dfc08fce9ef2269307021bccc6eeb3a20014e92e3fd69e7edfe006"
     },
     "ref": "gh-pages",
     "reportSchema": "gmli-report-v1.6",
